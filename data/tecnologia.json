@@ -1,145 +1,134 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "28-11-2026 03:12",
+  "actualizado": "28-11-2026 15:11",
   "destacadas": [
     {
-      "titulo": "Hackers habrían entrado en la nube de la Fuerza Aérea de EE. UU. y paralizado proyectos",
-      "resumen": "Según Reuters, citado por Engadget, unos atacantes no identificados habrían accedido a Cloud One, la infraestructura en la nube de la Fuerza Aérea estadounidense, aprovechando una vulnerabilidad en su «plano de control», que una fuente describió como « un mando universal». El incidente se detectó durante trabajos de actualización en el último mes; algunos usuarios han perdido derechos de administrador, se han prohibido las actualizaciones de aplicaciones en ejecución y se han parado proyectos de traslado de aplicaciones de misión. La Fuerza Aérea no comenta el caso y el Cyber Command ha sido llamado para revisarlo.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2329586/hackers-reportedly-infiltrated-the-air-force-cloud-systems/",
-      "fecha": "27-11-2026 17:55"
-    },
-    {
-      "titulo": "Chips de NVIDIA restringidos acaban en un centro de datos chino ligado a Alice Huang",
-      "resumen": "Según Bloomberg, recogido por Engadget, racks NVIDIA GB300 NVL72 y GB200, además de servidores con GPU Hopper, estarían instalados en el Yangtze River Delta Project, en Shanghái, cuyo presidente sería Kang Wei, marido de Alice Huang, antigua accionista mayoritaria de la nube Megaspeed. Un rack GB300 NVL72 sirvió como garantía de un préstamo de unos 14 millones de dólares, y su número de serie lleva hasta Gigabyte Technology, de Taiwán. El Departamento de Justicia de EE. UU. investiga si Megaspeed incumplió las normas de exportación, que exigen licencia para enviar estos sistemas a China; Megaspeed niega irregularidades y NVIDIA no había respondido en el momento de la publicación.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
-      "fecha": "27-11-2026 20:45"
-    },
-    {
-      "titulo": "Un malware preinstalado de fábrica en más de 220.000 móviles Android, casi imposible de borrar",
-      "resumen": "Kaspersky ha detectado que más de 220.000 dispositivos Android vendidos durante los diez primeros meses de 2026 llegaron al usuario con Keenadu, una puerta trasera instalada en el firmware. Está alojada en una partición del sistema, por lo que los antivirus habituales y la reinstalación no la eliminan, y algunas variantes pueden permanecer inactivas durante dos meses y medio. Kaspersky señala que la infección puede venir de un fabricante o de un proveedor que modifique el firmware antes de la venta, y recomienda a las empresas analizar varias unidades antes de comprar en masa.",
+      "titulo": "Microsoft quiere sustituir muchos drivers de terceros de Windows por controladores integrados",
+      "resumen": "Microsoft admite que los controladores de terceros siguen siendo una de las principales fuentes de inestabilidad de Windows y prepara controladores nativos para reemplazarlos. En Ignite 2026 presentó Windows Ready Print para las impresoras y nuevas familias para audio (SoundWire y SDCA), buses I3C, adaptadores USB Ethernet y cámaras MIPI. También retira de Windows Update controladores heredados.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/tu-proximo-movil-android-podria-venir-infectado-fabrica-descubren-un-malware-imposible-borrar_7066800_0.html",
-      "fecha": "27-11-2026 19:47"
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-quiere-acabar-con-muchos-drivers-terceros-windows-promete-menos-pantallazos-azules-mas-estabilidad_7067002_0.html",
+      "fecha": "28-11-2026 11:51"
     },
     {
-      "titulo": "Remus Infostealer usa una falsa extensión de Chrome que sigue leyendo Gmail aunque cambies la contraseña",
-      "resumen": "Remus se instala como una extensión falsa con apariencia de Google Sheets y pide permiso para acceder a todos los sitios web del navegador, lo que le permite revisar los correos de Gmail: asuntos, contenido, remitentes y direcciones. Aunque deja de actuar mientras la víctima está desconectada, vuelve a espiar en cuanto se inicia sesión de nuevo desde el mismo navegador infectado, por eso cambiar la contraseña no basta. GenDigital concluyó que no hay ningún fallo de día cero en Gmail ni en Chrome; la solución es revisar y eliminar a mano las extensiones sospechosas.",
+      "titulo": "XNU Linux acerca la ejecución de aplicaciones de macOS en Linux sin máquina virtual",
+      "resumen": "Un desarrollador ha creado XNU Linux, un proyecto de código abierto que compila el kernel XNU de macOS y lo ejecuta como módulo de Linux, sin hipervisor. Ya arranca un escritorio con Dock, Finder y Safari, y aguantó 30 minutos de pruebas sin fallos. Requiere hardware ARM64 y una instalación legítima de macOS, y su rendimiento es inferior al de una máquina virtual.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/software/linux-esta-mas-cerca-que-nunca-de-ejecutar-aplicaciones-de-macos/",
+      "fecha": "28-11-2026 10:00"
+    },
+    {
+      "titulo": "Euro-Office, la alternativa europea a Microsoft Office, choca con ONLYOFFICE por usar su código",
+      "resumen": "Euro-Office, impulsada por Nextcloud e IONOS, es un fork de ONLYOFFICE, que acusa a sus impulsores de incumplir las condiciones adicionales de su licencia AGPLv3 y de quitar referencias a su marca. Nextcloud defiende que crear una versión derivada está permitido. La suite ya ofrece aplicación de escritorio para Windows, macOS y Linux, pero no se ha confirmado un acuerdo entre ambas partes.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/este-virus-roba-tus-correos-gmail-sigue-haciendolo-aunque-cambies-contrasena_7066799_0.html",
-      "fecha": "27-11-2026 20:45"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/euro-office-alternativa-europea-microsoft-office-enfrenta-onlyoffice-utilizar-tecnologia_7063171_0.html",
+      "fecha": "28-11-2026 14:00"
     },
     {
-      "titulo": "EE. UU. aprieta para frenar las GPU de Nvidia hacia China, y Nvidia pide a sus socios no enviar servidores a cuatro países",
-      "resumen": "Según el Financial Times, citado por Xataka, Nvidia habría pedido a socios como Dell y Supermicro que dejen de enviar servidores con sus chips a Malasia, Singapur, Tailandia e Indonesia, países por los que se estima que pasaban las GPU alquiladas y el contrabando hacia China. Antes, según CNBC, la compañía avisó a las neoclouds de que no les suministrará equipos si una parte de su capacidad acaba en empresas chinas. El detonante es el caso de Megaspeed, una empresa de Singapur a la que se atribuye haber desviado chips por valor de varios miles de millones de dólares, y la norma provisional del Departamento de Comercio de EE. UU., publicada el 16 de noviembre y en vigor desde el 19, que busca cerrar el acceso indirecto a chips.",
+      "titulo": "Google corrige el bucle de reinicios de los Acer Googlebook 14",
+      "resumen": "Algunos usuarios del Acer Googlebook 14 quedaban atrapados en un bucle de reinicios durante la configuración inicial, y varios devolvieron el portátil. Google ha lanzado la corrección (compilación CL3B.260622.286.R2), que se aplica sola al iniciar la configuración. El fallo era un error de prioridad de la ranura de arranque, y la actualización de noviembre corrige también la pérdida de teclado y panel táctil al convertir el equipo.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2325087/acer-googlebooks-boot-loop-issue-fixed-by-google/",
+      "fecha": "28-11-2026 14:30"
+    },
+    {
+      "titulo": "Computación cuántica: «cinco años, eso es todo lo que tenemos» para reducir los errores",
+      "resumen": "Tras el SC26 de Chicago, The Register sostiene que la publicidad sigue yendo por delante de las tasas de error y que corregirlas llevará cinco años como mínimo. Con el código de superficie, cada qubit lógico necesita entre 500 y 2.000 físicos, así que la ciencia básica (100-500 qubits lógicos) exigiría desde 150.000 qubits físicos hasta varios millones. Los códigos QLDPC prometen reducir esa carga, y IBM los usa en su sistema Starling previsto para 2029.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034",
+      "fecha": "28-11-2026 10:24"
+    },
+    {
+      "titulo": "China, Japón e India compiten por convertir el agua de la Luna en combustible para cohetes",
+      "resumen": "JAXA presentó en Tokio un modelo del rover de la misión LUPEX, desarrollada con la agencia india ISRO, que viajará a la Luna en 2028 en un cohete H3 para analizar el agua de las regiones en sombra permanente. Japón aportará el rover y la India el módulo de aterrizaje. China, por su parte, fecha en 2030 el inicio de la extracción de agua y otros recursos.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/eeuu-se-va-a-poner-dura-para-evitar-que-gpu-nvidia-lleguen-a-china-esta-vez-parece-que-van-serio",
-      "fecha": "27-11-2026 19:32"
+      "enlace": "https://www.xataka.com/espacio/china-japon-india-quieren-convertir-agua-luna-gasolina-para-cohetes-empieza-carrera-para-ver-quien-llega-antes",
+      "fecha": "28-11-2026 15:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Los envíos de smartphones seguirán cayendo un año más antes de una modesta recuperación en 2028",
+      "titulo": "Unkernel y Trynix trasladan la informática a 2035",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580",
-      "fecha": "27-11-2026"
+      "enlace": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "WhatsApp añade compatibilidad con eSIM de viaje",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2329553/whatsapp-adds-support-for-travel-esims/",
-      "fecha": "27-11-2026"
-    },
-    {
-      "titulo": "Allstate sufre una caída desde el lunes",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1044612/allstate-has-been-suffering-an-outage-since-monday",
-      "fecha": "27-11-2026"
-    },
-    {
-      "titulo": "Tu perro convierte la vuelta a casa en una caótica fiesta. La ciencia sabe perfectamente por qué se entusiasma",
+      "titulo": "Muchos de los proyectos solares en España se quedan en un cajón y no llegan a ver la luz",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/que-tu-perro-convierte-tu-vuelta-a-casa-autentica-fiesta-incluso-solo-has-salido-a-tirar-basura",
-      "fecha": "27-11-2026"
+      "enlace": "https://www.xataka.com/energia/muchos-proyectos-solares-espana-se-quedan-cajon-no-llegan-a-ver-luz",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "El padre de PlayStation confiesa cómo ayudó a crear Xbox",
+      "titulo": "La historia de Bleem!, el emulador de PlayStation que lo cambió todo (y enfureció a Sony)",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/videojuegos/padre-playstation-ayudo-crear-xbox-ken-kutaragi/",
-      "fecha": "27-11-2026"
+      "enlace": "https://hipertextual.com/videojuegos/historia-bleem-emulador-playstation-pc/",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "Movistar no cambia gratis el router WiFi 7 a todos: aclara qué criterios hay que cumplir como cliente",
+      "titulo": "Si tienes radiadores, revísalos lo antes posible: podrías estar gastando mucho más en calefacción",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-aclara-criterio-router-wifi-7-gratis/",
-      "fecha": "27-11-2026"
+      "enlace": "https://www.adslzone.net/noticias/productos/revisar-radiadores-no-gastar-mas-calefaccion/",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "Japón ha encontrado una segunda vida para sus trenes bala retirados: convertir su aluminio en ventanas de edificios",
+      "titulo": "Requisitos mínimos para poder jugar a GTA 6 en PC: ¿qué ordenador necesitarás tener para poder jugar a 60 fps o más?",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/gaming/requisitos-minimos-para-poder-jugar-gta-6-pc-que-ordenador-necesitaras-tener-para-poder-jugar-60-fps-mas_7062567_0.html",
+      "fecha": "28-11-2026"
+    },
+    {
+      "titulo": "Amancio Ortega acaba de colarse en un 'Top 10' de grandes inversiones mundiales. Y para sorpresa de nadie incluye un rascacielos",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/japon-ha-encontrado-segunda-vida-para-sus-trenes-bala-retirados-convertir-su-aluminio-ventanas-edificios",
-      "fecha": "27-11-2026"
+      "enlace": "https://www.xataka.com/empresas-y-economia/amancio-ortega-acaba-colarse-top-10-grandes-inversiones-mundiales-para-sorpresa-nadie-incluye-rascacielos",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "WhatsApp acaba de solucionar uno de los mayores dolores de cabeza al viajar",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/mobile/whatsapp-comprar-esim-desde-la-app-viajes/",
-      "fecha": "27-11-2026"
-    },
-    {
-      "titulo": "Los 3 datos que te chivan si Windows 11 cambia esta configuración sin tu permiso",
+      "titulo": "Harto de la app de Starlink, un desarrollador ha creado la app definitiva para optimizar la calidad de tu conexión",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/windows/windows-cambia-controlador-permiso/",
-      "fecha": "27-11-2026"
+      "enlace": "https://www.adslzone.net/noticias/redes/sky-check-starlink-obstrucciones-antes-instalar/",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "GTA 6 para PC: modders desvelan los requisitos mínimos y recomendados para jugarlo en ordenador",
+      "titulo": "Ni la caldera ni la nevera, este es el electrodoméstico que más sufre durante una tormenta y que siempre deberías desenchufar",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/gaming/gta-6-para-pc-modders-desvelan-los-requisitos-minimos-recomendados-para-jugarlo-ordenador_7066687_0.html",
-      "fecha": "27-11-2026"
+      "enlace": "https://computerhoy.20minutos.es/tendencias/ni-caldera-ni-nevera-este-es-electrodomestico-que-mas-sufre-durante-una-tormenta-que-siempre-deberias-desenchufar_6945970_0.html",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "Doble cesta, 9,5 litros y 2.470 W: la freidora de aire gigante de Ninja se desploma en el Black Friday de Amazon",
+      "titulo": "En 2019 España prohibió su venta, pero ya era tarde: el cerdo vietnamita solo ha necesitado una década para cambiar el monte",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/doble-cesta-9-5-litros-2-470-w-freidora-aire-gigante-ninja-se-desploma-black-friday-amazon",
-      "fecha": "27-11-2026"
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/2019-espana-prohibio-su-venta-era-tarde-cerdo-vietnamita-solo-ha-necesitado-decada-para-cambiar-monte",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "Consiguen ejecutar GTA 6 en Mac, pero hay un detalle que cambia todo",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/apple/gta-6-funciona-mac-apple-silicon/",
-      "fecha": "27-11-2026"
-    },
-    {
-      "titulo": "Pavan Davuluri, vicepresidente ejecutivo de Windows, no descarta la llegada de Windows 12, pero que antes debe \"ganarse el permiso\" para hacerlo",
+      "titulo": "Los ciberdelincuentes cambian de objetivo: ahora atacan a talleres mecánicos con falso software de diagnóstico",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/pavan-davuluri-vicepresidente-ejecutivo-windows-no-descarta-llegada-windows-12-pero-que-antes-debe-ganarse-permiso-para-hacerlo_7066693_0.html",
-      "fecha": "27-11-2026"
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/los-ciberdelincuentes-cambian-objetivo-ahora-atacan-talleres-mecanicos-con-falso-software-diagnostico_7067012_0.html",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "Un cuartel en Pozuelo, una estación en Torrejón y un satélite: así ha sido el primer ensayo militar de España con la red satelital de la UE",
+      "titulo": "Dos meses de fútbol por 2 euros o un año a mitad de precio: se terminan las promos de Black Friday de Movistar Plus y DAZN",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/cuartel-pozuelo-estacion-torrejon-satelite-espanol-asi-ha-sido-primer-ensayo-militar-espana-red-satelital-ue",
-      "fecha": "27-11-2026"
+      "enlace": "https://www.xataka.com/seleccion/dos-meses-futbol-2-euros-ano-a-mitad-precio-se-terminan-promos-black-friday-movistar-plus-dazn",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "Una de cal para DIGI, pero también una de arena: gana y pierde más clientes que ninguna otra operadora en España",
+      "titulo": "Kent Beck, leyenda de la ingeniería de software: \"No soy un gran programador; simplemente soy un buen programador con excelentes hábitos\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/una-cal-para-digi-pero-tambien-una-arena-gana-pierde-mas-clientes-que-ninguna-otra-operadora-espana_7066684_0.html",
-      "fecha": "27-11-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/kent-beck-leyenda-ingenieria-software-no-soy-un-gran-programador-simplemente-soy-un-buen-programador-con-excelentes-habitos_7060187_0.html",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "En Madrid la crisis de la vivienda se está cobrando una nueva víctima: 370.000 metros cuadrados de oficinas",
+      "titulo": "Todos querrán vivir en Madrid, nadie querrá vivir en Madrid",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/madrid-crisis-vivienda-se-esta-cobrando-nueva-victima-370-000-metros-cuadrados-oficinas",
-      "fecha": "27-11-2026"
+      "enlace": "https://www.xataka.com/opinion/todos-querran-vivir-madrid-nadie-querra-vivir-madrid",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "El navegador Orion para Linux y Windows ya es oficialmente de código abierto: Kagi publica ambos proyectos en GitHub",
+      "titulo": "EUDI Wallet: la nueva aplicación de la Unión Europea para llevar el DNI, el carnet de conducir y las tarjetas sanitarias en toda Europa",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/navegador-orion-para-linux-windows-ya-es-oficialmente-codigo-abierto-kagi-publica-ambos-proyectos-github_7066691_0.html",
-      "fecha": "27-11-2026"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/eudi-wallet-nueva-aplicacion-union-europea-llevar-dni-carnet-conducir-tarjetas-sanitarias-toda-europa_7062671_0.html",
+      "fecha": "28-11-2026"
     }
   ]
 }
