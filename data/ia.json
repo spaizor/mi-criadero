@@ -1,41 +1,74 @@
 {
   "seccion": "ia",
-  "actualizado": "28-11-2026 04:10",
+  "actualizado": "28-11-2026 16:09",
   "destacadas": [
     {
-      "titulo": "OpenAI demanda a Apple por robo de secretos comerciales y presiones a proveedores",
-      "resumen": "OpenAI ha presentado una demanda reconvencional contra Apple en un tribunal de California, respondiendo a la que Apple interpuso en julio contra exempleados acusados de filtrar información a OpenAI. Según la demanda, Apple coacciona y amenaza a proveedores que trabajan con ambas empresas, y un exempleado de OpenAI que volvió a Apple habría pasado detalles de planes de producto y proveedores. OpenAI alega robo de secretos comerciales y prácticas comerciales desleales, en plena competencia por sus futuros dispositivos, que la empresa prepara tras comprar io por 6.400 millones de dólares.",
+      "titulo": "Terence Tao prevé una «Big Math» impulsada por la IA y llama «residuo tóxico» a las pruebas de las grandes tecnológicas",
+      "resumen": "En el podcast Hard Fork, Tao anticipa que las matemáticas se reorganizarán como la «Big Science», con equipos mayores y grupos humano-IA que mapeen miles de problemas. Critica que los modelos resuelven problemas sin comprenderlos ni poder explicar sus demostraciones, y que los artículos generados por IA saturan las revistas con citas deficientes. En octubre de 2026 Tao y otros matemáticos pidieron un boicot a OpenAI.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-      "fecha": "27-11-2026 20:38"
+      "enlace": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+      "fecha": "28-11-2026 15:45"
     },
     {
-      "titulo": "Chips Blackwell prohibidos de Nvidia aparecen en un centro de datos de Shanghái",
-      "resumen": "Según Bloomberg, documentos presentados ante reguladores chinos muestran un rack GB300-NVL72 y un servidor GB200 de Nvidia en un centro de datos de Shanghái. El rack se ofreció como garantía de un préstamo de 96 millones de yuanes (unos 14 millones de dólares) de Shanghai Innovation Bank, y el sitio está ligado a Megaspeed, socio de Nvidia que el Gobierno de EE. UU. incluyó a principios de este mes en su lista negra comercial comercial por sospechas de contrabando de chips. Exportar estos chips a China sin licencia estadounidense está prohibido, y Bloomberg rastreó el rack hasta el fabricante taiwanés Gigabyte a través de un número de serie.",
+      "titulo": "El Parlamento británico exige el informe de METR sin censurar tras los recortes de Anthropic",
+      "resumen": "Liam Byrne, presidente del comité de Negocios, Innovación, Ciencia y Comercio de los Comunes, pidió el 27 de noviembre a la responsable de Anthropic en Reino Unido e Irlanda el informe de METR del 5 de noviembre sin tachaduras. El informe analiza lo rápido que Anthropic aceleraba su I+D de IA en octubre; METR dice que se recortó gran parte de las pruebas y estima un riesgo sustancial de aceleración de entre 1,3 y 3 veces. Byrne fija el 4 de diciembre como plazo para entregar el material y explicar los recortes.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-      "fecha": "27-11-2026 19:27"
+      "enlace": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "fecha": "28-11-2026 14:42"
     },
     {
-      "titulo": "Atacantes usan agentes de IA para explotar un fallo desconocido y tomar un servidor en 11 minutos",
-      "resumen": "Una investigación de Amazon Threat Intelligence documenta una campaña, del 8 al 10 de septiembre, en la que atacantes usaron varios agentes de IA sobre la plataforma Cairn, pensada para auditorías de seguridad autorizadas. Los agentes encontraron una vulnerabilidad de día cero en una aplicación de análisis de imágenes médicas que permitía modificar archivos fuera de sus rutas previstas, y lograron acceso total a un servidor de un entorno universitario en 11 minutos. Amazon atribuye la operación, dirigida sobre todo a instituciones educativas de Asia oriental fuera de China continental, a un actor vinculado a China con confianza moderada, y señala que otros intentos contra sistemas protegidos no lograron su objetivo.",
+      "titulo": "El CEO de Sakana AI dice que sus modelos propios van más allá de la seguridad nacional de Japón",
+      "resumen": "Sakana AI, con sede en Tokio, desarrollará su propio modelo fundacional, Sawara, para la industria y la manufactura japonesas y también para seguridad y defensa. El trabajo empieza este mes, con un modelo pequeño previsto para comienzos de 2027 y uno mayor después. En julio firmó un contrato de investigación con el Ministerio de Defensa, y su CEO, David Ha, descarta salir a bolsa por ahora.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "fecha": "28-11-2026 15:00"
+    },
+    {
+      "titulo": "Llega el bloatware de IA: Lenovo vende portátiles con Windows 11 y ChatGPT preinstalado",
+      "resumen": "Lenovo distribuye algunos portátiles empresariales con la aplicación de escritorio de ChatGPT de fábrica. OpenAI ofrece a las empresas que ya usan ChatGPT Business créditos de hasta 100 dólares por entrar desde la app preinstalada, más incentivos si crean espacios nuevos. Por ahora se limita al mercado empresarial, mientras Microsoft integra Copilot en Windows 11.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/hackers-utilizan-una-inteligencia-artificial-para-descubrir-una-vulnerabilidad-desconocida-conseguir-acceso-total-un-servidor-solo-11-minutos_7066629_0.html",
-      "fecha": "27-11-2026 17:00"
+      "enlace": "https://computerhoy.20minutos.es/software/bloatware-inteligencia-artificial-ya-esta-aqui-algunos-pc-con-windows-11-llegan-con-chatgpt-preinstalado_7067023_0.html",
+      "fecha": "28-11-2026 13:35"
+    },
+    {
+      "titulo": "China ya fabrica casi una de cada once memorias DRAM del mundo y la IA le paga la fábrica",
+      "resumen": "CXMT, de Hefei, es ya el cuarto productor mundial de DRAM: según Counterpoint, sus ingresos trimestrales se multiplicaron por siete en un año y su cuota global subió del 5 % al 9 %. En el tercer trimestre el beneficio operativo de SK hynix se septuplicó y el de Samsung casi se multiplicó por nueve. En memoria HBM para IA, solo entre el 20 % y el 30 % de los chips de CXMT salen buenos, frente a cerca del 70 % de SK hynix.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/componentes/china-fabrica-casi-cada-once-memorias-dram-mundo-ia-le-esta-pagando-fabrica",
+      "fecha": "28-11-2026 12:00"
+    },
+    {
+      "titulo": "La IA apunta a liberar las funciones capadas de las cámaras de fotos",
+      "resumen": "El fotógrafo Tony Northrup usó IA para desbloquear funciones de su Ricoh GR IV que el software de fábrica no permite. Ya hay desbloqueos para Hasselblad, Canon, Nikon, Fujifilm y Sony; el proyecto ArcaneLantern permite a la Sony A7 IV grabar en open gate a 5,7K, aunque se borra al apagar. A principios de noviembre los abogados de Hasselblad enviaron una carta a un miembro de un proyecto de modificación, y Fujifilm avisó de que el software sin licencia anula la garantía.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/arrasar-matematicas-ciberseguridad-ia-tiene-nuevo-objetivo-liberar-funciones-capadas-tu-camara-fotos",
+      "fecha": "28-11-2026 10:30"
     }
   ],
   "titulares": [
     {
-      "titulo": "Tres estudios de Meta y AMI Labs respaldan la apuesta de Yann LeCun por los modelos de mundo JEPA frente a los LLM",
+      "titulo": "El «Humanity's First Exam» de Google DeepMind muestra que los mejores modelos siguen fallando tareas cotidianas simples al repetir las pruebas",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-      "fecha": "27-11-2026"
+      "enlace": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "fecha": "28-11-2026"
     },
     {
-      "titulo": "OpenAI construye la plataforma de datos «Athena» para reducir las conjeturas de los agentes de IA",
+      "titulo": "La startup de robótica Embo levanta 110 millones de dólares de capital semilla para crear IA de modelos de mundo para robots",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "fecha": "27-11-2026"
+      "enlace": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+      "fecha": "28-11-2026"
+    },
+    {
+      "titulo": "John Hopfield, Premio Nobel de Física, sobre la IA: \"Me pone nervioso un fenómeno que es tan potente, pero del que no entendemos cómo funciona\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/john-hopfield-premio-nobel-fisica-sobre-ia-nervioso-un-fenomeno-que-es-tan-potente-pero-que-no-entendemos-como-funciona_7040318_0.html",
+      "fecha": "28-11-2026"
+    },
+    {
+      "titulo": "Max Shestov, experto en desarrollo web: \"Si la IA escribe mejor código que tú, ¿qué te convierte entonces en programador?\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/max-shestov-experto-desarrollo-web-si-ia-escribe-mejor-codigo-que-tu-que-te-convierte-entonces-programador_7048082_0.html",
+      "fecha": "28-11-2026"
     }
   ]
 }
