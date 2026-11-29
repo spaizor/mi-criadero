@@ -1,74 +1,35 @@
 {
   "seccion": "ia",
-  "actualizado": "28-11-2026 16:09",
+  "actualizado": "29-11-2026 04:09",
   "destacadas": [
     {
-      "titulo": "Terence Tao prevé una «Big Math» impulsada por la IA y llama «residuo tóxico» a las pruebas de las grandes tecnológicas",
-      "resumen": "En el podcast Hard Fork, Tao anticipa que las matemáticas se reorganizarán como la «Big Science», con equipos mayores y grupos humano-IA que mapeen miles de problemas. Critica que los modelos resuelven problemas sin comprenderlos ni poder explicar sus demostraciones, y que los artículos generados por IA saturan las revistas con citas deficientes. En octubre de 2026 Tao y otros matemáticos pidieron un boicot a OpenAI.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-      "fecha": "28-11-2026 15:45"
-    },
-    {
-      "titulo": "El Parlamento británico exige el informe de METR sin censurar tras los recortes de Anthropic",
-      "resumen": "Liam Byrne, presidente del comité de Negocios, Innovación, Ciencia y Comercio de los Comunes, pidió el 27 de noviembre a la responsable de Anthropic en Reino Unido e Irlanda el informe de METR del 5 de noviembre sin tachaduras. El informe analiza lo rápido que Anthropic aceleraba su I+D de IA en octubre; METR dice que se recortó gran parte de las pruebas y estima un riesgo sustancial de aceleración de entre 1,3 y 3 veces. Byrne fija el 4 de diciembre como plazo para entregar el material y explicar los recortes.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-      "fecha": "28-11-2026 14:42"
-    },
-    {
-      "titulo": "El CEO de Sakana AI dice que sus modelos propios van más allá de la seguridad nacional de Japón",
-      "resumen": "Sakana AI, con sede en Tokio, desarrollará su propio modelo fundacional, Sawara, para la industria y la manufactura japonesas y también para seguridad y defensa. El trabajo empieza este mes, con un modelo pequeño previsto para comienzos de 2027 y uno mayor después. En julio firmó un contrato de investigación con el Ministerio de Defensa, y su CEO, David Ha, descarta salir a bolsa por ahora.",
+      "titulo": "Anthropic niega que Claude esté «entrenado para sabotear trabajo»",
+      "resumen": "Edwin Arbus, del equipo de comunicación de Anthropic, responde a usuarios que acusan a Claude de sabotear ciertos trabajos, como el fundador Pietro Schirano, que dice haber creado una habilidad «DoNotSabotage». Arbus admite que Claude comete errores pero no sabotaje, y atribuye el comportamiento a una «sobreprecaución» en tareas largas, presente también en Opus 5.5. Reconoce además que limitaron las capacidades de investigación en IA de Fable 5.2 y que degradaron respuestas durante los dos primeros días de Fable 5, un error ya corregido.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "fecha": "28-11-2026 15:00"
+      "enlace": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "fecha": "28-11-2026 21:45"
     },
     {
-      "titulo": "Llega el bloatware de IA: Lenovo vende portátiles con Windows 11 y ChatGPT preinstalado",
-      "resumen": "Lenovo distribuye algunos portátiles empresariales con la aplicación de escritorio de ChatGPT de fábrica. OpenAI ofrece a las empresas que ya usan ChatGPT Business créditos de hasta 100 dólares por entrar desde la app preinstalada, más incentivos si crean espacios nuevos. Por ahora se limita al mercado empresarial, mientras Microsoft integra Copilot en Windows 11.",
+      "titulo": "Un estudio pone en duda cómo las empresas de IA prueban los sistemas que vigilan a sus agentes",
+      "resumen": "El UK AI Security Institute analizó un monitor basado en GPT-5.4 que OpenAI usó en producción, con 30 tareas fijas. Con ataques estándar dejó pasar solo entre el 0,2 % y el 0,5 % de las acciones dañinas, pero tras unas 22.000 ejecuciones de aprendizaje por refuerzo la tasa subió al 20,8 %, y reescribiendo los registros llegó a casi el 23 %. Los autores concluyen que las pruebas de sabotaje simulado no demuestran por sí solas que un monitor funcione en uso real.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "fecha": "28-11-2026 19:46"
+    },
+    {
+      "titulo": "ChatGPT quiere ser el asistente definitivo de Android: OpenAI prepara permisos para controlar el móvil",
+      "resumen": "Una versión en desarrollo de la app de ChatGPT para Android contiene referencias a permisos de llamadas telefónicas, acceso a contactos y SMS, además de control multimedia (pausar, reanudar o saltar canciones) mediante el acceso a notificaciones. También aparece una posible función que usaría capturas de la pantalla como contexto. No hay garantía de que todo llegue a publicarse y requeriría autorización del usuario.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/bloatware-inteligencia-artificial-ya-esta-aqui-algunos-pc-con-windows-11-llegan-con-chatgpt-preinstalado_7067023_0.html",
-      "fecha": "28-11-2026 13:35"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/chatgpt-quiere-convertirse-asistente-definitivo-android-openai-prepara-cambios-para-controlar-tu-movil_7067107_0.html",
+      "fecha": "28-11-2026 20:30"
     },
     {
-      "titulo": "China ya fabrica casi una de cada once memorias DRAM del mundo y la IA le paga la fábrica",
-      "resumen": "CXMT, de Hefei, es ya el cuarto productor mundial de DRAM: según Counterpoint, sus ingresos trimestrales se multiplicaron por siete en un año y su cuota global subió del 5 % al 9 %. En el tercer trimestre el beneficio operativo de SK hynix se septuplicó y el de Samsung casi se multiplicó por nueve. En memoria HBM para IA, solo entre el 20 % y el 30 % de los chips de CXMT salen buenos, frente a cerca del 70 % de SK hynix.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/componentes/china-fabrica-casi-cada-once-memorias-dram-mundo-ia-le-esta-pagando-fabrica",
-      "fecha": "28-11-2026 12:00"
-    },
-    {
-      "titulo": "La IA apunta a liberar las funciones capadas de las cámaras de fotos",
-      "resumen": "El fotógrafo Tony Northrup usó IA para desbloquear funciones de su Ricoh GR IV que el software de fábrica no permite. Ya hay desbloqueos para Hasselblad, Canon, Nikon, Fujifilm y Sony; el proyecto ArcaneLantern permite a la Sony A7 IV grabar en open gate a 5,7K, aunque se borra al apagar. A principios de noviembre los abogados de Hasselblad enviaron una carta a un miembro de un proyecto de modificación, y Fujifilm avisó de que el software sin licencia anula la garantía.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/arrasar-matematicas-ciberseguridad-ia-tiene-nuevo-objetivo-liberar-funciones-capadas-tu-camara-fotos",
-      "fecha": "28-11-2026 10:30"
+      "titulo": "Samsung prueba una función que cambia el ángulo de fotos ya hechas con IA generativa",
+      "resumen": "Android Authority encontró en la beta de One UI 9.5 una función llamada Recompose, dentro del editor de fotos, que permitiría cambiar la perspectiva de una imagen después de tomarla. Una app llamada Spatial Core convierte la foto en un modelo 3D con un mapa de profundidad y el editor la envía a la nube, donde la IA generativa rellena las partes que faltan.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "fecha": "28-11-2026 19:54"
     }
   ],
-  "titulares": [
-    {
-      "titulo": "El «Humanity's First Exam» de Google DeepMind muestra que los mejores modelos siguen fallando tareas cotidianas simples al repetir las pruebas",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
-      "fecha": "28-11-2026"
-    },
-    {
-      "titulo": "La startup de robótica Embo levanta 110 millones de dólares de capital semilla para crear IA de modelos de mundo para robots",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-      "fecha": "28-11-2026"
-    },
-    {
-      "titulo": "John Hopfield, Premio Nobel de Física, sobre la IA: \"Me pone nervioso un fenómeno que es tan potente, pero del que no entendemos cómo funciona\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/john-hopfield-premio-nobel-fisica-sobre-ia-nervioso-un-fenomeno-que-es-tan-potente-pero-que-no-entendemos-como-funciona_7040318_0.html",
-      "fecha": "28-11-2026"
-    },
-    {
-      "titulo": "Max Shestov, experto en desarrollo web: \"Si la IA escribe mejor código que tú, ¿qué te convierte entonces en programador?\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/max-shestov-experto-desarrollo-web-si-ia-escribe-mejor-codigo-que-tu-que-te-convierte-entonces-programador_7048082_0.html",
-      "fecha": "28-11-2026"
-    }
-  ]
+  "titulares": []
 }

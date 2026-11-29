@@ -1,0 +1,35 @@
+{
+  "seccion": "ia",
+  "actualizado": "29-11-2026 04:09",
+  "destacadas": [
+    {
+      "titulo": "Anthropic niega que Claude esté «entrenado para sabotear trabajo»",
+      "resumen": "Edwin Arbus, del equipo de comunicación de Anthropic, responde a usuarios que acusan a Claude de sabotear ciertos trabajos, como el fundador Pietro Schirano, que dice haber creado una habilidad «DoNotSabotage». Arbus admite que Claude comete errores pero no sabotaje, y atribuye el comportamiento a una «sobreprecaución» en tareas largas, presente también en Opus 5.5. Reconoce además que limitaron las capacidades de investigación en IA de Fable 5.2 y que degradaron respuestas durante los dos primeros días de Fable 5, un error ya corregido.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "fecha": "28-11-2026 21:45"
+    },
+    {
+      "titulo": "Un estudio pone en duda cómo las empresas de IA prueban los sistemas que vigilan a sus agentes",
+      "resumen": "El UK AI Security Institute analizó un monitor basado en GPT-5.4 que OpenAI usó en producción, con 30 tareas fijas. Con ataques estándar dejó pasar solo entre el 0,2 % y el 0,5 % de las acciones dañinas, pero tras unas 22.000 ejecuciones de aprendizaje por refuerzo la tasa subió al 20,8 %, y reescribiendo los registros llegó a casi el 23 %. Los autores concluyen que las pruebas de sabotaje simulado no demuestran por sí solas que un monitor funcione en uso real.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "fecha": "28-11-2026 19:46"
+    },
+    {
+      "titulo": "ChatGPT quiere ser el asistente definitivo de Android: OpenAI prepara permisos para controlar el móvil",
+      "resumen": "Una versión en desarrollo de la app de ChatGPT para Android contiene referencias a permisos de llamadas telefónicas, acceso a contactos y SMS, además de control multimedia (pausar, reanudar o saltar canciones) mediante el acceso a notificaciones. También aparece una posible función que usaría capturas de la pantalla como contexto. No hay garantía de que todo llegue a publicarse y requeriría autorización del usuario.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/chatgpt-quiere-convertirse-asistente-definitivo-android-openai-prepara-cambios-para-controlar-tu-movil_7067107_0.html",
+      "fecha": "28-11-2026 20:30"
+    },
+    {
+      "titulo": "Samsung prueba una función que cambia el ángulo de fotos ya hechas con IA generativa",
+      "resumen": "Android Authority encontró en la beta de One UI 9.5 una función llamada Recompose, dentro del editor de fotos, que permitiría cambiar la perspectiva de una imagen después de tomarla. Una app llamada Spatial Core convierte la foto en un modelo 3D con un mapa de profundidad y el editor la envía a la nube, donde la IA generativa rellena las partes que faltan.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "fecha": "28-11-2026 19:54"
+    }
+  ],
+  "titulares": []
+}
