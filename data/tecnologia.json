@@ -1,123 +1,160 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "29-11-2026 03:11",
+  "actualizado": "29-11-2026 15:11",
   "destacadas": [
     {
-      "titulo": "Irán habría usado Starlink en operaciones militares contra EE. UU.",
-      "resumen": "Según un informe clasificado citado por The Washington Post, Irán usó Starlink como vía de comunicación alternativa en los primeros días de la guerra, incluso para supervisar operaciones con drones. Seis militares estadounidenses murieron el 1 de marzo en un ataque con drones contra una instalación en Port Shuaiba (Kuwait). SpaceX restringió después las ventas de Starlink y pausó su programa de revendedores indirectos; el Pentágono dice no conocer el informe.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "fecha": "28-11-2026 23:28"
-    },
-    {
-      "titulo": "Microsoft distribuye por Windows Update un controlador de Intel que su propio antivirus considera vulnerable",
-      "resumen": "Un informe de DeskModder asegura que Windows Update sigue ofreciendo Intel Performance Driver Extension 1.0.0.38, de diciembre de 2022, con componentes de WinRing0 ligados a la vulnerabilidad CVE-2020-14979 (escalada de privilegios). El controlador reaparecía incluso tras desinstalar el paquete y lleva firmas válidas de Microsoft. Llega justo después de que Microsoft presumiera de su Driver Quality Initiative.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-distribuye-traves-windows-update-un-controlador-intel-que-su-propio-antivirus-considera-vulnerable_7067103_0.html",
-      "fecha": "28-11-2026 19:35"
-    },
-    {
-      "titulo": "Alemania bate el récord de velocidad de un dron con batería: 727 km/h",
-      "resumen": "Quantum Systems afirma que su dron eléctrico Apex Recordhunter alcanzó 727 km/h, récord registrado en Drone World Records y por encima de los 657,59 km/h del Peregreen V4 (diciembre de 2025). En octubre, durante el ejercicio Forward Edge 26, llegó a 777 km/h en una pasada, cifra no oficial. Es un demostrador para desarrollar interceptores antidrones.",
+      "titulo": "Sanitas confirma un ciberataque a su app y avisa de un «riesgo alto» de fraude",
+      "resumen": "El 24 de noviembre Sanitas detectó intentos masivos de acceso no autorizado a perfiles de la app MiSanitas, algunos con éxito, que expusieron nombres, apellidos, DNI y metadatos de la sección «Informes médicos», aunque no diagnósticos ni resultados. La aseguradora confirma que los datos se extrajeron, lo ha notificado a la Policía y a la AEPD y advierte de riesgo alto de suplantación de identidad. Aún se desconoce cuántas personas están afectadas y cómo entraron los atacantes.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/alemania-bate-record-velocidad-dron-bateria-727-km-h-para-probar-como-cazar-drones-a-reaccion",
-      "fecha": "28-11-2026 19:34"
+      "enlace": "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
+      "fecha": "29-11-2026 11:06"
     },
     {
-      "titulo": "La policía india usa cañones de agua contra manifestantes frente a las oficinas de Meta",
-      "resumen": "Según Reuters, la policía de Haryana usó cañones de agua contra manifestantes del Partido del Congreso, cuya ala juvenil acusa a Meta de ceder a presiones del BJP de Modi y censurar cuentas opositoras. La semana pasada manifestantes habrían irrumpido en las oficinas de Meta en Delhi. El Congreso ha presentado una demanda contra Meta y el Gobierno por las nuevas normas de retirada de contenido «ilegal».",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "fecha": "28-11-2026 17:04"
-    },
-    {
-      "titulo": "Japón realiza diez disparos consecutivos con un cañón electromagnético experimental",
-      "resumen": "La agencia ATLA confirmó diez disparos seguidos de un pequeño cañón electromagnético en pruebas de mayo y junio de 2026 en Kanagawa. Funciona con baterías de titanato de litio (LTO) y busca reducir tamaño y peso para instalarlo en buques. Japón desarrolla además un railgun de unos seis metros y ocho toneladas probado a bordo del JS Asuka, mientras EE. UU. paralizó el suyo en 2021.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/japon-acaba-realizar-10-disparos-consecutivos-que-ponen-jaque-a-polvora-acercan-que-nunca-a-ciencia-ficcion",
-      "fecha": "28-11-2026 17:00"
-    },
-    {
-      "titulo": "Microsoft eliminará Telnet de Windows, una herramienta con más de 50 años",
-      "resumen": "Microsoft ha marcado el cliente Telnet como función obsoleta y lo retirará en una futura versión de Windows, sin fecha concreta. El protocolo nació en 1969 y no cifra los datos por defecto, por lo que SSH lo sustituyó como estándar. Aún se usa en equipos de red antiguos y para pruebas de conectividad.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-eliminara-windows-una-herramienta-con-mas-50-anos-historia-que-todavia-sigue-presente-hoy_7067112_0.html",
-      "fecha": "28-11-2026 21:25"
-    },
-    {
-      "titulo": "Digi explica cómo mantener la fibra conectada durante un apagón",
-      "resumen": "La fibra no necesita electricidad, así que la señal llega si la central tiene energía, pero el router y la ONT se quedan sin corriente. Digi propone alimentarlos con una powerbank con salida de 220 V o con un SAI; un router consume entre 10 y 15 vatios. Advierte de que un SAI pequeño no sirve para un televisor y de revisar la carga de la batería.",
+      "titulo": "Fallos de MiDNI en las elecciones: el código QR tardaba hasta cuatro minutos en las mesas",
+      "resumen": "Usuarios denunciaron en X que la app MiDNI tardaba o no generaba el QR en las mesas electorales, con esperas de hasta cuatro minutos y el error «No ha sido posible obtener tus datos». Según la circular de la Junta Electoral Central, si la verificación falla la mesa solo admite los medios del artículo 85 de la LOREG, como el DNI físico. Interior, con las 61.033 mesas constituidas, habló de «absoluta normalidad» y la causa, atribuida a la capacidad de los servidores, no está confirmada.",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/digi-fibra-conectada-apagon/",
-      "fecha": "28-11-2026 19:57"
+      "enlace": "https://www.adslzone.net/noticias/internet/midni-funciona-problemas-votar-dni-movil/",
+      "fecha": "29-11-2026 12:36"
+    },
+    {
+      "titulo": "Microsoft explica por qué el Explorador de archivos de Windows 11 iba tan lento",
+      "resumen": "En Ignite 2026, Ian LeGrow, responsable de Core OS, reconoció que el Explorador acumulaba tareas en el hilo principal de la interfaz, como comprobar si un archivo de OneDrive estaba disponible, y se bloqueaba si alguna tardaba. Microsoft las ha movido a procesos en segundo plano y asegura haber eliminado cerca del 80 % de los elementos que causaban bloqueos, con mejoras en el menú contextual. No ha aportado datos concretos de rendimiento.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-por-fin-explica-por-que-explorador-archivos-windows-11-iba-tan-lento-problema-estaba-su-propio-diseno_7067211_0.html",
+      "fecha": "29-11-2026 14:10"
+    },
+    {
+      "titulo": "Guía de las restricciones mundiales a las gafas inteligentes de Meta",
+      "resumen": "Wired recopila más de dos docenas de lugares que han limitado las gafas con cámara, impulsadas por el éxito de las Ray-Ban de Meta y por grabaciones sin consentimiento publicadas en internet. Entre los últimos, 15 museos y teatros de Wageningen (Países Bajos) y el consejo de Parkes Shire en Nueva Gales del Sur (Australia), ambos en noviembre de 2026. Meta defiende que existen normas y admite que «algunos lugares no deberían grabarse».",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+      "fecha": "29-11-2026 12:00"
+    },
+    {
+      "titulo": "Aragón montará en 2027 un gimnasio para robots con Neura Robotics",
+      "resumen": "Neura Robotics, el Gobierno de Aragón y Grupo Costa abrirán a mediados de 2027 un gimnasio para robots en el Parque Tecnológico Walqa (Huesca), con una inversión de decenas de millones de euros. Según El Economista creará 150 empleos directos y hasta 700 indirectos, con más de 50 celdas de entrenamiento abiertas a pymes y universidades. Replica el TUM RoboGym de Múnich, con lista de espera de más de 2.600 empresas.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
+      "fecha": "29-11-2026 09:25"
+    },
+    {
+      "titulo": "Snapmatic, el clon de Instagram de GTA VI, es una pérdida de tiempo que merece la pena",
+      "resumen": "The Verge analiza Snapmatic, la red social ficticia del móvil de GTA VI, que mezcla fotos de amigos, publicidad de negocios locales, vídeos cortos y «Peekhole», un equivalente de OnlyFans. Sus capturas inundaron las redes tras el lanzamiento del juego. El autor lo describe como sátira y recreación fiel de las redes reales, con usuarios recurrentes que acaban siendo personajes.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+      "fecha": "29-11-2026 15:00"
+    },
+    {
+      "titulo": "La caída de AO3 que sacudió al mundo del fanfic: 17 días sin conexión",
+      "resumen": "Archive of Our Own, con más de 18 millones de obras, estuvo 17 días fuera de servicio desde el 29 de octubre. La OTW reveló el 30 de octubre que había detectado un incidente de seguridad, aseguró que no se borró ningún dato y no pudo descartar que la base de usuarios se viera comprometida. Inicialmente estimó entre dos y cuatro semanas para restaurarlo.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+      "fecha": "29-11-2026 14:00"
+    },
+    {
+      "titulo": "MXOS convierte una Sega Mega Drive en un PC con escritorio, multitarea y Python",
+      "resumen": "El desarrollador retro Mauro Xavier ha creado MXOS, un sistema operativo que corre sobre el hardware original de la Mega Drive, con su procesador Motorola 68000 a 7,6 MHz. Ofrece un entorno DOS y otro WIN con ventanas, barra de tareas, menú Inicio y multitarea, además de BASIC, MicroPython y ensamblador 68000. Se instala con un cartucho EverDrive X3 y su primera versión llegará por Patreon.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/videojuegos/mxos-convierte-sega-mega-drive-en-ordenador/",
+      "fecha": "29-11-2026 10:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Cuánto costaría montar un PC equivalente a la PlayStation 5 Pro",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/",
+      "titulo": "Configurar los nuevos controles parentales de Apple fue una pesadilla",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
       "fecha": "29-11-2026"
     },
     {
-      "titulo": "iOS 27 trae subtítulos automáticos, pero se pueden desactivar",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off/",
-      "fecha": "28-11-2026"
+      "titulo": "La pantalla del autobús sabe su nombre, pero no cuándo llegan los servicios",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337/",
+      "fecha": "29-11-2026"
     },
     {
-      "titulo": "Una nueva app deportiva está pensada específicamente para el deporte femenino",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "fecha": "28-11-2026"
-    },
-    {
-      "titulo": "No es tu imaginación, las turbulencias en los aviones son cada día más habituales",
+      "titulo": "La factura del gas tiene una “trampa” para este invierno: estamos pagando menos solo de momento",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/movilidad/no-tu-imaginacion-turbulencias-aviones-cada-dia-habituales",
-      "fecha": "28-11-2026"
+      "enlace": "https://www.xataka.com/energia/factura-gas-tiene-trampa-para-este-invierno-estamos-pagando-solo-momento",
+      "fecha": "29-11-2026"
     },
     {
-      "titulo": "Google Maps desaparece de Android Auto para algunos conductores: el fallo afecta a la navegación y aún no tiene solución definitiva",
+      "titulo": "Así es AtlasOS, la versión de Windows que elimina lo que nadie usa y acelera tu PC",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/software/atlasos-que-es-como-funciona-como-instalar-windows-11/",
+      "fecha": "29-11-2026"
+    },
+    {
+      "titulo": "El WiFi puede ir peor en Navidad por culpa de un adorno que casi todos tenemos",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/redes/wifi-peor-navidad-culpa-adorno/",
+      "fecha": "29-11-2026"
+    },
+    {
+      "titulo": "Ángeles Carsi, experta en redes sociales: \"Las publicaciones de más de 300 palabras tienen un 12 % menos de alcance\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/movilidad/google-maps-desaparece-android-auto-para-algunos-conductores-fallo-afecta-navegacion-aun-no-tiene-solucion-definitiva_7067046_0.html",
-      "fecha": "28-11-2026"
+      "enlace": "https://computerhoy.20minutos.es/redes-sociales/angeles-carsi-experta-redes-sociales-las-publicaciones-mas-300-palabras-tienen-un-12-menos-alcance_7066621_0.html",
+      "fecha": "29-11-2026"
     },
     {
-      "titulo": "El misterio de los ríos de mercurio de la tumba del primer emperador de China empieza a tener mina",
+      "titulo": "En 2023 un profesor salió a estirar las piernas por el Palmeral de Elche. Ahora tenemos 361 nuevos grabados del Paleolítico",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/misterio-rios-mercurio-tumba-primer-emperador-china-empieza-a-tener-mina",
-      "fecha": "28-11-2026"
+      "enlace": "https://www.xataka.com/magnet/2023-profesor-salio-a-estirar-piernas-palmeral-elche-ahora-tenemos-361-nuevos-grabados-paleolitico",
+      "fecha": "29-11-2026"
     },
     {
-      "titulo": "WhatsApp prepara un cambio para grabar con la cámara frontal y trasera al mismo tiempo",
+      "titulo": "Ni Microsoft Defender ni Bitdefender: si tuviera que elegir un antivirus ahora para Windows, sería uno de estos tres",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/windows/elegir-mejor-antivirus-windows-1126/",
+      "fecha": "29-11-2026"
+    },
+    {
+      "titulo": "Malebuffy, desarrollador de Android Auto Maker, critica las limitaciones de Google: \"Tendremos que esperar muchísimo tiempo a que traiga algo interesante a Android Auto\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/whatsapp-prepara-un-cambio-para-grabar-con-camara-frontal-trasera-mismo-tiempo_7067044_0.html",
-      "fecha": "28-11-2026"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/malebuffy-desarrollador-android-auto-maker-critica-limitaciones-google-tendremos-esperar-muchisimo-tiempo-algo-interesante-android-auto_7062081_0.html",
+      "fecha": "29-11-2026"
     },
     {
-      "titulo": "Llenamos la cesta en el móvil y pagamos en el ordenador: la ciencia acaba de descubrir que el problema no es la pantalla, sino tu cerebro",
+      "titulo": "Todo lo que sabemos sobre 'GTA Online 2', el modo multijugador de 'GTA VI'",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/medicina-y-salud/llenamos-cesta-movil-pagamos-ordenador-ciencia-acaba-descubrir-que-problema-no-pantalla-sino-tu-cerebro",
-      "fecha": "28-11-2026"
+      "enlace": "https://www.xataka.com/videojuegos/todo-que-sabemos-gta-online-modo-multijugador-gta-vi",
+      "fecha": "29-11-2026"
     },
     {
-      "titulo": "Cuidado con los fondos de pantalla en Windows 11: pueden esconder malware y hasta leer tus correos",
+      "titulo": "Movistar comienza a instalar un nuevo descodificador de televisión 4K UHD con diseño compacto",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-descodificador-skyworth-hp4500-uhd/",
+      "fecha": "29-11-2026"
+    },
+    {
+      "titulo": "Chromecast con Google TV HD por fin recibe una actualización clave tras más de un año de espera",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/cuidado-con-los-fondos-pantalla-windows-11-pueden-esconder-malware-hasta-leer-tus-correos_7067038_0.html",
-      "fecha": "28-11-2026"
+      "enlace": "https://computerhoy.20minutos.es/dispositivos/chromecast-con-google-tv-hd-por-fin-recibe-una-actualizacion-clave-tras-mas-un-ano-espera_7067209_0.html",
+      "fecha": "29-11-2026"
     },
     {
-      "titulo": "La Séptima es el doomscrolling progre definitivo",
+      "titulo": "En su loca carrera hacia los 100 millones de turistas, España se ha encontrado con un peaje: hoteles más caros que nunca",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/septima-doomscrolling-progre-definitivo",
-      "fecha": "28-11-2026"
+      "enlace": "https://www.xataka.com/magnet/su-loca-carrera-100-millones-turistas-espana-se-ha-encontrado-peaje-hoteles-caros-que-nunca",
+      "fecha": "29-11-2026"
     },
     {
-      "titulo": "Francia prepara una forja de más de mil millones para no depender de Asia en sus reactores nucleares",
+      "titulo": "Android Auto prepara un nuevo apartado oculto que hará mucho más fácil reportar fallos",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/movilidad/android-auto-prepara-un-nuevo-apartado-oculto-que-hara-mucho-mas-facil-reportar-fallos_7067199_0.html",
+      "fecha": "29-11-2026"
+    },
+    {
+      "titulo": "Movistar Plus ha preparado un aluvión de estrenos para diciembre. Prepárate para un maratón de cine y series",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/francia-prepara-forja-mil-millones-para-no-depender-asia-sus-reactores-nucleares",
-      "fecha": "28-11-2026"
+      "enlace": "https://www.xataka.com/internet-y-television/movistar-plus-ha-preparado-aluvion-estrenos-para-diciembre-preparate-para-maraton-cine-series",
+      "fecha": "29-11-2026"
+    },
+    {
+      "titulo": "Así puedes convertir un viejo móvil Android en una dashcam o cámara de seguridad para tu coche; solo necesitas una aplicación",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/asi-puedes-convertir-un-viejo-movil-android-una-dashcam-camara-seguridad-coche-solo-necesitas-una-app_7053415_0.html",
+      "fecha": "29-11-2026"
     }
   ]
 }
