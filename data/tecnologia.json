@@ -1,133 +1,122 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "28-11-2026 15:11",
+  "actualizado": "29-11-2026 03:11",
   "destacadas": [
     {
-      "titulo": "Microsoft quiere sustituir muchos drivers de terceros de Windows por controladores integrados",
-      "resumen": "Microsoft admite que los controladores de terceros siguen siendo una de las principales fuentes de inestabilidad de Windows y prepara controladores nativos para reemplazarlos. En Ignite 2026 presentó Windows Ready Print para las impresoras y nuevas familias para audio (SoundWire y SDCA), buses I3C, adaptadores USB Ethernet y cámaras MIPI. También retira de Windows Update controladores heredados.",
+      "titulo": "Irán habría usado Starlink en operaciones militares contra EE. UU.",
+      "resumen": "Según un informe clasificado citado por The Washington Post, Irán usó Starlink como vía de comunicación alternativa en los primeros días de la guerra, incluso para supervisar operaciones con drones. Seis militares estadounidenses murieron el 1 de marzo en un ataque con drones contra una instalación en Port Shuaiba (Kuwait). SpaceX restringió después las ventas de Starlink y pausó su programa de revendedores indirectos; el Pentágono dice no conocer el informe.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "fecha": "28-11-2026 23:28"
+    },
+    {
+      "titulo": "Microsoft distribuye por Windows Update un controlador de Intel que su propio antivirus considera vulnerable",
+      "resumen": "Un informe de DeskModder asegura que Windows Update sigue ofreciendo Intel Performance Driver Extension 1.0.0.38, de diciembre de 2022, con componentes de WinRing0 ligados a la vulnerabilidad CVE-2020-14979 (escalada de privilegios). El controlador reaparecía incluso tras desinstalar el paquete y lleva firmas válidas de Microsoft. Llega justo después de que Microsoft presumiera de su Driver Quality Initiative.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-quiere-acabar-con-muchos-drivers-terceros-windows-promete-menos-pantallazos-azules-mas-estabilidad_7067002_0.html",
-      "fecha": "28-11-2026 11:51"
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-distribuye-traves-windows-update-un-controlador-intel-que-su-propio-antivirus-considera-vulnerable_7067103_0.html",
+      "fecha": "28-11-2026 19:35"
     },
     {
-      "titulo": "XNU Linux acerca la ejecución de aplicaciones de macOS en Linux sin máquina virtual",
-      "resumen": "Un desarrollador ha creado XNU Linux, un proyecto de código abierto que compila el kernel XNU de macOS y lo ejecuta como módulo de Linux, sin hipervisor. Ya arranca un escritorio con Dock, Finder y Safari, y aguantó 30 minutos de pruebas sin fallos. Requiere hardware ARM64 y una instalación legítima de macOS, y su rendimiento es inferior al de una máquina virtual.",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/software/linux-esta-mas-cerca-que-nunca-de-ejecutar-aplicaciones-de-macos/",
-      "fecha": "28-11-2026 10:00"
-    },
-    {
-      "titulo": "Euro-Office, la alternativa europea a Microsoft Office, choca con ONLYOFFICE por usar su código",
-      "resumen": "Euro-Office, impulsada por Nextcloud e IONOS, es un fork de ONLYOFFICE, que acusa a sus impulsores de incumplir las condiciones adicionales de su licencia AGPLv3 y de quitar referencias a su marca. Nextcloud defiende que crear una versión derivada está permitido. La suite ya ofrece aplicación de escritorio para Windows, macOS y Linux, pero no se ha confirmado un acuerdo entre ambas partes.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/euro-office-alternativa-europea-microsoft-office-enfrenta-onlyoffice-utilizar-tecnologia_7063171_0.html",
-      "fecha": "28-11-2026 14:00"
-    },
-    {
-      "titulo": "Google corrige el bucle de reinicios de los Acer Googlebook 14",
-      "resumen": "Algunos usuarios del Acer Googlebook 14 quedaban atrapados en un bucle de reinicios durante la configuración inicial, y varios devolvieron el portátil. Google ha lanzado la corrección (compilación CL3B.260622.286.R2), que se aplica sola al iniciar la configuración. El fallo era un error de prioridad de la ranura de arranque, y la actualización de noviembre corrige también la pérdida de teclado y panel táctil al convertir el equipo.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2325087/acer-googlebooks-boot-loop-issue-fixed-by-google/",
-      "fecha": "28-11-2026 14:30"
-    },
-    {
-      "titulo": "Computación cuántica: «cinco años, eso es todo lo que tenemos» para reducir los errores",
-      "resumen": "Tras el SC26 de Chicago, The Register sostiene que la publicidad sigue yendo por delante de las tasas de error y que corregirlas llevará cinco años como mínimo. Con el código de superficie, cada qubit lógico necesita entre 500 y 2.000 físicos, así que la ciencia básica (100-500 qubits lógicos) exigiría desde 150.000 qubits físicos hasta varios millones. Los códigos QLDPC prometen reducir esa carga, y IBM los usa en su sistema Starling previsto para 2029.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034",
-      "fecha": "28-11-2026 10:24"
-    },
-    {
-      "titulo": "China, Japón e India compiten por convertir el agua de la Luna en combustible para cohetes",
-      "resumen": "JAXA presentó en Tokio un modelo del rover de la misión LUPEX, desarrollada con la agencia india ISRO, que viajará a la Luna en 2028 en un cohete H3 para analizar el agua de las regiones en sombra permanente. Japón aportará el rover y la India el módulo de aterrizaje. China, por su parte, fecha en 2030 el inicio de la extracción de agua y otros recursos.",
+      "titulo": "Alemania bate el récord de velocidad de un dron con batería: 727 km/h",
+      "resumen": "Quantum Systems afirma que su dron eléctrico Apex Recordhunter alcanzó 727 km/h, récord registrado en Drone World Records y por encima de los 657,59 km/h del Peregreen V4 (diciembre de 2025). En octubre, durante el ejercicio Forward Edge 26, llegó a 777 km/h en una pasada, cifra no oficial. Es un demostrador para desarrollar interceptores antidrones.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/china-japon-india-quieren-convertir-agua-luna-gasolina-para-cohetes-empieza-carrera-para-ver-quien-llega-antes",
-      "fecha": "28-11-2026 15:00"
+      "enlace": "https://www.xataka.com/magnet/alemania-bate-record-velocidad-dron-bateria-727-km-h-para-probar-como-cazar-drones-a-reaccion",
+      "fecha": "28-11-2026 19:34"
+    },
+    {
+      "titulo": "La policía india usa cañones de agua contra manifestantes frente a las oficinas de Meta",
+      "resumen": "Según Reuters, la policía de Haryana usó cañones de agua contra manifestantes del Partido del Congreso, cuya ala juvenil acusa a Meta de ceder a presiones del BJP de Modi y censurar cuentas opositoras. La semana pasada manifestantes habrían irrumpido en las oficinas de Meta en Delhi. El Congreso ha presentado una demanda contra Meta y el Gobierno por las nuevas normas de retirada de contenido «ilegal».",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "fecha": "28-11-2026 17:04"
+    },
+    {
+      "titulo": "Japón realiza diez disparos consecutivos con un cañón electromagnético experimental",
+      "resumen": "La agencia ATLA confirmó diez disparos seguidos de un pequeño cañón electromagnético en pruebas de mayo y junio de 2026 en Kanagawa. Funciona con baterías de titanato de litio (LTO) y busca reducir tamaño y peso para instalarlo en buques. Japón desarrolla además un railgun de unos seis metros y ocho toneladas probado a bordo del JS Asuka, mientras EE. UU. paralizó el suyo en 2021.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/japon-acaba-realizar-10-disparos-consecutivos-que-ponen-jaque-a-polvora-acercan-que-nunca-a-ciencia-ficcion",
+      "fecha": "28-11-2026 17:00"
+    },
+    {
+      "titulo": "Microsoft eliminará Telnet de Windows, una herramienta con más de 50 años",
+      "resumen": "Microsoft ha marcado el cliente Telnet como función obsoleta y lo retirará en una futura versión de Windows, sin fecha concreta. El protocolo nació en 1969 y no cifra los datos por defecto, por lo que SSH lo sustituyó como estándar. Aún se usa en equipos de red antiguos y para pruebas de conectividad.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-eliminara-windows-una-herramienta-con-mas-50-anos-historia-que-todavia-sigue-presente-hoy_7067112_0.html",
+      "fecha": "28-11-2026 21:25"
+    },
+    {
+      "titulo": "Digi explica cómo mantener la fibra conectada durante un apagón",
+      "resumen": "La fibra no necesita electricidad, así que la señal llega si la central tiene energía, pero el router y la ONT se quedan sin corriente. Digi propone alimentarlos con una powerbank con salida de 220 V o con un SAI; un router consume entre 10 y 15 vatios. Advierte de que un SAI pequeño no sirve para un televisor y de revisar la carga de la batería.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-fibra-conectada-apagon/",
+      "fecha": "28-11-2026 19:57"
     }
   ],
   "titulares": [
     {
-      "titulo": "Unkernel y Trynix trasladan la informática a 2035",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
+      "titulo": "Cuánto costaría montar un PC equivalente a la PlayStation 5 Pro",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/",
+      "fecha": "29-11-2026"
+    },
+    {
+      "titulo": "iOS 27 trae subtítulos automáticos, pero se pueden desactivar",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off/",
       "fecha": "28-11-2026"
     },
     {
-      "titulo": "Muchos de los proyectos solares en España se quedan en un cajón y no llegan a ver la luz",
+      "titulo": "Una nueva app deportiva está pensada específicamente para el deporte femenino",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "fecha": "28-11-2026"
+    },
+    {
+      "titulo": "No es tu imaginación, las turbulencias en los aviones son cada día más habituales",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/muchos-proyectos-solares-espana-se-quedan-cajon-no-llegan-a-ver-luz",
+      "enlace": "https://www.xataka.com/movilidad/no-tu-imaginacion-turbulencias-aviones-cada-dia-habituales",
       "fecha": "28-11-2026"
     },
     {
-      "titulo": "La historia de Bleem!, el emulador de PlayStation que lo cambió todo (y enfureció a Sony)",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/videojuegos/historia-bleem-emulador-playstation-pc/",
-      "fecha": "28-11-2026"
-    },
-    {
-      "titulo": "Si tienes radiadores, revísalos lo antes posible: podrías estar gastando mucho más en calefacción",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/productos/revisar-radiadores-no-gastar-mas-calefaccion/",
-      "fecha": "28-11-2026"
-    },
-    {
-      "titulo": "Requisitos mínimos para poder jugar a GTA 6 en PC: ¿qué ordenador necesitarás tener para poder jugar a 60 fps o más?",
+      "titulo": "Google Maps desaparece de Android Auto para algunos conductores: el fallo afecta a la navegación y aún no tiene solución definitiva",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/gaming/requisitos-minimos-para-poder-jugar-gta-6-pc-que-ordenador-necesitaras-tener-para-poder-jugar-60-fps-mas_7062567_0.html",
+      "enlace": "https://computerhoy.20minutos.es/movilidad/google-maps-desaparece-android-auto-para-algunos-conductores-fallo-afecta-navegacion-aun-no-tiene-solucion-definitiva_7067046_0.html",
       "fecha": "28-11-2026"
     },
     {
-      "titulo": "Amancio Ortega acaba de colarse en un 'Top 10' de grandes inversiones mundiales. Y para sorpresa de nadie incluye un rascacielos",
+      "titulo": "El misterio de los ríos de mercurio de la tumba del primer emperador de China empieza a tener mina",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/amancio-ortega-acaba-colarse-top-10-grandes-inversiones-mundiales-para-sorpresa-nadie-incluye-rascacielos",
+      "enlace": "https://www.xataka.com/magnet/misterio-rios-mercurio-tumba-primer-emperador-china-empieza-a-tener-mina",
       "fecha": "28-11-2026"
     },
     {
-      "titulo": "Harto de la app de Starlink, un desarrollador ha creado la app definitiva para optimizar la calidad de tu conexión",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/redes/sky-check-starlink-obstrucciones-antes-instalar/",
-      "fecha": "28-11-2026"
-    },
-    {
-      "titulo": "Ni la caldera ni la nevera, este es el electrodoméstico que más sufre durante una tormenta y que siempre deberías desenchufar",
+      "titulo": "WhatsApp prepara un cambio para grabar con la cámara frontal y trasera al mismo tiempo",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/ni-caldera-ni-nevera-este-es-electrodomestico-que-mas-sufre-durante-una-tormenta-que-siempre-deberias-desenchufar_6945970_0.html",
+      "enlace": "https://computerhoy.20minutos.es/moviles/whatsapp-prepara-un-cambio-para-grabar-con-camara-frontal-trasera-mismo-tiempo_7067044_0.html",
       "fecha": "28-11-2026"
     },
     {
-      "titulo": "En 2019 España prohibió su venta, pero ya era tarde: el cerdo vietnamita solo ha necesitado una década para cambiar el monte",
+      "titulo": "Llenamos la cesta en el móvil y pagamos en el ordenador: la ciencia acaba de descubrir que el problema no es la pantalla, sino tu cerebro",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/2019-espana-prohibio-su-venta-era-tarde-cerdo-vietnamita-solo-ha-necesitado-decada-para-cambiar-monte",
+      "enlace": "https://www.xataka.com/medicina-y-salud/llenamos-cesta-movil-pagamos-ordenador-ciencia-acaba-descubrir-que-problema-no-pantalla-sino-tu-cerebro",
       "fecha": "28-11-2026"
     },
     {
-      "titulo": "Los ciberdelincuentes cambian de objetivo: ahora atacan a talleres mecánicos con falso software de diagnóstico",
+      "titulo": "Cuidado con los fondos de pantalla en Windows 11: pueden esconder malware y hasta leer tus correos",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/los-ciberdelincuentes-cambian-objetivo-ahora-atacan-talleres-mecanicos-con-falso-software-diagnostico_7067012_0.html",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/cuidado-con-los-fondos-pantalla-windows-11-pueden-esconder-malware-hasta-leer-tus-correos_7067038_0.html",
       "fecha": "28-11-2026"
     },
     {
-      "titulo": "Dos meses de fútbol por 2 euros o un año a mitad de precio: se terminan las promos de Black Friday de Movistar Plus y DAZN",
+      "titulo": "La Séptima es el doomscrolling progre definitivo",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/dos-meses-futbol-2-euros-ano-a-mitad-precio-se-terminan-promos-black-friday-movistar-plus-dazn",
+      "enlace": "https://www.xataka.com/opinion/septima-doomscrolling-progre-definitivo",
       "fecha": "28-11-2026"
     },
     {
-      "titulo": "Kent Beck, leyenda de la ingeniería de software: \"No soy un gran programador; simplemente soy un buen programador con excelentes hábitos\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/kent-beck-leyenda-ingenieria-software-no-soy-un-gran-programador-simplemente-soy-un-buen-programador-con-excelentes-habitos_7060187_0.html",
-      "fecha": "28-11-2026"
-    },
-    {
-      "titulo": "Todos querrán vivir en Madrid, nadie querrá vivir en Madrid",
+      "titulo": "Francia prepara una forja de más de mil millones para no depender de Asia en sus reactores nucleares",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/todos-querran-vivir-madrid-nadie-querra-vivir-madrid",
-      "fecha": "28-11-2026"
-    },
-    {
-      "titulo": "EUDI Wallet: la nueva aplicación de la Unión Europea para llevar el DNI, el carnet de conducir y las tarjetas sanitarias en toda Europa",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/eudi-wallet-nueva-aplicacion-union-europea-llevar-dni-carnet-conducir-tarjetas-sanitarias-toda-europa_7062671_0.html",
+      "enlace": "https://www.xataka.com/empresas-y-economia/francia-prepara-forja-mil-millones-para-no-depender-asia-sus-reactores-nucleares",
       "fecha": "28-11-2026"
     }
   ]
