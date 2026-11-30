@@ -1,60 +1,48 @@
 {
   "seccion": "ia",
-  "actualizado": "29-11-2026 16:09",
+  "actualizado": "30-11-2026 04:09",
   "destacadas": [
     {
-      "titulo": "OpenAI corrige un error de facturación en GPT-6.2 y los límites de ChatGPT se agotan hasta un 40 % más rápido",
-      "resumen": "OpenAI arregló un fallo que contaba de menos el uso de GPT-6.2 frente a las cuotas: GPT-6.2 Sol gasta los límites hasta un 25 % más rápido que la semana anterior y GPT-6.2 Astra, la versión más potente, hasta un 40 %. La empresa asegura que los límites siguen dando más uso que con GPT-6 Astra o GPT-6.1 Sol, no cobrará el exceso y reiniciará los límites acumulados de los planes Go, Plus, Pro y Business. Además, GPT-6.2 Sol pasa a ser el modelo por defecto en ChatGPT y GPT-5.6 se retirará desde el 23 de diciembre.",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/inteligencia-artificial/cambio-gpt-6-2-agota-limite-mas-rapido/",
-      "fecha": "29-11-2026 11:00"
+      "titulo": "Jensen Huang declarará esta semana ante el Congreso de EE. UU. por Alice Huang y los chips vendidos a intermediarios",
+      "resumen": "El consejero delegado de Nvidia tiene sesión privada el martes con tres comités de la Cámara, entre ellos Inteligencia y Exteriores, y comparecencia pública el jueves ante el Comité Bancario del Senado. Se le interrogará por su relación con Alice Huang, sospechosa de espionaje para China, y por las ventas de chips a intermediarios que podrían haberlos desviado a China. El miércoles el director jurídico, Tim Teter, declarará a puerta cerrada, y demócratas y algunos republicanos dudan de su regreso al cargo.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "fecha": "29-11-2026 22:43"
     },
     {
-      "titulo": "El Black Friday fue el día más activo hasta ahora para los agentes de compra con IA, según Stripe",
-      "resumen": "Según datos de Stripe y Link, el volumen de transacciones de agentes de IA subió un 36 % sobre el récord anterior, el gasto casi se duplicó (+95 %) respecto al viernes previo y los usuarios crecieron un 49 %. Un tercio de los compradores usó un agente por primera vez y las compras iban de 1 a más de 10.000 dólares. Stripe no da cifras absolutas, por lo que el volumen real sigue siendo probablemente bajo, mientras Amazon mantiene bloqueos y litigios con agentes como Muse de Meta o Comet de Perplexity.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-      "fecha": "29-11-2026 12:12"
-    },
-    {
-      "titulo": "Astrónomos aficionados usan Codex de OpenAI para detectar posibles exoplanetas en datos antiguos de la NASA",
-      "resumen": "Kevin Bond, ingeniero de OpenAI, analizó con Codex unas 100.000 estrellas de Kepler y reportó más de 200 señales; dos de ellas, KIC 5689121 y KIC 6691030, fueron halladas también por Vishal Gajjar, del SETI Institute. Ethan Byrd usó GPT-6.2 Astra para buscar en datos de unos 19 millones de estrellas de TESS y obtuvo 49 candidatos. Aún falta confirmar que sean planetas reales, un seguimiento que puede tardar meses o años.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
-      "fecha": "29-11-2026 10:35"
-    },
-    {
-      "titulo": "El investigador John Langford abandona Microsoft tras la absorción del laboratorio AI Frontiers",
-      "resumen": "Langford, más de 14 años en Microsoft Research, dimite tras la reorganización de septiembre en la que AI Frontiers pasó a Microsoft AI, la división de Mustafa Suleyman, y critica que la filosofía sea «escalar de forma agresiva, y no la investigación». Su equipo había publicado un transformer recursivo que igualaba a un modelo convencional entrenado con un 50 % más de datos, y ByteDance lanzó en octubre Recycler, un sistema casi idéntico. Casi toda la dirección fundadora de AI Frontiers también se ha marchado.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/john-langford-cientifico-ia-microsoft-renuncia-abandona-no-me-siento-comodo-una-empresa-donde-mi-investigacion-no-tiene-ninguna-aplicacion-practica_7061453_0.html",
-      "fecha": "29-11-2026 09:30"
-    },
-    {
-      "titulo": "El INE permite conectar agentes de IA a sus estadísticas con un servidor MCP oficial",
-      "resumen": "El Instituto Nacional de Estadística publica en GitHub (es-ine/mcp) un servidor MCP que permite a agentes de IA consultar su API pública en JSON; por ahora solo funciona en local, y prevé un servidor remoto en los próximos días. El editor de Xataka lo probó con Antigravity, de Google: la configuración llevó unos diez minutos y una gráfica demográfica de 40 años, unos cinco. Hoy exige manejar Python y terminal, y conviene verificar las cifras en la tabla de origen.",
+      "titulo": "Noruega suspende las nuevas reservas de capacidad para centros de datos hasta agosto de 2027",
+      "resumen": "Las solicitudes de conexión para centros de datos suman unos 34 GW, frente a una demanda máxima nacional de unos 25 GW, según Statnett. De ellos solo 0,8 GW están conectados, 4,2 GW reservados y 10,8 GW en lista de espera. El Gobierno prepara un régimen de licencias que priorice proyectos útiles para la seguridad digital y la capacidad de cómputo de IA en Europa.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos",
-      "fecha": "29-11-2026 14:00"
+      "enlace": "https://www.xataka.com/energia/ia-necesita-tanta-electricidad-que-noruega-ha-decidido-ponerle-freno-siquiera-tener-energia-barata-garantiza-poder-construir-centros-datos",
+      "fecha": "29-11-2026 18:30"
+    },
+    {
+      "titulo": "Un panel de 21 criptógrafos prepara un comunicado ante las señales de que laboratorios de IA han roto una barrera teórica",
+      "resumen": "El Cryptography Incident Review Group, con expertos de Stanford, MIT y Johns Hopkins, tiene un «comunicado próximo» aún sin publicar. Scott Aaronson asegura que los laboratorios de IA anunciarán pronto un avance en criptoanálisis teórico que no pondría en peligro inmediato los sistemas actuales. Steve Weis, de Anthropic, aclaró después que el grupo no tiene relación con su empresa y que su mensaje no era un anuncio.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "fecha": "29-11-2026 20:04"
+    },
+    {
+      "titulo": "Rocket, la rival india de Lovable y Replit, cierra el 31 de diciembre",
+      "resumen": "La startup de «vibe coding» avisó a sus usuarios de que cierra y les pidió descargar su código y datos. Atribuye el cierre a que los inversores cancelaron una ronda tras la grave dolencia cardíaca de su CEO, Vishal Virani, con solo un par de meses de caja. Moneycontrol informó de que la diligencia debida situaba sus ingresos recurrentes en cifras de un dígito en millones, frente a los unos 60 millones presentados; la empresa lo niega.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "fecha": "29-11-2026 16:36"
+    },
+    {
+      "titulo": "Una universidad de Shanghái reparte hasta 100 millones de tokens de IA por persona y semana",
+      "resumen": "La Universidad de Finanzas y Economía de Shanghái da a alumnado y profesorado acceso a distintos LLM mediante el carné universitario, con recursos extra para proyectos de investigación. Tsinghua, Peking, Hunan y Tongji han lanzado programas similares. El uso se limita a fines personales y no lucrativos.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/china-convierte-ia-material-escolar-reparte-tokens-gratis-universidad",
+      "fecha": "29-11-2026 18:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "El filósofo Thomas Nagel califica de «simplemente ridícula» la idea de una IA consciente",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-      "fecha": "29-11-2026"
-    },
-    {
-      "titulo": "El hallazgo de la IA en un archivo en 22 minutos hace que los historiadores se pregunten si ha llegado su momento matemático",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
-      "fecha": "29-11-2026"
-    },
-    {
-      "titulo": "Luis Anslow, diseñador de software: \"Es más fácil imaginar que alguien pierda su trabajo por la IA que imaginar que muchas personas obtengan empleos que aún no se han inventado\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/luis-anslow-disenador-software-es-mas-facil-imaginar-que-alguien-pierda-su-trabajo-por-ia-que-imaginar-que-muchas-personas-obtengan-empleos-que-aun-no-se-han-inventado_7048589_0.html",
+      "titulo": "Lo que hagas con IA, no la uses para grabar en secreto tus citas",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
       "fecha": "29-11-2026"
     }
   ]
