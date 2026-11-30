@@ -1,159 +1,109 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "29-11-2026 15:11",
+  "actualizado": "30-11-2026 03:11",
   "destacadas": [
     {
-      "titulo": "Sanitas confirma un ciberataque a su app y avisa de un «riesgo alto» de fraude",
-      "resumen": "El 24 de noviembre Sanitas detectó intentos masivos de acceso no autorizado a perfiles de la app MiSanitas, algunos con éxito, que expusieron nombres, apellidos, DNI y metadatos de la sección «Informes médicos», aunque no diagnósticos ni resultados. La aseguradora confirma que los datos se extrajeron, lo ha notificado a la Policía y a la AEPD y advierte de riesgo alto de suplantación de identidad. Aún se desconoce cuántas personas están afectadas y cómo entraron los atacantes.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
-      "fecha": "29-11-2026 11:06"
+      "titulo": "SpaceX niega que el ejército iraní usara Starlink contra EE. UU.",
+      "resumen": "SpaceX ha calificado de «patently false and grossly inaccurate» una información de The Washington Post según la cual Irán usó Starlink para dirigir operaciones con drones de ataque, y pide una retractación. El Pentágono dice no tener constancia de ese informe. El presidente demócrata entrante del comité de Inteligencia de la Cámara, Jim Himes, afirmó que es «algo de lo que SpaceX tiene que dar explicaciones», también por la limitación de Starshield a Ucrania el mes pasado.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "fecha": "29-11-2026 20:46"
     },
     {
-      "titulo": "Fallos de MiDNI en las elecciones: el código QR tardaba hasta cuatro minutos en las mesas",
-      "resumen": "Usuarios denunciaron en X que la app MiDNI tardaba o no generaba el QR en las mesas electorales, con esperas de hasta cuatro minutos y el error «No ha sido posible obtener tus datos». Según la circular de la Junta Electoral Central, si la verificación falla la mesa solo admite los medios del artículo 85 de la LOREG, como el DNI físico. Interior, con las 61.033 mesas constituidas, habló de «absoluta normalidad» y la causa, atribuida a la capacidad de los servidores, no está confirmada.",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/internet/midni-funciona-problemas-votar-dni-movil/",
-      "fecha": "29-11-2026 12:36"
+      "titulo": "Uber y Nuro prueban en San Francisco Lucid Gravity sin conductor, en el terreno de Waymo",
+      "resumen": "Uber y Nuro han empezado a probar en vías públicas SUV Lucid Gravity sin conductor; la flota inicial será de un par de docenas de vehículos y pasará a cientos cuando el servicio comercial arranque el año que viene. Mientras, Waymo, que este mes sufrió otro retiro de software que afecta a más de 4.400 vehículos, pausó su servicio en San Francisco ante las tormentas previstas. En Las Vegas, Uber ya ha añadido Zoox y pronto sumará Motional.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "fecha": "29-11-2026 18:06"
     },
     {
-      "titulo": "Microsoft explica por qué el Explorador de archivos de Windows 11 iba tan lento",
-      "resumen": "En Ignite 2026, Ian LeGrow, responsable de Core OS, reconoció que el Explorador acumulaba tareas en el hilo principal de la interfaz, como comprobar si un archivo de OneDrive estaba disponible, y se bloqueaba si alguna tardaba. Microsoft las ha movido a procesos en segundo plano y asegura haber eliminado cerca del 80 % de los elementos que causaban bloqueos, con mejoras en el menú contextual. No ha aportado datos concretos de rendimiento.",
+      "titulo": "Brecha en RuneScape: Jagex pide cambiar la contraseña tras exponerse millones de correos",
+      "resumen": "RuneScape y Old School RuneScape cayeron el sábado después de que Jagex detectara un acceso no autorizado. La brecha expuso millones de correos de jugadores y posiblemente contraseñas con hash e información del autenticador. El servicio ya funciona, los autenticadores quedan desactivados temporalmente (se entra por correo) y la empresa asegura que no se filtraron pagos ni otros datos sensibles.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "fecha": "29-11-2026 21:02"
+    },
+    {
+      "titulo": "Android Auto 18.3 llega en beta con barra lateral y prepara el vídeo con YouTube",
+      "resumen": "La versión 18.3 de Android Auto se despliega en beta y puede instalarse manualmente por APK sin desinstalar la anterior. Añade una barra lateral de navegación en pantallas anchas y mueve el velocímetro de Google Maps a una esquina superior. También prepara la llegada de apps de vídeo como YouTube, que solo reproducirán con el coche parado.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-por-fin-explica-por-que-explorador-archivos-windows-11-iba-tan-lento-problema-estaba-su-propio-diseno_7067211_0.html",
-      "fecha": "29-11-2026 14:10"
+      "enlace": "https://computerhoy.20minutos.es/movilidad/android-auto-18-3-ya-esta-disponible-con-estas-novedades-puedes-instalarlo-desde-hoy-mismo_7067216_0.html",
+      "fecha": "29-11-2026 15:25"
     },
     {
-      "titulo": "Guía de las restricciones mundiales a las gafas inteligentes de Meta",
-      "resumen": "Wired recopila más de dos docenas de lugares que han limitado las gafas con cámara, impulsadas por el éxito de las Ray-Ban de Meta y por grabaciones sin consentimiento publicadas en internet. Entre los últimos, 15 museos y teatros de Wageningen (Países Bajos) y el consejo de Parkes Shire en Nueva Gales del Sur (Australia), ambos en noviembre de 2026. Meta defiende que existen normas y admite que «algunos lugares no deberían grabarse».",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
-      "fecha": "29-11-2026 12:00"
-    },
-    {
-      "titulo": "Aragón montará en 2027 un gimnasio para robots con Neura Robotics",
-      "resumen": "Neura Robotics, el Gobierno de Aragón y Grupo Costa abrirán a mediados de 2027 un gimnasio para robots en el Parque Tecnológico Walqa (Huesca), con una inversión de decenas de millones de euros. Según El Economista creará 150 empleos directos y hasta 700 indirectos, con más de 50 celdas de entrenamiento abiertas a pymes y universidades. Replica el TUM RoboGym de Múnich, con lista de espera de más de 2.600 empresas.",
+      "titulo": "Hisense quiere llevar sus televisores RGB MiniLED a cinco o seis colores",
+      "resumen": "En el Web Summit, directivos de Hisense explicaron que su hoja de ruta va más allá del RGB: el 116UXS ya añade un cuarto subpíxel cian para mejorar azules y verdes y cubrir más del espacio BT.2020. Sonny Ming admitió que en el futuro podrían trabajar con cinco o seis colores. El cuarto color obliga además a cambiar la forma en que el televisor gestiona la luz.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
-      "fecha": "29-11-2026 09:25"
+      "enlace": "https://www.xataka.com/televisores/hisense-quiere-llevar-sus-televisores-rgb-miniled-alla-rgb-futuro-podriamos-trabajar-cinco-seis-colores",
+      "fecha": "29-11-2026 17:30"
     },
     {
-      "titulo": "Snapmatic, el clon de Instagram de GTA VI, es una pérdida de tiempo que merece la pena",
-      "resumen": "The Verge analiza Snapmatic, la red social ficticia del móvil de GTA VI, que mezcla fotos de amigos, publicidad de negocios locales, vídeos cortos y «Peekhole», un equivalente de OnlyFans. Sus capturas inundaron las redes tras el lanzamiento del juego. El autor lo describe como sátira y recreación fiel de las redes reales, con usuarios recurrentes que acaban siendo personajes.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
-      "fecha": "29-11-2026 15:00"
-    },
-    {
-      "titulo": "La caída de AO3 que sacudió al mundo del fanfic: 17 días sin conexión",
-      "resumen": "Archive of Our Own, con más de 18 millones de obras, estuvo 17 días fuera de servicio desde el 29 de octubre. La OTW reveló el 30 de octubre que había detectado un incidente de seguridad, aseguró que no se borró ningún dato y no pudo descartar que la base de usuarios se viera comprometida. Inicialmente estimó entre dos y cuatro semanas para restaurarlo.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
-      "fecha": "29-11-2026 14:00"
-    },
-    {
-      "titulo": "MXOS convierte una Sega Mega Drive en un PC con escritorio, multitarea y Python",
-      "resumen": "El desarrollador retro Mauro Xavier ha creado MXOS, un sistema operativo que corre sobre el hardware original de la Mega Drive, con su procesador Motorola 68000 a 7,6 MHz. Ofrece un entorno DOS y otro WIN con ventanas, barra de tareas, menú Inicio y multitarea, además de BASIC, MicroPython y ensamblador 68000. Se instala con un cartucho EverDrive X3 y su primera versión llegará por Patreon.",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/videojuegos/mxos-convierte-sega-mega-drive-en-ordenador/",
-      "fecha": "29-11-2026 10:00"
+      "titulo": "O2 recuerda que no hace llamadas comerciales y repasa cómo evitarlas con el prefijo 400",
+      "resumen": "Desde octubre, las llamadas comerciales deben salir de números de nueve cifras que empiecen por 400, según la resolución del BOE del 14 de abril de 2026 y la Ley 10/2025. O2 aclara que solo llama si el cliente lo ha pedido y recuerda que la normativa prohíbe usar numeración móvil para prospección comercial. El artículo repasa las opciones del usuario ante llamadas que incumplan la norma.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/o2-llamadas-comerciales-como-evitarlas/",
+      "fecha": "29-11-2026 20:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Configurar los nuevos controles parentales de Apple fue una pesadilla",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+      "titulo": "La india Astrobase levanta 75 millones de dólares para construir cohetes reutilizables al estilo SpaceX",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "fecha": "30-11-2026"
+    },
+    {
+      "titulo": "El token cripto respaldado por Trump vuelve a desplomarse",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
       "fecha": "29-11-2026"
     },
     {
-      "titulo": "La pantalla del autobús sabe su nombre, pero no cuándo llegan los servicios",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337/",
-      "fecha": "29-11-2026"
-    },
-    {
-      "titulo": "La factura del gas tiene una “trampa” para este invierno: estamos pagando menos solo de momento",
+      "titulo": "España y Francia avanzan en la ingeniería de un gasoducto submarino de 380 kilómetros para transportar hidrógeno",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/factura-gas-tiene-trampa-para-este-invierno-estamos-pagando-solo-momento",
+      "enlace": "https://www.xataka.com/energia/espana-francia-avanzan-ingenieria-gasoducto-submarino-380-kilometros-para-transportar-hidrogeno",
       "fecha": "29-11-2026"
     },
     {
-      "titulo": "Así es AtlasOS, la versión de Windows que elimina lo que nadie usa y acelera tu PC",
+      "titulo": "Microsoft por fin se deshace de una de las aplicaciones de Windows más arcaicas",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/software/atlasos-que-es-como-funciona-como-instalar-windows-11/",
+      "enlace": "https://hipertextual.com/software/microsoft-por-fin-se-deshace-del-cliente-telnet-de-windows/",
       "fecha": "29-11-2026"
     },
     {
-      "titulo": "El WiFi puede ir peor en Navidad por culpa de un adorno que casi todos tenemos",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/redes/wifi-peor-navidad-culpa-adorno/",
-      "fecha": "29-11-2026"
-    },
-    {
-      "titulo": "Ángeles Carsi, experta en redes sociales: \"Las publicaciones de más de 300 palabras tienen un 12 % menos de alcance\"",
+      "titulo": "Estos son los 3 errores más habituales en auriculares inalámbricos con cancelación de ruido que deberías evitar con los tuyos",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/redes-sociales/angeles-carsi-experta-redes-sociales-las-publicaciones-mas-300-palabras-tienen-un-12-menos-alcance_7066621_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/estos-son-los-3-errores-mas-habituales-auriculares-inalambricos-con-cancelacion-ruido-que-deberias-evitar-con-los-tuyos_7015393_0.html",
       "fecha": "29-11-2026"
     },
     {
-      "titulo": "En 2023 un profesor salió a estirar las piernas por el Palmeral de Elche. Ahora tenemos 361 nuevos grabados del Paleolítico",
+      "titulo": "En 1913, Argentina tuvo una idea de negocio: repartir semillas de gusanos de seda. Hoy sabemos por qué la industria nunca despegó",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/2023-profesor-salio-a-estirar-piernas-palmeral-elche-ahora-tenemos-361-nuevos-grabados-paleolitico",
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/1913-argentina-tuvo-idea-negocio-repartir-semillas-gusanos-seda-hoy-sabemos-que-industria-nunca-despego",
       "fecha": "29-11-2026"
     },
     {
-      "titulo": "Ni Microsoft Defender ni Bitdefender: si tuviera que elegir un antivirus ahora para Windows, sería uno de estos tres",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/windows/elegir-mejor-antivirus-windows-1126/",
-      "fecha": "29-11-2026"
-    },
-    {
-      "titulo": "Malebuffy, desarrollador de Android Auto Maker, critica las limitaciones de Google: \"Tendremos que esperar muchísimo tiempo a que traiga algo interesante a Android Auto\"",
+      "titulo": "Séneca, filósofo, sobre la fortaleza silenciosa: \"Quien se tiene a sí mismo en su propio poder es el más poderoso\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/malebuffy-desarrollador-android-auto-maker-critica-limitaciones-google-tendremos-esperar-muchisimo-tiempo-algo-interesante-android-auto_7062081_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/seneca-filosofo-sobre-fortaleza-silenciosa-quien-se-tiene-si-mismo-su-propio-poder-es-mas-poderoso_7040819_0.html",
       "fecha": "29-11-2026"
     },
     {
-      "titulo": "Todo lo que sabemos sobre 'GTA Online 2', el modo multijugador de 'GTA VI'",
+      "titulo": "Hace 2.800 años, los jinetes nómadas de la estepa siberiana ya consumían cannabis: la prueba estaba en su pelo",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/videojuegos/todo-que-sabemos-gta-online-modo-multijugador-gta-vi",
+      "enlace": "https://www.xataka.com/magnet/hace-2-800-anos-jinetes-nomadas-estepa-siberiana-consumian-cannabis-prueba-estaba-su-pelo",
       "fecha": "29-11-2026"
     },
     {
-      "titulo": "Movistar comienza a instalar un nuevo descodificador de televisión 4K UHD con diseño compacto",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-descodificador-skyworth-hp4500-uhd/",
-      "fecha": "29-11-2026"
-    },
-    {
-      "titulo": "Chromecast con Google TV HD por fin recibe una actualización clave tras más de un año de espera",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/dispositivos/chromecast-con-google-tv-hd-por-fin-recibe-una-actualizacion-clave-tras-mas-un-ano-espera_7067209_0.html",
-      "fecha": "29-11-2026"
-    },
-    {
-      "titulo": "En su loca carrera hacia los 100 millones de turistas, España se ha encontrado con un peaje: hoteles más caros que nunca",
+      "titulo": "'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso me encanta",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/su-loca-carrera-100-millones-turistas-espana-se-ha-encontrado-peaje-hoteles-caros-que-nunca",
+      "enlace": "https://www.xataka.com/videojuegos/gta-vi-a-veces-parece-sims-que-gta-eso-me-encanta",
       "fecha": "29-11-2026"
     },
     {
-      "titulo": "Android Auto prepara un nuevo apartado oculto que hará mucho más fácil reportar fallos",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/movilidad/android-auto-prepara-un-nuevo-apartado-oculto-que-hara-mucho-mas-facil-reportar-fallos_7067199_0.html",
-      "fecha": "29-11-2026"
-    },
-    {
-      "titulo": "Movistar Plus ha preparado un aluvión de estrenos para diciembre. Prepárate para un maratón de cine y series",
+      "titulo": "Comer viendo YouTube o Netflix tiene un efecto secundario inesperado. No hace que comas más en el acto, pero sabotea tu cena",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/internet-y-television/movistar-plus-ha-preparado-aluvion-estrenos-para-diciembre-preparate-para-maraton-cine-series",
-      "fecha": "29-11-2026"
-    },
-    {
-      "titulo": "Así puedes convertir un viejo móvil Android en una dashcam o cámara de seguridad para tu coche; solo necesitas una aplicación",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/asi-puedes-convertir-un-viejo-movil-android-una-dashcam-camara-seguridad-coche-solo-necesitas-una-app_7053415_0.html",
+      "enlace": "https://www.xataka.com/medicina-y-salud/comer-viendo-youtube-netflix-tiene-efecto-secundario-inesperado-no-hace-que-comas-acto-sabotea-tu-cena",
       "fecha": "29-11-2026"
     }
   ]
