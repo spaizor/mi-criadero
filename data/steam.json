@@ -1,6 +1,6 @@
 {
   "seccion": "steam",
-  "actualizado": "30-11-2026 18:07",
+  "actualizado": "01-12-2026 08:20",
   "serie_desde": "2026-09",
   "juegos": [
     {
@@ -19,7 +19,7 @@
           "base": 29.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 2.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -110,7 +110,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 14.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -118,9 +118,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 12.29,
+          "precio": 13.19,
           "base": null,
-          "descuento": 75,
+          "descuento": 74,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -167,18 +167,6 @@
           "enlace": "https://itad.link/019852bb-4392-718d-bf6b-6d7684659590/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 15,
-          "base": 49.99,
-          "descuento": 70,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 14.99,
-          "caduca": "2026-11-30T19:00:00+01:00",
-          "enlace": "https://itad.link/01933222-15a7-710c-83e0-fc4d16b81648/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 41.49,
           "base": 49.99,
@@ -201,6 +189,18 @@
           "minimo_tienda": 15,
           "caduca": null,
           "enlace": "https://itad.link/0190daf7-7036-7296-ae63-2e8c6568df6c/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 49.99,
+          "base": 49.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 14.99,
+          "caduca": null,
+          "enlace": "https://itad.link/01933222-15a7-710c-83e0-fc4d16b81648/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -225,7 +225,7 @@
           "base": 24.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 2.49,
           "minimo_fecha": "02-10-2026"
         },
@@ -238,7 +238,7 @@
           "base": 34.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 3.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -281,18 +281,6 @@
           "minimo_tienda": 5.62,
           "caduca": "2026-12-04T23:59:59+01:00",
           "enlace": "https://itad.link/018d9386-320d-713c-bedd-73ad161350f0/?app=opyd8c"
-        },
-        {
-          "tienda": "Fanatical",
-          "precio": 5.37,
-          "base": 24.99,
-          "descuento": 79,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 5.24,
-          "caduca": "2026-12-01T00:59:00+01:00",
-          "enlace": "https://itad.link/018d9386-320d-713c-bedd-73acfee121e4/?app=opyd8c"
         },
         {
           "tienda": "JoyBuggy",
@@ -367,6 +355,18 @@
           "enlace": "https://itad.link/018d9386-320e-73a4-a46a-507d6b579765/?app=opyd8c"
         },
         {
+          "tienda": "Fanatical",
+          "precio": 21.24,
+          "base": 24.99,
+          "descuento": 15,
+          "plataforma": "Steam",
+          "cupon": "FANATICAL15",
+          "marca": null,
+          "minimo_tienda": 5.24,
+          "caduca": "2027-03-24T17:00:00+01:00",
+          "enlace": "https://itad.link/018d9386-320d-713c-bedd-73acfee121e4/?app=opyd8c"
+        },
+        {
           "tienda": "Gamesload",
           "precio": 24.99,
           "base": 24.99,
@@ -425,7 +425,7 @@
           "base": 9.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 4.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -466,7 +466,7 @@
           "base": 22.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 11.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -474,9 +474,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 7.79,
+          "precio": 8.49,
           "base": null,
-          "descuento": 66,
+          "descuento": 63,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -532,7 +532,7 @@
           "base": 59.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 17.99,
           "minimo_fecha": "02-10-2026"
         },
@@ -546,7 +546,7 @@
           "base": 89.98,
           "descuento": 63,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 33.1,
           "minimo_fecha": "02-10-2026",
           "bundleid": "32470"
@@ -588,7 +588,7 @@
           "base": 29.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 9.89,
           "minimo_fecha": "02-10-2026"
         }
@@ -738,7 +738,7 @@
           "base": 69.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 39.89,
           "minimo_fecha": "18-09-2026"
         },
@@ -752,7 +752,7 @@
           "base": 99.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 59.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -765,7 +765,7 @@
           "base": 119.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 77.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -773,9 +773,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 27.79,
+          "precio": 29.29,
           "base": null,
-          "descuento": 57,
+          "descuento": 54,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -903,7 +903,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 29.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -916,7 +916,7 @@
           "base": 79.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 55.99,
           "minimo_fecha": "24-11-2026"
         },
@@ -930,7 +930,7 @@
           "base": 119.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 89.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -938,9 +938,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 24.99,
+          "precio": 26.99,
           "base": null,
-          "descuento": 45,
+          "descuento": 41,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -1069,7 +1069,7 @@
           "base": 39.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 19.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1135,7 +1135,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 59.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -1149,7 +1149,7 @@
           "base": 79.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 79.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -1162,24 +1162,12 @@
           "base": 99.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 99.99,
           "minimo_fecha": "18-09-2026"
         }
       ],
       "tiendas": [
-        {
-          "tienda": "PlayerLand",
-          "precio": 49.04,
-          "base": 59.99,
-          "descuento": 18,
-          "plataforma": "Steam",
-          "cupon": "PLAYER10",
-          "marca": null,
-          "minimo_tienda": 47.99,
-          "caduca": null,
-          "enlace": "https://itad.link/019c0b72-8233-7182-876e-a5d36d1403c8/?app=opyd8c"
-        },
         {
           "tienda": "GamersGate",
           "precio": 50.99,
@@ -1203,6 +1191,18 @@
           "minimo_tienda": 31.79,
           "caduca": "2026-12-06T17:00:00+01:00",
           "enlace": "https://itad.link/018d9386-5634-71ca-ac17-8fff41b3730d/?app=opyd8c"
+        },
+        {
+          "tienda": "PlayerLand",
+          "precio": 54.49,
+          "base": 59.99,
+          "descuento": 9,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 47.99,
+          "caduca": null,
+          "enlace": "https://itad.link/019c0b72-8233-7182-876e-a5d36d1403c8/?app=opyd8c"
         },
         {
           "tienda": "GameBillet",
@@ -1299,7 +1299,7 @@
           "base": 24.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 12.49,
           "minimo_fecha": "27-11-2026"
         }
@@ -1438,7 +1438,7 @@
           "base": 49.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 14.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1446,9 +1446,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 14.09,
+          "precio": 13.09,
           "base": null,
-          "descuento": 69,
+          "descuento": 71,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -1504,7 +1504,7 @@
           "base": 49.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 19.99,
           "minimo_fecha": "19-09-2026"
         },
@@ -1518,7 +1518,7 @@
           "base": 69.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 27.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1597,7 +1597,7 @@
           "base": 12.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 5.19,
           "minimo_fecha": "19-09-2026"
         }
@@ -1664,7 +1664,7 @@
           "base": 49.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -1672,9 +1672,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 13.69,
+          "precio": 16.29,
           "base": null,
-          "descuento": 70,
+          "descuento": 65,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -1811,11 +1811,11 @@
           "enlace": "https://store.steampowered.com/app/2928600/",
           "moneda": "EUR",
           "objetivo": 12,
-          "precio": 23.99,
+          "precio": 39.99,
           "base": 39.99,
-          "descuento": 40,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 23.99,
           "minimo_fecha": "02-10-2026"
         },
@@ -1824,11 +1824,11 @@
           "packageid": 1220488,
           "enlace": "https://store.steampowered.com/sub/1220488/",
           "moneda": "EUR",
-          "precio": 29.99,
+          "precio": 49.99,
           "base": 49.99,
-          "descuento": 40,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 27.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -1926,11 +1926,11 @@
           "packageid": null,
           "enlace": "https://store.steampowered.com/app/1490890/",
           "moneda": "EUR",
-          "precio": 19.99,
+          "precio": 39.99,
           "base": 39.99,
-          "descuento": 50,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 19.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -1939,11 +1939,11 @@
           "packageid": 635102,
           "enlace": "https://store.steampowered.com/sub/635102/",
           "moneda": "EUR",
-          "precio": 24.99,
+          "precio": 49.99,
           "base": 49.99,
-          "descuento": 50,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 24.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -1953,11 +1953,11 @@
           "enlace": "https://store.steampowered.com/sub/908614/",
           "moneda": "EUR",
           "objetivo": 7,
-          "precio": 32.49,
+          "precio": 64.99,
           "base": 64.99,
-          "descuento": 50,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 32.49,
           "minimo_fecha": "17-11-2026"
         }
@@ -2048,7 +2048,7 @@
           "base": 59.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 29.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2056,9 +2056,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 21.79,
+          "precio": 22.99,
           "base": null,
-          "descuento": 60,
+          "descuento": 58,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -2187,7 +2187,7 @@
           "base": 49.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 24.99,
           "minimo_fecha": "20-11-2026"
         }
@@ -2207,9 +2207,9 @@
         },
         {
           "tienda": "Instant Gaming",
-          "precio": 21.69,
+          "precio": 22.89,
           "base": null,
-          "descuento": 53,
+          "descuento": 50,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -2338,7 +2338,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2379,7 +2379,7 @@
           "base": 4.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 4.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -2420,7 +2420,7 @@
           "base": 14.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 4.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -2461,7 +2461,7 @@
           "base": 59.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 23.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2469,9 +2469,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 16.89,
+          "precio": 18.21,
           "base": null,
-          "descuento": 72,
+          "descuento": 70,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -2612,7 +2612,7 @@
           "base": 49.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2620,9 +2620,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 14.59,
+          "precio": 15.59,
           "base": null,
-          "descuento": 71,
+          "descuento": 69,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -2763,7 +2763,7 @@
           "base": 28.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 21.74,
           "minimo_fecha": "18-09-2026"
         }
@@ -2790,7 +2790,7 @@
           "base": 28.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 9.56,
           "minimo_fecha": "18-09-2026"
         }
@@ -2845,7 +2845,7 @@
           "base": 13.29,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 4.51,
           "minimo_fecha": "18-09-2026"
         }
@@ -2888,7 +2888,7 @@
           "base": 59.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 23.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -2896,9 +2896,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 19.89,
+          "precio": 20.99,
           "base": null,
-          "descuento": 64,
+          "descuento": 62,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -2955,7 +2955,7 @@
           "base": 29.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 14.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -3008,7 +3008,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 27.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -3035,7 +3035,7 @@
           "base": 19.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 9.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -3098,11 +3098,11 @@
           "enlace": "https://store.steampowered.com/app/2161700/",
           "moneda": "EUR",
           "objetivo": 10.0,
-          "precio": 20.99,
+          "precio": 59.99,
           "base": 59.99,
-          "descuento": 65,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 17.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3111,11 +3111,11 @@
           "packageid": 914636,
           "enlace": "https://store.steampowered.com/sub/914636/",
           "moneda": "EUR",
-          "precio": 24.49,
+          "precio": 69.99,
           "base": 69.99,
-          "descuento": 65,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 20.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3124,11 +3124,11 @@
           "packageid": 914637,
           "enlace": "https://store.steampowered.com/sub/914637/",
           "moneda": "EUR",
-          "precio": 31.49,
+          "precio": 89.99,
           "base": 89.99,
-          "descuento": 65,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 26.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -3136,9 +3136,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 12.09,
+          "precio": 13.09,
           "base": null,
-          "descuento": 78,
+          "descuento": 76,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -3227,11 +3227,11 @@
           "enlace": "https://store.steampowered.com/app/2254740/",
           "moneda": "EUR",
           "objetivo": 5.0,
-          "precio": 17.99,
+          "precio": 59.99,
           "base": 59.99,
-          "descuento": 70,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 17.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3240,11 +3240,11 @@
           "packageid": 964322,
           "enlace": "https://store.steampowered.com/sub/964322/",
           "moneda": "EUR",
-          "precio": 19.99,
+          "precio": 79.99,
           "base": 79.99,
-          "descuento": 75,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 19.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -3302,7 +3302,7 @@
           "tienda": "Instant Gaming",
           "precio": 18.99,
           "base": null,
-          "descuento": 65,
+          "descuento": 66,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -3335,7 +3335,7 @@
           "base": 19.5,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 3.9,
           "minimo_fecha": "02-10-2026"
         }
@@ -3362,7 +3362,7 @@
           "base": 59.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 23.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -3370,9 +3370,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 17.89,
+          "precio": 19.39,
           "base": null,
-          "descuento": 70,
+          "descuento": 68,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -3513,7 +3513,7 @@
           "base": 59.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 19.79,
           "minimo_fecha": "02-10-2026"
         }
@@ -3650,7 +3650,7 @@
           "base": 24.5,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 9.8,
           "minimo_fecha": "02-10-2026"
         }
@@ -3717,7 +3717,7 @@
           "base": 59.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 19.79,
           "minimo_fecha": "02-10-2026"
         }
@@ -3725,9 +3725,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 14.39,
+          "precio": 15.39,
           "base": null,
-          "descuento": 76,
+          "descuento": 74,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -3864,11 +3864,11 @@
           "enlace": "https://store.steampowered.com/app/2486820/",
           "moneda": "EUR",
           "objetivo": 12.0,
-          "precio": 23.99,
+          "precio": 39.99,
           "base": 39.99,
-          "descuento": 40,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 23.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -3877,11 +3877,11 @@
           "packageid": 1270169,
           "enlace": "https://store.steampowered.com/sub/1270169/",
           "moneda": "EUR",
-          "precio": 35.99,
+          "precio": 59.99,
           "base": 59.99,
-          "descuento": 40,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 35.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -3996,7 +3996,7 @@
           "base": 29.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 5.99,
           "minimo_fecha": "02-11-2026"
         }
@@ -4087,7 +4087,7 @@
           "base": 69.99,
           "descuento": 33,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 46.89,
           "minimo_fecha": "02-10-2026"
         },
@@ -4100,7 +4100,7 @@
           "base": 89.99,
           "descuento": 33,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 60.29,
           "minimo_fecha": "02-10-2026"
         }
@@ -4108,9 +4108,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 33.49,
+          "precio": 35.29,
           "base": null,
-          "descuento": 39,
+          "descuento": 36,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -4257,7 +4257,7 @@
           "base": 69.99,
           "descuento": 43,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 19.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -4271,7 +4271,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 19.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -4284,7 +4284,7 @@
           "base": 69.99,
           "descuento": 43,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 39.89,
           "minimo_fecha": "30-11-2026"
         }
@@ -4313,18 +4313,6 @@
           "minimo_tienda": 15,
           "caduca": null,
           "enlace": "https://itad.link/019852bb-4398-7050-9fc0-7ec91aece30d/?app=opyd8c"
-        },
-        {
-          "tienda": "Humble Store",
-          "precio": 20,
-          "base": 49.99,
-          "descuento": 60,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 12.49,
-          "caduca": "2026-11-30T19:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-dab1-7214-8b89-6ea211065cec/?app=opyd8c"
         },
         {
           "tienda": "GameBillet",
@@ -4373,6 +4361,18 @@
           "minimo_tienda": 14.7,
           "caduca": null,
           "enlace": "https://itad.link/01a1f922-fb72-7041-a9be-66943559ef49/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 49.99,
+          "base": 49.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 12.49,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-dab1-7214-8b89-6ea211065cec/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -4397,7 +4397,7 @@
           "base": 59.99,
           "descuento": 75,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 9.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -4410,7 +4410,7 @@
           "base": 59.99,
           "descuento": 75,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 14.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -4467,18 +4467,6 @@
           "enlace": "https://itad.link/019852bb-4388-7100-b456-b1183b979fe6/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 10,
-          "base": 39.99,
-          "descuento": 75,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 9.99,
-          "caduca": "2026-11-30T19:00:00+01:00",
-          "enlace": "https://itad.link/0192e2e2-4026-71b5-b192-0103ccc279cb/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 33.59,
           "base": 39.99,
@@ -4513,6 +4501,18 @@
           "minimo_tienda": 39.99,
           "caduca": null,
           "enlace": "https://itad.link/01a1f922-fb82-72c7-81be-1298232d0240/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 39.99,
+          "base": 39.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 9.99,
+          "caduca": null,
+          "enlace": "https://itad.link/0192e2e2-4026-71b5-b192-0103ccc279cb/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -4537,7 +4537,7 @@
           "base": 71.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 50.39,
           "minimo_fecha": "18-09-2026"
         },
@@ -4550,7 +4550,7 @@
           "base": 71.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 50.39,
           "minimo_fecha": "18-09-2026"
         }
@@ -4577,7 +4577,7 @@
           "base": 59.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 29.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -4585,9 +4585,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 20.49,
+          "precio": 21.49,
           "base": null,
-          "descuento": 63,
+          "descuento": 61,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -4728,7 +4728,7 @@
           "base": 16.79,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 10.07,
           "minimo_fecha": "18-09-2026"
         }
@@ -4755,7 +4755,7 @@
           "base": 12.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 9.09,
           "minimo_fecha": "02-10-2026"
         }
@@ -4808,7 +4808,7 @@
           "base": 29.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 11.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -4935,7 +4935,7 @@
           "base": 49.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 16.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -4943,9 +4943,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 12.19,
+          "precio": 13.21,
           "base": null,
-          "descuento": 73,
+          "descuento": 71,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -5085,7 +5085,7 @@
           "base": 24.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 9.99,
           "minimo_fecha": "19-09-2026"
         },
@@ -5099,7 +5099,7 @@
           "base": 40.98,
           "descuento": 61,
           "estado": "ok",
-          "consultado": "30-11-2026 18:07",
+          "consultado": "01-12-2026 08:20",
           "minimo": 15.89,
           "minimo_fecha": "19-09-2026",
           "bundleid": "9112"
