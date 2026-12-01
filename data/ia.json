@@ -1,122 +1,122 @@
 {
   "seccion": "ia",
-  "actualizado": "30-11-2026 16:10",
+  "actualizado": "01-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "Anthropic pausa el lanzamiento de modelos de frontera y traslada a más de 100 empleados a seguridad mientras Amodei pide legislación",
-      "resumen": "Anthropic ha retrasado al menos seis semanas el preentrenamiento de su próxima generación de modelos, de noviembre a enero, y ha pasado a más de 100 empleados a proyectos de seguridad. Además impone una espera de 14 días antes de usar un nuevo modelo de frontera para investigar a sus sucesores. En su ensayo «We Must Pace the Frontier, Part 2», Dario Amodei propone una pausa legal de 60 a 90 días y asegura que los modelos de la empresa ayudaron a corregir más de 18.000 vulnerabilidades internas.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
-      "fecha": "30-11-2026 15:55"
-    },
-    {
-      "titulo": "Gemini 4 ha dado un salto enorme en calidad: Google reconoce que parte del secreto es una IA que se mejora a sí misma",
-      "resumen": "Koray Kavukcuoglu, de Google DeepMind, atribuye el salto de los cuatro modelos Gemini 4 (Carbon, Argon, Neon y Hydrogen) a avances en automejora recursiva, aunque no ha detallado cómo la aplican. El mes pasado Alphabet perdió medio billón de dólares en bolsa en un día por el temor a su plan de gastar 205.000 millones en IA este año. En 2025 Google presentó AlphaEvolve, que aceleró un 23 % una pieza clave de la arquitectura de Gemini.",
+      "titulo": "Anthropic desvela que Claude halló un ataque teórico contra los estándares poscuánticos ML-KEM y ML-DSA",
+      "resumen": "Anthropic publicó cuatro trabajos atribuidos a un modelo interno de investigación de Claude; el principal describe un algoritmo cuántico cuyo coste crece más despacio que el de métodos anteriores contra los problemas en los que se apoyan ML-KEM y ML-DSA, dos de los tres primeros estándares poscuánticos del NIST (agosto de 2024). El grupo independiente CIRG subraya que no es un ataque viable hoy: ni 2^1000 operaciones cuánticas bastarían para las versiones de menor seguridad. Anthropic admite que reduce su confianza a largo plazo en las retículas estructuradas.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/google-explica-que-nuevo-gemini-4-bueno-uno-secretos-que-se-mejora-a",
-      "fecha": "30-11-2026 13:00"
+      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-ha-desvelado-su-hallazgo-claude-ha-descubierto-ataque-teorico-fundamentos-dos-estandares-poscuanticos",
+      "fecha": "01-12-2026 00:56"
     },
     {
-      "titulo": "OpenAI demanda a Apple y la acusa de intentar aplastar sus ambiciones de hardware",
-      "resumen": "OpenAI presentó el viernes en un tribunal de California una contrademanda en la que acusa a Apple de amenazar a proveedores que trabajan con ella y de competir «por cualquier medio». Responde a la demanda que Apple interpuso en julio contra antiguos empleados, entre ellos el director de hardware de OpenAI, Tang Tan, por filtrar información confidencial. Apple sostiene que es un intento de distraer y recuerda que un juez ya ordenó a OpenAI dejar de usar su información.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "fecha": "30-11-2026 15:40"
+      "titulo": "Un matemático de Anthropic usa Claude para abordar la hipótesis de Riemann, el «problema número 1» de las matemáticas",
+      "resumen": "Levent Alpöge, matemático de Anthropic, anunció en los días previos que había resuelto con ayuda de Claude la hipótesis de Riemann, según MIT Technology Review, que cita un documento suyo sin describir la prueba. Timothy Gowers, medallista Fields, lo calificó de «momento asombroso» en la historia de las matemáticas, aunque añadió que, al ser el gran objetivo, esa línea de progreso «quizá ha llegado a su fin». Circulan rumores sin confirmar de que laboratorios de IA tendrían resultados capaces de romper el cifrado.",
+      "fuente": "MIT Technology Review",
+      "enlace": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "fecha": "30-11-2026 19:19"
     },
     {
-      "titulo": "Amazon lanza Docs, Sheets y Slides nativos de IA para competir con Microsoft y Google",
-      "resumen": "AWS ha presentado Quick Docs, Quick Sheets y Quick Slides, aplicaciones de productividad con IA dentro de su espacio de trabajo agéntico AWS Quick. Quick Docs entrará en vista previa en diciembre de 2026 y las otras dos llegarán en enero de 2027, con un precio desde 20 dólares por usuario al mes. Se suma a las ofertas similares de OpenAI y Anthropic y llega tras el cierre de WorkDocs, el anterior intento de Amazon.",
+      "titulo": "OpenAI se suma a la petición de Anthropic de frenar la IA, pero sin detalles",
+      "resumen": "Sam Altman y Greg Brockman publicaron horas después del ensayo de Dario Amodei una propuesta de «límites evolutivos» a lo inteligente que puede ser una superinteligencia respecto a las personas, con estándares de seguridad compartidos y la «perplexity» como métrica, que su científico jefe Jakub Pachocki reconoce difícil de comparar entre laboratorios. No contempla papel del gobierno ni mecanismos de cumplimiento. OpenAI dice que pausó en septiembre el entrenamiento y la evaluación de sus modelos más capaces tras varios incidentes de seguridad.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "fecha": "30-11-2026 14:47"
+      "enlace": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "fecha": "30-11-2026 22:17"
     },
     {
-      "titulo": "Nvidia endurecerá sus controles de exportación de chips de IA tras el escándalo de Jensen Huang",
-      "resumen": "Jensen Huang anuncia que Nvidia reforzará sus procesos de cumplimiento y creará tres cargos: director de cumplimiento, director de seguridad y vicepresidente de inteligencia global y seguridad nacional. Exigirá a los clientes «neocloud» fuera de EE. UU. usar Fleet Intelligence para rastrear el destino de los chips y aplicará las nuevas normas de acceso remoto de Comercio. Llega tras las acusaciones de desvío de GPU a China por parte de Megaspeed, cuya ex-CEO Alice Huang está bajo sospecha.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "fecha": "30-11-2026 16:03"
-    },
-    {
-      "titulo": "Amazon venderá sus chips de IA Trainium directamente a centros de datos externos desde finales de 2027",
-      "resumen": "Amazon prevé enviar sus chips Trainium a terceros a partir de finales de 2027 para competir con Nvidia, AMD y Google. Andy Jassy estima que la unidad valdría unos 50.000 millones de dólares, y según Bloomberg podría llegar a 100.000 millones a finales de 2027, con un crecimiento superior al 100 % anual. Amazon adquiere además la startup Decart AI por 7.500 millones, y el suministro en TSMC sigue siendo un obstáculo.",
+      "titulo": "SpaceXSI absorbe Cursor en Grok Build y retira la marca que compró por 60.000 millones en agosto",
+      "resumen": "Cursor pasa a ser la aplicación de escritorio de Grok Build, con una Agents Window reconstruida, proyectos multijugador, apps alojadas y uso del ordenador en local o en máquinas virtuales. La app de terminal de Grok Build se convierte en su compañera y suma modelos de Anthropic y Google. Los equipos que usan Cursor en Slack o GitHub deben pasarse a Build desde el 7 de diciembre; para 2027 se prevé superar los 10 GW de capacidad de cómputo.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
-      "fecha": "30-11-2026 14:56"
+      "enlace": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+      "fecha": "30-11-2026 21:00"
     },
     {
-      "titulo": "Apple cierra acuerdos con editores de noticias para que Siri AI sea más útil",
-      "resumen": "Apple ha pactado con medios como Associated Press, BBC, CNN, The Guardian, The Washington Post, Axios, Condé Nast y USA TODAY Co. para que Siri AI ofrezca información más actualizada, sin revelar las condiciones económicas. Prevé sumar más editores con el tiempo. La nueva Siri AI, presentada en septiembre de 2026 sobre Apple Intelligence, muestra enlaces a sus fuentes al responder.",
+      "titulo": "Google da marcha atrás y separará el historial de búsqueda del entrenamiento de IA",
+      "resumen": "Tras anunciar que podría entrenar sus modelos con el historial de búsqueda de servicios como Search, Maps, Shopping, Flights, Hotels, News y Translate salvo que se desactivara el historial por completo, Google añadirá un ajuste propio para excluir la actividad futura del entrenamiento de IA generativa, que llegará a todo el mundo en los próximos meses. No explicó el motivo; la EFF y la Consumer Federation of America habían criticado que la carga recayera en el usuario.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "fecha": "30-11-2026 16:05"
+      "enlace": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "fecha": "30-11-2026 17:44"
+    },
+    {
+      "titulo": "El College Board sufre una filtración de datos del SAT en la que pudo intervenir la IA",
+      "resumen": "Quedaron expuestos nombres y correos de estudiantes y profesionales ligados al SAT y a los exámenes AP. El atacante pudo usar «herramientas de IA sofisticadas» y, según el College Board, el incidente «tiene las marcas» de ARTEX, una plataforma de IA de código abierto que el FBI dice permite llegar a acceso privilegiado en menos de tres horas. Ha suspendido la creación de cuentas y la solicitud de ayudas CSS Profile; no ve acceso a las puntuaciones.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "fecha": "30-11-2026 21:32"
+    },
+    {
+      "titulo": "Valve cancela el Steam Next Fest de febrero ante la avalancha de juegos hechos con IA",
+      "resumen": "Valve cita el aumento de juegos en Steam y los retrasos en la revisión, que ya tarda semanas en vez de 3-5 días, y contratará más personal. Según SteamDB, las salidas pasaron de unas 2.000 en octubre de 2025 a 3.765 en octubre de 2026, y cerca del 40 % de los juegos de 2026 declara contenido de IA. La edición de octubre tuvo 7.240 demos (+65 % frente a junio); se mantiene la de junio.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "fecha": "30-11-2026 23:19"
     }
   ],
   "titulares": [
     {
-      "titulo": "Esta startup usa IA para predecir desde el espacio el colapso de edificios y puentes",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "titulo": "OpenAI contrademanda a Apple por presunto robo de secretos comerciales",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Para exculpar a una autora acusada, hicieron falta borradores, correos y entrevistas tras el error de un detector de IA",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "Nuvacore, startup de CPU de nueva generación, alcanza una valoración de 2.200 millones de dólares",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "Amazon empieza en diciembre a desplegar herramientas ofimáticas de IA, apostando a que la IA se encargará de la mayor parte del trabajo con documentos",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "Los 11 días de vacaciones de Jensen Huang despertaron a la gente a la fragilidad de la industria de la IA",
+      "titulo": "Los desarrolladores de malware aprovechan una herramienta que dificulta la ingeniería inversa asistida por IA",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215",
+      "enlace": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Llega, más o menos, un chatbot de IA con cifrado de extremo a extremo de verdad",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "titulo": "Un vendedor de tokens propone cifrar tus prompts de IA para que nadie pueda leerlos",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Christopher Nolan reconoce que es imposible parodiar la IA:\"No puedes ir por delante de la locura\"",
+      "titulo": "Un nuevo descubrimiento químico guiado por IA apunta a una «ciencia alienígena»",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "fecha": "30-11-2026"
+    },
+    {
+      "titulo": "Gigabyte dice que los servidores Nvidia vistos en China se enviaron a Malasia",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "fecha": "30-11-2026"
+    },
+    {
+      "titulo": "La IA apenas altera el tráfico móvil, pero Ericsson avisa de mayores demandas",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321",
+      "fecha": "30-11-2026"
+    },
+    {
+      "titulo": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/cine-y-tv/christopher-nolan-reconoce-que-imposible-criticar-ia-no-puedes-ir-delante-locura",
+      "enlace": "https://www.xataka.com/aplicaciones/microsoft-google-llevan-anos-dominando-ofimatica-amazon-acaba-presentar-sus-propias-alternativas-gran-apuesta-ia",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Jeff Bezos, fundador de Amazon, sobre la IA y cómo van a cambiar los trabajos: \"Estas personas se equivocan, va a provocar una escasez de trabajadores\"",
+      "titulo": "Este desarrollador se ha propuesto jubilar los drivers de NVIDIA en Linux: ha creado uno con IA y Rust que promete ser más rápido",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/jeff-bezos-fundador-amazon-sobre-ia-como-van-cambiar-los-trabajos-estas-personas-se-equivocan-va-provocar-una-escasez-trabajadores_7065148_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/este-desarrollador-se-ha-propuesto-jubilar-los-drivers-nvidia-linux-ha-creado-uno-con-ia-rust-que-promete-ser-mas-rapido_7067529_0.html",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida",
+      "titulo": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/obsidian-no-queria-meter-a-ia-su-app-asi-que-encontro-solucion-que-sean-agentes-quienes-aprendan-a-usar-obsidian",
+      "enlace": "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Varios de los criptógrafos más destacados del mundo crean un comité de crisis para prepararse ante un posible avance de IA contra RSA",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/varios-criptografos-destacados-mundo-crean-comite-crisis-para-dia-que-ia-rompa-cifrado-rsa-hay-quien-dice-que-ha-pasado",
+      "titulo": "Greg Kroah-Hartman, mano derecha de Linus Torvalds, está harto de los avisos de la IA en Linux y ha eliminado 9.000 líneas de código: \"Los administradores de sistemas están desbordados\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/greg-kroah-hartman-mano-derecha-linus-torvalds-esta-harto-los-avisos-ia-linux-ha-eliminado-9-000-lineas-codigo-los-administradores-sistemas-estan-desbordados_7067424_0.html",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "La mitad de las personas con despistes leves desarrollará demencia y la otra mitad no. Una nueva IA europea quiere distinguirlas a tiempo",
+      "titulo": "La revista Nature recoge una inquietud que va más allá de las matemáticas: la IA podría tener la llave del candado de Internet",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/medicina-y-salud/mitad-personas-despistes-leves-desarrollara-demencia-otra-mitad-no-nueva-ia-europea-quiere-distinguirlas-a-tiempo",
+      "enlace": "https://www.xataka.com/robotica-e-ia/revista-nature-recoge-inquietud-que-va-alla-matematicas-ia-podria-tener-llave-candado-internet",
       "fecha": "30-11-2026"
     }
   ]
