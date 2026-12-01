@@ -1,214 +1,208 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "01-12-2026 03:11",
+  "actualizado": "01-12-2026 15:12",
   "destacadas": [
     {
-      "titulo": "Nvidia se plantea cambios profundos en su consejo tras la crisis de Jensen Huang",
-      "resumen": "Según Semafor, recogido por TechCrunch, Nvidia estudia renovar su consejo de 10 miembros, presidido por Harvey Jones, aunque no hay un proceso formal en marcha. El consejo había destituido a Huang hace un par de semanas por varias relaciones extramatrimoniales y lo repuso el 23 de noviembre tras presiones de la Casa Blanca. El escándalo se enlaza con Alice Huang, acusada de espía china y vinculada a Megaspeed, cliente investigado por desviar chips a China. Huang comparece el martes a puerta cerrada ante el Comité de Asuntos Exteriores de la Cámara y el jueves ante el Comité Bancario del Senado.",
+      "titulo": "Raspberry Pi publicará imágenes de su sistema operativo a diario por seguridad",
+      "resumen": "Raspberry Pi dejará de mantener fijas las imágenes de descarga entre versiones mayores y las publicará cada día, porque podían quedar semanas o meses desactualizadas. Simon Long atribuye el cambio al aumento de vulnerabilidades, con «docenas de problemas nuevos cada día», en parte por herramientas de IA usadas con mala intención. La edición de escritorio estándar ya no preinstala Chromium ni Firefox: el asistente de primer arranque ofrece instalar uno, ambos o ninguno, mientras la edición Full conserva los dos.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
+      "fecha": "01-12-2026 15:02"
+    },
+    {
+      "titulo": "YouTube lanza su Recap anual y permite mirar atrás hasta 2020",
+      "resumen": "El Recap 2026 de YouTube se despliega hoy en todo el mundo con hasta 13 tarjetas sobre tus intereses y hábitos, y un «álbum de recortes» con seis años de historial. Incluye por primera vez datos de podcasts, géneros de cine y temas de Shorts, además de un juego de tarjetas de rascar con tres preguntas. Los 5.000 mayores fans de un creador verán su estatus de top fan, y YouTube Music tiene una función similar.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features",
+      "fecha": "01-12-2026 15:00"
+    },
+    {
+      "titulo": "Amazon cerrará su tienda de libros Kindle en la India",
+      "resumen": "A partir del 27 de febrero de 2027 los clientes indios solo podrán comprar en la tienda estadounidense, con tarjetas con pagos internacionales o tarjetas regalo de Amazon.com, y se dejará de aceptar UPI. Kindle Unlimited y Prime Reading se discontinúan: desde el 27 de enero no habrá nuevos suscriptores ni renovaciones automáticas. Los libros ya comprados seguirán disponibles; Amazon no explicó los motivos y ya cerró su tienda Kindle en China en 2023.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-      "fecha": "30-11-2026 21:59"
+      "enlace": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
+      "fecha": "01-12-2026 14:04"
     },
     {
-      "titulo": "Nvidia obligará a los proveedores de nube fuera de EE. UU. a rastrear sus GPU para frenar el contrabando a China",
-      "resumen": "Los proveedores «neocloud» fuera de Estados Unidos tendrán que desplegar Fleet Intelligence, el servicio de Nvidia que identifica y localiza sus dispositivos y que ya cubre más de 100.000 GPU de centros de datos. Las funciones avanzadas de atestación solo se aplican a Blackwell, Rubin y generaciones posteriores. Nvidia también reforzará las inspecciones en las instalaciones de clientes y contratará un director de cumplimiento, uno de seguridad y un vicepresidente de seguridad nacional, todos con reporte directo al CEO.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
-      "fecha": "30-11-2026 20:58"
-    },
-    {
-      "titulo": "Un spyware gubernamental estuvo seis meses en la App Store de Apple disfrazado de «MySupport»",
-      "resumen": "El spyware UltraMob, desarrollado por la empresa italiana Robco, estuvo en la App Store de abril a finales de septiembre. Podía activar el micrófono, rastrear la ubicación y acceder a fotos y, en ocasiones, a chats de WhatsApp aprovechando un fallo que Apple ya ha corregido. Según Sensor Tower se instaló en menos de 5.000 dispositivos y los investigadores no hallaron víctimas confirmadas; Apple la retiró tras el aviso. La versión de Android se repartía por sitios de phishing.",
-      "fuente": "404 Media",
-      "enlace": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
-      "fecha": "30-11-2026 18:30"
-    },
-    {
-      "titulo": "Microsoft confirma por sorpresa Windows 11 27H2 en su documentación oficial",
-      "resumen": "La próxima gran versión aparece en un documento de Microsoft sobre criptografía poscuántica para Secure Boot, una opción que será opcional para los fabricantes. A diferencia de 24H2, 25H2 y 26H2, que comparten base de código, 27H2 usará una plataforma nueva y llegará como actualización completa. La documentación apunta a otoño de 2027.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-confirma-por-sorpresa-windows-11-27h2-proxima-gran-actualizacion-ya-aparece-su-documentacion-oficial_7067678_0.html",
-      "fecha": "30-11-2026 21:28"
-    },
-    {
-      "titulo": "Microsoft mantiene offline Agent Framework tras publicarse paquetes maliciosos en PyPI",
-      "resumen": "Las versiones 1.26.1 y 1.26.2 del paquete de Python agent-framework, subidas a PyPI el 17 de noviembre, robaban credenciales. Microsoft asegura que el repositorio no fue comprometido y no ha fijado fecha para reabrirlo; los paquetes de .NET y Semantic Kernel no se vieron afectados. Recomienda rotar credenciales, reconstruir desde una imagen limpia y fijar la versión 1.26.0.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
-      "fecha": "30-11-2026 15:45"
-    },
-    {
-      "titulo": "Wine ya funciona de forma nativa en los Mac con Apple Silicon",
-      "resumen": "WineHQ integra ARM64 en macOS y elimina la necesidad de pasar por Rosetta 2, que obligaba a emular una emulación. Los desarrolladores esperan una mejora de rendimiento del 10 al 20 por ciento y se añade soporte AVX para emulación de 32 bits. Apple retirará Rosetta 2, que seguirá en macOS 27 pero en gran parte dejará de funcionar en macOS 28.",
+      "titulo": "Polestar no podrá vender coches nuevos en EE. UU. desde 2027 por la norma de vehículos conectados",
+      "resumen": "La Connected Vehicle Rule, aprobada en 2025, prohíbe importar coches con hardware o software de conectividad o conducción semiautónoma vinculados a China o Rusia. Polestar, mayoritariamente propiedad de Geely, no logró la autorización que sí obtuvo Volvo, de la misma matriz, y Ford tuvo que pedirla para el Lincoln Nautilus. Un concesionario de Nueva Jersey ha demandado a Polestar alegando que usa la norma como excusa para salir del mercado.",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
-      "fecha": "30-11-2026 20:31"
+      "enlace": "https://www.engadget.com/2328378/foreign-made-ev-ban-in-united-states-connect-car-rule/",
+      "fecha": "01-12-2026 14:45"
     },
     {
-      "titulo": "Automattic encadena nuevos despidos, más de 30 personas en noviembre",
-      "resumen": "Según fuentes de TechCrunch, la matriz de WordPress.com, WooCommerce y Tumblr despidió a más de 30 empleados, tras una ronda en octubre que afectó a marketing y producto. Llegan después del intento fallido de la junta de destituir a Matt Mullenweg en septiembre. Los avisos se enviaron por correo automático, incluso a personas de viaje o de baja, y la empresa no confirma la cifra.",
+      "titulo": "Microsoft admite el problema del Explorador de Windows 11 y dice haber eliminado el 80% de los bloqueos",
+      "resumen": "Según LeGrow, responsable de Core OS, en Ignite 2026, el Explorador acumulaba tareas en un mismo proceso y esperaba a comprobaciones de OneDrive o del disco antes de responder. Microsoft ha movido muchas de esas operaciones a segundo plano y asegura haber eliminado alrededor del 80% de las causas de los bloqueos. También prometió aperturas un 20% más rápidas del Explorador, Inicio y Administrador de tareas en equipos con 8 GB de RAM.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-admite-que-explorador-windows-11-tenia-un-problema-absurdo-por-fin-explica-como-ha-solucionado_7067942_0.html",
+      "fecha": "01-12-2026 14:05"
+    },
+    {
+      "titulo": "Eight Sleep sustituirá gratis los hubs antiguos tras el bloqueo masivo causado por una actualización",
+      "resumen": "Un fallo de firmware dejó inservibles los hubs de tercera y cuarta generación, que controlan los Pod 3 y Pod 4, y al no responder no pueden repararse a distancia. La empresa ofrece reemplazos gratuitos, incluso fuera de garantía, aunque el envío puede tardar hasta dos semanas. Las quejas empezaron a finales de octubre; Eight Sleep recaudó 50 millones de dólares en 2026 a una valoración de 1.500 millones.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-      "fecha": "30-11-2026 20:14"
+      "enlace": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+      "fecha": "01-12-2026 07:54"
     },
     {
-      "titulo": "GAC presenta una batería que sobrevive a la explosión de una granada de mano",
-      "resumen": "La Magazine Battery 3.0, mostrada en el Salón de Guangzhou el 27 de noviembre, no se incendió tras detonar una granada bajo el coche, que pudo volver a arrancar. Lleva siete capas de protección inferior y resiste impactos de hasta 2.000 julios, más de 13 veces los 150 que exige la norma china GB 38031-2025.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/movilidad/china-gac-ha-presentado-bateria-capaz-sobrevivir-a-explosion-granada-mano-hay-video",
-      "fecha": "30-11-2026 23:00"
+      "titulo": "Movistar subirá sus tarifas una media de 3,90 euros al mes desde enero de 2027",
+      "resumen": "La subida será del 3,2% de media en los paquetes convergentes, menos que el 4,1% del año pasado y por debajo de la inflación acumulada del 3,5%. Las nuevas tarifas se aplican desde el 13 de enero de 2027: miMovistar Base y Max suben 2 euros, Base con Movistar Plus+ sube 3, y las de solo móvil o fibra entre 1 y 2. Los clientes podrán irse sin penalización, salvo que paguen un dispositivo a plazos.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/es-oficial-movistar-anuncia-una-subida-precio-generalizada-3-90-euros-media-para-todos-sus-clientes-desde-enero-2027_7067944_0.html",
+      "fecha": "01-12-2026 11:50"
+    },
+    {
+      "titulo": "AWS relanza Amplify con agentes de IA para simplificar los despliegues",
+      "resumen": "Amplify Gen 3 permite usar agentes de programación como Kiro, Claude o Codex, guiados por una habilidad LLM con buenas prácticas de infraestructura. Basta iniciar sesión con una cuenta de Apple o Google, sin cuenta de AWS, y hay nivel gratuito, Pro, Pro Plus y uno empresarial próximo. En un ejemplo con Next.js crea ramas de vista previa, CDN, WAF y base Postgres; el soporte pasa de 9 a 18 frameworks, con Nuxt, Astro y SvelteKit.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574",
+      "fecha": "01-12-2026 06:51"
     }
   ],
   "titulares": [
     {
-      "titulo": "Puedes ganar horas de batería en tu MacBook cambiando de navegador",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/",
+      "titulo": "Yuka se convierte en el Yelp de los productos de consumo con su nueva función de reseñas",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "La caída informática de Allstate entra en su segunda semana mientras algunos sistemas se recuperan",
+      "titulo": "Colossal Biosciences presenta dos nuevas crías de lobo huargo dentro de su proyecto de resurrección de especies",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "enlace": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "ARTEX puede ser peligroso, pero es tan torpe que se hackea a sí mismo",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "Los usuarios de Calendario de Apple recibirán dos funciones nuevas con iOS 27.3",
+      "titulo": "Toast de Insta360 es un diminuto marco de fotos de tinta electrónica a color",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
-      "fecha": "30-11-2026"
+      "enlace": "https://www.engadget.com/2327703/insta360-toast-color-e-ink-photo-frame/",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "El presidente de la FCC de Trump ignora la victoria judicial de ABC y promete seguir castigando a las cadenas",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "Llega la RAM DDR6 y no se parecerá a la que hay ahora en tu PC",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2328072/ddr6-ram-coming-wont-look-like-whats-in-your-pc/",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "Amazon quiere que olvides que cerró su anterior suite ofimática para que pruebes la nueva",
+      "titulo": "Linux Mint 27 entra en pruebas y su sesión Wayland da el salto a estable",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/saas/2026/11/30/amazon-wants-you-to-forget-it-killed-its-last-office-suite-so-youll-try-its-new-office-suite/5313451",
-      "fecha": "30-11-2026"
+      "enlace": "https://www.theregister.com/software/2026/12/01/fancy-a-taste-of-mint-27-its-just-gone-into-testing-and-its-wayland-session-has-graduated/5313426",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "Presionan a Nvidia para que publique la transcripción de Trump antes de que el Congreso interrogue a Jensen Huang",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "EE. UU. ordena al operador de red RETN que haga las maletas",
+      "titulo": "El calendario de adviento de Microsoft arranca con el funeral de Windows Mixed Reality",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/networks/2026/11/30/us-tells-network-operator-retn-to-pack-its-bags/5313402",
-      "fecha": "30-11-2026"
+      "enlace": "https://www.theregister.com/personal-tech/2026/12/01/microsofts-advent-calendar-opens-with-a-windows-mixed-reality-funeral/5313595",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "Ordenan tratamiento psiquiátrico al acusado de hackear Correos de Rusia",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
-      "fecha": "30-11-2026"
+      "titulo": "McMurtry Speirling Pure: el coche que se pega al suelo con un ventilador de succión",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "La mayoría de adultos prefiere dejar las redes sociales antes que cumplir con la verificación de edad con ID digital",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
-      "fecha": "30-11-2026"
+      "titulo": "El nuevo altavoz Bluetooth de Ikea parece una escultura curva envuelta en cromo brillante",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "Apple Music lanza su Replay 2026 junto a un nuevo panel «Replay All Time»",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "Muhammad Zeeshan Ali ha vuelto a Tierra tras culminar la misión que convierte a Pakistán en el primer socio extranjero de China en su estación espacial",
+      "titulo": "Uraclio era el único lince ibérico asentado en Madrid. Acaban de encontrarlo ahogado en la balsa de un campo de golf",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/primer-astronauta-profesional-pakistan-esta-vuelta-tierra-no-no-primer-paquistani-espacio",
-      "fecha": "30-11-2026"
+      "enlace": "https://www.xataka.com/magnet/uraclio-era-unico-lince-iberico-asentado-madrid-acaban-encontrarlo-ahogado-balsa-campo-golf",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "El Motorola Razr Flex se deja ver en fotos reales: así es el próximo rival del iPhone Duo y el Galaxy Z Fold 8",
+      "titulo": "Wikipedia revela cuáles fueron los artículos más leídos de 2026: así quedó el Top 10",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/",
-      "fecha": "30-11-2026"
+      "enlace": "https://hipertextual.com/internet/wikipedia-articulos-mas-leidos-2026/",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "Digi tiene gigas ilimitados por 10 euros, pero muy atento a las tarifas móviles de estos operadores",
+      "titulo": "Openbank, Trade Republic y el resto de bancos que te pagan hasta un 4% por tu dinero en diciembre",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/digi-gb-ilimitados-10-euros-tarifas-otros-operadores/",
-      "fecha": "30-11-2026"
+      "enlace": "https://www.adslzone.net/noticias/fintech/cuentas-remuneradas-diciembre-openbank-trade-republic/",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "BackBox Linux 10 ya está disponible: la distro basada en Ubuntu que incluye herramientas de hacking ético y Tor",
+      "titulo": "DIGI cerca de superar su récord histórico en España supera las 1,65 millones de portabilidades en 2026",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/backbox-linux-10-ya-esta-disponible-distro-basada-ubuntu-que-incluye-herramientas-hacking-etico-tor_7067420_0.html",
-      "fecha": "30-11-2026"
+      "enlace": "https://computerhoy.20minutos.es/moviles/digi-cerca-superar-su-record-historico-espana-supera-las-1-65-millones-portabilidades-2026_7068120_0.html",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "Tengo 38 años y estoy gordo. El problema es que tengo miedo a dejar de estarlo",
+      "titulo": "Estos auriculares están más baratos que en el Black Friday. Tienen diseño clip, mucha autonomía y son resistentes al agua",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/tengo-38-anos-estoy-gordo-problema-que-tengo-miedo-a-dejar-estarlo",
-      "fecha": "30-11-2026"
+      "enlace": "https://www.xataka.com/seleccion/estos-auriculares-estan-baratos-que-black-friday-tienen-diseno-clip-mucha-autonomia-resistentes-al-agua",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "Spotify calienta motores para el Wrapped 2026: ¿Cuándo se lanza?",
+      "titulo": "He puesto un UGREEN DXP6800 Ultra en casa y en un par de clics he dicho adiós a pagar por Netflix y Google Fotos",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/musica/spotify-wrapped-2026-cuando-se-lanza/",
-      "fecha": "30-11-2026"
+      "enlace": "https://hipertextual.com/brands/prueba-ugreen-dxp-6800/",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "GTA 6 recibe una gigantesca actualización con más de 140 cambios que afectan a la policía, los gráficos y la jugabilidad",
+      "titulo": "Vodafone TV regala sus canales premium hasta el 6 de enero a todos sus clientes",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/videojuegos/gta-actualizacion-140-cambios-policia-graficos-jugabilidad/",
-      "fecha": "30-11-2026"
+      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-tv-gratis-canales-premium-navidad-2026/",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "El CEO de Telegram, Pável Dúrov, lanza una seria advertencia a los usuarios de iPhone: \"Te pueden hackear a gran escala\"",
+      "titulo": "Vodafone adelanta los regalos de Papá Noel a sus clientes: 16 canales premium de pago ahora son gratis para todos",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/ceo-telegram-pavel-durov-lanza-una-seria-advertencia-los-usuarios-iphone-te-pueden-hackear-gran-escala_7067677_0.html",
-      "fecha": "30-11-2026"
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/vodafone-adelanta-los-regalos-papa-noel-sus-clientes-16-canales-premium-pago-ahora-son-gratis-para-todos_7068104_0.html",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "El Cyber Monday de Leroy Merlín nos deja el envío gratis en miles de productos: chimeneas, armarios, casetas y más",
+      "titulo": "China ha calculado cómo tener 40 aviones espaciales en órbita listos para empezar a descender a cualquier punto del planeta en minutos: la peor pesadilla de Estados Unidos",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/cyber-monday-leroy-merlin-nos-deja-envio-gratis-miles-productos-chimeneas-armarios-casetas",
-      "fecha": "30-11-2026"
+      "enlace": "https://www.xataka.com/espacio/china-ha-calculado-como-tener-40-aviones-espaciales-orbita-listos-para-empezar-a-descender-a-cualquier-punto-planeta-minutos-peor-pesadilla-estados-unidos",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "Vodafone sube los precios el 1 de enero y así cambia tu factura según tu tarifa",
+      "titulo": "Las fotos de WhatsApp que puedes perder si cambias de móvil sin revisar este ajuste",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-subida-precios-enero-2027-tarifas/",
-      "fecha": "30-11-2026"
+      "enlace": "https://www.adslzone.net/noticias/whatsapp/fotos-whatsapp-perder-cambiar-movil-google-fotos/",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "¿Qué distribución Linux utiliza Linus Torvalds? El creador del sistema operativo tiene su favorita y no es ni Ubuntu ni Debian",
+      "titulo": "La Séptima se consolida y asusta con sus resultados en la TDT: \"Recordad, menos de un mes de nacimiento\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/que-distribucion-linux-utiliza-linus-torvalds-creador-sistema-operativo-tiene-su-favorita-no-es-ni-ubuntu-ni-debian_7067526_0.html",
-      "fecha": "30-11-2026"
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/septima-se-consolida-asusta-con-sus-resultados-tdt-recordad-menos-un-mes-nacimiento_7067945_0.html",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "El petróleo y el gas explicaron el 85% del repunte de la inflación en España, según Greenpeace",
+      "titulo": "Apple ha eliminado una app que llevaba meses en su tienda: han descubierto que era una herramienta de espionaje gubernamental",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/inflacion-tambien-se-combate-placas-solares-baterias-coches-electricos-coste-oculto-depender-petroleo-gas",
-      "fecha": "30-11-2026"
+      "enlace": "https://www.xataka.com/seguridad/apple-ha-eliminado-app-que-llevaba-meses-su-tienda-han-descubierto-que-era-herramienta-espionaje-gubernamental",
+      "fecha": "01-12-2026"
     },
     {
-      "titulo": "Pasar junto a un coche averiado: 1,5 metros y 20 km/h menos, la norma de la DGT que casi nadie cumple",
+      "titulo": "Starlink puede dejarte sin Internet este invierno si no tienes bien configurado este ajuste",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/pasar-coche-averiado-distancia-velocidad-normativa/",
-      "fecha": "30-11-2026"
+      "enlace": "https://www.adslzone.net/noticias/redes/starlink-derretimiento-nieve-modos-invierno/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Linux prepara un modo especial para funcionar con apenas 16 MB de RAM: así funcionará slab_tiny",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/linux-prepara-un-modo-especial-para-funcionar-con-apenas-16-mb-ram-asi-funcionara-slab-tiny_7067930_0.html",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Un pueblo alemán ha conseguido recuperar la luz tras un apagón usando solo renovables. Hasta que se quedó sin viento",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/energia/pueblo-aleman-ha-conseguido-recuperar-luz-apagon-usando-solo-renovables-que-se-quedo-viento",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Digi TV renueva su deco Android TV por sorpresa, pero pierde dos ventajas con el cambio",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/streaming-tv/digi-tv-renueva-deco-android-tv/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Apple presenta 5 productos especiales de su colección (RED) para celebrar sus 20 años de lucha contra el sida",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/dispositivos/apple-presenta-5-productos-especiales-su-coleccion-red-para-celebrar-sus-20-anos-lucha-contra-sida_7067953_0.html",
+      "fecha": "01-12-2026"
     }
   ]
 }
