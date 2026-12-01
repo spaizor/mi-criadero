@@ -1,189 +1,213 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "30-11-2026 15:11",
+  "actualizado": "01-12-2026 03:11",
   "destacadas": [
     {
-      "titulo": "Google añadirá verificación por SMS para resolver los bloqueos automáticos de cuentas",
-      "resumen": "Google anunció que introducirá la verificación por SMS para desbloquear cuentas suspendidas por sistemas automáticos, tras el caso viral de Noah, ingeniero de soporte de Railway, cuya cuenta fue desactivada el 28 de noviembre y luego restaurada. Sundar Pichai confirmó que el bloqueo lo causaron señales automáticas de seguridad y no el uso de la herramienta Antigravity.",
+      "titulo": "Nvidia se plantea cambios profundos en su consejo tras la crisis de Jensen Huang",
+      "resumen": "Según Semafor, recogido por TechCrunch, Nvidia estudia renovar su consejo de 10 miembros, presidido por Harvey Jones, aunque no hay un proceso formal en marcha. El consejo había destituido a Huang hace un par de semanas por varias relaciones extramatrimoniales y lo repuso el 23 de noviembre tras presiones de la Casa Blanca. El escándalo se enlaza con Alice Huang, acusada de espía china y vinculada a Megaspeed, cliente investigado por desviar chips a China. Huang comparece el martes a puerta cerrada ante el Comité de Asuntos Exteriores de la Cámara y el jueves ante el Comité Bancario del Senado.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
-      "fecha": "30-11-2026 15:07"
+      "enlace": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "fecha": "30-11-2026 21:59"
     },
     {
-      "titulo": "Samsung ya tiene listo su primer robot humanoide para trabajar en sus fábricas",
-      "resumen": "Samsung presentó en privado su primer prototipo de humanoide en su centro de investigación del sur de Seúl, centrado en coordinar piernas, torso y brazos y en manipular objetos. Podría debutar en público en el CES 2027 (6 al 9 de enero), sin confirmar. Es el primer producto de su división Robotics eXperience, creada en julio, dentro del plan de tener fábricas dirigidas por IA antes de 2030.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/samsung-tiene-listo-su-primer-robot-humanoide-no-viene-a-bailar-viene-a-trabajar-sus-fabricas",
-      "fecha": "30-11-2026 13:31"
-    },
-    {
-      "titulo": "Un tribunal del condado de Cook pasa a funcionar solo en papel tras un incidente de ciberseguridad",
-      "resumen": "La secretaría del Tribunal de Circuito del condado de Cook procesa en papel todos los tipos de caso desde el 30 de noviembre, después de que un incidente contra su portal el día de Acción de Gracias dejara caído el sistema de gestión de casos. El tribunal asegura que no se comprometieron datos personales, que no hay fecha de recuperación y que las vistas siguen según lo previsto.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
-      "fecha": "30-11-2026 11:35"
-    },
-    {
-      "titulo": "SpaceX exige estar en el plan Residencial Max para poder comprar la Starlink Mini 2",
-      "resumen": "La nueva Starlink Mini 2 ya no se vende suelta: solo se consigue contratando el plan Residencial Max, de 65 euros al mes en España, y la invitación para reservarla llega en un plazo de dos semanas. Incluye WiFi 6, batería extraíble de hasta cuatro horas y media y recarga USB-C de 60 vatios.",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/redes/starlink-mini-2-invitacion-residencial-max/",
-      "fecha": "30-11-2026 14:57"
-    },
-    {
-      "titulo": "La NASA pide ayuda a las empresas para evitar que el Hubble reentre sin control",
-      "resumen": "El Hubble, a unos 470 km y casi 13 toneladas, podría reentrar en 2033-2034, y unas 2,6 toneladas sobrevivirían a la reentrada, con un riesgo de 1 entre 330 de causar víctimas frente al límite de 1 entre 10.000 de la NASA. La agencia ha abierto una petición de información para soluciones aplicables como máximo en 2032, tras el fracaso de la misión de rescate del Swift.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/hubble-se-esta-viniendo-literalmente-abajo-nasa-pide-ayuda-a-empresas-para-salvarlo-antes-2032",
-      "fecha": "30-11-2026 14:14"
-    },
-    {
-      "titulo": "Apple lanza su línea Product Red con HomePod Mini 2, AirPods Max 2 y Watch Series 12",
-      "resumen": "Apple presenta ediciones Product Red: HomePod Mini 2 (149 dólares), AirPods Max 2 (549), Apple Watch Series 12 con caja de titanio (699), AirPods Pro 3 (269) y un AirTag (59). Las especificaciones no cambian; se pueden pedir desde hoy en EE. UU. y otros 39 países y llegan a tiendas el 1 de diciembre.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag",
-      "fecha": "30-11-2026 14:27"
-    },
-    {
-      "titulo": "Pop!_OS 26.04 llega para instalaciones nuevas, con base Ubuntu 26.04 y COSMIC 1.11",
-      "resumen": "System76 publica Pop!_OS 26.04 sobre Ubuntu 26.04 y el escritorio COSMIC 1.11.0, con temas personalizados, soporte para tabletas gráficas y actualizaciones automáticas opcionales. Hay cuatro imágenes de instalación, entre ellas una nueva para Arm64, y la actualización desde 24.04 no estará disponible hasta el mes que viene.",
+      "titulo": "Nvidia obligará a los proveedores de nube fuera de EE. UU. a rastrear sus GPU para frenar el contrabando a China",
+      "resumen": "Los proveedores «neocloud» fuera de Estados Unidos tendrán que desplegar Fleet Intelligence, el servicio de Nvidia que identifica y localiza sus dispositivos y que ya cubre más de 100.000 GPU de centros de datos. Las funciones avanzadas de atestación solo se aplican a Blackwell, Rubin y generaciones posteriores. Nvidia también reforzará las inspecciones en las instalaciones de clientes y contratará un director de cumplimiento, uno de seguridad y un vicepresidente de seguridad nacional, todos con reporte directo al CEO.",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349",
-      "fecha": "30-11-2026 12:45"
+      "enlace": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+      "fecha": "30-11-2026 20:58"
     },
     {
-      "titulo": "Orange estrena su Ciberprotección Global: hasta 5 móviles por 5 euros al mes",
-      "resumen": "Desde el 1 de diciembre Orange ofrece un servicio de Orange Cyberdefense que protege hasta cinco móviles por 5 euros al mes y no va incluido en las tarifas convergentes. Bloquea webs maliciosas, filtra llamadas comerciales con prefijo 400 y SMS de estafa, vigila filtraciones en la dark web y analiza apps maliciosas en Android.",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/orange-nuevo-servicio-proteccion-clientes/",
-      "fecha": "30-11-2026 11:04"
+      "titulo": "Un spyware gubernamental estuvo seis meses en la App Store de Apple disfrazado de «MySupport»",
+      "resumen": "El spyware UltraMob, desarrollado por la empresa italiana Robco, estuvo en la App Store de abril a finales de septiembre. Podía activar el micrófono, rastrear la ubicación y acceder a fotos y, en ocasiones, a chats de WhatsApp aprovechando un fallo que Apple ya ha corregido. Según Sensor Tower se instaló en menos de 5.000 dispositivos y los investigadores no hallaron víctimas confirmadas; Apple la retiró tras el aviso. La versión de Android se repartía por sitios de phishing.",
+      "fuente": "404 Media",
+      "enlace": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
+      "fecha": "30-11-2026 18:30"
+    },
+    {
+      "titulo": "Microsoft confirma por sorpresa Windows 11 27H2 en su documentación oficial",
+      "resumen": "La próxima gran versión aparece en un documento de Microsoft sobre criptografía poscuántica para Secure Boot, una opción que será opcional para los fabricantes. A diferencia de 24H2, 25H2 y 26H2, que comparten base de código, 27H2 usará una plataforma nueva y llegará como actualización completa. La documentación apunta a otoño de 2027.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-confirma-por-sorpresa-windows-11-27h2-proxima-gran-actualizacion-ya-aparece-su-documentacion-oficial_7067678_0.html",
+      "fecha": "30-11-2026 21:28"
+    },
+    {
+      "titulo": "Microsoft mantiene offline Agent Framework tras publicarse paquetes maliciosos en PyPI",
+      "resumen": "Las versiones 1.26.1 y 1.26.2 del paquete de Python agent-framework, subidas a PyPI el 17 de noviembre, robaban credenciales. Microsoft asegura que el repositorio no fue comprometido y no ha fijado fecha para reabrirlo; los paquetes de .NET y Semantic Kernel no se vieron afectados. Recomienda rotar credenciales, reconstruir desde una imagen limpia y fijar la versión 1.26.0.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
+      "fecha": "30-11-2026 15:45"
+    },
+    {
+      "titulo": "Wine ya funciona de forma nativa en los Mac con Apple Silicon",
+      "resumen": "WineHQ integra ARM64 en macOS y elimina la necesidad de pasar por Rosetta 2, que obligaba a emular una emulación. Los desarrolladores esperan una mejora de rendimiento del 10 al 20 por ciento y se añade soporte AVX para emulación de 32 bits. Apple retirará Rosetta 2, que seguirá en macOS 27 pero en gran parte dejará de funcionar en macOS 28.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
+      "fecha": "30-11-2026 20:31"
+    },
+    {
+      "titulo": "Automattic encadena nuevos despidos, más de 30 personas en noviembre",
+      "resumen": "Según fuentes de TechCrunch, la matriz de WordPress.com, WooCommerce y Tumblr despidió a más de 30 empleados, tras una ronda en octubre que afectó a marketing y producto. Llegan después del intento fallido de la junta de destituir a Matt Mullenweg en septiembre. Los avisos se enviaron por correo automático, incluso a personas de viaje o de baja, y la empresa no confirma la cifra.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "fecha": "30-11-2026 20:14"
+    },
+    {
+      "titulo": "GAC presenta una batería que sobrevive a la explosión de una granada de mano",
+      "resumen": "La Magazine Battery 3.0, mostrada en el Salón de Guangzhou el 27 de noviembre, no se incendió tras detonar una granada bajo el coche, que pudo volver a arrancar. Lleva siete capas de protección inferior y resiste impactos de hasta 2.000 julios, más de 13 veces los 150 que exige la norma china GB 38031-2025.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/movilidad/china-gac-ha-presentado-bateria-capaz-sobrevivir-a-explosion-granada-mano-hay-video",
+      "fecha": "30-11-2026 23:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Dentro del almacén de Amazon donde 4.000 robots ponen a prueba tus Eero",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi",
+      "titulo": "Puedes ganar horas de batería en tu MacBook cambiando de navegador",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "La caída informática de Allstate entra en su segunda semana mientras algunos sistemas se recuperan",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "ARTEX puede ser peligroso, pero es tan torpe que se hackea a sí mismo",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "GTA VI recibe una gigantesca actualización con todo tipo de correcciones",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30",
+      "titulo": "Los usuarios de Calendario de Apple recibirán dos funciones nuevas con iOS 27.3",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Tras 15 meses con GrapheneOS, no vuelvo al Android de serie",
+      "titulo": "El presidente de la FCC de Trump ignora la victoria judicial de ABC y promete seguir castigando a las cadenas",
       "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+      "enlace": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "El Reino Unido da 9,5 millones de libras a Fujitsu para mantener un año más una tecnología policial «crítica» de 52 años",
+      "titulo": "Llega la RAM DDR6 y no se parecerá a la que hay ahora en tu PC",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2328072/ddr6-ram-coming-wont-look-like-whats-in-your-pc/",
+      "fecha": "30-11-2026"
+    },
+    {
+      "titulo": "Amazon quiere que olvides que cerró su anterior suite ofimática para que pruebes la nueva",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286",
+      "enlace": "https://www.theregister.com/saas/2026/11/30/amazon-wants-you-to-forget-it-killed-its-last-office-suite-so-youll-try-its-new-office-suite/5313451",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Dos petaflops conseguidos y 50 por delante: el Square Kilometre Array prepara su «Ciclo Cero»",
+      "titulo": "Presionan a Nvidia para que publique la transcripción de Trump antes de que el Congreso interrogue a Jensen Huang",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "fecha": "30-11-2026"
+    },
+    {
+      "titulo": "EE. UU. ordena al operador de red RETN que haga las maletas",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246",
+      "enlace": "https://www.theregister.com/networks/2026/11/30/us-tells-network-operator-retn-to-pack-its-bags/5313402",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Trump Media, en graves problemas",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/",
+      "titulo": "Ordenan tratamiento psiquiátrico al acusado de hackear Correos de Rusia",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Rusia ha tardado diez años en construir una criatura submarina nuclear. Su gran secreto viaja a ocho veces la velocidad del sonido",
+      "titulo": "La mayoría de adultos prefiere dejar las redes sociales antes que cumplir con la verificación de edad con ID digital",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+      "fecha": "30-11-2026"
+    },
+    {
+      "titulo": "Apple Music lanza su Replay 2026 junto a un nuevo panel «Replay All Time»",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+      "fecha": "30-11-2026"
+    },
+    {
+      "titulo": "Muhammad Zeeshan Ali ha vuelto a Tierra tras culminar la misión que convierte a Pakistán en el primer socio extranjero de China en su estación espacial",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/rusia-ha-tardado-diez-anos-construir-criatura-submarina-nuclear-su-gran-secreto-viaja-a-ocho-veces-velocidad-sonido",
+      "enlace": "https://www.xataka.com/espacio/primer-astronauta-profesional-pakistan-esta-vuelta-tierra-no-no-primer-paquistani-espacio",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Un perito informático alerta a los usuarios de Gmail y Outlook: “Le sigue mandando copia de todo lo que recibes”",
+      "titulo": "El Motorola Razr Flex se deja ver en fotos reales: así es el próximo rival del iPhone Duo y el Galaxy Z Fold 8",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/",
+      "fecha": "30-11-2026"
+    },
+    {
+      "titulo": "Digi tiene gigas ilimitados por 10 euros, pero muy atento a las tarifas móviles de estos operadores",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/seguridad/alguien-recibe-copia-correos-gmail-outlook/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-gb-ilimitados-10-euros-tarifas-otros-operadores/",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "La crisis de RAM da un nuevo varapalo a la nueva generación de memorias DDR6, esta vez de mano de Qualcomm",
+      "titulo": "BackBox Linux 10 ya está disponible: la distro basada en Ubuntu que incluye herramientas de hacking ético y Tor",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/dispositivos/crisis-ram-da-un-nuevo-varapalo-nueva-generacion-memorias-ddr6-esta-vez-mano-qualcomm_7067600_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/backbox-linux-10-ya-esta-disponible-distro-basada-ubuntu-que-incluye-herramientas-hacking-etico-tor_7067420_0.html",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "La psicología dice que las personas que hablan alto y a veces gritan no son agresivas: en realidad, hay una explicación que va más allá del enfado",
+      "titulo": "Tengo 38 años y estoy gordo. El problema es que tengo miedo a dejar de estarlo",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/medicina-y-salud/psicologia-dice-que-personas-que-hablan-alto-a-veces-gritan-no-agresivas-realidad-hay-explicacion-que-va-alla-enfado",
+      "enlace": "https://www.xataka.com/opinion/tengo-38-anos-estoy-gordo-problema-que-tengo-miedo-a-dejar-estarlo",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Tu Smart TV estrenará en diciembre seis nuevos canales gratis de cine y series",
+      "titulo": "Spotify calienta motores para el Wrapped 2026: ¿Cuándo se lanza?",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/musica/spotify-wrapped-2026-cuando-se-lanza/",
+      "fecha": "30-11-2026"
+    },
+    {
+      "titulo": "GTA 6 recibe una gigantesca actualización con más de 140 cambios que afectan a la policía, los gráficos y la jugabilidad",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/tecnologia/pluto-tv-seis-canales-gratis-diciembre-smart-tv/",
+      "enlace": "https://www.adslzone.net/noticias/videojuegos/gta-actualizacion-140-cambios-policia-graficos-jugabilidad/",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Orange quiere protegerte de las estafas telefónicas y los SMS fraudulentos con un nuevo servicio para móviles",
+      "titulo": "El CEO de Telegram, Pável Dúrov, lanza una seria advertencia a los usuarios de iPhone: \"Te pueden hackear a gran escala\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/orange-quiere-protegerte-las-estafas-telefonicas-los-sms-fraudulentos-con-un-nuevo-servicio-para-moviles_7067531_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/ceo-telegram-pavel-durov-lanza-una-seria-advertencia-los-usuarios-iphone-te-pueden-hackear-gran-escala_7067677_0.html",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "PP y Vox tienen 184 diputados y el control del Senado pero hay algo que todavía no pueden hacer",
+      "titulo": "El Cyber Monday de Leroy Merlín nos deja el envío gratis en miles de productos: chimeneas, armarios, casetas y más",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/legislacion-y-derechos/pp-vox-acaban-hacerse-mayoria-absoluta-congreso-esto-todo-que-pueden-hacer-ella",
+      "enlace": "https://www.xataka.com/seleccion/cyber-monday-leroy-merlin-nos-deja-envio-gratis-miles-productos-chimeneas-armarios-casetas",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "El detalle de las tarifas de O2 que te puede ahorrar 60 euros al año",
+      "titulo": "Vodafone sube los precios el 1 de enero y así cambia tu factura según tu tarifa",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/ahorra-euros-lineas-moviles-adicionales/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-subida-precios-enero-2027-tarifas/",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Apple prepara una sorpresa para 2027: estos son los 3 iPhone que están en camino",
+      "titulo": "¿Qué distribución Linux utiliza Linus Torvalds? El creador del sistema operativo tiene su favorita y no es ni Ubuntu ni Debian",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/apple-prepara-una-sorpresa-para-2027-estos-son-los-3-iphone-que-estan-camino_7067425_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/que-distribucion-linux-utiliza-linus-torvalds-creador-sistema-operativo-tiene-su-favorita-no-es-ni-ubuntu-ni-debian_7067526_0.html",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Amazon tiene (por 19,90 euros en su Cyber Monday) la solución a un problema muy común en muchas casas con la llegada de las lluvias y el frío",
+      "titulo": "El petróleo y el gas explicaron el 85% del repunte de la inflación en España, según Greenpeace",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/amazon-tiene-19-90-euros-su-cyber-monday-solucion-a-problema-muy-comun-muchas-casas-llegada-lluvias-frio",
+      "enlace": "https://www.xataka.com/energia/inflacion-tambien-se-combate-placas-solares-baterias-coches-electricos-coste-oculto-depender-petroleo-gas",
       "fecha": "30-11-2026"
     },
     {
-      "titulo": "Si tienes uno de estos 27 móviles Xiaomi, Redmi o POCO, diciembre es tu mes para recibir HyperOS 4",
+      "titulo": "Pasar junto a un coche averiado: 1,5 metros y 20 km/h menos, la norma de la DGT que casi nadie cumple",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/moviles/hyperos-moviles-xiaomi-redmi-poco-diciembre/",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "GTA VI hereda el scroll de Instagram y es tan adictivo como el de la app de Meta",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/gaming/gta-vi-hereda-scroll-instagram-es-tan-adictivo-como-app-meta_7067472_0.html",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "España se prepara para una inversión térmica con un anticiclón de 1040 hPa desde este jueves que dejará el aire frío en el suelo",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/espana-se-prepara-para-inversion-termica-anticiclon-1040-hpa-este-jueves-que-dejara-aire-frio-suelo",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "La aplicación que lleva Android Auto al siguiente nivel: ahora puedes usar Plex, Jellyfin y Waze",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/aagearup-1-6-1-jellyfin-plex-android-auto/",
-      "fecha": "30-11-2026"
-    },
-    {
-      "titulo": "Desarrolladores consiguen llevar GTA VI a PC y aseguran que alcanza los 180 FPS: \"La mayoría de los vídeos que ves son falsos, ¡este no lo es!\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/gaming/desarrolladores-consiguen-llevar-gta-vi-pc-aseguran-que-alcanza-los-180-fps-mayoria-los-videos-que-ves-son-falsos-este-no-es_7067502_0.html",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/pasar-coche-averiado-distancia-velocidad-normativa/",
       "fecha": "30-11-2026"
     }
   ]
