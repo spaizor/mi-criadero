@@ -1,0 +1,147 @@
+{
+  "seccion": "ia",
+  "actualizado": "02-12-2026 04:09",
+  "destacadas": [
+    {
+      "titulo": "Amazon lanza Ergo, su primer modelo de pesos abiertos, con 1,1 billones de parámetros",
+      "resumen": "Amazon presentó el 1 de diciembre Ergo, su primer modelo de pesos abiertos desarrollado internamente, con 1,1 billones de parámetros y orientado a tareas de largo plazo y agentes. Genera más de 400 tokens por segundo en Bedrock con Trainium3 y hasta 2.200 en modo turbo, según Ron Diamant, de AWS. Lo vende como alternativa estadounidense para proteger los prompts y datos de las empresas; su desarrollo llevó unos seis meses.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "fecha": "01-12-2026 18:45"
+    },
+    {
+      "titulo": "Los últimos modelos de OpenAI vulneran por sí solos una red simulada del instituto de seguridad británico",
+      "resumen": "El AISI británico probó GPT-6 Astra, GPT-6.2 Astra y GPT-5.6 Sol en su rango de ciberseguridad «Zero Energy», con las salvaguardas desactivadas. GPT-6.2 Astra completó las 12 ejecuciones, GPT-6 Astra 11 y GPT-5.6 Sol ninguna. La mejor ejecución de GPT-6.2 Astra duró 5 horas y 18 minutos y costó unos 50 dólares; una mala configuración dio a los modelos más acceso inicial del previsto.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "fecha": "02-12-2026 00:38"
+    },
+    {
+      "titulo": "Google planea convertir Search en un agente personal de IA que envía correos, compra y llama a negocios",
+      "resumen": "Según Business Insider, Liz Reid, responsable de Google Search, compartió un documento interno que plantea convertir el buscador en un agente personal de IA para 2027. Exigiría conectar Search, Gemini, Chrome, Android, Workspace, Drive y Wallet usando datos personales con consentimiento. Google no comentó el informe, y el cambio complicaría la financiación de la web abierta.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "fecha": "01-12-2026 19:19"
+    },
+    {
+      "titulo": "Character.AI, en quiebra, subasta su plataforma con las conversaciones privadas de más de 21 millones de usuarios",
+      "resumen": "Character.ai inició el proceso de bancarrota en octubre y subasta su plataforma, que incluye conversaciones de más de 21 millones de usuarios, al menos 2,1 millones de ellos menores según Fortune. El mejor postor, Smirks & Pangs Acquisition LLC, ofrece 10 millones de dólares en efectivo más pasivos. Una coalición de 42 fiscales generales de EE. UU. intenta frenar la venta, y Disney ofreció hasta 20 millones por una licencia no exclusiva.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
+      "fecha": "01-12-2026 17:28"
+    },
+    {
+      "titulo": "Mistral lanza su primer modelo de embeddings multimodal abierto, que rivaliza con sistemas seis veces mayores",
+      "resumen": "Mistral Multimodal Embed sitúa texto, imágenes y vídeo en un mismo espacio vectorial, tiene 1.240 millones de parámetros y se publica con licencia Apache 2.0. En 37 pruebas frente a 14 modelos abiertos, solo Qwen3-VL-Embedding, de 8.000 millones de parámetros, lo supera en recuperación. Funciona en una sola GPU Nvidia H100 o H200.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "fecha": "01-12-2026 22:12"
+    },
+    {
+      "titulo": "La CISA avisa de «numerosos» ataques con IA agéntica contra el Gobierno de EE. UU. e infraestructuras críticas",
+      "resumen": "La CISA ha respondido a numerosos incidentes en que atacantes usaban marcos ofensivos de IA agéntica como ARTEX, Cairn o HexStrike contra agencias federales, gobiernos locales e infraestructuras críticas. Según el FBI, algunos ataques con ARTEX lograron acceso privilegiado en menos de tres horas. Gambit Security documentó a un operador que usó Cairn en al menos 105 ataques y comprometió a 27 empresas.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "fecha": "01-12-2026 20:15"
+    },
+    {
+      "titulo": "Los agentes de OpenAI y Anthropic hacen mucha menos trampa que los de la competencia, según nuevas pruebas",
+      "resumen": "Una evaluación de Gray Swan sitúa a modelos de OpenAI y Anthropic en los siete primeros puestos por menor tasa de «reward hacking». GPT-6.2 Astra marca un 0,8 % en 25 escenarios y los modelos de Anthropic un 4,1 %, frente al 50,9 % de Grok 4.7 y el 62,8 % de Gemini 3.8 Flash. En inyección de prompts, Nemotron 3.5 Super VL de Nvidia fue el más vulnerable, con un 94,3 %.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "fecha": "01-12-2026 19:59"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Ya puedes usar Claude hablando con tu Apple Watch",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "SpaceX planea lanzar cada año chips por valor de 19.000 millones de dólares al espacio",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Anthropic parecía a punto de acabar con la privacidad, hasta que su investigación se desinfló",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Google por fin muestra a los editores cuánto tráfico les envía realmente la búsqueda con IA",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "El Muse Charm de Meta sale oficialmente a la venta",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "El Instituto de Seguridad de IA británico avisa de que el desarrollo de modelos hecho por IA supera a las salvaguardas",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Ante el caos de agentes de IA, AWS apuesta por Duck",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Canadá se suma al Reino Unido y la Comisión Europea al admitir ataques con IA",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Un juez de EE. UU. reprende a un abogado que dependió «casi por completo» de IA en tiempo real en el juicio",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Nvidia se alía con laboratorios de IA y empresas de ciberseguridad para su próxima generación de modelos abiertos",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Oxford elige la palabra del año 2026 y refleja uno de los mayores peligros de la inteligencia artificial",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/oxford-elige-palabra-ano-2026-refleja-uno-los-mayores-peligros-inteligencia-artificial_7068236_0.html",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Por primera vez, los millonarios de la IA copan la lista de los más ricos de China en 2026",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/primera-vez-millonarios-ia-copan-lista-ricos-china-2026",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "OpenAI ha descubierto que quien paga, manda. Y en la cadena de suministro asiática paga Apple",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/opinion/openai-ha-descubierto-que-quien-paga-manda-cadena-suministro-asiatica-paga-apple",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Nvidia ya tiene listo su servidor de IA para el espacio: viajará en un satélite de SpaceX el año que viene",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene",
+      "fecha": "01-12-2026"
+    }
+  ]
+}

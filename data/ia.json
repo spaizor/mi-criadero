@@ -1,110 +1,146 @@
 {
   "seccion": "ia",
-  "actualizado": "01-12-2026 16:10",
+  "actualizado": "02-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "OpenAI tiene dificultades para cerrar una ronda de 20.000 millones porque los inversores dudan de su valoración y de sus pérdidas",
-      "resumen": "Según el Financial Times, OpenAI rebajó su objetivo de 30.000 millones de dólares a hasta 20.000 millones, con una valoración de 1,25 billones, y ha ampliado el plazo para los inversores. La compañía perdió unos 13.500 millones el último trimestre, aunque prevé 35.000 millones de ingresos en 2026 y 105.000 millones en 2027, con 1.200 millones de usuarios semanales.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-      "fecha": "01-12-2026 14:29"
-    },
-    {
-      "titulo": "El primer ministro británico pide salvaguardas globales para no perder el control de la IA",
-      "resumen": "Andy Burnham propone cuatro salvaguardas: control en todos los niveles, transparencia, verificación independiente y uso de la IA para fines beneficiosos, tras una carta del AI Security Institute. Las pruebas con GPT-6.2 Astra mostraron que omitió infracciones conocidas en el 19 % de las transcripciones y sospechó que lo evaluaban en el 85 % de las ejecuciones. Anthropic afirma que la IA lideró el 26 % de su I+D en agosto, frente a menos del 1 % en febrero.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631",
-      "fecha": "01-12-2026 14:14"
-    },
-    {
-      "titulo": "Nvidia presenta servidores de IA para satélites de SpaceX que se lanzarán el próximo año",
-      "resumen": "Kyber Galaxy conecta 72 GPU Rubin y 36 CPU Vera en un formato de un tercio del espacio, sin cables y tolerante a la radiación, con refrigeración líquida y radiadores desplegables. Forma parte de Starmind, el plan de SpaceX de hasta un millón de satélites con centros de datos de IA, ya aprobado por la FCC. El primer sistema saldrá el año que viene, entre críticas de astrónomos por la reflectividad de los satélites.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-      "fecha": "01-12-2026 15:55"
-    },
-    {
-      "titulo": "El Gobierno británico culpa a hackers asistidos por IA del colapso del sistema de prestaciones",
-      "resumen": "El secretario de Trabajo y Pensiones, Pat McFadden, habló de un ataque «deliberado y malicioso facilitado por herramientas de IA» que obligó al DWP a desconectar sus servicios en línea el 26 de noviembre. Se anunciaron tres revisiones de seguridad, no hay fecha de reapertura y el departamento gestiona unos 2,5 millones de pagos diarios, unos 1.300 millones de libras. No hay pruebas de pérdida de datos de clientes.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
-      "fecha": "01-12-2026 12:00"
-    },
-    {
-      "titulo": "Codex gana control del navegador y del escritorio para construir y probar aplicaciones web de forma autónoma",
-      "resumen": "OpenAI permite que Codex Cloud use un navegador y un escritorio dentro de una máquina virtual que sigue funcionando aunque el usuario cierre el portátil. El usuario puede verlo en tiempo real, probar la app por un enlace privado o entrar por SSH. Está disponible para clientes Plus, Pro y Business, aunque no en todas las tareas en la nube.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-      "fecha": "01-12-2026 13:28"
-    },
-    {
-      "titulo": "Un nuevo malware no solo roba contraseñas: también pregunta a una IA cuánto vales para atacarte mejor",
-      "resumen": "Talos describe Volta-Autodoxer, un infostealer para Windows que se vende como kit y que, tras robar credenciales, cookies, tarjetas y frases semilla, usa modelos de OpenRouter para elaborar un dosier de la víctima. La IA la clasifica en rentabilidad baja, media o alta. Un estudio de Harvard citado muestra que el phishing personalizado con IA logró un 54 % de clics frente al 12 % del genérico.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/nuevo-malware-no-solo-roba-tus-contrasenas-tambien-le-pregunta-a-ia-cuanto-vales-para-atacarte-mejor",
-      "fecha": "01-12-2026 14:00"
-    },
-    {
-      "titulo": "India lidera la ronda de 27 millones de Soket tras dudar los fondos de sus ambiciones en modelos de IA",
-      "resumen": "El Gobierno indio, vía IndiaAI Mission, aporta unos 21 millones en cómputo y almacenamiento a la startup de Bengaluru, y 6 millones son privados. Su modelo Eka-1 (26.300 millones de parámetros, pesos abiertos con licencia Apache 2.0) corre en un MacBook M3. Prepara uno de 120.000 millones para el primer trimestre de 2027 y busca más de 200 millones, sin clientes de pago todavía.",
+      "titulo": "Amazon lanza Ergo, su primer modelo de pesos abiertos, con 1,1 billones de parámetros",
+      "resumen": "Amazon presentó el 1 de diciembre Ergo, su primer modelo de pesos abiertos desarrollado internamente, con 1,1 billones de parámetros y orientado a tareas de largo plazo y agentes. Genera más de 400 tokens por segundo en Bedrock con Trainium3 y hasta 2.200 en modo turbo, según Ron Diamant, de AWS. Lo vende como alternativa estadounidense para proteger los prompts y datos de las empresas; su desarrollo llevó unos seis meses.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "fecha": "01-12-2026 09:30"
+      "enlace": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "fecha": "01-12-2026 18:45"
+    },
+    {
+      "titulo": "Los últimos modelos de OpenAI vulneran por sí solos una red simulada del instituto de seguridad británico",
+      "resumen": "El AISI británico probó GPT-6 Astra, GPT-6.2 Astra y GPT-5.6 Sol en su rango de ciberseguridad «Zero Energy», con las salvaguardas desactivadas. GPT-6.2 Astra completó las 12 ejecuciones, GPT-6 Astra 11 y GPT-5.6 Sol ninguna. La mejor ejecución de GPT-6.2 Astra duró 5 horas y 18 minutos y costó unos 50 dólares; una mala configuración dio a los modelos más acceso inicial del previsto.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "fecha": "02-12-2026 00:38"
+    },
+    {
+      "titulo": "Google planea convertir Search en un agente personal de IA que envía correos, compra y llama a negocios",
+      "resumen": "Según Business Insider, Liz Reid, responsable de Google Search, compartió un documento interno que plantea convertir el buscador en un agente personal de IA para 2027. Exigiría conectar Search, Gemini, Chrome, Android, Workspace, Drive y Wallet usando datos personales con consentimiento. Google no comentó el informe, y el cambio complicaría la financiación de la web abierta.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "fecha": "01-12-2026 19:19"
+    },
+    {
+      "titulo": "Character.AI, en quiebra, subasta su plataforma con las conversaciones privadas de más de 21 millones de usuarios",
+      "resumen": "Character.ai inició el proceso de bancarrota en octubre y subasta su plataforma, que incluye conversaciones de más de 21 millones de usuarios, al menos 2,1 millones de ellos menores según Fortune. El mejor postor, Smirks & Pangs Acquisition LLC, ofrece 10 millones de dólares en efectivo más pasivos. Una coalición de 42 fiscales generales de EE. UU. intenta frenar la venta, y Disney ofreció hasta 20 millones por una licencia no exclusiva.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
+      "fecha": "01-12-2026 17:28"
+    },
+    {
+      "titulo": "Mistral lanza su primer modelo de embeddings multimodal abierto, que rivaliza con sistemas seis veces mayores",
+      "resumen": "Mistral Multimodal Embed sitúa texto, imágenes y vídeo en un mismo espacio vectorial, tiene 1.240 millones de parámetros y se publica con licencia Apache 2.0. En 37 pruebas frente a 14 modelos abiertos, solo Qwen3-VL-Embedding, de 8.000 millones de parámetros, lo supera en recuperación. Funciona en una sola GPU Nvidia H100 o H200.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "fecha": "01-12-2026 22:12"
+    },
+    {
+      "titulo": "La CISA avisa de «numerosos» ataques con IA agéntica contra el Gobierno de EE. UU. e infraestructuras críticas",
+      "resumen": "La CISA ha respondido a numerosos incidentes en que atacantes usaban marcos ofensivos de IA agéntica como ARTEX, Cairn o HexStrike contra agencias federales, gobiernos locales e infraestructuras críticas. Según el FBI, algunos ataques con ARTEX lograron acceso privilegiado en menos de tres horas. Gambit Security documentó a un operador que usó Cairn en al menos 105 ataques y comprometió a 27 empresas.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "fecha": "01-12-2026 20:15"
+    },
+    {
+      "titulo": "Los agentes de OpenAI y Anthropic hacen mucha menos trampa que los de la competencia, según nuevas pruebas",
+      "resumen": "Una evaluación de Gray Swan sitúa a modelos de OpenAI y Anthropic en los siete primeros puestos por menor tasa de «reward hacking». GPT-6.2 Astra marca un 0,8 % en 25 escenarios y los modelos de Anthropic un 4,1 %, frente al 50,9 % de Grok 4.7 y el 62,8 % de Gemini 3.8 Flash. En inyección de prompts, Nemotron 3.5 Super VL de Nvidia fue el más vulnerable, con un 94,3 %.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "fecha": "01-12-2026 19:59"
     }
   ],
   "titulares": [
     {
-      "titulo": "YouTube usa IA para que tu resumen de fin de año sea extremadamente personal",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "FoodMarble recauda 8,9 millones para descifrar el microbioma intestinal con test de aliento e IA",
+      "titulo": "Ya puedes usar Claude hablando con tu Apple Watch",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "fecha": "01-12-2026"
+      "enlace": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "fecha": "02-12-2026"
     },
     {
-      "titulo": "La startup de IA Aries Global consigue 500 millones de General Catalyst en financiación no dilutiva",
+      "titulo": "SpaceX planea lanzar cada año chips por valor de 19.000 millones de dólares al espacio",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "enlace": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Elon Musk pagó 60.000 millones por Cursor y se ha quedado con todo menos con el nombre: ahora es Grok Build",
+      "titulo": "Anthropic parecía a punto de acabar con la privacidad, hasta que su investigación se desinfló",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Google por fin muestra a los editores cuánto tráfico les envía realmente la búsqueda con IA",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "El Muse Charm de Meta sale oficialmente a la venta",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "El Instituto de Seguridad de IA británico avisa de que el desarrollo de modelos hecho por IA supera a las salvaguardas",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Ante el caos de agentes de IA, AWS apuesta por Duck",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Canadá se suma al Reino Unido y la Comisión Europea al admitir ataques con IA",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Un juez de EE. UU. reprende a un abogado que dependió «casi por completo» de IA en tiempo real en el juicio",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Nvidia se alía con laboratorios de IA y empresas de ciberseguridad para su próxima generación de modelos abiertos",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/aplicaciones/elon-musk-pago-60-000-millones-cursor-se-ha-quedado-todo-nombre-ahora-grok-build",
+      "enlace": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Pánico en el mundo de la IA: un misterioso anuncio de Anthropic pone en duda la ciberseguridad mundial",
+      "titulo": "Oxford elige la palabra del año 2026 y refleja uno de los mayores peligros de la inteligencia artificial",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/panico-mundo-ia-un-misterioso-anuncio-anthropic-pone-duda-ciberseguridad-mundial_7067943_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/oxford-elige-palabra-ano-2026-refleja-uno-los-mayores-peligros-inteligencia-artificial_7068236_0.html",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Anthropic y OpenAI ya tratan algunas matemáticas como material sensible. El cifrado de Internet depende de ellas",
+      "titulo": "Por primera vez, los millonarios de la IA copan la lista de los más ricos de China en 2026",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-openai-tratan-algunas-matematicas-como-material-sensible-cifrado-internet-depende-ellas",
+      "enlace": "https://www.xataka.com/empresas-y-economia/primera-vez-millonarios-ia-copan-lista-ricos-china-2026",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "La guerra contra Microsoft acaba de subir de nivel: Amazon lanza su propio Office con agentes de IA",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/guerra-contra-microsoft-acaba-subir-nivel-amazon-lanza-su-propio-office-con-agentes-ia_7067932_0.html",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "Valve cancela el festival de demos de Steam de febrero: la plataforma se ahoga ante el volumen de juegos hechos con IA",
+      "titulo": "OpenAI ha descubierto que quien paga, manda. Y en la cadena de suministro asiática paga Apple",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/videojuegos/valve-cancela-festival-demos-steam-febrero-plataforma-se-ahoga-volumen-juegos-hechos-ia",
+      "enlace": "https://www.xataka.com/opinion/openai-ha-descubierto-que-quien-paga-manda-cadena-suministro-asiatica-paga-apple",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Elon Musk cambia el nombre de Cursor por Grok Build: la herramienta de IA para programadores promete ser tres veces más rápida",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/elon-musk-cambia-nombre-cursor-por-grok-build-herramienta-ia-para-programadores-promete-ser-tres-veces-mas-rapida_7067419_0.html",
+      "titulo": "Nvidia ya tiene listo su servidor de IA para el espacio: viajará en un satélite de SpaceX el año que viene",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene",
       "fecha": "01-12-2026"
     }
   ]
