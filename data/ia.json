@@ -1,147 +1,129 @@
 {
   "seccion": "ia",
-  "actualizado": "02-12-2026 04:09",
+  "actualizado": "02-12-2026 16:10",
   "destacadas": [
     {
-      "titulo": "Amazon lanza Ergo, su primer modelo de pesos abiertos, con 1,1 billones de parámetros",
-      "resumen": "Amazon presentó el 1 de diciembre Ergo, su primer modelo de pesos abiertos desarrollado internamente, con 1,1 billones de parámetros y orientado a tareas de largo plazo y agentes. Genera más de 400 tokens por segundo en Bedrock con Trainium3 y hasta 2.200 en modo turbo, según Ron Diamant, de AWS. Lo vende como alternativa estadounidense para proteger los prompts y datos de las empresas; su desarrollo llevó unos seis meses.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "fecha": "01-12-2026 18:45"
-    },
-    {
-      "titulo": "Los últimos modelos de OpenAI vulneran por sí solos una red simulada del instituto de seguridad británico",
-      "resumen": "El AISI británico probó GPT-6 Astra, GPT-6.2 Astra y GPT-5.6 Sol en su rango de ciberseguridad «Zero Energy», con las salvaguardas desactivadas. GPT-6.2 Astra completó las 12 ejecuciones, GPT-6 Astra 11 y GPT-5.6 Sol ninguna. La mejor ejecución de GPT-6.2 Astra duró 5 horas y 18 minutos y costó unos 50 dólares; una mala configuración dio a los modelos más acceso inicial del previsto.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-      "fecha": "02-12-2026 00:38"
-    },
-    {
-      "titulo": "Google planea convertir Search en un agente personal de IA que envía correos, compra y llama a negocios",
-      "resumen": "Según Business Insider, Liz Reid, responsable de Google Search, compartió un documento interno que plantea convertir el buscador en un agente personal de IA para 2027. Exigiría conectar Search, Gemini, Chrome, Android, Workspace, Drive y Wallet usando datos personales con consentimiento. Google no comentó el informe, y el cambio complicaría la financiación de la web abierta.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-      "fecha": "01-12-2026 19:19"
-    },
-    {
-      "titulo": "Character.AI, en quiebra, subasta su plataforma con las conversaciones privadas de más de 21 millones de usuarios",
-      "resumen": "Character.ai inició el proceso de bancarrota en octubre y subasta su plataforma, que incluye conversaciones de más de 21 millones de usuarios, al menos 2,1 millones de ellos menores según Fortune. El mejor postor, Smirks & Pangs Acquisition LLC, ofrece 10 millones de dólares en efectivo más pasivos. Una coalición de 42 fiscales generales de EE. UU. intenta frenar la venta, y Disney ofreció hasta 20 millones por una licencia no exclusiva.",
+      "titulo": "Los Dots de ChatGPT llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente",
+      "resumen": "OpenAI presentó los Dots el 29 de septiembre y, tras unos dos meses de restricciones, ya son oficiales en Europa, España incluida. Están disponibles para suscriptores Plus y Pro mayores de 18 años (quedan fuera Go y la versión gratuita) y cada cuenta solo puede tener un Dot, que vive en la nube de OpenAI con su propio ordenador. El despliegue es progresivo.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
-      "fecha": "01-12-2026 17:28"
+      "enlace": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente",
+      "fecha": "02-12-2026 15:30"
     },
     {
-      "titulo": "Mistral lanza su primer modelo de embeddings multimodal abierto, que rivaliza con sistemas seis veces mayores",
-      "resumen": "Mistral Multimodal Embed sitúa texto, imágenes y vídeo en un mismo espacio vectorial, tiene 1.240 millones de parámetros y se publica con licencia Apache 2.0. En 37 pruebas frente a 14 modelos abiertos, solo Qwen3-VL-Embedding, de 8.000 millones de parámetros, lo supera en recuperación. Funciona en una sola GPU Nvidia H100 o H200.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-      "fecha": "01-12-2026 22:12"
-    },
-    {
-      "titulo": "La CISA avisa de «numerosos» ataques con IA agéntica contra el Gobierno de EE. UU. e infraestructuras críticas",
-      "resumen": "La CISA ha respondido a numerosos incidentes en que atacantes usaban marcos ofensivos de IA agéntica como ARTEX, Cairn o HexStrike contra agencias federales, gobiernos locales e infraestructuras críticas. Según el FBI, algunos ataques con ARTEX lograron acceso privilegiado en menos de tres horas. Gambit Security documentó a un operador que usó Cairn en al menos 105 ataques y comprometió a 27 empresas.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-      "fecha": "01-12-2026 20:15"
-    },
-    {
-      "titulo": "Los agentes de OpenAI y Anthropic hacen mucha menos trampa que los de la competencia, según nuevas pruebas",
-      "resumen": "Una evaluación de Gray Swan sitúa a modelos de OpenAI y Anthropic en los siete primeros puestos por menor tasa de «reward hacking». GPT-6.2 Astra marca un 0,8 % en 25 escenarios y los modelos de Anthropic un 4,1 %, frente al 50,9 % de Grok 4.7 y el 62,8 % de Gemini 3.8 Flash. En inyección de prompts, Nemotron 3.5 Super VL de Nvidia fue el más vulnerable, con un 94,3 %.",
+      "titulo": "AWS llevará Claude de Anthropic a los centros de datos de las empresas por primera vez",
+      "resumen": "En re:Invent, AWS y Anthropic anunciaron que las empresas podrán ejecutar Claude en sus propias instalaciones mediante AI Factories y Amazon Bedrock. AWS gestiona el sistema con chips Trainium o GPU de Nvidia, y el cliente aporta energía y espacio. El hardware Nitro v7 aísla las cargas para que ni AWS ni Anthropic vean prompts ni archivos, y se anunció además Claude Managed Agents para Bedrock.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "fecha": "01-12-2026 19:59"
+      "enlace": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "fecha": "02-12-2026 15:00"
+    },
+    {
+      "titulo": "Microsoft vende Copilot Business sin exigir Microsoft 365: 18 dólares por usuario al mes",
+      "resumen": "Microsoft 365 Copilot Business se vende desde hoy sin suscripción a Microsoft 365, a 18 dólares por usuario y mes con facturación anual (precio promocional hasta el 31 de diciembre; el regular es 21). Incluye plugins para Google Workspace. Microsoft cita un informe de GigaOm que la propia compañía encargó y cofinanció, según el cual Copilot ahorra un 84 % frente a Claude Enterprise y un 63 % frente a ChatGPT Enterprise.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
+      "fecha": "02-12-2026 14:29"
+    },
+    {
+      "titulo": "Una IA encadena cuatro fallos menores de Linux y crea una puerta trasera en menos de 10 minutos y por menos de 1 dólar",
+      "resumen": "La startup Adronite combinó cuatro vulnerabilidades no críticas de ksmbd, el servidor SMB del kernel de Linux, para lograr control remoto de los sistemas afectados. Usó Claude Haiku 4.5 y herramientas propias, con un coste inferior a 1 dólar y menos de 10 minutos, un trabajo que a mano llevaría meses. Los parches ya están publicados, pero quedan sistemas expuestos en plantas químicas, proveedores de internet, redes públicas y routers domésticos.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/ia-fusiona-cuatro-vulnerabilidades-linux-aparentemente-inofensivas-crea-una-peligrosa-brecha-seguridad_7068503_0.html",
+      "fecha": "02-12-2026 11:49"
+    },
+    {
+      "titulo": "Anthropic avisó al FBI por una broma sobre una bomba y la policía surcoreana irrumpió con una unidad táctica",
+      "resumen": "El 24 de noviembre un hombre de Corea del Sur amenazó en un chat con volar la sede de Anthropic. La empresa pasó el mensaje al FBI, que alertó a la policía surcoreana, y esta acudió el 2 de diciembre a su apartamento de Namyangju con una unidad táctica sin hallar explosivos; él dijo que era una broma por su frustración con Claude. El caso reabre el dilema entre seguridad y privacidad en las empresas de IA.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+      "fecha": "02-12-2026 13:42"
+    },
+    {
+      "titulo": "Amazon acelera Ergo con su chip Trainium3SR y prevé sumar dos millones de procesadores Nvidia hasta 2028",
+      "resumen": "En re:Invent, AWS presentó el sistema de inferencia Trainium3SR, que combina Trainium3 con un nuevo chip SRAM y sube la velocidad de Ergo, su modelo abierto de 1,1 billones de parámetros, de más de 400 a hasta 2.200 tokens por segundo. El CEO Matt Garman anunció que Amazon desplegará 2 millones de GPU de Nvidia más para finales de 2028. Saldrá primero como «Ergo Turbo» en vista previa limitada, sin fecha de disponibilidad general.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+      "fecha": "02-12-2026 13:41"
+    },
+    {
+      "titulo": "CellGemma, de Google DeepMind, predice cómo responde una célula humana a fármacos y genes silenciados",
+      "resumen": "DeepMind presentó el 1 de diciembre CellGemma, que acierta el 48,9 % frente al 30,8 % del mejor modelo previo (TxPert) y supera el promedio poblacional (32,7 %) en los 32 escenarios de su banco de pruebas. Se entrenó simulando el silenciamiento de 19.880 genes y la respuesta a 15.000 moléculas en tres líneas celulares de tiroides. Los investigadores admiten que los experimentos de laboratorio siguen siendo imprescindibles.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/medicina-y-salud/durante-anos-ningun-modelo-ia-ha-sido-capaz-entender-que-apsa-dentro-celulas-cellgemma-google-esta-a-punto-hacerlo-eso-cambia-todo",
+      "fecha": "02-12-2026 11:32"
     }
   ],
   "titulares": [
     {
-      "titulo": "Ya puedes usar Claude hablando con tu Apple Watch",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "titulo": "El hacker George Hotz dice que la IA ya es más lista que él y que no perderá esa ventaja pronto",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
       "fecha": "02-12-2026"
     },
     {
-      "titulo": "SpaceX planea lanzar cada año chips por valor de 19.000 millones de dólares al espacio",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "fecha": "01-12-2026"
+      "titulo": "OpenAI toma ventaja sobre Meta y Anthropic para llevar asistentes de IA siempre activos a los consumidores europeos",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "fecha": "02-12-2026"
     },
     {
-      "titulo": "Anthropic parecía a punto de acabar con la privacidad, hasta que su investigación se desinfló",
+      "titulo": "Jio de Ambani apunta al mercado empresarial de IA en EE. UU. con una alianza de 480 millones con Accenture",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Sequoia, Index y Bessemer respaldan con 75 millones a Ora para preparar la web para los agentes de IA",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Google facilita encontrar tus webs favoritas en Search, Discover y el Modo IA",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "fecha": "01-12-2026"
+      "enlace": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "fecha": "02-12-2026"
     },
     {
-      "titulo": "Google por fin muestra a los editores cuánto tráfico les envía realmente la búsqueda con IA",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-      "fecha": "01-12-2026"
+      "titulo": "¿Perseguirá el Congreso a Jensen Huang por deporte?",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "fecha": "02-12-2026"
     },
     {
-      "titulo": "El Muse Charm de Meta sale oficialmente a la venta",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "El Instituto de Seguridad de IA británico avisa de que el desarrollo de modelos hecho por IA supera a las salvaguardas",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "Ante el caos de agentes de IA, AWS apuesta por Duck",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "Canadá se suma al Reino Unido y la Comisión Europea al admitir ataques con IA",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "Un juez de EE. UU. reprende a un abogado que dependió «casi por completo» de IA en tiempo real en el juicio",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "Nvidia se alía con laboratorios de IA y empresas de ciberseguridad para su próxima generación de modelos abiertos",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
+      "titulo": "Una locutora alquila su voz a la IA. Solo le llevó un día de grabación y ahora gana casi 5.000 dólares al mes sin decir una palabra",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
-      "fecha": "01-12-2026"
+      "enlace": "https://www.xataka.com/empresas-y-economia/locutora-gana-casi-5-000-dolares-al-mes-alquilando-su-voz-a-empresas-ia-dia-grabacion-ahora-fuente-ingresos-abrir-boca",
+      "fecha": "02-12-2026"
     },
     {
-      "titulo": "Oxford elige la palabra del año 2026 y refleja uno de los mayores peligros de la inteligencia artificial",
+      "titulo": "Las raíces separadas de Nuria Oliver (56 años) y Chema Alonso (51 años): 365 km en línea recta separan Alicante con Móstoles antes de convertirse en los mayores referentes de la IA y los hackers en España",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/oxford-elige-palabra-ano-2026-refleja-uno-los-mayores-peligros-inteligencia-artificial_7068236_0.html",
-      "fecha": "01-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/las-raices-separadas-nuria-oliver-56-anos-chema-alonso-51-anos-365-km-linea-recta-separan-alicante-con-mostoles-antes-convertirse-los-mayores-referentes-ia-los-hackers-espana_7068515_0.html",
+      "fecha": "02-12-2026"
     },
     {
-      "titulo": "Por primera vez, los millonarios de la IA copan la lista de los más ricos de China en 2026",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/primera-vez-millonarios-ia-copan-lista-ricos-china-2026",
-      "fecha": "01-12-2026"
+      "titulo": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/claude-app-para-apple-watch/",
+      "fecha": "02-12-2026"
     },
     {
-      "titulo": "OpenAI ha descubierto que quien paga, manda. Y en la cadena de suministro asiática paga Apple",
+      "titulo": "Taiwán vota a favor de recuperar la energía nuclear en plena fiebre de la IA",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/openai-ha-descubierto-que-quien-paga-manda-cadena-suministro-asiatica-paga-apple",
-      "fecha": "01-12-2026"
+      "enlace": "https://www.xataka.com/energia/taiwan-vota-volver-a-energia-nuclear-justo-cuando-ia-dispara-consumo-electrico-sus-fabricas-chips",
+      "fecha": "02-12-2026"
     },
     {
-      "titulo": "Nvidia ya tiene listo su servidor de IA para el espacio: viajará en un satélite de SpaceX el año que viene",
+      "titulo": "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene",
-      "fecha": "01-12-2026"
+      "enlace": "https://www.xataka.com/opinion/anthropic-no-quiere-que-frenemos-ia-quiere-que-le-tengamos-miedo-a-suya",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "En MediaMarkt puedes comprar un perro robot con IA. Aguanta hasta 8 kg de peso, es rápido y no es nada barato",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seleccion/mediamarkt-puedes-comprar-perro-robot-ia-aguanta-8-kg-peso-rapido-no-nada-barato",
+      "fecha": "02-12-2026"
     }
   ]
 }

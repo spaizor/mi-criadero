@@ -1,0 +1,129 @@
+{
+  "seccion": "ia",
+  "actualizado": "02-12-2026 16:10",
+  "destacadas": [
+    {
+      "titulo": "Los Dots de ChatGPT llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente",
+      "resumen": "OpenAI presentó los Dots el 29 de septiembre y, tras unos dos meses de restricciones, ya son oficiales en Europa, España incluida. Están disponibles para suscriptores Plus y Pro mayores de 18 años (quedan fuera Go y la versión gratuita) y cada cuenta solo puede tener un Dot, que vive en la nube de OpenAI con su propio ordenador. El despliegue es progresivo.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente",
+      "fecha": "02-12-2026 15:30"
+    },
+    {
+      "titulo": "AWS llevará Claude de Anthropic a los centros de datos de las empresas por primera vez",
+      "resumen": "En re:Invent, AWS y Anthropic anunciaron que las empresas podrán ejecutar Claude en sus propias instalaciones mediante AI Factories y Amazon Bedrock. AWS gestiona el sistema con chips Trainium o GPU de Nvidia, y el cliente aporta energía y espacio. El hardware Nitro v7 aísla las cargas para que ni AWS ni Anthropic vean prompts ni archivos, y se anunció además Claude Managed Agents para Bedrock.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "fecha": "02-12-2026 15:00"
+    },
+    {
+      "titulo": "Microsoft vende Copilot Business sin exigir Microsoft 365: 18 dólares por usuario al mes",
+      "resumen": "Microsoft 365 Copilot Business se vende desde hoy sin suscripción a Microsoft 365, a 18 dólares por usuario y mes con facturación anual (precio promocional hasta el 31 de diciembre; el regular es 21). Incluye plugins para Google Workspace. Microsoft cita un informe de GigaOm que la propia compañía encargó y cofinanció, según el cual Copilot ahorra un 84 % frente a Claude Enterprise y un 63 % frente a ChatGPT Enterprise.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
+      "fecha": "02-12-2026 14:29"
+    },
+    {
+      "titulo": "Una IA encadena cuatro fallos menores de Linux y crea una puerta trasera en menos de 10 minutos y por menos de 1 dólar",
+      "resumen": "La startup Adronite combinó cuatro vulnerabilidades no críticas de ksmbd, el servidor SMB del kernel de Linux, para lograr control remoto de los sistemas afectados. Usó Claude Haiku 4.5 y herramientas propias, con un coste inferior a 1 dólar y menos de 10 minutos, un trabajo que a mano llevaría meses. Los parches ya están publicados, pero quedan sistemas expuestos en plantas químicas, proveedores de internet, redes públicas y routers domésticos.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/ia-fusiona-cuatro-vulnerabilidades-linux-aparentemente-inofensivas-crea-una-peligrosa-brecha-seguridad_7068503_0.html",
+      "fecha": "02-12-2026 11:49"
+    },
+    {
+      "titulo": "Anthropic avisó al FBI por una broma sobre una bomba y la policía surcoreana irrumpió con una unidad táctica",
+      "resumen": "El 24 de noviembre un hombre de Corea del Sur amenazó en un chat con volar la sede de Anthropic. La empresa pasó el mensaje al FBI, que alertó a la policía surcoreana, y esta acudió el 2 de diciembre a su apartamento de Namyangju con una unidad táctica sin hallar explosivos; él dijo que era una broma por su frustración con Claude. El caso reabre el dilema entre seguridad y privacidad en las empresas de IA.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+      "fecha": "02-12-2026 13:42"
+    },
+    {
+      "titulo": "Amazon acelera Ergo con su chip Trainium3SR y prevé sumar dos millones de procesadores Nvidia hasta 2028",
+      "resumen": "En re:Invent, AWS presentó el sistema de inferencia Trainium3SR, que combina Trainium3 con un nuevo chip SRAM y sube la velocidad de Ergo, su modelo abierto de 1,1 billones de parámetros, de más de 400 a hasta 2.200 tokens por segundo. El CEO Matt Garman anunció que Amazon desplegará 2 millones de GPU de Nvidia más para finales de 2028. Saldrá primero como «Ergo Turbo» en vista previa limitada, sin fecha de disponibilidad general.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+      "fecha": "02-12-2026 13:41"
+    },
+    {
+      "titulo": "CellGemma, de Google DeepMind, predice cómo responde una célula humana a fármacos y genes silenciados",
+      "resumen": "DeepMind presentó el 1 de diciembre CellGemma, que acierta el 48,9 % frente al 30,8 % del mejor modelo previo (TxPert) y supera el promedio poblacional (32,7 %) en los 32 escenarios de su banco de pruebas. Se entrenó simulando el silenciamiento de 19.880 genes y la respuesta a 15.000 moléculas en tres líneas celulares de tiroides. Los investigadores admiten que los experimentos de laboratorio siguen siendo imprescindibles.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/medicina-y-salud/durante-anos-ningun-modelo-ia-ha-sido-capaz-entender-que-apsa-dentro-celulas-cellgemma-google-esta-a-punto-hacerlo-eso-cambia-todo",
+      "fecha": "02-12-2026 11:32"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "El hacker George Hotz dice que la IA ya es más lista que él y que no perderá esa ventaja pronto",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "OpenAI toma ventaja sobre Meta y Anthropic para llevar asistentes de IA siempre activos a los consumidores europeos",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Jio de Ambani apunta al mercado empresarial de IA en EE. UU. con una alianza de 480 millones con Accenture",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Sequoia, Index y Bessemer respaldan con 75 millones a Ora para preparar la web para los agentes de IA",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Google facilita encontrar tus webs favoritas en Search, Discover y el Modo IA",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "¿Perseguirá el Congreso a Jensen Huang por deporte?",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Una locutora alquila su voz a la IA. Solo le llevó un día de grabación y ahora gana casi 5.000 dólares al mes sin decir una palabra",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/locutora-gana-casi-5-000-dolares-al-mes-alquilando-su-voz-a-empresas-ia-dia-grabacion-ahora-fuente-ingresos-abrir-boca",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Las raíces separadas de Nuria Oliver (56 años) y Chema Alonso (51 años): 365 km en línea recta separan Alicante con Móstoles antes de convertirse en los mayores referentes de la IA y los hackers en España",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/las-raices-separadas-nuria-oliver-56-anos-chema-alonso-51-anos-365-km-linea-recta-separan-alicante-con-mostoles-antes-convertirse-los-mayores-referentes-ia-los-hackers-espana_7068515_0.html",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/claude-app-para-apple-watch/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Taiwán vota a favor de recuperar la energía nuclear en plena fiebre de la IA",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/energia/taiwan-vota-volver-a-energia-nuclear-justo-cuando-ia-dispara-consumo-electrico-sus-fabricas-chips",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/opinion/anthropic-no-quiere-que-frenemos-ia-quiere-que-le-tengamos-miedo-a-suya",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "En MediaMarkt puedes comprar un perro robot con IA. Aguanta hasta 8 kg de peso, es rápido y no es nada barato",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seleccion/mediamarkt-puedes-comprar-perro-robot-ia-aguanta-8-kg-peso-rapido-no-nada-barato",
+      "fecha": "02-12-2026"
+    }
+  ]
+}
