@@ -1,207 +1,213 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "01-12-2026 15:12",
+  "actualizado": "02-12-2026 03:11",
   "destacadas": [
     {
-      "titulo": "Raspberry Pi publicará imágenes de su sistema operativo a diario por seguridad",
-      "resumen": "Raspberry Pi dejará de mantener fijas las imágenes de descarga entre versiones mayores y las publicará cada día, porque podían quedar semanas o meses desactualizadas. Simon Long atribuye el cambio al aumento de vulnerabilidades, con «docenas de problemas nuevos cada día», en parte por herramientas de IA usadas con mala intención. La edición de escritorio estándar ya no preinstala Chromium ni Firefox: el asistente de primer arranque ofrece instalar uno, ambos o ninguno, mientras la edición Full conserva los dos.",
+      "titulo": "Nvidia y SpaceX confirman Kyber Galaxy, un rack de IA que irá a órbita en 2027",
+      "resumen": "Nvidia detalla su nuevo programa Space Computing: el rack Kyber Galaxy, basado en Vera Rubin NVL72 (72 GPU Rubin y 36 CPU Vera), tolerará la radiación espacial y usará refrigeración líquida y radiadores desplegables dentro de un satélite solar de SpaceX. Musk lo vincula a «Starmind», su iniciativa de centros de datos orbitales con hasta un millón de satélites. Analistas como Bill Ray (Gartner) insisten en que sigue siendo mucho más barato construirlos en la Tierra y alertan del polvo atmosférico por reentradas.",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
-      "fecha": "01-12-2026 15:02"
+      "enlace": "https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789",
+      "fecha": "01-12-2026 22:02"
     },
     {
-      "titulo": "YouTube lanza su Recap anual y permite mirar atrás hasta 2020",
-      "resumen": "El Recap 2026 de YouTube se despliega hoy en todo el mundo con hasta 13 tarjetas sobre tus intereses y hábitos, y un «álbum de recortes» con seis años de historial. Incluye por primera vez datos de podcasts, géneros de cine y temas de Shorts, además de un juego de tarjetas de rascar con tres preguntas. Los 5.000 mayores fans de un creador verán su estatus de top fan, y YouTube Music tiene una función similar.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features",
-      "fecha": "01-12-2026 15:00"
+      "titulo": "Neuralink recibe el visto bueno de la FDA para un ensayo pivotal con pacientes de ELA",
+      "resumen": "La FDA ha autorizado a Neuralink a iniciar un ensayo pivotal de su implante cerebral en adultos con parálisis grave por esclerosis lateral amiotrófica, el paso previo a la comercialización. La empresa ya ha implantado el dispositivo N1 en más de 30 voluntarios en EE. UU., Canadá y Reino Unido, y busca participantes con ELA. Neuralink ha captado más de 1.000 millones de dólares y se coloca como líder en interfaces cerebro-ordenador en EE. UU.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "fecha": "01-12-2026 21:42"
     },
     {
-      "titulo": "Amazon cerrará su tienda de libros Kindle en la India",
-      "resumen": "A partir del 27 de febrero de 2027 los clientes indios solo podrán comprar en la tienda estadounidense, con tarjetas con pagos internacionales o tarjetas regalo de Amazon.com, y se dejará de aceptar UPI. Kindle Unlimited y Prime Reading se discontinúan: desde el 27 de enero no habrá nuevos suscriptores ni renovaciones automáticas. Los libros ya comprados seguirán disponibles; Amazon no explicó los motivos y ya cerró su tienda Kindle en China en 2023.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
-      "fecha": "01-12-2026 14:04"
+      "titulo": "Jensen Huang niega ante el Congreso haber filtrado información secreta a Alice Huang",
+      "resumen": "El CEO de Nvidia declaró a puerta cerrada ante los comités de Asuntos Exteriores y China de la Cámara de Representantes que no cree haber dado información sensible a Alice Huang ni que fuera una espía china. Según Reuters, Megaspeed, la firma singapurense que ella controló, registró contratos por 13.300 millones de dólares en hardware de Nvidia sujeto a controles de exportación. Huang testificará el jueves en el Senado sobre controles a la exportación.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "fecha": "01-12-2026 19:40"
     },
     {
-      "titulo": "Polestar no podrá vender coches nuevos en EE. UU. desde 2027 por la norma de vehículos conectados",
-      "resumen": "La Connected Vehicle Rule, aprobada en 2025, prohíbe importar coches con hardware o software de conectividad o conducción semiautónoma vinculados a China o Rusia. Polestar, mayoritariamente propiedad de Geely, no logró la autorización que sí obtuvo Volvo, de la misma matriz, y Ford tuvo que pedirla para el Lincoln Nautilus. Un concesionario de Nueva Jersey ha demandado a Polestar alegando que usa la norma como excusa para salir del mercado.",
+      "titulo": "Meta vende ya el Muse Charm por 299 dólares, pero hay que pedírselo a su agente de IA",
+      "resumen": "El dispositivo de IA con aire de Tamagotchi, con pantalla táctil, micrófonos, cámaras y lector de huellas, llega a las tiendas de Meta el jueves, aunque ya puede encargarse pidiéndoselo al agente Muse. Incluye 12 meses de datos 5G de Verizon gratis (solo EE. UU., activación antes del 31 de diciembre de 2027). Meta lo plantea como un experimento para medir cuánto quiere la gente integrar su agente de IA en el día a día.",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2328378/foreign-made-ev-ban-in-united-states-connect-car-rule/",
-      "fecha": "01-12-2026 14:45"
+      "enlace": "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/",
+      "fecha": "01-12-2026 19:45"
     },
     {
-      "titulo": "Microsoft admite el problema del Explorador de Windows 11 y dice haber eliminado el 80% de los bloqueos",
-      "resumen": "Según LeGrow, responsable de Core OS, en Ignite 2026, el Explorador acumulaba tareas en un mismo proceso y esperaba a comprobaciones de OneDrive o del disco antes de responder. Microsoft ha movido muchas de esas operaciones a segundo plano y asegura haber eliminado alrededor del 80% de las causas de los bloqueos. También prometió aperturas un 20% más rápidas del Explorador, Inicio y Administrador de tareas en equipos con 8 GB de RAM.",
+      "titulo": "Thunderbird lanza Thundermail, su propio servicio de correo para competir con Gmail",
+      "resumen": "El proyecto de Mozilla ofrece en beta de pago, con invitación y lista de espera, una cuenta de correo por 6 dólares al mes (72 al año) con 30 GB, calendario, contactos, hasta 15 alias y tres dominios propios. Aloja los datos en Alemania con el servidor abierto Stalwart y promete no mostrar publicidad ni entrenar IA con los mensajes. Eso sí, el cifrado de extremo a extremo de Thunderbird Send no se aplica por defecto al correo.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/servicios/thunderbird-ha-puesto-marcha-su-propio-servicio-correo-electronico-ha-hecho-para-competir-gmail",
+      "fecha": "01-12-2026 21:00"
+    },
+    {
+      "titulo": "Google admite que bloqueó por error una cuenta y amplía la verificación por SMS",
+      "resumen": "El caso de Noah, ingeniero de soporte en Railway, cuya cuenta fue suspendida por un sistema antifraude por parecer «creada por un bot», se hizo viral. Google reconoce un falso positivo, sin relación con el uso de IA (Antigravity), y restauró la cuenta en menos de un día. Sundar Pichai anuncia que desde mañana ampliarán la verificación por SMS para recuperar cuentas bloqueadas en segundos.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-admite-que-explorador-windows-11-tenia-un-problema-absurdo-por-fin-explica-como-ha-solucionado_7067942_0.html",
-      "fecha": "01-12-2026 14:05"
+      "enlace": "https://computerhoy.20minutos.es/software/google-reconoce-un-error-que-puede-dejarte-sin-gmail-fotos-youtube-un-dia-para-otro_7068235_0.html",
+      "fecha": "01-12-2026 21:27"
     },
     {
-      "titulo": "Eight Sleep sustituirá gratis los hubs antiguos tras el bloqueo masivo causado por una actualización",
-      "resumen": "Un fallo de firmware dejó inservibles los hubs de tercera y cuarta generación, que controlan los Pod 3 y Pod 4, y al no responder no pueden repararse a distancia. La empresa ofrece reemplazos gratuitos, incluso fuera de garantía, aunque el envío puede tardar hasta dos semanas. Las quejas empezaron a finales de octubre; Eight Sleep recaudó 50 millones de dólares en 2026 a una valoración de 1.500 millones.",
+      "titulo": "Meta prepara IRL, una app social para descubrir eventos locales y quedar con amigos",
+      "resumen": "Un listado en la App Store anticipa IRL, de Meta Platforms, con lanzamiento previsto el 27 de abril de 2027. Permite descubrir conciertos, mercados, festivales o noches de trivial, marcarse como interesado y compartirlo con amigos, en la línea de Facebook Events pero dirigida a la Generación Z. Meta presume de que su app de IA Muse supera los 10 millones de usuarios activos y Threads los 500 millones.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
-      "fecha": "01-12-2026 07:54"
+      "enlace": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+      "fecha": "01-12-2026 18:15"
     },
     {
-      "titulo": "Movistar subirá sus tarifas una media de 3,90 euros al mes desde enero de 2027",
-      "resumen": "La subida será del 3,2% de media en los paquetes convergentes, menos que el 4,1% del año pasado y por debajo de la inflación acumulada del 3,5%. Las nuevas tarifas se aplican desde el 13 de enero de 2027: miMovistar Base y Max suben 2 euros, Base con Movistar Plus+ sube 3, y las de solo móvil o fibra entre 1 y 2. Los clientes podrán irse sin penalización, salvo que paguen un dispositivo a plazos.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/es-oficial-movistar-anuncia-una-subida-precio-generalizada-3-90-euros-media-para-todos-sus-clientes-desde-enero-2027_7067944_0.html",
-      "fecha": "01-12-2026 11:50"
-    },
-    {
-      "titulo": "AWS relanza Amplify con agentes de IA para simplificar los despliegues",
-      "resumen": "Amplify Gen 3 permite usar agentes de programación como Kiro, Claude o Codex, guiados por una habilidad LLM con buenas prácticas de infraestructura. Basta iniciar sesión con una cuenta de Apple o Google, sin cuenta de AWS, y hay nivel gratuito, Pro, Pro Plus y uno empresarial próximo. En un ejemplo con Next.js crea ramas de vista previa, CDN, WAF y base Postgres; el soporte pasa de 9 a 18 frameworks, con Nuxt, Astro y SvelteKit.",
+      "titulo": "Hackers vinculados a Irán apuntan a empresas de agua de EE. UU. y a energéticas británicas",
+      "resumen": "Unit 42 de Palo Alto Networks, junto a Siemens ProductCERT, documenta la evolución de CyberAv3ngers (Storm-0784): más de 65 servidores alquilados en Países Bajos y Bulgaria desde enero de 2024 para manipular controladores industriales (PLC) expuestos a internet. Los investigadores hablan de «pre-posicionamiento deliberado a largo plazo» y recomiendan no exponer PLC a internet, separar redes IT y OT y activar la autenticación multifactor. Siemens dice no haber hallado vulnerabilidades nuevas.",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574",
-      "fecha": "01-12-2026 06:51"
+      "enlace": "https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622",
+      "fecha": "01-12-2026 15:44"
     }
   ],
   "titulares": [
     {
-      "titulo": "Yuka se convierte en el Yelp de los productos de consumo con su nueva función de reseñas",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/",
+      "titulo": "China ha probado un arma en órbita y ha encendido las alarmas en EEUU, según Reuters",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Itch.io anuncia un festival de juegos indie tras la cancelación del de Steam",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Colossal Biosciences presenta dos nuevas crías de lobo huargo dentro de su proyecto de resurrección de especies",
+      "titulo": "Bolt toma el relevo mientras Bird retira sus patinetes de decenas de ciudades",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/",
+      "enlace": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Toast de Insta360 es un diminuto marco de fotos de tinta electrónica a color",
+      "titulo": "La alemana Isar Aerospace presenta su plan para el primer cohete superpesado de Europa",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Los códigos QR de impresoras Xerox llevan a usuarios británicos a porno chino",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Hackers vulneran un sistema de permisos del Gobierno de Canadá",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2327703/insta360-toast-color-e-ink-photo-frame/",
+      "enlace": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Linux Mint 27 entra en pruebas y su sesión Wayland da el salto a estable",
+      "titulo": "El nuevo Android Drop facilita la multitarea, compartir fotos y gestionar el correo",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Best Buy confirma que los discos Blu-ray vuelven a la mayoría de sus tiendas",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "AWS presenta una nueva forma de controlar a los agentes de IA descontrolados",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/software/2026/12/01/fancy-a-taste-of-mint-27-its-just-gone-into-testing-and-its-wayland-session-has-graduated/5313426",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "El calendario de adviento de Microsoft arranca con el funeral de Windows Mixed Reality",
+      "titulo": "Google corrige el fallo de Authenticator que dejaba a usuarios de iPhone sin acceso a sus cuentas",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "Disney+ y Hulu se fusionan oficialmente en una única aplicación",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+      "fecha": "01-12-2026"
+    },
+    {
+      "titulo": "La web de pagos de BT sigue caída tras días de interrupción",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/personal-tech/2026/12/01/microsofts-advent-calendar-opens-with-a-windows-mixed-reality-funeral/5313595",
+      "enlace": "https://www.theregister.com/networks/2026/12/01/bt-payments-site-still-offline-after-days-long-down-time/5313669",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "McMurtry Speirling Pure: el coche que se pega al suelo con un ventilador de succión",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
+      "titulo": "Threads permite proponer y votar nuevas comunidades y añade recomendaciones",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "El nuevo altavoz Bluetooth de Ikea parece una escultura curva envuelta en cromo brillante",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "Uraclio era el único lince ibérico asentado en Madrid. Acaban de encontrarlo ahogado en la balsa de un campo de golf",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/uraclio-era-unico-lince-iberico-asentado-madrid-acaban-encontrarlo-ahogado-balsa-campo-golf",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "Wikipedia revela cuáles fueron los artículos más leídos de 2026: así quedó el Top 10",
+      "titulo": "‘GTA 6’ también hace historia con su música, que domina el Billboard 200",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/internet/wikipedia-articulos-mas-leidos-2026/",
+      "enlace": "https://hipertextual.com/musica/gta-6-banda-sonora-billboard-200/",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Openbank, Trade Republic y el resto de bancos que te pagan hasta un 4% por tu dinero en diciembre",
+      "titulo": "Madrid estrena una nueva zona navideña con pista de patinaje y mañana podrás conseguir entradas gratis",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/fintech/cuentas-remuneradas-diciembre-openbank-trade-republic/",
+      "enlace": "https://www.adslzone.net/noticias/internet/madrid-zona-navidena-harry-potter-entradas-gratis/",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "DIGI cerca de superar su récord histórico en España supera las 1,65 millones de portabilidades en 2026",
+      "titulo": "Reino Unido se queda sin su superordenador nacional hasta al menos 2028 tras el cierre de ARCHER2",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/digi-cerca-superar-su-record-historico-espana-supera-las-1-65-millones-portabilidades-2026_7068120_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/reino-unido-se-queda-sin-su-superordenador-nacional-hasta-menos-2028-tras-cierre-archer2_7068057_0.html",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Estos auriculares están más baratos que en el Black Friday. Tienen diseño clip, mucha autonomía y son resistentes al agua",
+      "titulo": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/estos-auriculares-estan-baratos-que-black-friday-tienen-diseno-clip-mucha-autonomia-resistentes-al-agua",
+      "enlace": "https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "He puesto un UGREEN DXP6800 Ultra en casa y en un par de clics he dicho adiós a pagar por Netflix y Google Fotos",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/brands/prueba-ugreen-dxp-6800/",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "Vodafone TV regala sus canales premium hasta el 6 de enero a todos sus clientes",
+      "titulo": "Si las voces no coinciden con los labios en tu Smart TV, así se arregla en Samsung, LG y Sony",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-tv-gratis-canales-premium-navidad-2026/",
+      "enlace": "https://www.adslzone.net/noticias/streaming-tv/sincronizar-audio-video-smart-tv-samsung-sony/",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Vodafone adelanta los regalos de Papá Noel a sus clientes: 16 canales premium de pago ahora son gratis para todos",
+      "titulo": "GTA 6 para PC: aseguran que ya es posible importar la partida de PS5 para seguir jugándola en el ordenador",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/entretenimiento/vodafone-adelanta-los-regalos-papa-noel-sus-clientes-16-canales-premium-pago-ahora-son-gratis-para-todos_7068104_0.html",
+      "enlace": "https://computerhoy.20minutos.es/gaming/gta-6-para-pc-aseguran-que-ya-es-posible-importar-partida-ps5-para-seguir-jugandola-ordenador_7068053_0.html",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "China ha calculado cómo tener 40 aviones espaciales en órbita listos para empezar a descender a cualquier punto del planeta en minutos: la peor pesadilla de Estados Unidos",
+      "titulo": "España tiene sol de sobra, lo que le falta es guardarlo: 731 MWh de baterías esperan luz verde en Valladolid y Santander",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/china-ha-calculado-como-tener-40-aviones-espaciales-orbita-listos-para-empezar-a-descender-a-cualquier-punto-planeta-minutos-peor-pesadilla-estados-unidos",
+      "enlace": "https://www.xataka.com/energia/espana-tiene-sol-sobra-que-le-falta-guardarlo-731-mwh-baterias-esperan-luz-verde-valladolid-santander",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Las fotos de WhatsApp que puedes perder si cambias de móvil sin revisar este ajuste",
+      "titulo": "Google tiene malas noticias para los usuarios de Android: tienes hasta el 5 de enero para aprovechar más tus puntos",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/whatsapp/fotos-whatsapp-perder-cambiar-movil-google-fotos/",
+      "enlace": "https://www.adslzone.net/noticias/moviles/google-android-cambio-puntos-play-store/",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "La Séptima se consolida y asusta con sus resultados en la TDT: \"Recordad, menos de un mes de nacimiento\"",
+      "titulo": "El canal de la TDT que se estrenó el mismo día que La Séptima y que todo el mundo ignora: cómo saber si lo tienes sintonizado",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/entretenimiento/septima-se-consolida-asusta-con-sus-resultados-tdt-recordad-menos-un-mes-nacimiento_7067945_0.html",
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/canal-tdt-que-se-estreno-mismo-dia-que-septima-que-todo-mundo-ignora-como-saber-si-tienes-sintonizado_7068073_0.html",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Apple ha eliminado una app que llevaba meses en su tienda: han descubierto que era una herramienta de espionaje gubernamental",
+      "titulo": "Unos científicos han calculado qué pasa si estalla una bomba nuclear en órbita: el 98% de los satélites, fuera de combate en una semana",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/apple-ha-eliminado-app-que-llevaba-meses-su-tienda-han-descubierto-que-era-herramienta-espionaje-gubernamental",
+      "enlace": "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Starlink puede dejarte sin Internet este invierno si no tienes bien configurado este ajuste",
+      "titulo": "Si tu coche no tiene etiqueta de la DGT, estas son las ZBE por las que podrás circular durante el puente de diciembre",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/redes/starlink-derretimiento-nieve-modos-invierno/",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/zbe-etiqueta-dgt-puente-diciembre/",
       "fecha": "01-12-2026"
     },
     {
-      "titulo": "Linux prepara un modo especial para funcionar con apenas 16 MB de RAM: así funcionará slab_tiny",
+      "titulo": "La Policía Nacional ayuda a desmantelar 57 servicios de IPTV en una operación internacional coordinada desde Sevilla",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/linux-prepara-un-modo-especial-para-funcionar-con-apenas-16-mb-ram-asi-funcionara-slab-tiny_7067930_0.html",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "Un pueblo alemán ha conseguido recuperar la luz tras un apagón usando solo renovables. Hasta que se quedó sin viento",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/pueblo-aleman-ha-conseguido-recuperar-luz-apagon-usando-solo-renovables-que-se-quedo-viento",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "Digi TV renueva su deco Android TV por sorpresa, pero pierde dos ventajas con el cambio",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/streaming-tv/digi-tv-renueva-deco-android-tv/",
-      "fecha": "01-12-2026"
-    },
-    {
-      "titulo": "Apple presenta 5 productos especiales de su colección (RED) para celebrar sus 20 años de lucha contra el sida",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/dispositivos/apple-presenta-5-productos-especiales-su-coleccion-red-para-celebrar-sus-20-anos-lucha-contra-sida_7067953_0.html",
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/policia-nacional-ayuda-desmantelar-57-servicios-iptv-una-operacion-internacional-coordinada-desde-sevilla_7068069_0.html",
       "fecha": "01-12-2026"
     }
   ]
