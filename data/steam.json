@@ -1,6 +1,6 @@
 {
   "seccion": "steam",
-  "actualizado": "01-12-2026 08:20",
+  "actualizado": "02-12-2026 00:59",
   "serie_desde": "2026-09",
   "juegos": [
     {
@@ -19,7 +19,7 @@
           "base": 29.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 2.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -110,7 +110,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 14.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -225,7 +225,7 @@
           "base": 24.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 2.49,
           "minimo_fecha": "02-10-2026"
         },
@@ -238,7 +238,7 @@
           "base": 34.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 3.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -343,28 +343,28 @@
           "enlace": "https://itad.link/018d9386-320d-713c-bedd-73ad0615eb55/?app=opyd8c"
         },
         {
-          "tienda": "Ubisoft Store",
-          "precio": 19.99,
+          "tienda": "Fanatical",
+          "precio": 21.39,
           "base": 24.99,
-          "descuento": 20,
+          "descuento": 14,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 5.24,
+          "caduca": "2026-12-08T17:00:00+01:00",
+          "enlace": "https://itad.link/018d9386-320d-713c-bedd-73acfee121e4/?app=opyd8c"
+        },
+        {
+          "tienda": "Ubisoft Store",
+          "precio": 24.99,
+          "base": 24.99,
+          "descuento": 0,
           "plataforma": null,
-          "cupon": "HOLIDAY20",
+          "cupon": null,
           "marca": "S",
           "minimo_tienda": 24.99,
           "caduca": null,
           "enlace": "https://itad.link/018d9386-320e-73a4-a46a-507d6b579765/?app=opyd8c"
-        },
-        {
-          "tienda": "Fanatical",
-          "precio": 21.24,
-          "base": 24.99,
-          "descuento": 15,
-          "plataforma": "Steam",
-          "cupon": "FANATICAL15",
-          "marca": null,
-          "minimo_tienda": 5.24,
-          "caduca": "2027-03-24T17:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-320d-713c-bedd-73acfee121e4/?app=opyd8c"
         },
         {
           "tienda": "Gamesload",
@@ -425,7 +425,7 @@
           "base": 9.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 4.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -466,7 +466,7 @@
           "base": 22.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 11.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -532,7 +532,7 @@
           "base": 59.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 17.99,
           "minimo_fecha": "02-10-2026"
         },
@@ -546,7 +546,7 @@
           "base": 89.98,
           "descuento": 63,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 33.1,
           "minimo_fecha": "02-10-2026",
           "bundleid": "32470"
@@ -555,14 +555,14 @@
       "tiendas": [
         {
           "tienda": "Epic Game Store",
-          "precio": 17.99,
+          "precio": 59.99,
           "base": 59.99,
-          "descuento": 70,
+          "descuento": 0,
           "plataforma": "Epic",
           "cupon": null,
-          "marca": "S",
+          "marca": null,
           "minimo_tienda": 17.99,
-          "caduca": "2026-12-01T16:00:00+01:00",
+          "caduca": null,
           "enlace": "https://itad.link/018d959f-05a1-72eb-9ec3-238e952331cc/?app=opyd8c"
         }
       ],
@@ -588,7 +588,7 @@
           "base": 29.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 9.89,
           "minimo_fecha": "02-10-2026"
         }
@@ -596,9 +596,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 7.09,
+          "precio": 6.89,
           "base": null,
-          "descuento": 74,
+          "descuento": 75,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -738,7 +738,7 @@
           "base": 69.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 39.89,
           "minimo_fecha": "18-09-2026"
         },
@@ -752,7 +752,7 @@
           "base": 99.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 59.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -765,7 +765,7 @@
           "base": 119.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 77.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -835,9 +835,9 @@
         },
         {
           "tienda": "PlayerLand",
-          "precio": 65.99,
+          "precio": 66.49,
           "base": 69.99,
-          "descuento": 6,
+          "descuento": 5,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -903,7 +903,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 29.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -916,7 +916,7 @@
           "base": 79.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 55.99,
           "minimo_fecha": "24-11-2026"
         },
@@ -930,7 +930,7 @@
           "base": 119.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 89.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -1069,7 +1069,7 @@
           "base": 39.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 19.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1077,9 +1077,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 18.99,
+          "precio": 19.99,
           "base": null,
-          "descuento": 48,
+          "descuento": 46,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -1135,7 +1135,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 59.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -1149,7 +1149,7 @@
           "base": 79.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 79.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -1162,7 +1162,7 @@
           "base": 99.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 99.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -1299,7 +1299,7 @@
           "base": 24.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 12.49,
           "minimo_fecha": "27-11-2026"
         }
@@ -1438,7 +1438,7 @@
           "base": 49.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 14.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1504,7 +1504,7 @@
           "base": 49.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 19.99,
           "minimo_fecha": "19-09-2026"
         },
@@ -1518,7 +1518,7 @@
           "base": 69.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 27.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1597,7 +1597,7 @@
           "base": 12.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 5.19,
           "minimo_fecha": "19-09-2026"
         }
@@ -1660,11 +1660,11 @@
           "enlace": "https://store.steampowered.com/app/1593500/",
           "moneda": "EUR",
           "objetivo": 10.0,
-          "precio": 19.99,
+          "precio": 49.99,
           "base": 49.99,
-          "descuento": 60,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -1685,18 +1685,6 @@
           "disponible": true
         },
         {
-          "tienda": "GamersGate",
-          "precio": 17,
-          "base": 49.99,
-          "descuento": 66,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": "S",
-          "minimo_tienda": 20,
-          "caduca": "2026-12-01T17:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-6c96-73a3-8151-d9e689bdd641/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 17.99,
           "base": 49.99,
@@ -1705,20 +1693,8 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 17.49,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9386-6c96-73a3-8151-d9e681a571d7/?app=opyd8c"
-        },
-        {
-          "tienda": "JoyBuggy",
-          "precio": 18.8,
-          "base": 49.99,
-          "descuento": 62,
-          "plataforma": "Steam",
-          "cupon": "6BCE",
-          "marca": null,
-          "minimo_tienda": 18.5,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/01a1f922-e523-707d-a070-23a5b7b866ab/?app=opyd8c"
         },
         {
           "tienda": "IndieGala Store",
@@ -1729,7 +1705,7 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 17.39,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9584-f037-7016-8564-8d3de3d757d7/?app=opyd8c"
         },
         {
@@ -1757,16 +1733,28 @@
           "enlace": "https://itad.link/018d9386-6c96-73a3-8151-d9e6952eaac7/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 20,
+          "tienda": "GamersGate",
+          "precio": 42.49,
           "base": 49.99,
-          "descuento": 60,
+          "descuento": 15,
           "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 19.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-6c96-73a3-8151-d9e67edc0d11/?app=opyd8c"
+          "cupon": "HOLA15ITAD",
+          "marca": null,
+          "minimo_tienda": 20,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-6c96-73a3-8151-d9e689bdd641/?app=opyd8c"
+        },
+        {
+          "tienda": "JoyBuggy",
+          "precio": 46.99,
+          "base": 49.99,
+          "descuento": 6,
+          "plataforma": "Steam",
+          "cupon": "6BCE",
+          "marca": null,
+          "minimo_tienda": 18.5,
+          "caduca": null,
+          "enlace": "https://itad.link/01a1f922-e523-707d-a070-23a5b7b866ab/?app=opyd8c"
         },
         {
           "tienda": "Gamesload",
@@ -1791,6 +1779,18 @@
           "minimo_tienda": 19.99,
           "caduca": null,
           "enlace": "https://itad.link/018d959e-08aa-72e2-985a-00abccfae400/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 49.99,
+          "base": 49.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 19.99,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-6c96-73a3-8151-d9e67edc0d11/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -1815,7 +1815,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 23.99,
           "minimo_fecha": "02-10-2026"
         },
@@ -1828,7 +1828,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 27.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -1930,7 +1930,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 19.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -1943,7 +1943,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 24.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -1957,7 +1957,7 @@
           "base": 64.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 32.49,
           "minimo_fecha": "17-11-2026"
         }
@@ -2044,11 +2044,11 @@
           "enlace": "https://store.steampowered.com/app/2420110/",
           "moneda": "EUR",
           "objetivo": 13.0,
-          "precio": 29.99,
+          "precio": 59.99,
           "base": 59.99,
-          "descuento": 50,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 29.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2069,18 +2069,6 @@
           "disponible": true
         },
         {
-          "tienda": "GamersGate",
-          "precio": 25.5,
-          "base": 59.99,
-          "descuento": 57,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": "S",
-          "minimo_tienda": 30,
-          "caduca": "2026-12-01T17:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-76c8-72b7-9d9b-0628d89673c5/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 26.99,
           "base": 59.99,
@@ -2089,20 +2077,8 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 26.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018e61d5-1655-701d-a746-8a51cc3b44c4/?app=opyd8c"
-        },
-        {
-          "tienda": "JoyBuggy",
-          "precio": 28.2,
-          "base": 59.99,
-          "descuento": 53,
-          "plataforma": "Steam",
-          "cupon": "6BCE",
-          "marca": "S",
-          "minimo_tienda": 29.7,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/01a1f922-e7ab-7002-9d74-630e73fa76cf/?app=opyd8c"
         },
         {
           "tienda": "IndieGala Store",
@@ -2113,7 +2089,7 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 29.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9585-82d1-73c4-89ea-fe7d513a19ec/?app=opyd8c"
         },
         {
@@ -2141,16 +2117,28 @@
           "enlace": "https://itad.link/018d9386-76c8-72b7-9d9b-0628de18a8ac/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 30,
+          "tienda": "GamersGate",
+          "precio": 50.99,
           "base": 59.99,
-          "descuento": 50,
+          "descuento": 15,
           "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 29.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-76c8-72b7-9d9b-0628d4290229/?app=opyd8c"
+          "cupon": "HOLA15ITAD",
+          "marca": null,
+          "minimo_tienda": 30,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-76c8-72b7-9d9b-0628d89673c5/?app=opyd8c"
+        },
+        {
+          "tienda": "JoyBuggy",
+          "precio": 56.39,
+          "base": 59.99,
+          "descuento": 6,
+          "plataforma": "Steam",
+          "cupon": "6BCE",
+          "marca": null,
+          "minimo_tienda": 29.7,
+          "caduca": null,
+          "enlace": "https://itad.link/01a1f922-e7ab-7002-9d74-630e73fa76cf/?app=opyd8c"
         },
         {
           "tienda": "Epic Game Store",
@@ -2163,6 +2151,18 @@
           "minimo_tienda": 29.99,
           "caduca": null,
           "enlace": "https://itad.link/018e618c-2992-722a-b9f7-915092a40b7e/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 59.99,
+          "base": 59.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 29.99,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-76c8-72b7-9d9b-0628d4290229/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -2183,28 +2183,16 @@
           "enlace": "https://store.steampowered.com/app/2561580/",
           "moneda": "EUR",
           "objetivo": 11,
-          "precio": 24.99,
+          "precio": 49.99,
           "base": 49.99,
-          "descuento": 50,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 24.99,
           "minimo_fecha": "20-11-2026"
         }
       ],
       "tiendas": [
-        {
-          "tienda": "GamersGate",
-          "precio": 21.25,
-          "base": 49.99,
-          "descuento": 57,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": "S",
-          "minimo_tienda": 25,
-          "caduca": "2026-12-01T17:00:00+01:00",
-          "enlace": "https://itad.link/0192e22a-1fce-7372-8c7f-f8bd5e3773f4/?app=opyd8c"
-        },
         {
           "tienda": "Instant Gaming",
           "precio": 22.89,
@@ -2220,18 +2208,6 @@
           "disponible": true
         },
         {
-          "tienda": "JoyBuggy",
-          "precio": 23.5,
-          "base": 49.99,
-          "descuento": 53,
-          "plataforma": "Steam",
-          "cupon": "6BCE",
-          "marca": "S",
-          "minimo_tienda": 25,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/01a1f922-e7ae-733d-a6ae-37b56b6f43ba/?app=opyd8c"
-        },
-        {
           "tienda": "IndieGala Store",
           "precio": 24.99,
           "base": 49.99,
@@ -2240,7 +2216,7 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 24.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/0192d382-11c7-7252-bb67-a9b90b30ab7b/?app=opyd8c"
         },
         {
@@ -2256,30 +2232,6 @@
           "enlace": "https://itad.link/01926763-97d2-71ff-bef7-53e2ab72f8ac/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 25,
-          "base": 49.99,
-          "descuento": 50,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 25,
-          "caduca": null,
-          "enlace": "https://itad.link/0192e963-91a0-7072-b66e-9c1e23848471/?app=opyd8c"
-        },
-        {
-          "tienda": "Humble Store",
-          "precio": 25,
-          "base": 49.99,
-          "descuento": 50,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 25,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/0192d495-8a04-7173-adad-5643f23af76d/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 42.49,
           "base": 49.99,
@@ -2290,6 +2242,30 @@
           "minimo_tienda": 26.49,
           "caduca": "2027-03-24T17:00:00+01:00",
           "enlace": "https://itad.link/0192c443-8ef1-71b2-ac75-a1a06ae8d9d5/?app=opyd8c"
+        },
+        {
+          "tienda": "GamersGate",
+          "precio": 42.49,
+          "base": 49.99,
+          "descuento": 15,
+          "plataforma": "Steam",
+          "cupon": "HOLA15ITAD",
+          "marca": null,
+          "minimo_tienda": 25,
+          "caduca": null,
+          "enlace": "https://itad.link/0192e22a-1fce-7372-8c7f-f8bd5e3773f4/?app=opyd8c"
+        },
+        {
+          "tienda": "JoyBuggy",
+          "precio": 46.99,
+          "base": 49.99,
+          "descuento": 6,
+          "plataforma": "Steam",
+          "cupon": "6BCE",
+          "marca": null,
+          "minimo_tienda": 25,
+          "caduca": null,
+          "enlace": "https://itad.link/01a1f922-e7ae-733d-a6ae-37b56b6f43ba/?app=opyd8c"
         },
         {
           "tienda": "Gamesload",
@@ -2314,6 +2290,30 @@
           "minimo_tienda": 24.99,
           "caduca": null,
           "enlace": "https://itad.link/0192e33d-37c5-73f4-b96a-f932d571942f/?app=opyd8c"
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 49.99,
+          "base": 49.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 25,
+          "caduca": null,
+          "enlace": "https://itad.link/0192e963-91a0-7072-b66e-9c1e23848471/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 49.99,
+          "base": 49.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 25,
+          "caduca": null,
+          "enlace": "https://itad.link/0192d495-8a04-7173-adad-5643f23af76d/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -2338,7 +2338,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2379,7 +2379,7 @@
           "base": 4.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 4.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -2416,11 +2416,11 @@
           "enlace": "https://store.steampowered.com/app/390310/",
           "moneda": "EUR",
           "objetivo": 3.0,
-          "precio": 4.49,
+          "precio": 14.99,
           "base": 14.99,
-          "descuento": 70,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 4.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -2457,11 +2457,11 @@
           "enlace": "https://store.steampowered.com/app/1817070/",
           "moneda": "EUR",
           "objetivo": 9.0,
-          "precio": 23.99,
+          "precio": 59.99,
           "base": 59.99,
-          "descuento": 60,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 23.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2482,18 +2482,6 @@
           "disponible": true
         },
         {
-          "tienda": "GamersGate",
-          "precio": 20.4,
-          "base": 59.99,
-          "descuento": 66,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": "S",
-          "minimo_tienda": 24,
-          "caduca": "2026-12-01T17:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-9338-71ed-919d-232518d47b98/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 21.59,
           "base": 59.99,
@@ -2502,20 +2490,8 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 20.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9386-9338-71ed-919d-2325141aac33/?app=opyd8c"
-        },
-        {
-          "tienda": "JoyBuggy",
-          "precio": 22.56,
-          "base": 59.99,
-          "descuento": 62,
-          "plataforma": "Steam",
-          "cupon": "6BCE",
-          "marca": "S",
-          "minimo_tienda": 23.7,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/01a1f922-ebf4-7250-b6de-8ebe089d73cd/?app=opyd8c"
         },
         {
           "tienda": "IndieGala Store",
@@ -2526,7 +2502,7 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 23.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9585-23e0-72e1-9b62-f18f7d4670e1/?app=opyd8c"
         },
         {
@@ -2554,16 +2530,28 @@
           "enlace": "https://itad.link/018d9386-9338-71ed-919d-2325156a3da6/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 24,
+          "tienda": "GamersGate",
+          "precio": 50.99,
           "base": 59.99,
-          "descuento": 60,
+          "descuento": 15,
           "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 23.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-9338-71ed-919d-232504701a9a/?app=opyd8c"
+          "cupon": "HOLA15ITAD",
+          "marca": null,
+          "minimo_tienda": 24,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-9338-71ed-919d-232518d47b98/?app=opyd8c"
+        },
+        {
+          "tienda": "JoyBuggy",
+          "precio": 56.39,
+          "base": 59.99,
+          "descuento": 6,
+          "plataforma": "Steam",
+          "cupon": "6BCE",
+          "marca": null,
+          "minimo_tienda": 23.7,
+          "caduca": null,
+          "enlace": "https://itad.link/01a1f922-ebf4-7250-b6de-8ebe089d73cd/?app=opyd8c"
         },
         {
           "tienda": "Gamesload",
@@ -2588,6 +2576,18 @@
           "minimo_tienda": 23.99,
           "caduca": null,
           "enlace": "https://itad.link/018d959d-82dd-7176-aa37-4ec6f5c79276/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 59.99,
+          "base": 59.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 23.99,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-9338-71ed-919d-232504701a9a/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -2608,11 +2608,11 @@
           "enlace": "https://store.steampowered.com/app/1817190/",
           "moneda": "EUR",
           "objetivo": 7.0,
-          "precio": 19.99,
+          "precio": 49.99,
           "base": 49.99,
-          "descuento": 60,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2633,18 +2633,6 @@
           "disponible": true
         },
         {
-          "tienda": "GamersGate",
-          "precio": 17,
-          "base": 49.99,
-          "descuento": 66,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": "S",
-          "minimo_tienda": 20,
-          "caduca": "2026-12-01T17:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-9338-71ed-919d-2324f8ee72e2/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 17.99,
           "base": 49.99,
@@ -2653,20 +2641,8 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 17.49,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9386-9338-71ed-919d-2324f98b675a/?app=opyd8c"
-        },
-        {
-          "tienda": "JoyBuggy",
-          "precio": 18.8,
-          "base": 49.99,
-          "descuento": 62,
-          "plataforma": "Steam",
-          "cupon": "6BCE",
-          "marca": "S",
-          "minimo_tienda": 19.75,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/01a1f922-ebfc-70f2-bf2c-8b0a52551ba9/?app=opyd8c"
         },
         {
           "tienda": "IndieGala Store",
@@ -2677,7 +2653,7 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 19.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9585-23e2-7163-bf6e-1c90dd1557ff/?app=opyd8c"
         },
         {
@@ -2705,16 +2681,28 @@
           "enlace": "https://itad.link/018d9386-9337-72c7-b96f-ecf06cb933ac/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 20,
+          "tienda": "GamersGate",
+          "precio": 42.49,
           "base": 49.99,
-          "descuento": 60,
+          "descuento": 15,
           "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 19.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-9337-72c7-b96f-ecf05bc42b49/?app=opyd8c"
+          "cupon": "HOLA15ITAD",
+          "marca": null,
+          "minimo_tienda": 20,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-9338-71ed-919d-2324f8ee72e2/?app=opyd8c"
+        },
+        {
+          "tienda": "JoyBuggy",
+          "precio": 46.99,
+          "base": 49.99,
+          "descuento": 6,
+          "plataforma": "Steam",
+          "cupon": "6BCE",
+          "marca": null,
+          "minimo_tienda": 19.75,
+          "caduca": null,
+          "enlace": "https://itad.link/01a1f922-ebfc-70f2-bf2c-8b0a52551ba9/?app=opyd8c"
         },
         {
           "tienda": "Gamesload",
@@ -2739,6 +2727,18 @@
           "minimo_tienda": 19.99,
           "caduca": null,
           "enlace": "https://itad.link/018d959d-576b-70e6-8ceb-da4bbe32a9c3/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 49.99,
+          "base": 49.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 19.99,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-9337-72c7-b96f-ecf05bc42b49/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -2763,7 +2763,7 @@
           "base": 28.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 21.74,
           "minimo_fecha": "18-09-2026"
         }
@@ -2790,7 +2790,7 @@
           "base": 28.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 9.56,
           "minimo_fecha": "18-09-2026"
         }
@@ -2845,7 +2845,7 @@
           "base": 13.29,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 4.51,
           "minimo_fecha": "18-09-2026"
         }
@@ -2888,7 +2888,7 @@
           "base": 59.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 23.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -2951,13 +2951,16 @@
           "enlace": "https://store.steampowered.com/app/2374190/",
           "moneda": "EUR",
           "objetivo": 9.0,
-          "precio": 29.99,
+          "precio": 11.99,
           "base": 29.99,
-          "descuento": 0,
+          "descuento": 60,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
-          "minimo": 14.99,
-          "minimo_fecha": "02-10-2026"
+          "consultado": "02-12-2026 00:59",
+          "minimo": 11.99,
+          "minimo_fecha": "02-12-2026",
+          "bajada": {
+            "desde": 29.99
+          }
         }
       ],
       "tiendas": [
@@ -2989,7 +2992,7 @@
       "minimo_itad": {
         "siempre": 9.31,
         "ano": 9.31,
-        "trimestre": 13.5
+        "trimestre": 11.99
       }
     },
     {
@@ -3008,7 +3011,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 27.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -3035,7 +3038,7 @@
           "base": 19.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 9.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -3102,7 +3105,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 17.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3115,7 +3118,7 @@
           "base": 69.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 20.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3128,7 +3131,7 @@
           "base": 89.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 26.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -3231,7 +3234,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 17.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3244,7 +3247,7 @@
           "base": 79.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 19.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -3335,7 +3338,7 @@
           "base": 19.5,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 3.9,
           "minimo_fecha": "02-10-2026"
         }
@@ -3358,11 +3361,11 @@
           "enlace": "https://store.steampowered.com/app/1895880/",
           "moneda": "EUR",
           "objetivo": 13.0,
-          "precio": 23.99,
+          "precio": 59.99,
           "base": 59.99,
-          "descuento": 60,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 23.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -3383,18 +3386,6 @@
           "disponible": true
         },
         {
-          "tienda": "GamersGate",
-          "precio": 20.4,
-          "base": 59.99,
-          "descuento": 66,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": "S",
-          "minimo_tienda": 24,
-          "caduca": "2026-12-01T17:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-b5ea-7181-9d92-a6db191381ad/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 21.59,
           "base": 59.99,
@@ -3403,20 +3394,8 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 20.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9386-b5e9-70cd-8576-c9e1f5d8d523/?app=opyd8c"
-        },
-        {
-          "tienda": "JoyBuggy",
-          "precio": 22.56,
-          "base": 59.99,
-          "descuento": 62,
-          "plataforma": "Steam",
-          "cupon": "6BCE",
-          "marca": "S",
-          "minimo_tienda": 23.7,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/01a1f922-f3a0-71dd-b436-ecbb45aab0cf/?app=opyd8c"
         },
         {
           "tienda": "IndieGala Store",
@@ -3427,7 +3406,7 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 23.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9585-24b8-71a1-be06-9c4ec55a82a3/?app=opyd8c"
         },
         {
@@ -3455,16 +3434,28 @@
           "enlace": "https://itad.link/018d9386-b5e9-70cd-8576-c9e1fb08c0a4/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 24,
+          "tienda": "GamersGate",
+          "precio": 50.99,
           "base": 59.99,
-          "descuento": 60,
+          "descuento": 15,
           "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 23.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-b5e9-70cd-8576-c9e1fe2a098c/?app=opyd8c"
+          "cupon": "HOLA15ITAD",
+          "marca": null,
+          "minimo_tienda": 24,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-b5ea-7181-9d92-a6db191381ad/?app=opyd8c"
+        },
+        {
+          "tienda": "JoyBuggy",
+          "precio": 56.39,
+          "base": 59.99,
+          "descuento": 6,
+          "plataforma": "Steam",
+          "cupon": "6BCE",
+          "marca": null,
+          "minimo_tienda": 23.7,
+          "caduca": null,
+          "enlace": "https://itad.link/01a1f922-f3a0-71dd-b436-ecbb45aab0cf/?app=opyd8c"
         },
         {
           "tienda": "Gamesload",
@@ -3489,6 +3480,18 @@
           "minimo_tienda": 23.99,
           "caduca": null,
           "enlace": "https://itad.link/018d959c-5b70-71c2-b096-c4d270184ea9/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 59.99,
+          "base": 59.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 23.99,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-b5e9-70cd-8576-c9e1fe2a098c/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -3509,28 +3512,16 @@
           "enlace": "https://store.steampowered.com/app/1649240/",
           "moneda": "EUR",
           "objetivo": 13.0,
-          "precio": 19.79,
+          "precio": 59.99,
           "base": 59.99,
-          "descuento": 67,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 19.79,
           "minimo_fecha": "02-10-2026"
         }
       ],
       "tiendas": [
-        {
-          "tienda": "GamersGate",
-          "precio": 16.83,
-          "base": 59.99,
-          "descuento": 72,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": "S",
-          "minimo_tienda": 19.8,
-          "caduca": "2026-12-01T17:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-b8f6-71f0-9974-87af4bd647fe/?app=opyd8c"
-        },
         {
           "tienda": "Fanatical",
           "precio": 17.99,
@@ -3540,20 +3531,8 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 17.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9386-b8f6-71f0-9974-87af4055edb9/?app=opyd8c"
-        },
-        {
-          "tienda": "JoyBuggy",
-          "precio": 18.61,
-          "base": 59.99,
-          "descuento": 69,
-          "plataforma": "Steam",
-          "cupon": "6BCE",
-          "marca": "S",
-          "minimo_tienda": 19.5,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/01a1f922-f4c8-71a3-9a98-baabb98c878e/?app=opyd8c"
         },
         {
           "tienda": "IndieGala Store",
@@ -3564,7 +3543,7 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 19.79,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9584-f0e8-72c2-88d5-c1ee0c81a9ee/?app=opyd8c"
         },
         {
@@ -3592,16 +3571,28 @@
           "enlace": "https://itad.link/018d9386-b8f6-71f0-9974-87af42905fca/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 19.8,
+          "tienda": "GamersGate",
+          "precio": 50.99,
           "base": 59.99,
-          "descuento": 67,
+          "descuento": 15,
           "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 19.79,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-b8f6-71f0-9974-87af4fbed5b9/?app=opyd8c"
+          "cupon": "HOLA15ITAD",
+          "marca": null,
+          "minimo_tienda": 19.8,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-b8f6-71f0-9974-87af4bd647fe/?app=opyd8c"
+        },
+        {
+          "tienda": "JoyBuggy",
+          "precio": 56.39,
+          "base": 59.99,
+          "descuento": 6,
+          "plataforma": "Steam",
+          "cupon": "6BCE",
+          "marca": null,
+          "minimo_tienda": 19.5,
+          "caduca": null,
+          "enlace": "https://itad.link/01a1f922-f4c8-71a3-9a98-baabb98c878e/?app=opyd8c"
         },
         {
           "tienda": "Gamesload",
@@ -3626,6 +3617,18 @@
           "minimo_tienda": 19.79,
           "caduca": null,
           "enlace": "https://itad.link/018d959c-f867-735a-9d27-11cb995fe422/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 59.99,
+          "base": 59.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 19.79,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-b8f6-71f0-9974-87af4fbed5b9/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -3650,7 +3653,7 @@
           "base": 24.5,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 9.8,
           "minimo_fecha": "02-10-2026"
         }
@@ -3713,11 +3716,11 @@
           "enlace": "https://store.steampowered.com/app/1599660/",
           "moneda": "EUR",
           "objetivo": 12.0,
-          "precio": 19.79,
+          "precio": 59.99,
           "base": 59.99,
-          "descuento": 67,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 19.79,
           "minimo_fecha": "02-10-2026"
         }
@@ -3738,18 +3741,6 @@
           "disponible": true
         },
         {
-          "tienda": "GamersGate",
-          "precio": 16.83,
-          "base": 59.99,
-          "descuento": 72,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": "S",
-          "minimo_tienda": 19.8,
-          "caduca": "2026-12-01T17:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-bf9b-70b1-92cf-d32de2dd47ea/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 17.99,
           "base": 59.99,
@@ -3758,20 +3749,8 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 17.39,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9386-bf9b-70b1-92cf-d32ddbd1658b/?app=opyd8c"
-        },
-        {
-          "tienda": "JoyBuggy",
-          "precio": 18.61,
-          "base": 59.99,
-          "descuento": 69,
-          "plataforma": "Steam",
-          "cupon": "6BCE",
-          "marca": "S",
-          "minimo_tienda": 19.5,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/01a1f922-f5cb-72a7-99f6-3a247b34c1fb/?app=opyd8c"
         },
         {
           "tienda": "IndieGala Store",
@@ -3782,7 +3761,7 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 19.79,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9584-f04e-706c-8b12-62bfd792a27f/?app=opyd8c"
         },
         {
@@ -3810,16 +3789,28 @@
           "enlace": "https://itad.link/018d9386-bf9b-70b1-92cf-d32ddaed2363/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 19.8,
+          "tienda": "GamersGate",
+          "precio": 50.99,
           "base": 59.99,
-          "descuento": 67,
+          "descuento": 15,
           "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 19.79,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-bf9b-70b1-92cf-d32de446fb9d/?app=opyd8c"
+          "cupon": "HOLA15ITAD",
+          "marca": null,
+          "minimo_tienda": 19.8,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-bf9b-70b1-92cf-d32de2dd47ea/?app=opyd8c"
+        },
+        {
+          "tienda": "JoyBuggy",
+          "precio": 56.39,
+          "base": 59.99,
+          "descuento": 6,
+          "plataforma": "Steam",
+          "cupon": "6BCE",
+          "marca": null,
+          "minimo_tienda": 19.5,
+          "caduca": null,
+          "enlace": "https://itad.link/01a1f922-f5cb-72a7-99f6-3a247b34c1fb/?app=opyd8c"
         },
         {
           "tienda": "Gamesload",
@@ -3844,6 +3835,18 @@
           "minimo_tienda": 19.79,
           "caduca": null,
           "enlace": "https://itad.link/018d959d-6401-7269-8d2e-3480ba43e846/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 59.99,
+          "base": 59.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 19.79,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-bf9b-70b1-92cf-d32de446fb9d/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -3868,7 +3871,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 23.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -3881,24 +3884,12 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 35.99,
           "minimo_fecha": "02-10-2026"
         }
       ],
       "tiendas": [
-        {
-          "tienda": "Epic Game Store",
-          "precio": 19.99,
-          "base": 39.99,
-          "descuento": 50,
-          "plataforma": "Epic",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 19.99,
-          "caduca": "2026-12-01T16:00:00+01:00",
-          "enlace": "https://itad.link/019981b6-811b-71aa-add5-d583ded18ea4/?app=opyd8c"
-        },
         {
           "tienda": "Instant Gaming",
           "precio": 22.99,
@@ -3972,6 +3963,18 @@
           "minimo_tienda": 14.79,
           "caduca": "2026-12-07T17:00:00+01:00",
           "enlace": "https://itad.link/019981a4-32c0-728c-91ab-36e6e091d242/?app=opyd8c"
+        },
+        {
+          "tienda": "Epic Game Store",
+          "precio": 39.99,
+          "base": 39.99,
+          "descuento": 0,
+          "plataforma": "Epic",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 19.99,
+          "caduca": null,
+          "enlace": "https://itad.link/019981b6-811b-71aa-add5-d583ded18ea4/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -3996,7 +3999,7 @@
           "base": 29.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 5.99,
           "minimo_fecha": "02-11-2026"
         }
@@ -4015,18 +4018,6 @@
           "enlace": "https://www.instant-gaming.com/es/16645-comprar-steamworld-heist-ii-pc-juego-steam/",
           "nombre_en_tienda": "SteamWorld Heist II",
           "disponible": true
-        },
-        {
-          "tienda": "Epic Game Store",
-          "precio": 5.99,
-          "base": 29.99,
-          "descuento": 80,
-          "plataforma": "Epic",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 5.99,
-          "caduca": "2026-12-01T16:00:00+01:00",
-          "enlace": "https://itad.link/018eeca5-b1e0-722a-952e-e4ffda820432/?app=opyd8c"
         },
         {
           "tienda": "GreenManGaming",
@@ -4063,6 +4054,18 @@
           "minimo_tienda": 5.84,
           "caduca": "2027-03-24T17:00:00+01:00",
           "enlace": "https://itad.link/019132ca-d0c5-735d-b8c0-d62ef76542da/?app=opyd8c"
+        },
+        {
+          "tienda": "Epic Game Store",
+          "precio": 29.99,
+          "base": 29.99,
+          "descuento": 0,
+          "plataforma": "Epic",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 5.99,
+          "caduca": null,
+          "enlace": "https://itad.link/018eeca5-b1e0-722a-952e-e4ffda820432/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -4083,11 +4086,11 @@
           "enlace": "https://store.steampowered.com/app/3489700/",
           "moneda": "EUR",
           "objetivo": 22.0,
-          "precio": 46.89,
+          "precio": 69.99,
           "base": 69.99,
-          "descuento": 33,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 46.89,
           "minimo_fecha": "02-10-2026"
         },
@@ -4096,11 +4099,11 @@
           "packageid": 1313353,
           "enlace": "https://store.steampowered.com/sub/1313353/",
           "moneda": "EUR",
-          "precio": 60.29,
+          "precio": 89.99,
           "base": 89.99,
-          "descuento": 33,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 60.29,
           "minimo_fecha": "02-10-2026"
         }
@@ -4121,18 +4124,6 @@
           "disponible": true
         },
         {
-          "tienda": "GamersGate",
-          "precio": 39.86,
-          "base": 69.99,
-          "descuento": 43,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": "S",
-          "minimo_tienda": 46.89,
-          "caduca": "2026-12-01T17:00:00+01:00",
-          "enlace": "https://itad.link/01971756-f3d4-725c-94f9-46acab44e3d2/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 42.34,
           "base": 69.99,
@@ -4141,20 +4132,8 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 42.34,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/01971760-1377-713c-9761-1b7a5ac8fdca/?app=opyd8c"
-        },
-        {
-          "tienda": "JoyBuggy",
-          "precio": 44.08,
-          "base": 69.99,
-          "descuento": 37,
-          "plataforma": "Steam",
-          "cupon": "6BCE",
-          "marca": "S",
-          "minimo_tienda": 46.54,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/01a1f922-f9e1-730a-9e25-91ce3aea1b47/?app=opyd8c"
         },
         {
           "tienda": "GreenManGaming",
@@ -4169,18 +4148,6 @@
           "enlace": "https://itad.link/0195056c-89d1-70de-a053-a5f5fc7e6de7/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 46.89,
-          "base": 69.99,
-          "descuento": 33,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 46.89,
-          "caduca": null,
-          "enlace": "https://itad.link/019716b1-e80b-7252-b94f-5166ca6a18ca/?app=opyd8c"
-        },
-        {
           "tienda": "IndieGala Store",
           "precio": 46.89,
           "base": 69.99,
@@ -4189,20 +4156,32 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 46.89,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/01971b68-75e8-732b-92ff-123d35c0b666/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 46.89,
+          "tienda": "GamersGate",
+          "precio": 59.49,
           "base": 69.99,
-          "descuento": 33,
+          "descuento": 15,
           "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
+          "cupon": "HOLA15ITAD",
+          "marca": null,
           "minimo_tienda": 46.89,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/019742af-4c58-716c-8ba5-535036dea7c1/?app=opyd8c"
+          "caduca": null,
+          "enlace": "https://itad.link/01971756-f3d4-725c-94f9-46acab44e3d2/?app=opyd8c"
+        },
+        {
+          "tienda": "JoyBuggy",
+          "precio": 65.79,
+          "base": 69.99,
+          "descuento": 6,
+          "plataforma": "Steam",
+          "cupon": "6BCE",
+          "marca": null,
+          "minimo_tienda": 46.54,
+          "caduca": null,
+          "enlace": "https://itad.link/01a1f922-f9e1-730a-9e25-91ce3aea1b47/?app=opyd8c"
         },
         {
           "tienda": "Epic Game Store",
@@ -4215,6 +4194,30 @@
           "minimo_tienda": 46.89,
           "caduca": null,
           "enlace": "https://itad.link/01976106-e851-7318-b9f3-7e95ddd2ea49/?app=opyd8c"
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 69.99,
+          "base": 69.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 46.89,
+          "caduca": null,
+          "enlace": "https://itad.link/019716b1-e80b-7252-b94f-5166ca6a18ca/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 69.99,
+          "base": 69.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 46.89,
+          "caduca": null,
+          "enlace": "https://itad.link/019742af-4c58-716c-8ba5-535036dea7c1/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -4257,7 +4260,7 @@
           "base": 69.99,
           "descuento": 43,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 19.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -4271,7 +4274,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 19.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -4284,7 +4287,7 @@
           "base": 69.99,
           "descuento": 43,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 39.89,
           "minimo_fecha": "30-11-2026"
         }
@@ -4397,7 +4400,7 @@
           "base": 59.99,
           "descuento": 75,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 9.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -4410,7 +4413,7 @@
           "base": 59.99,
           "descuento": 75,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 14.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -4537,7 +4540,7 @@
           "base": 71.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 50.39,
           "minimo_fecha": "18-09-2026"
         },
@@ -4550,7 +4553,7 @@
           "base": 71.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 50.39,
           "minimo_fecha": "18-09-2026"
         }
@@ -4573,11 +4576,11 @@
           "enlace": "https://store.steampowered.com/app/1888930/",
           "moneda": "EUR",
           "objetivo": 13.0,
-          "precio": 29.99,
+          "precio": 59.99,
           "base": 59.99,
-          "descuento": 50,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 29.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -4598,18 +4601,6 @@
           "disponible": true
         },
         {
-          "tienda": "GamersGate",
-          "precio": 25.5,
-          "base": 59.99,
-          "descuento": 57,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": "S",
-          "minimo_tienda": 30,
-          "caduca": "2026-12-01T17:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-89c4-71dd-b17f-8af971c0390c/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 26.99,
           "base": 59.99,
@@ -4618,20 +4609,8 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 26.39,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9386-89c4-71dd-b17f-8af97701ef55/?app=opyd8c"
-        },
-        {
-          "tienda": "JoyBuggy",
-          "precio": 28.2,
-          "base": 59.99,
-          "descuento": 53,
-          "plataforma": "Steam",
-          "cupon": "6BCE",
-          "marca": "S",
-          "minimo_tienda": 29.7,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/01a1f922-fdb0-7079-95fd-9c8a144c0213/?app=opyd8c"
         },
         {
           "tienda": "IndieGala Store",
@@ -4642,7 +4621,7 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 26.49,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9585-24ac-725c-8f34-1d7634dbdb71/?app=opyd8c"
         },
         {
@@ -4670,16 +4649,28 @@
           "enlace": "https://itad.link/018d9386-89c4-71dd-b17f-8af97532c59c/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 30,
+          "tienda": "GamersGate",
+          "precio": 50.99,
           "base": 59.99,
-          "descuento": 50,
+          "descuento": 15,
           "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 29.99,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-89c4-71dd-b17f-8af97bd70434/?app=opyd8c"
+          "cupon": "HOLA15ITAD",
+          "marca": null,
+          "minimo_tienda": 30,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-89c4-71dd-b17f-8af971c0390c/?app=opyd8c"
+        },
+        {
+          "tienda": "JoyBuggy",
+          "precio": 56.39,
+          "base": 59.99,
+          "descuento": 6,
+          "plataforma": "Steam",
+          "cupon": "6BCE",
+          "marca": null,
+          "minimo_tienda": 29.7,
+          "caduca": null,
+          "enlace": "https://itad.link/01a1f922-fdb0-7079-95fd-9c8a144c0213/?app=opyd8c"
         },
         {
           "tienda": "Gamesload",
@@ -4704,6 +4695,18 @@
           "minimo_tienda": 29.99,
           "caduca": null,
           "enlace": "https://itad.link/018d959c-ea86-71cd-b201-0b5ff1c5e0fa/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 59.99,
+          "base": 59.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 29.99,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-89c4-71dd-b17f-8af97bd70434/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -4728,7 +4731,7 @@
           "base": 16.79,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 10.07,
           "minimo_fecha": "18-09-2026"
         }
@@ -4755,7 +4758,7 @@
           "base": 12.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 9.09,
           "minimo_fecha": "02-10-2026"
         }
@@ -4808,7 +4811,7 @@
           "base": 29.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 11.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -4816,9 +4819,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 8.69,
+          "precio": 8.59,
           "base": null,
-          "descuento": 68,
+          "descuento": 69,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -4851,18 +4854,6 @@
           "minimo_tienda": 11.4,
           "caduca": null,
           "enlace": "https://itad.link/018d9386-e8a3-7224-92ad-75f2fac989ab/?app=opyd8c"
-        },
-        {
-          "tienda": "Epic Game Store",
-          "precio": 11.99,
-          "base": 29.99,
-          "descuento": 60,
-          "plataforma": "Epic",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 11.99,
-          "caduca": "2026-12-01T16:00:00+01:00",
-          "enlace": "https://itad.link/018d959c-3bea-72de-9146-35f0d22434a3/?app=opyd8c"
         },
         {
           "tienda": "GameBillet",
@@ -4911,6 +4902,18 @@
           "minimo_tienda": 11.99,
           "caduca": "2027-03-24T17:00:00+01:00",
           "enlace": "https://itad.link/018d9386-e8a3-7224-92ad-75f2fc9303f5/?app=opyd8c"
+        },
+        {
+          "tienda": "Epic Game Store",
+          "precio": 29.99,
+          "base": 29.99,
+          "descuento": 0,
+          "plataforma": "Epic",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 11.99,
+          "caduca": null,
+          "enlace": "https://itad.link/018d959c-3bea-72de-9146-35f0d22434a3/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -4931,11 +4934,11 @@
           "enlace": "https://store.steampowered.com/app/1659420/",
           "moneda": "EUR",
           "objetivo": 10.0,
-          "precio": 16.49,
+          "precio": 49.99,
           "base": 49.99,
-          "descuento": 67,
+          "descuento": 0,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 16.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -4956,18 +4959,6 @@
           "disponible": true
         },
         {
-          "tienda": "GamersGate",
-          "precio": 14.03,
-          "base": 49.99,
-          "descuento": 72,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": "S",
-          "minimo_tienda": 16.5,
-          "caduca": "2026-12-01T17:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-ec0b-738b-b95b-1b516f17e6e3/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 14.99,
           "base": 49.99,
@@ -4976,20 +4967,8 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 14.49,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9386-ec0a-705a-9d23-73f71cf8c466/?app=opyd8c"
-        },
-        {
-          "tienda": "JoyBuggy",
-          "precio": 15.51,
-          "base": 49.99,
-          "descuento": 69,
-          "plataforma": "Steam",
-          "cupon": "6BCE",
-          "marca": "S",
-          "minimo_tienda": 16.25,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/01a1f923-0208-736f-86b3-f16089278960/?app=opyd8c"
         },
         {
           "tienda": "IndieGala Store",
@@ -5000,7 +4979,7 @@
           "cupon": null,
           "marca": "S",
           "minimo_tienda": 16.49,
-          "caduca": "2026-12-01T18:00:00+01:00",
+          "caduca": "2026-12-02T00:59:00+01:00",
           "enlace": "https://itad.link/018d9584-f0fd-72b5-91c9-47b2950e261e/?app=opyd8c"
         },
         {
@@ -5028,16 +5007,28 @@
           "enlace": "https://itad.link/018d9386-ec0a-705a-9d23-73f719847487/?app=opyd8c"
         },
         {
-          "tienda": "Humble Store",
-          "precio": 16.5,
+          "tienda": "GamersGate",
+          "precio": 42.49,
           "base": 49.99,
-          "descuento": 67,
+          "descuento": 15,
           "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 16.49,
-          "caduca": "2026-12-01T18:00:00+01:00",
-          "enlace": "https://itad.link/018d9386-ec0a-705a-9d23-73f715ca5e7a/?app=opyd8c"
+          "cupon": "HOLA15ITAD",
+          "marca": null,
+          "minimo_tienda": 16.5,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-ec0b-738b-b95b-1b516f17e6e3/?app=opyd8c"
+        },
+        {
+          "tienda": "JoyBuggy",
+          "precio": 46.99,
+          "base": 49.99,
+          "descuento": 6,
+          "plataforma": "Steam",
+          "cupon": "6BCE",
+          "marca": null,
+          "minimo_tienda": 16.25,
+          "caduca": null,
+          "enlace": "https://itad.link/01a1f923-0208-736f-86b3-f16089278960/?app=opyd8c"
         },
         {
           "tienda": "Gamesload",
@@ -5062,6 +5053,18 @@
           "minimo_tienda": 16.49,
           "caduca": null,
           "enlace": "https://itad.link/018d959d-6434-70df-b5ac-3a7e3b8a45c4/?app=opyd8c"
+        },
+        {
+          "tienda": "Humble Store",
+          "precio": 49.99,
+          "base": 49.99,
+          "descuento": 0,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 16.49,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-ec0a-705a-9d23-73f715ca5e7a/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -5085,7 +5088,7 @@
           "base": 24.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 9.99,
           "minimo_fecha": "19-09-2026"
         },
@@ -5099,7 +5102,7 @@
           "base": 40.98,
           "descuento": 61,
           "estado": "ok",
-          "consultado": "01-12-2026 08:20",
+          "consultado": "02-12-2026 00:59",
           "minimo": 15.89,
           "minimo_fecha": "19-09-2026",
           "bundleid": "9112"
