@@ -1,0 +1,117 @@
+{
+  "seccion": "ia",
+  "actualizado": "03-12-2026 04:10",
+  "destacadas": [
+    {
+      "titulo": "Google presenta Gemini 4 Live y Gemini 4 Live Translate, con una latencia tres veces menor",
+      "resumen": "Gemini 4 Live responde en 0,39 segundos, más de tres veces más rápido que Gemini 3.8 Live, y se despliega en la app Gemini, Antigravity, Search, AI Studio y la API. Gemini 4 Live Translate cubre más de 70 idiomas, baja la espera inicial de 3,2 a 1,83 segundos y logra 0,64 en el benchmark S2S AutoMQM frente a 0,54 de su predecesor. Ambos modelos irán en las gafas inteligentes de Google, que salen el 10 de diciembre.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "fecha": "02-12-2026 20:21"
+    },
+    {
+      "titulo": "OpenAI da marcha atrás en el corte a Cursor tras un nuevo acuerdo con SpaceX",
+      "resumen": "OpenAI había anunciado en agosto que cortaría el acceso de Cursor a sus modelos a partir del 12 de noviembre, tras la compra del producto por SpaceX por unos 60.000 millones de dólares. El 2 de diciembre anunció un nuevo acuerdo que mantiene sus modelos en Grok Build (antes Cursor) y amplía el acceso a los modelos Astra, con más protecciones sobre su uso. TechCrunch sugiere que OpenAI no quería perder un producto de programación muy popular antes de su salida a bolsa.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "fecha": "03-12-2026 03:10"
+    },
+    {
+      "titulo": "Perplexity frena a un hacker autónomo de IA que intentaba robar tokens",
+      "resumen": "En la primera semana de noviembre, un atacante reunió credenciales durante unos días y lanzó muchos intentos de escalada de privilegios para tomar la cuenta de Perplexity en Amazon Bedrock. Perplexity localizó un servidor de mando expuesto y repelió el ataque, que usaba el arnés de código abierto Cairn. Al menos otras dos empresas sufrieron ataques similares dirigidos a cuentas con acceso a modelos de frontera.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "fecha": "02-12-2026 20:29"
+    },
+    {
+      "titulo": "Atacantes con agentes de IA comprometen los servidores de un ISP en 13 minutos",
+      "resumen": "Según Microsoft, unos atacantes usaron la herramienta CyberStrikeAI para entrar por una aplicación PHP y subir shells a tres servidores en 13 minutos; la primera fase, con extracción de credenciales, llevó unos 7. Microsoft detectó otras siete intrusiones sospechosas de usar IA ofensiva, contra un ferrocarril nacional, una universidad y un operador de telecomunicaciones, entre otros. La compañía advierte de que las pruebas no demuestran autonomía completa de extremo a extremo.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+      "fecha": "02-12-2026 22:28"
+    },
+    {
+      "titulo": "Una queja de derechos humanos ante la ONU señala las emisiones de OpenAI",
+      "resumen": "ClientEarth y Leitmotiv han presentado ante los Procedimientos Especiales del Consejo de Derechos Humanos de la ONU la primera queja pública de este tipo contra una tecnológica por el impacto climático de la IA. Estiman que OpenAI podría emitir más de 127 millones de toneladas de CO2 equivalente en 2030, más que Noruega e Irlanda juntas. OpenAI responde que trabaja con socios de energía limpia y no ha publicado una modelización de sus emisiones.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "fecha": "03-12-2026 01:00"
+    },
+    {
+      "titulo": "Canva recorta un 85 % algunos costes de IA alquilando GPU por horas en lugar de pagar por tokens",
+      "resumen": "Canva revisa cada día cientos de miles de imágenes con más de 30 criterios y lo hace ahora con Qwen3.5-4B, un modelo abierto de Alibaba, en GPU propias. Su ingeniero habla de una reducción de costes de LLM de alrededor del 85 % y de 500.000 dólares ahorrados, y la latencia mediana bajó de 3,5 segundos a 240 milisegundos. The Register estima, sin confirmarlo, que el coste pasó de unos 600.000 a unos 90.000 dólares.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+      "fecha": "03-12-2026 01:35"
+    },
+    {
+      "titulo": "Anthropic no logra comprar los datos de las biotecnológicas y se sienta a trabajar a su lado",
+      "resumen": "Varias biotech, como Noetik, Relation Therapeutics y Kanvas, rechazan licenciar sus datos a Anthropic, OpenAI y Google DeepMind. Anthropic ha respondido integrándose en programas reales: en Generate Biomedicines puso ingenieros y más de diez veces los tokens presupuestados, y salió un componente de terapia CAR-T un 70 % más corto que el estándar, aún sin probar en pacientes. La compañía también compró Coefficient Bio por unos 400 millones de dólares.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-no-ha-conseguido-comprar-datos-biotech-asi-que-ha-escogido-otra-via-sentarse-a-su-lado-trabajan",
+      "fecha": "02-12-2026 16:46"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Bernie Sanders declara la IA «emergencia nacional» y pide al Congreso «evitar una catástrofe para la humanidad»",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Las apps de desnudos con deepfakes siguen disponibles en Europa pese a la prohibición",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Instagram prohíbe recomendar contenido realista generado con IA sin etiquetar",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Las normas previas a la IA dejan al Instituto Clay sin saber quién cobra el millón de dólares por la prueba de Riemann",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Las «fábricas de software con IA» aún necesitan ayuda humana, según el CEO de Sonar",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Copilot te da la bienvenida, quiera o no tu administrador",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/02/youre-welcome-to-copilot-whether-your-administrator-likes-it-or-not/5314006",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "El secreto para que la cerveza sin alcohol sepa por fin a cerveza estaba en la pimienta negra, la vitamina B3 y una IA",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/investigacion/secreto-cerveza-alcohol-sepa-fin-a-cerveza-estaba-pimienta-negra-vitamina-b3-ia",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Mustafa Suleyman, CEO de la IA de Microsoft, alerta sobre el peligro de proteger a la inteligencia artificial: \"Lo que está haciendo Anthropic es muy peligroso\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/mustafa-suleyman-ceo-ia-microsoft-alerta-sobre-peligro-proteger-inteligencia-artificial-que-esta-haciendo-anthropic-es-muy-peligroso_7068625_0.html",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Pedir las cosas antes de dormir y encontrarlas hechas al despertar: así ha sido mi semana con un Dot de ChatGPT",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/pedir-cosas-antes-dormir-encontrarlas-hechas-al-despertar-asi-ha-sido-mi-semana-dot-chatgpt",
+      "fecha": "02-12-2026"
+    },
+    {
+      "titulo": "Anna-Lisa Miller, experta en inteligencia artificial, lanza un mensaje a los jóvenes: \"No rehúyan de la IA, simplemente aprendan a usarla\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/anna-lisa-miller-experta-inteligencia-artificial-lanza-un-mensaje-los-jovenes-no-rehuyan-ia-simplemente-aprendan-usarla_7068628_0.html",
+      "fecha": "02-12-2026"
+    }
+  ]
+}
