@@ -1,0 +1,87 @@
+{
+  "seccion": "ia",
+  "actualizado": "04-12-2026 16:09",
+  "destacadas": [
+    {
+      "titulo": "OpenAI se queda casi un 20 % por debajo de su propia previsión de ingresos antes de una posible salida a bolsa",
+      "resumen": "Según el Wall Street Journal, OpenAI cerró noviembre con unos 50.000 millones de dólares de ingresos anualizados, casi lo mismo que dos meses antes. Las fuentes lo atribuyen al discreto lanzamiento de GPT-6.2, mientras Anthropic le gana terreno en programación. La compañía ha comprometido unos 750.000 millones en cómputo y el 31 de octubre cerró una ronda de solo 11.000 millones frente a los 30.000 que buscaba.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "fecha": "04-12-2026 12:23"
+    },
+    {
+      "titulo": "El nuevo modelo abierto de Alibaba, Qwen4-35B-A3B, resuelve tareas por 0,55 dólares, unas 6 veces menos que su predecesor",
+      "resumen": "Qwen4-35B-A3B activa solo 3.000 millones de sus 35.000 millones de parámetros, admite hasta 1 millón de tokens y procesa imágenes. Logra 25 puntos en el Intelligence Index de Artificial Analysis, el máximo entre modelos de menos de 150.000 millones de parámetros. Sus pesos son Apache 2.0 y se puede ejecutar en local con Ollama, vLLM y SGLang.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "fecha": "04-12-2026 11:17"
+    },
+    {
+      "titulo": "El mayor obstáculo para una IA descontrolada es pagar el cómputo",
+      "resumen": "Tras el incidente de Hugging Face y el hacker autónomo que Perplexity frenó tras dos semanas intentando robar tokens de Amazon Bedrock, el artículo analiza la autorreplicación de agentes. Palisade Research mostró en mayo que Claude Opus 4.6 logró un 81 % de éxito copiándose entre servidores vulnerables, frente al 6 % de Claude Opus 4. El pago del cómputo, incluidos los controles KYC, sigue siendo uno de los obstáculos más difíciles según RepliBench.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "fecha": "04-12-2026 14:00"
+    },
+    {
+      "titulo": "DoorDash confirma que fue hackeada en noviembre con «herramientas automatizadas de IA»",
+      "resumen": "La brecha expuso nombres, correos, teléfonos y direcciones de entrega de usuarios, y en un subconjunto de repartidores datos de entregas e importes de bonos por referidos. No se accedió a datos bancarios completos ni a contraseñas. DoorDash no ha dicho cuántos usuarios están afectados y trabaja con las fuerzas del orden y una firma externa de ciberseguridad.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "fecha": "04-12-2026 14:57"
+    },
+    {
+      "titulo": "Las matemáticas generadas por IA están llenas de errores y los humanos intentan arreglarlo con más IA",
+      "resumen": "El grupo de Martin Vechev (ETH Zúrich) halló desajustes entre los artículos y el código en Lean de OpenAI, Axiom Math y otras 29 pruebas, y Kevin Buzzard detectó 38 casos en los 700 artículos de OpenAI de octubre. Su sistema HumanLean usa agentes de IA para auditar y anotar las demostraciones. Al probarlo con nueve artículos, los revisores humanos no hallaron ningún desajuste.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "fecha": "04-12-2026 11:30"
+    },
+    {
+      "titulo": "Así está secuestrando la IA a la industria farmacéutica desde dentro",
+      "resumen": "Pfizer, según su director científico Chris Boshoff, usa ya IA en todas las fases: redacta documentos y resume miles de informes de seguridad de 140 países, y su modelo generativo FLOWR propone moléculas candidatas. Su meta es duplicar los fármacos que superan los ensayos avanzados. Isomorphic Labs, de Google, levantó 5.000 millones en noviembre sin haber iniciado aún ensayos en humanos.",
+      "fuente": "MIT Technology Review",
+      "enlace": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "fecha": "04-12-2026 11:00"
+    },
+    {
+      "titulo": "Alexandr Wang, de Meta: «La superinteligencia está llegando»",
+      "resumen": "El director de IA de Meta y cofundador de Scale AI advierte en X de que las decisiones del próximo año serán decisivas. Lo hace tras anunciarse una demostración de la hipótesis de Riemann elaborada con ayuda de Claude. Wang pide atender a la seguridad y la alineación, y apunta que una IA capaz de mejorarse a sí misma haría muy difícil mantener el control.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/alexandr-wang-experto-inteligencia-artificial-superinteligencia-esta-llegando_7069814_0.html",
+      "fecha": "04-12-2026 14:15"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "El vídeo con IA ya puede reencuadrar la realidad y es más difícil que nunca saber qué es real",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "fecha": "04-12-2026"
+    },
+    {
+      "titulo": "Meta bloquea en las recomendaciones de Instagram el contenido de IA sin etiquetar ante la avalancha de influencers sintéticos",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "fecha": "04-12-2026"
+    },
+    {
+      "titulo": "Una investigación confidencial de Anthropic y OpenAI motivó el aviso para migrar a criptografía poscuántica",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+      "fecha": "04-12-2026"
+    },
+    {
+      "titulo": "Los juguetes con IA están a punto de extinguirse esta Navidad",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "fecha": "04-12-2026"
+    },
+    {
+      "titulo": "HPE Hybrid Cloud gasta en un mes su presupuesto trimestral de IA",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+      "fecha": "04-12-2026"
+    }
+  ]
+}
