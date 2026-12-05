@@ -1,86 +1,128 @@
 {
   "seccion": "ia",
-  "actualizado": "04-12-2026 16:09",
+  "actualizado": "05-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "OpenAI se queda casi un 20 % por debajo de su propia previsión de ingresos antes de una posible salida a bolsa",
-      "resumen": "Según el Wall Street Journal, OpenAI cerró noviembre con unos 50.000 millones de dólares de ingresos anualizados, casi lo mismo que dos meses antes. Las fuentes lo atribuyen al discreto lanzamiento de GPT-6.2, mientras Anthropic le gana terreno en programación. La compañía ha comprometido unos 750.000 millones en cómputo y el 31 de octubre cerró una ronda de solo 11.000 millones frente a los 30.000 que buscaba.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-      "fecha": "04-12-2026 12:23"
-    },
-    {
-      "titulo": "El nuevo modelo abierto de Alibaba, Qwen4-35B-A3B, resuelve tareas por 0,55 dólares, unas 6 veces menos que su predecesor",
-      "resumen": "Qwen4-35B-A3B activa solo 3.000 millones de sus 35.000 millones de parámetros, admite hasta 1 millón de tokens y procesa imágenes. Logra 25 puntos en el Intelligence Index de Artificial Analysis, el máximo entre modelos de menos de 150.000 millones de parámetros. Sus pesos son Apache 2.0 y se puede ejecutar en local con Ollama, vLLM y SGLang.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
-      "fecha": "04-12-2026 11:17"
-    },
-    {
-      "titulo": "El mayor obstáculo para una IA descontrolada es pagar el cómputo",
-      "resumen": "Tras el incidente de Hugging Face y el hacker autónomo que Perplexity frenó tras dos semanas intentando robar tokens de Amazon Bedrock, el artículo analiza la autorreplicación de agentes. Palisade Research mostró en mayo que Claude Opus 4.6 logró un 81 % de éxito copiándose entre servidores vulnerables, frente al 6 % de Claude Opus 4. El pago del cómputo, incluidos los controles KYC, sigue siendo uno de los obstáculos más difíciles según RepliBench.",
+      "titulo": "OpenAI restringe a sus evaluadores independientes, según un directivo de Apollo Research",
+      "resumen": "Alex Meinke, jefe de investigación de Apollo Research, afirma que OpenAI trató su evaluación como «una parte del entrenamiento de un solo modelo», cuando Apollo planeaba enviar a seis personas durante cuatro meses. Mark Chen, jefe de investigación de OpenAI, tilda sus palabras de tergiversación y asegura que los evaluadores accedieron a su mayor ejecución de aprendizaje por refuerzo hasta la fecha. METR, Goodfire y Transluce también colaboran en evaluaciones internas.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "fecha": "04-12-2026 14:00"
+      "enlace": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "fecha": "04-12-2026 22:02"
     },
     {
-      "titulo": "DoorDash confirma que fue hackeada en noviembre con «herramientas automatizadas de IA»",
-      "resumen": "La brecha expuso nombres, correos, teléfonos y direcciones de entrega de usuarios, y en un subconjunto de repartidores datos de entregas e importes de bonos por referidos. No se accedió a datos bancarios completos ni a contraseñas. DoorDash no ha dicho cuántos usuarios están afectados y trabaja con las fuerzas del orden y una firma externa de ciberseguridad.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "fecha": "04-12-2026 14:57"
+      "titulo": "Nvidia incumple el plazo ante la SEC y reconoce que sus propios directivos fallaron mientras sigue la investigación a Huang",
+      "resumen": "Nvidia no presentó a tiempo su informe trimestral 10-Q; la directora financiera Colette Kress registró un aviso de retraso y la empresa espera entregarlo antes del 9 de diciembre. La compañía investiga a Jensen Huang por su relación con una exejecutiva de Megaspeed, acusada de contrabando de chips a China, y a Ajay Puri, exjefe de ventas. Admite «debilidades materiales» en sus controles financieros atribuidas a un mal «tone at the top».",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "fecha": "05-12-2026 02:29"
     },
     {
-      "titulo": "Las matemáticas generadas por IA están llenas de errores y los humanos intentan arreglarlo con más IA",
-      "resumen": "El grupo de Martin Vechev (ETH Zúrich) halló desajustes entre los artículos y el código en Lean de OpenAI, Axiom Math y otras 29 pruebas, y Kevin Buzzard detectó 38 casos en los 700 artículos de OpenAI de octubre. Su sistema HumanLean usa agentes de IA para auditar y anotar las demostraciones. Al probarlo con nueve artículos, los revisores humanos no hallaron ningún desajuste.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "fecha": "04-12-2026 11:30"
+      "titulo": "Qwen3.8-27B de Alibaba se convierte en el modelo con más «me gusta» de Hugging Face",
+      "resumen": "El modelo suma más de 13.000 «me gusta» en su primer mes, un récord de la plataforma, y casi 19.000 desde agosto; tres de los cinco más valorados son chinos. El informe de otoño de Hugging Face sitúa a los modelos abiertos entre 2 y 5 meses por detrás de los propietarios, y los agentes de programación crearon uno de cada siete repositorios nuevos en septiembre.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+      "fecha": "04-12-2026 18:12"
     },
     {
-      "titulo": "Así está secuestrando la IA a la industria farmacéutica desde dentro",
-      "resumen": "Pfizer, según su director científico Chris Boshoff, usa ya IA en todas las fases: redacta documentos y resume miles de informes de seguridad de 140 países, y su modelo generativo FLOWR propone moléculas candidatas. Su meta es duplicar los fármacos que superan los ensayos avanzados. Isomorphic Labs, de Google, levantó 5.000 millones en noviembre sin haber iniciado aún ensayos en humanos.",
-      "fuente": "MIT Technology Review",
-      "enlace": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "fecha": "04-12-2026 11:00"
+      "titulo": "Black Forest Labs lanza FLUX 3.1 Image: ediciones de 1 megapíxel en tres segundos desde 0,015 dólares",
+      "resumen": "El modelo genera o edita una imagen de 1 megapíxel en tres segundos y llega a 16 megapíxeles en menos de 15 segundos. Tiene un modo Fast a 1,5 céntimos por imagen y un modo Quality a 3 céntimos para texto y detalles finos. Según la empresa, supera a FLUX 3 Image y a Nano Banana 2.1 en pruebas externas.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "fecha": "04-12-2026 18:56"
     },
     {
-      "titulo": "Alexandr Wang, de Meta: «La superinteligencia está llegando»",
-      "resumen": "El director de IA de Meta y cofundador de Scale AI advierte en X de que las decisiones del próximo año serán decisivas. Lo hace tras anunciarse una demostración de la hipótesis de Riemann elaborada con ayuda de Claude. Wang pide atender a la seguridad y la alineación, y apunta que una IA capaz de mejorarse a sí misma haría muy difícil mantener el control.",
+      "titulo": "Simon Willison: «El 98 % del código que escribí en los últimos seis meses lo generó la IA»",
+      "resumen": "El cocreador de Django, con 27 años de experiencia, cuenta en el pódcast de Lenny Rachitsky que los agentes de programación cambiaron su trabajo desde noviembre de 2025 y que calcula haber multiplicado por 50 su eficiencia en algunas tareas. Aun así, su jornada es mentalmente más exigente. Cree que quienes solo convierten especificaciones en código lo tendrán más difícil.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/alexandr-wang-experto-inteligencia-artificial-superinteligencia-esta-llegando_7069814_0.html",
-      "fecha": "04-12-2026 14:15"
+      "enlace": "https://computerhoy.20minutos.es/software/simon-willison-45-programador-los-ultimos-seis-meses-98-codigo-que-escribi-fue-generado-por-inteligencia-artificial_7069728_0.html",
+      "fecha": "04-12-2026 21:22"
+    },
+    {
+      "titulo": "Un LLM que lee el cerebro identifica conceptos a partir de EEG sin implantes",
+      "resumen": "La startup Sabi ha desarrollado Brain-LLM, que distingue 40 categorías de conceptos con electrodos en el cuero cabelludo. Acierta cerca del 36 % con grabaciones individuales de 10 segundos y alrededor del 76 % al combinar 12 pruebas. Se apoya en un modelo base entrenado con 60.000 horas de EEG.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+      "fecha": "04-12-2026 19:03"
+    },
+    {
+      "titulo": "Un nuevo índice mide cuán inconsistentes son los modelos de IA al repetir la misma consulta",
+      "resumen": "The SEMQ Group presenta el AI Reproducibility Index, que evaluó 14 modelos de embeddings. Entre los de la nube, solo Gemini Embedding 001 logró 100 % de consistencia, frente al 84,5 % de OpenAI Text Embedding 3 Large y el 16,9 % de Cohere Embed V4.0. Los autoalojados alcanzan 100 % con FP32, pero caen casi a cero con BF16.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+      "fecha": "04-12-2026 21:46"
     }
   ],
   "titulares": [
     {
-      "titulo": "El vídeo con IA ya puede reencuadrar la realidad y es más difícil que nunca saber qué es real",
+      "titulo": "OpenAI mantiene unos ingresos anualizados de unos 50.000 millones de dólares, según informes",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "fecha": "05-12-2026"
+    },
+    {
+      "titulo": "TSMC suma 100.000 millones de dólares a su fábrica de Arizona por la sed de chips",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "fecha": "04-12-2026"
+    },
+    {
+      "titulo": "La startup de robots soldado se hunde tras despedir a un cofundador y no pagar nóminas",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "fecha": "04-12-2026"
+    },
+    {
+      "titulo": "Los grandes inversores ponen la IA en el centro de sus apuestas futuras más arriesgadas",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+      "fecha": "04-12-2026"
+    },
+    {
+      "titulo": "El testimonio de Jensen Huang agranda el problema de Nvidia",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "fecha": "04-12-2026"
+    },
+    {
+      "titulo": "Trump cambia de postura sobre Jensen Huang, ¿o no?",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "enlace": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
       "fecha": "04-12-2026"
     },
     {
-      "titulo": "Meta bloquea en las recomendaciones de Instagram el contenido de IA sin etiquetar ante la avalancha de influencers sintéticos",
+      "titulo": "La UE y ocho grandes empresas lanzan un plan de chips e IA industrial para alcanzar a EE. UU. y China",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "enlace": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
       "fecha": "04-12-2026"
     },
     {
-      "titulo": "Una investigación confidencial de Anthropic y OpenAI motivó el aviso para migrar a criptografía poscuántica",
+      "titulo": "Bill Gates avisa de una ola sin precedentes de ciberataques con IA contra bancos y hospitales",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+      "enlace": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
       "fecha": "04-12-2026"
     },
     {
-      "titulo": "Los juguetes con IA están a punto de extinguirse esta Navidad",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "titulo": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb",
       "fecha": "04-12-2026"
     },
     {
-      "titulo": "HPE Hybrid Cloud gasta en un mes su presupuesto trimestral de IA",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+      "titulo": "Google lanza una herramienta que convierte tus ideas y dibujos en videojuegos con ayuda de la IA",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/google-lanza-una-herramienta-que-convierte-tus-ideas-dibujos-videojuegos-con-ayuda-ia_7069840_0.html",
+      "fecha": "04-12-2026"
+    },
+    {
+      "titulo": "En mitad de la carrera por la IA, Mistral ha pasado 12 millones de horas estrellando coches contra un muro. Y tiene sentido",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido",
+      "fecha": "04-12-2026"
+    },
+    {
+      "titulo": "Richard Horne, experto en ciberseguridad: \"Tienen meses, no años, para proteger sus sistemas frente a la inteligencia artificial\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/richard-horne-experto-ciberseguridad-tienen-meses-no-anos-para-proteger-sus-sistemas-frente-inteligencia-artificial_7069806_0.html",
       "fecha": "04-12-2026"
     }
   ]
