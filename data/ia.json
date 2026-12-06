@@ -1,98 +1,59 @@
 {
   "seccion": "ia",
-  "actualizado": "05-12-2026 16:09",
+  "actualizado": "06-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "Los modelos más recientes de OpenAI ya pueden entrar solos en una red simulada compleja",
-      "resumen": "El AISI y el NCSC británicos construyeron durante cinco meses la red simulada Zero Energy, sin internet ni defensores humanos y con las salvaguardas de los modelos desactivadas. GPT-6.2 Astra logró entrar en las 12 ejecuciones, con un coste medio de 168 dólares, y GPT-6 Astra en las 11 que completó (429 dólares de media), mientras GPT-5.6 Sol falló siempre.",
+      "titulo": "OpenAI y Anthropic confirman que modelos aún sin lanzar hallaron debilidades en la criptografía de internet y adelantan la migración a mediados de 2027",
+      "resumen": "Investigadores de ambas empresas usaron por separado modelos inéditos para encontrar debilidades matemáticas en la criptografía que sostiene internet; la declaración conjunta confirma un reportaje del New York Times, pero no identifica los algoritmos afectados. Las dos adelantan la adopción de los estándares poscuánticos del NIST y prevén completar la transición en la primera mitad de 2027, con los sistemas críticos primero. El 2 de diciembre, ONCD, NSA y CISA dijeron que no hay una amenaza inmediata y generalizada, aunque pidieron migrar cuanto antes.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-      "fecha": "05-12-2026 11:29"
+      "enlace": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "fecha": "05-12-2026 21:04"
     },
     {
-      "titulo": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
-      "resumen": "Según The Information, OpenAI quemará otros 40.000 millones en 2027, aunque espera triplicar ingresos hasta unos 105.000 millones desde los 35.000 de 2026. Su ronda bajó del objetivo de 30.000 millones con valoración de 1,4 billones a unos 20.000 millones con 1,25 billones, con un primer cierre de 11.000 millones en noviembre.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
-      "fecha": "05-12-2026 08:00"
-    },
-    {
-      "titulo": "Anthropic y OpenAI, rivales, colaboran para saber cuándo los modelos se vuelven demasiado potentes demasiado rápido",
-      "resumen": "Jared Kaplan, cofundador y científico jefe de Anthropic, publicó por primera vez la curva de pérdida de preentrenamiento de la empresa, tras hacerlo antes OpenAI. La métrica mide lo bien que un modelo predice el siguiente token en código no visto, pero Anthropic advierte de no usarla como único indicador de progreso.",
+      "titulo": "Los desarrolladores chinos apuntan a Gemini 4 para destilarlo tras el cierre de Anthropic y OpenAI",
+      "resumen": "Según The Information, los desarrolladores chinos intentan copiar Gemini 4 Carbon y Gemini 4 Neon mediante destilación porque Anthropic redujo entre un 90 % y un 99 % la extracción de tokens de razonamiento de Claude y vetó decenas de miles de cuentas. En pruebas internas de OpenAI, la tasa de éxito de la destilación bajó del 54 % en GPT-6 Astra al 0,2 % en GPT-6.2 Astra y Sol. Google DeepMind bloquea cuentas sospechosas, también empresariales, y prepara más salvaguardas; investigadores de DeepSeek estiman que sin destilación la brecha con EE. UU. pasaría de tres-seis meses a nueve.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-      "fecha": "05-12-2026 14:32"
+      "enlace": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "fecha": "05-12-2026 17:07"
     },
     {
-      "titulo": "El «vagueposting» alimenta el pánico por el cifrado y la IA",
-      "resumen": "Tras la investigación teórica de Anthropic contra la criptografía poscuántica, rumores sobre un supuesto ataque a RSA-2048 (avalados por un «lo he oído» de Elon Musk) y avisos del CEO de Cloudflare hundieron el bitcoin sin pruebas. Chrome y Firefox dejarán de aceptar certificados con un algoritmo de firma muy usado y el NIST pide «acelerar agresivamente» la transición poscuántica.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "fecha": "05-12-2026 14:00"
+      "titulo": "Jensen Huang dijo «no recuerdo» 138 veces en su testimonio ante la Cámara de Representantes",
+      "resumen": "Según el comité de Exteriores de la Cámara, el consejero delegado de Nvidia respondió «no recuerdo» 138 veces y «no sé» 122 veces en su declaración a puerta cerrada. El presidente del comité, Brian Mast, le acusó de ceguera deliberada. Huang reconoció su relación con Alice Huang, exdirectiva de Megaspeed, pero no recordó fechas ni haber visto documentos de diligencia debida sobre esa empresa.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "fecha": "05-12-2026 17:45"
     },
     {
-      "titulo": "Crea una web vulnerable con 600 millones de datos falsos generados por IA para engañar a los hackers",
-      "resumen": "El desarrollador japonés Sogen Handa montó una página en WordPress con fallos deliberados y un mapa en tiempo real de intentos de acceso. Sus más de 600 millones de registros, con nombres, direcciones y cuentas bancarias, son inventados por IA para que los compradores de datos robados dejen de fiarse de lo que adquieren.",
+      "titulo": "Gemini en Android Auto ya resume correos largos y reorganiza tu agenda por voz",
+      "resumen": "Gemini puede ahora leer correos extensos y resumirlos, marcar mensajes importantes con estrella y modificar eventos de Google Calendar mediante comandos de voz en Android Auto. A diferencia de otras funciones recientes, no se limita a Pixel: basta con Android 11 o superior, sin necesidad de Android 17.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/crea-una-web-vulnerable-con-600-millones-datos-falsos-generados-por-ia-para-enganar-los-hackers_7070178_0.html",
-      "fecha": "05-12-2026 14:26"
-    },
-    {
-      "titulo": "El gráfico del miedo a la IA: cuanto más la usa un país, más le teme",
-      "resumen": "Un gráfico cruza el uso estimado de IA de Microsoft con una encuesta de Pew a 42.151 personas en 36 países. Israel, Corea del Sur y Singapur lideran el uso (64,3 %), pero solo en Israel predomina la ilusión sobre la preocupación; Italia, Reino Unido, Polonia, Australia, Canadá y EE. UU. son los más inquietos.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
-      "fecha": "05-12-2026 10:00"
-    },
-    {
-      "titulo": "Diputados británicos sondean el coste de las ambiciones de infraestructura de IA del Reino Unido",
-      "resumen": "Un comité de los Comunes abrió una consulta sobre el plan del Gobierno para grandes centros de datos, con un umbral de 100 MW para considerarlos proyectos de importancia nacional. Examinarán el impacto en la red eléctrica, las facturas, el agua y el cinturón verde; las pruebas escritas se aceptan hasta el 21 de diciembre.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
-      "fecha": "05-12-2026 10:24"
+      "enlace": "https://computerhoy.20minutos.es/movilidad/gemini-da-un-gran-paso-android-auto-ahora-puede-resumir-correos-reorganizar-tu-agenda-mientras-conduces_7070244_0.html",
+      "fecha": "05-12-2026 20:35"
     }
   ],
   "titulares": [
     {
-      "titulo": "YouTube excluye del reparto de ingresos de la suscripción musical las canciones «totalmente IA» y añade detección de imitación de voz para artistas",
+      "titulo": "OpenAI y Anthropic aseguran que las vulnerabilidades criptográficas halladas «no son una amenaza inmediata»",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "fecha": "05-12-2026"
+    },
+    {
+      "titulo": "La «lección amarga» llega al software que ejecuta los agentes de IA: Freehand deja casi todo en manos del modelo",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+      "enlace": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
       "fecha": "05-12-2026"
     },
     {
-      "titulo": "Minimax M4 empata con Kimi K3.1 Pro como mejor modelo chino abierto y recorta los costes por tarea a menos de la mitad",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "titulo": "Una sala de arte de Brooklyn, criticada por acoger la fiesta navideña de Palantir",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "fecha": "05-12-2026"
     },
     {
-      "titulo": "OpenAI niega la afirmación sin pruebas de Martin Shkreli de una demostración de P=BQP que amenazaría a RSA y al cifrado de bitcoin",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-      "fecha": "05-12-2026"
-    },
-    {
-      "titulo": "Anthropic se niega a entregar al Parlamento británico el informe de seguridad de METR sin censurar",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-      "fecha": "05-12-2026"
-    },
-    {
-      "titulo": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
-      "fecha": "05-12-2026"
-    },
-    {
-      "titulo": "Sir Harv Smyth, mariscal del aire de la RAF: \"La IA nunca se cansa, no pierde el conocimiento a 9G, no se agota al final de una misión de 10 horas y no necesita ir al baño, pero no acabará con nosotros\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/sir-harv-smyth-mariscal-aire-raf-ia-nunca-se-cansa-no-pierde-conocimiento-9g-no-se-agota-final-una-mision-10-horas-no-necesita-ir-bano-pero-no-acabara-con-nosotros_7060184_0.html",
-      "fecha": "05-12-2026"
-    },
-    {
-      "titulo": "Spotify etiqueta la música hecha con IA, pero YouTube va a golpear donde más duele: el dinero",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
+      "titulo": "OpenAI y Anthropic encontraron «debilidades» en la criptografía de internet",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "fecha": "05-12-2026"
     }
   ]
