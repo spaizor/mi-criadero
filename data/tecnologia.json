@@ -1,128 +1,117 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "06-12-2026 15:11",
+  "actualizado": "07-12-2026 03:11",
   "destacadas": [
     {
-      "titulo": "Investigadores de Nueva York y Yale prueban en la red real de Bitcoin una transacción resistente a ordenadores cuánticos",
-      "resumen": "Investigadores de las universidades de Nueva York y Yale, junto con Espresso Systems, presentan PQSB (Practical Quantum Safe Bitcoin) y lo prueban con una transacción real en la red principal, firmada en 17-20 segundos en un portátil normal y con unos 2 dólares de comisión, sin cambiar las reglas de la cadena. Usa firmas de un solo uso basadas en funciones hash y mejora propuestas previas de StarkWare y Fireblocks, con comisiones de hasta 150 dólares. Sus autores aún lo consideran experimental.",
+      "titulo": "Los robots humanoides ya se venden más en tiendas y parques temáticos que en fábricas",
+      "resumen": "Según Counterpoint Research, los envíos mundiales de humanoides superaron las 16.000 unidades en el tercer trimestre de 2026 y el acumulado del año rebasa las 38.000. El crecimiento viene de servicios y atención al público: AGIBOT y Chimelong despliegan más de 300 robots en un parque de Zhuhai (podrían rondar el millar a final de año) y Galbot ya está en más de 120 tiendas automatizadas en China.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
+      "fecha": "06-12-2026 21:00"
+    },
+    {
+      "titulo": "Trump habría usado 300 millones del acuerdo con TikTok para financiar el arco y el salón de baile de Washington",
+      "resumen": "El New York Times asegura que la Administración Trump destinó 300 millones de dólares del acuerdo de TikTok a sus proyectos en Washington, entre ellos el arco paralizado y el salón de baile de la Casa Blanca. El dinero, procedente de los 400 millones pactados en 2024 por violar la ley COPPA, acabó en una cuenta del Servicio de Parques Nacionales creada para donaciones anónimas, y el Departamento de Justicia solo lo reconoció cuando el diario siguió el rastro.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "fecha": "07-12-2026 02:05"
+    },
+    {
+      "titulo": "Una alternativa abierta a DLSS de Nvidia compite en generación de fotogramas y funciona en GPU de cualquier marca",
+      "resumen": "Apex Compute ha publicado en GitHub la beta de Apex Neural Rendering, que se ejecuta mediante OptiScaler en Nvidia GTX 16 y RTX 20 o posteriores, AMD RX 5000 en adelante, Intel Arc y Apple Silicon M1+. Una comparativa de Digital Foundry muestra más fotogramas que DLSS en Spider-Man 2 y algo menos en Crimson Desert y Cyberpunk 2077, con más artefactos en algunos casos.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+      "fecha": "07-12-2026 01:00"
+    },
+    {
+      "titulo": "One UI 9 ralentiza algunos Galaxy: Samsung y la prensa apuntan soluciones y fallos conocidos",
+      "resumen": "La actualización basada en Android 17 llega a más móviles Galaxy y algunos usuarios notan lentitud al recompilar las apps tras instalarla. Notebookcheck informa de que algunos S26 Ultra quedan inutilizables al restablecerse de fábrica, y hay quejas de batería en el S24; Google ya corrige los fallos con Android Auto. Samsung recomienda esperar 24-48 horas y usar Device Care.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
+      "fecha": "07-12-2026 00:00"
+    },
+    {
+      "titulo": "Muere James T. Russell, el padre sin crédito del disco compacto",
+      "resumen": "Russell concibió en 1964 sustituir la aguja del tocadiscos por un haz de luz y almacenar música digitalmente, y patentó su tecnología en 1970 sin lograr comercializarla. Sony y Philips, que fijaron el estándar del CD en 1982, rechazaron licenciarla y nunca le dieron crédito. Las patentes ya eran de Optical Recording Corporation, así que no vio un euro del acuerdo extrajudicial.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "fecha": "06-12-2026 19:25"
+    },
+    {
+      "titulo": "Windows 11 recibe dos nuevos temas gratuitos en la Microsoft Store",
+      "resumen": "Microsoft ha añadido los temas Premium Performance y Everyday Productivity, que se descargan sin coste desde la tienda oficial y incluyen sus fondos de pantalla. Refuerzan la estrategia de centralizar los temas en la Store, que ya reúne más de 400 tras retirar en 2025 la página web de descargas.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/windows-11-recibe-por-sorpresa-nuevos-temas-gratuitos-para-personalizar-tu-pc_7070354_0.html",
+      "fecha": "06-12-2026 15:25"
+    },
+    {
+      "titulo": "Orange TV avisa de que algunos contenidos solo se ven completos con su deco 4K",
+      "resumen": "Las condiciones de Orange (apartado 2.3.5) aclaran que solo el descodificador oficial garantiza el 100 % de las emisiones contratadas. Por derechos audiovisuales, algunos contenidos pueden no estar disponibles en la app de Smart TV, reproductores HDMI, móviles o tablets; la ficha de cada contenido indica con un icono qué dispositivos no lo admiten.",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/fintech/bitcoin-transaccion-resistente-ordenadores-cuanticos/",
-      "fecha": "06-12-2026 13:32"
+      "enlace": "https://www.adslzone.net/noticias/streaming-tv/orange-tv-confirma-app-sin-deco-4k/",
+      "fecha": "06-12-2026 20:02"
     },
     {
-      "titulo": "IDC prevé que el precio medio de los móviles suba un 16,5 % en 2027 por la crisis de la RAM",
-      "resumen": "Según IDC, los envíos de smartphones caerán un 12,6 % en 2027, hasta unos 953 millones de unidades, la primera vez desde 2012 por debajo de los 1.000 millones. El precio medio subiría un 16,5 %, hasta 682 dólares, tras casi un 29 % de encarecimiento en 2026, y las grandes marcas subirían entre un 10 % y un 30 %. La causa es que la memoria DRAM la acaparan los servidores de IA.",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/mobile/por-que-los-precios-de-los-moviles-subirian-hasta-un-30-en-2027/",
-      "fecha": "06-12-2026 12:00"
-    },
-    {
-      "titulo": "Amazon quiere triplicar el consumo eléctrico de Aragón con sus centros de datos, pero solo tiene asegurado el 18 %",
-      "resumen": "Amazon planea tres campus de centros de datos en Aragón (San Mateo de Gállego, La Puebla de Híjar y Huesca) que hacia 2032 consumirían unos 15.533 GWh al año (1.773 MW), de los que solo tiene asegurados 312 MW (17,6 %). El proyecto supone 33.700 millones de euros y hasta 13.400 empleos hasta 2035, y aún está en aprobación inicial. Su demanda supera 2,7 veces el consumo de toda la comunidad en 2025.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/amazon-quiere-triplicar-consumo-electrico-aragon-sus-centros-datos-solo-tiene-enchufe-18",
-      "fecha": "06-12-2026 11:30"
-    },
-    {
-      "titulo": "Xiaomi cree que mantendremos el mismo móvil hasta dos años más por la crisis de la memoria",
-      "resumen": "Lu Weibing, presidente de Xiaomi, dijo en la presentación de resultados del tercer trimestre que el ciclo de renovación podría pasar de unos tres años a entre cuatro y cinco. IDC cifra la caída de envíos mundiales en el tercer trimestre de 2026 en un 21,2 % interanual (258,1 millones de unidades), y la de Xiaomi en un 29,2 %. Counterpoint ya elevó en agosto su previsión hacia los cuatro años.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/xiaomi-cree-que-seguiremos-movil-dos-anos-crisis-memoria-tiene-mucho-que-ver",
-      "fecha": "06-12-2026 13:30"
-    },
-    {
-      "titulo": "Microsoft explica por qué Windows sigue fallando al calcular el tiempo de copia de archivos",
-      "resumen": "Una prueba en Windows 11 copió 8,6 GB de un SSD a un disco USB: 16.384 archivos pequeños tardaron 3 min 7 s y un único archivo, 1 min 37 s. En la primera, el tiempo restante subió de 1:45 a unos 2 minutos al pasar del 48 % al 49 %. La explicación la dio en 2004 el ingeniero Raymond Chen: Windows sabe cuántos datos quedan, pero no puede prever la velocidad futura, así que solo estima.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-explica-por-que-windows-sigue-fallando-calcular-tiempo-copia-archivos_7070325_0.html",
-      "fecha": "06-12-2026 14:20"
-    },
-    {
-      "titulo": "Linus Torvalds advierte de los límites de Rust: «No piensa por ti»",
-      "resumen": "En una charla con Dirk Hohndel en el Open Source Summit India 2026, Torvalds reconoció que Rust corrige errores sencillos de C, pero dijo que no resuelve los errores lógicos: «No piensa por ti». Recordó que las garantías de Rust no se extienden al código C con el que convive en el kernel, y que sigue siendo necesario revisar y probar el código.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/linus-torvalds-creador-linux-advierte-sobre-los-limites-rust-no-des-por-hecho-que-puede-solucionar-todos-los-errores_7066148_0.html",
-      "fecha": "06-12-2026 06:00"
-    },
-    {
-      "titulo": "Las máquinas Lisp se niegan a quedar relegadas a la historia",
-      "resumen": "Symbolics anunció en agosto que Genera y la Virtual Lisp Machine tendrán licencia gratuita para uso no comercial, y Portable Genera está en beta. El 30 de noviembre Paweł Lasek presentó un emulador del XL1200 y Jacob Jewell publicó un núcleo para la FPGA MiSTer. Además se recuperó y publicó en GitHub el código de AM (1977) y Eurisko (1981), dado por perdido.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
-      "fecha": "06-12-2026 12:45"
+      "titulo": "Digi detalla cuatro vías oficiales para comprobar si una llamada es fraudulenta",
+      "resumen": "El operador recuerda que nunca pide por teléfono contraseñas, el número completo de la tarjeta ni códigos por SMS: quien lo haga es un estafador. Para salir de dudas, los clientes pueden llamar gratis al 1200 y quienes llaman desde otro operador al 919 120 120, entre otras opciones de su servicio de bloqueo de llamadas fraudulentas.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-llamadas-fraudulentas-como-comprobar/",
+      "fecha": "06-12-2026 15:57"
     }
   ],
   "titulares": [
     {
-      "titulo": "Galicia quiere producir más energía eólica con un 86% menos de aerogeneradores",
+      "titulo": "¿Cansado de Spotify Wrapped? Conoce a sus imitadores",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "fecha": "06-12-2026"
+    },
+    {
+      "titulo": "Para frenar los incendios, un pueblo de 80 vecinos de Guadalajara está probando algo inusual: una manada de nueve bisontes",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/galicia-quiere-producir-energia-eolica-86-aerogeneradores",
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/para-frenar-incendios-pueblo-80-vecinos-guadalajara-esta-probando-algo-inusual-manada-nueve-bisontes",
       "fecha": "06-12-2026"
     },
     {
-      "titulo": "Encender el árbol de Navidad todo diciembre puede costarte menos de 1 euro: depende de las horas y las luces que uses",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/productos/precio-luz-encender-arbol-navidad-todo-diciembre/",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "Chrome mostrará una advertencia de seguridad en millones de webs si no se actualizan antes de marzo de 2027",
+      "titulo": "Jack Wallen, experto en Linux: \"Probé esta distro de Linux en un PC con solo 3 GB de RAM y quedé impresionado\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/chrome-mostrara-una-advertencia-seguridad-millones-webs-si-no-se-actualizan-antes-marzo-2027_7070312_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/jack-wallen-experto-linux-probe-distro-linux-un-pc-con-3-gb-ram-quede-impresionado_7056549_0.html",
       "fecha": "06-12-2026"
     },
     {
-      "titulo": "A Almería le prometieron un AVE en el año 2005. Ahora sabemos que no llegará antes de 2030",
+      "titulo": "Dormir con luz deja el corazón en «modo de estrés» durante toda la noche: así cambia su estructura física con los años",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/movilidad/a-almeria-le-prometieron-ave-ano-2005-ahora-sabemos-que-no-llegara-antes-2030",
+      "enlace": "https://www.xataka.com/medicina-y-salud/dormir-luz-deja-corazon-modo-estres-durante-toda-noche-asi-cambia-su-estructura-fisica-anos",
       "fecha": "06-12-2026"
     },
     {
-      "titulo": "Android Auto estrena la app oficial de YouTube, pero hay un motivo por el que no la puedes usar todavía",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/youtube-android-auto-app-oficial-disponibilidad/",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "WhatsApp da el paso que Meta llevaba años evitando: ya puede mezclar usuarios de otras aplicaciones en los mismos grupos",
+      "titulo": "Steve Wozniak, cofundador de Apple e ingeniero de hardware: \"Nunca confíes en un ordenador que no puedas tirar por la ventana\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/whatsapp-da-paso-que-meta-llevaba-anos-evitando-ya-puede-mezclar-usuarios-otras-aplicaciones-los-mismos-grupos_7070313_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/steve-wozniak-cofundador-apple-ingeniero-hardware-nunca-confies-un-ordenador-que-no-puedas-tirar-por-ventana_7059726_0.html",
       "fecha": "06-12-2026"
     },
     {
-      "titulo": "TikTok borra vídeos que animan a viajar en cayuco a Canarias tras un naufragio con más de 200 migrantes desaparecidos",
+      "titulo": "Los Pirineos esconden mucha más agua de la que aparece en los mapas: acabamos de descubrir cuántos lagos y charcas hay",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/tiktok-borra-videos-que-animan-a-viajar-cayuco-a-canarias-naufragio-200-migrantes-desaparecidos",
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/pirineos-esconden-mucha-agua-que-aparece-mapas-acabamos-descubrir-cuantos-lagos-charcas-hay",
       "fecha": "06-12-2026"
     },
     {
-      "titulo": "Los electricistas expertos coinciden en que debes pulsar este botón de tu cuadro eléctrico una vez al mes para evitar un susto",
+      "titulo": "Warren Buffett y sus consejos para pasar de soñar a actuar: \"Si arriesgas algo que es importante para ti por algo que no lo es, simplemente no tiene sentido\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/los-electricistas-expertos-coinciden-que-debes-pulsar-este-boton-tu-cuadro-electrico-una-vez-mes-para-evitar-un-susto_7062064_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/warren-buffett-sus-consejos-para-pasar-sonar-actuar-si-arriesgas-algo-que-es-importante-para-ti-por-algo-que-no-es-simplemente-no-tiene-sentido_7045974_0.html",
       "fecha": "06-12-2026"
     },
     {
-      "titulo": "El azafrán es uno de los cultivos más emblemáticos de La Mancha. Ahora afronta su gran crisis existencial",
+      "titulo": "Se suponía que la vivienda protegida debía democratizar el mercado. En Almería ya es tan cara que hay familias renunciando",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/azafran-uno-cultivos-emblematicos-mancha-ahora-afronta-su-gran-crisis-existencial",
+      "enlace": "https://www.xataka.com/magnet/se-suponia-que-vivienda-protegida-debia-democratizar-mercado-almeria-cara-que-hay-familias-renunciando",
       "fecha": "06-12-2026"
     },
     {
-      "titulo": "Bill Gates, cofundador de Microsoft, sobre el éxito, sin pelos en la lengua: \"Estudié de todo, nunca fui el mejor… Pero hoy, los mejores estudiantes de las grandes universidades son mis empleados\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/bill-gates-exceo-fundador-microsoft-millonario-idea-exito-estudie-todo-nunca-fui-mejor-pero-hoy-los-mejores-estudiantes-las-grandes-universidades-son-mis-empleados_6978157_0.html",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "Movistar y Vodafone tienen un regalo para sus clientes: canales premium gratis en Navidad",
+      "titulo": "Los parques eólicos marinos son gigantescos, están en mitad del océano y mantenerlos es un infierno. La solución pasa por enviar robots",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/telecomunicaciones/movistar-vodafone-tienen-regalo-para-sus-clientes-canales-premium-gratis-navidad",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "Ángel Blázquez, experto en ahorro energético: \"Un radiador de 2.000 W encendido seis horas al día son 90 euros al mes\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/angel-blazquez-experto-ahorro-energetico-radiador-2000w-encendido-seis-horas-dia-90-euros-mes_7066685_0.html",
+      "enlace": "https://www.xataka.com/energia/parques-eolicos-marinos-gigantescos-estan-mitad-oceano-mantenerlos-infierno-solucion-pasa-enviar-robots",
       "fecha": "06-12-2026"
     }
   ]
