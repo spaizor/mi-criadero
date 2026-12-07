@@ -1,109 +1,53 @@
 {
   "seccion": "ia",
-  "actualizado": "06-12-2026 16:09",
+  "actualizado": "07-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "El Clay Mathematics Institute ve «un momento de enorme significado histórico» en la prueba de Riemann, pero no pagará hasta que los humanos la entiendan",
-      "resumen": "El instituto califica así la prueba de la hipótesis de Riemann atribuida al matemático de Anthropic Levent Alpöge, verificada formalmente por la comunidad de Lean y Mathlib el 22 de noviembre de 2026. Aun así retiene el premio de un millón de dólares hasta que los matemáticos la comprendan y obtenga amplia aceptación, y anticipa una revisión «sin prisas» y ardua.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-      "fecha": "06-12-2026 14:00"
+      "titulo": "La startup de «vibe coding» Anything cierra su constructor de apps con IA un año después de valorarse en 100 millones",
+      "resumen": "Anything, fundada por Dhruv Amin y Marcus Lowe, desactivará su editor el 11 de diciembre de 2026, poco más de un año después de recaudar 11 millones de dólares a una valoración de 100 millones. El alojamiento de las apps termina el 4 de enero de 2027 y los usuarios tienen hasta el 4 de marzo para exportar sus proyectos; la empresa recomienda migrar a Replit. Su plataforma de agentes Skydive, lanzada en agosto, también cierra el 4 de enero, con reembolso de los créditos sin usar.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "fecha": "06-12-2026 22:42"
     },
     {
-      "titulo": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA; China no quiere seguirles",
-      "resumen": "OpenAI suspendió en septiembre el entrenamiento y la evaluación de sus modelos más capaces y destinó a la seguridad a una cuarta parte de sus ingenieros de producción, mientras Anthropic aplazó al menos hasta enero el preentrenamiento de su próximo modelo. Amodei calcula que EEUU aventaja a China en 6-12 meses y pide una espera legal de 60 a 90 días; en Hong Kong, Gao Wen replicó que «el desarrollo es primordial».",
+      "titulo": "El fiscal general Todd Blanche no cree que Nvidia haya cometido ningún delito",
+      "resumen": "Blanche dijo en varios programas dominicales, entre ellos «Meet the Press», que no hay pruebas de que Nvidia infrinja las leyes penales y que la considera una buena ciudadana corporativa. Sus palabras siguen a la comparecencia de Jensen Huang ante la Cámara y el Senado, donde Elizabeth Warren sugirió que mintió al Congreso. Sobre la ejecutiva de Megaspeed Alice Huang, dijo no saber si es espía y que Justicia investiga cómo llegan servidores a China.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "fecha": "06-12-2026 21:29"
+    },
+    {
+      "titulo": "Apple podría crear una App Store para agentes de IA",
+      "resumen": "Según Mark Gurman, de Bloomberg, Apple estudia ir más allá de una sección de extensiones para Siri y empaquetar apps con su propio agente de IA al que Siri pueda conectarse. Así actualizaría su modelo sin abandonar la App Store. Gurman lo califica de «enfoque heredado del software» y cita el HomeView, cuyo sistema es una mezcla de iOS, tvOS y CarPlay con rejilla de apps.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "fecha": "06-12-2026 20:11"
+    },
+    {
+      "titulo": "Richard Socher, CEO de Recursive: «No hay un camino para que la IA termine con la humanidad»",
+      "resumen": "Socher, cofundador de Recursive, habló de automejora recursiva en la Web Summit de Lisboa. Su startup, de exinvestigadores de Google DeepMind, OpenAI y Meta AI, ha creado Flint, un modelo de programación de 40.000 millones de parámetros que tardó tres meses y medio. Un artículo de MIT CSAIL citado muestra que GPT-6 Astra subió a Qwen3.5-0.8B del 7,9 % al 48,1 % en MATH-500, y Socher prevé el próximo gran avance el año que viene.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
-      "fecha": "06-12-2026 15:30"
-    },
-    {
-      "titulo": "Tidal eliminará unos 29 millones de canciones probablemente 100 % generadas por IA",
-      "resumen": "A partir del 9 de diciembre, la plataforma retirará todo lo que considere totalmente generado por IA, un proceso que durará un par de semanas. En los tres meses previos, cerca del 43 % de lo enviado se marcó como íntegramente IA (unas 85.000 canciones diarias) y el 96 % de esas pistas no se escuchaba.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "fecha": "06-12-2026 13:00"
-    },
-    {
-      "titulo": "Un mini-internet falso de menos de 20 dólares entrena agentes de investigación que superan a los entrenados en la web real",
-      "resumen": "Ai2 lanzó DR Tulu 2, un agente de 4.000 millones de parámetros que supera a rivales abiertos mayores en nueve de diez pruebas. Su entorno de búsqueda simulado costó 17,52 dólares frente a unos 4.548 con una API real, y los agentes entrenados en él promediaron 38,2 puntos contra 35,4; el modelo es abierto con licencia Apache 2.0.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-      "fecha": "06-12-2026 10:47"
-    },
-    {
-      "titulo": "Jonathan Oppenheim, sobre el supuesto avance de OpenAI en gravedad cuántica: «Es una afirmación falsa»",
-      "resumen": "El físico Venkatesa Chandrasekaran publicó en arXiv el 25 de noviembre una propuesta de cuantización de la gravedad desarrollada con GPT-6 Astra (unos 400 millones de tokens) y elogiada por Greg Brockman. Oppenheim, catedrático del University College de Londres, sostiene en su blog que no resuelve los problemas de la cuantización canónica ni establece una teoría cuántica de la gravedad.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciencia/jonathan-oppenheim-experto-gravedad-cuantica-advierte-sobre-supuesto-avance-openai-resolver-gran-problema-fisica-afirmacion-falsa_7068015_0.html",
-      "fecha": "06-12-2026 09:00"
-    },
-    {
-      "titulo": "Qué es Claude Ship, la nueva herramienta de Anthropic que revisa y aprueba código con poca intervención humana",
-      "resumen": "Claude Ship reúne varios agentes para automatizar lo que ocurre tras escribir código: revisar los cambios, corregir fallos y aprobar pull requests si se cumplen las condiciones del equipo. Consta de tres partes: Code Review, ya disponible, y dos más en beta, entre ellas PR Steward, que resuelve pruebas fallidas y conflictos.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/que-es-claude-ship-nueva-ia-anthropic-que-programa-sin-depender-tanto-los-humanos_7065316_0.html",
-      "fecha": "06-12-2026 07:15"
+      "enlace": "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad",
+      "fecha": "06-12-2026 16:30"
     }
   ],
   "titulares": [
     {
-      "titulo": "Con menos cobertura informativa, los usuarios de Claude piden más orientación para votar",
+      "titulo": "El fundador de Infosys dice que no contratar personal júnior por la IA es letal para el negocio",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "SNL parodia el «bipartisan whoopass» de la comparecencia de Jensen Huang en el Senado",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "fecha": "06-12-2026"
+    },
+    {
+      "titulo": "Por qué no conviene fiarse a ciegas de las predicciones de IA de Silicon Valley",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "El propio CEO de Pangram admite que la gente confía en su detector de IA más de lo debido",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "Los modelos de IA podrían estar construyendo la visión de Platón de un mundo factual compartido",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "Amanda Askell, la filósofa que enseña a pensar a la IA: “Con el tiempo, será un filósofo mucho mejor que yo, será mejor que yo en todos los aspectos de mi trabajo”",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/amanda-askell-filosofa-que-ensena-pensar-ia-con-tiempo-sera-un-filosofo-mucho-mejor-que-yo-sera-mejor-que-yo-todos-los-aspectos-mi-trabajo_7045455_0.html",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "OpenAI tiene mala pinta",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "OpenAI y Anthropic calman el miedo a la IA: reconocen fallos en la criptografía de Internet, pero niegan una amenaza inmediata",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/openai-anthropic-calman-miedo-ia-reconocen-fallos-criptografia-internet-pero-niegan-una-amenaza-inmediata_7070306_0.html",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "Brais Moure, programador y divulgador de tecnología, sobre la IA: \"No dejo de preguntarme si el desarrollo de software ha perdido una parte de su esencia que tanto me gustaba\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/brais-moure-programador-divulgador-tecnologia-sobre-ia-no-dejo-preguntarme-si-desarrollo-software-ha-perdido-una-parte-su-esencia-que-tanto-me-gustaba_7067532_0.html",
-      "fecha": "06-12-2026"
-    },
-    {
-      "titulo": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+      "enlace": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
       "fecha": "06-12-2026"
     }
   ]
