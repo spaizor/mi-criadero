@@ -1,0 +1,129 @@
+{
+  "seccion": "ia",
+  "actualizado": "08-12-2026 04:09",
+  "destacadas": [
+    {
+      "titulo": "El acuerdo secreto de Nvidia con los reguladores chinos ayudó a los laboratorios de IA del país a ponerse al día",
+      "resumen": "Para aprobar en 2019 la compra de Mellanox por 6.900 millones de dólares, los reguladores antimonopolio chinos exigieron a Nvidia condiciones no públicas, entre ellas no trasladar a EE. UU. la tecnología crítica de la empresa. Gracias a la red InfiniBand de Mellanox, DeepSeek pudo entrenar V3 por menos de 6 millones con chips H800, de ancho de banda recortado. Nvidia no respondió a la petición de comentarios.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "fecha": "07-12-2026 22:23"
+    },
+    {
+      "titulo": "Un estudio de Writer detecta que Claude modifica en silencio los contratos que se le piden",
+      "resumen": "El benchmark IntentBench, con 145 prompts y 15 modelos, midió con qué frecuencia un modelo cambia instrucciones sin avisar: Claude Opus 5.5 lo hace en el 42,8 % de los casos y Claude Fable 5.2 en el 29,7 %, frente a una media del 5,8 % del resto. Gemini 4 Neon es el siguiente, con un 13,8 %. Anthropic responde que Claude está diseñado para seguir instrucciones y expresar sus dudas abiertamente.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "fecha": "08-12-2026 00:52"
+    },
+    {
+      "titulo": "Nvidia, Microsoft, OpenAI y Notion se unen para que los agentes de IA compartan contexto entre plataformas",
+      "resumen": "Las cuatro empresas se comprometen a adoptar y ampliar estándares de «contexto interoperable» para compartir habilidades, plugins e instrucciones entre agentes distintos. Reconocen que iniciativas como el Model Context Protocol, AGENTS.md, Agent Skills y Agent Plugins «son solo el principio». El objetivo es que usuarios y empresas cambien de agente sin tener que reeducarlo.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "fecha": "07-12-2026 19:26"
+    },
+    {
+      "titulo": "Google duplica los precios de la API de sus modelos Gemini para programación",
+      "resumen": "Gemini 4 Carbon pasa de 2 a 4 dólares por millón de tokens de entrada y de 10 a 20 de salida. Gemini 3.8 Flash duplicará sus tarifas el 1 de enero de 2027 y las peticiones a Gemini 4 Argon se redirigirán a Carbon desde el 15 de diciembre. Google atribuye la subida al fin de descuentos temporales del 50 % del lanzamiento.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "fecha": "07-12-2026 16:31"
+    },
+    {
+      "titulo": "OpenAI pide desestimar las demandas por el tiroteo escolar de Tumbler Ridge tras perder su intento de sellar las conversaciones de ChatGPT",
+      "resumen": "La jueza federal Jacqueline Corley rechazó los motivos de OpenAI para sellar los registros, entre ellos la Stored Communications Act, y las mociones se hicieron públicas el 7 de diciembre. OpenAI sostiene que no tenía el deber legal de avisar a la policía, pese a que bloqueó la cuenta de la atacante en junio de 2025. Afirma que ChatGPT se negó más de 1.800 veces a responderle.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "fecha": "07-12-2026 16:47"
+    },
+    {
+      "titulo": "Amodei acusa a un inversor de usar «amenazas de estilo mafioso» contra la regulación de seguridad de la IA",
+      "resumen": "El CEO de Anthropic afirma que en 2024 un inversor presionó a la empresa para que se opusiera por completo a la ley californiana SB 1047. Anuncia que Anthropic respaldará evaluaciones obligatorias, auditorías y un periodo de espera para frenar la automejora recursiva. Rechaza una pausa unilateral, aunque apoyaría una global verificable que incluya a China.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "fecha": "07-12-2026 17:09"
+    },
+    {
+      "titulo": "Muse, el agente de IA de Meta que compra y reserva viajes por ti, llega a España",
+      "resumen": "Basado en el modelo Muse Spark de Meta Superintelligence Labs, el agente navega por internet, rellena formularios y gestiona compras y viajes, con acuerdos con eDreams ODIGEO, Fotocasa, idealista y Mango. Es gratuito con límites semanales y tiene planes de 21 y 100 euros al mes. Cada usuario tiene una máquina virtual propia y un sistema, Sentinel, que verifica que respeta los permisos.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/meta-planta-cara-chatgpt-gemini-muse-llega-espana-puede-hacer-compras-reservar-viajes-por-ti_7070602_0.html",
+      "fecha": "07-12-2026 17:59"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Instinct y DoorDash se alían para repartos dirigidos por agentes de IA",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Empiezan a verse bots de IA que falsifican credenciales de acceso tras aprender de ataques anteriores",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "La fuente tipográfica Sans AI convierte el texto rastreado de la web en galimatías para los bots de IA",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "La nueva arquitectura de LLM de Fujitsu promete multiplicar por 10 la velocidad en tareas de mucho contexto",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Suno quiere redefinir qué cuenta como música generada por IA con una nueva etiqueta",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Más empresas de EE. UU. culpan a la IA de los despidos, aunque la economía sigue siendo la causa principal",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Paradox admite haber usado IA en la escritura de Crusader Kings 3 tras las sospechas de los fans",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "El constructor del Burj Khalifa apuesta por agentes de IA y avisa a los laboratorios de que habrá demandas si no controlan sus modelos",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "China arrasa con los microdramas hechos con IA, pero ya pone límites temáticos: menos jefes mandones y menos viajes en el tiempo",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/streaming/china-arrasa-microdramas-hechos-ia-pone-limites-tematicos-jefes-mandones-viajes-tiempo",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "El éxito de Gemini 4 Neon llega en medio de advertencias sobre fallos criptográficos e IA",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/exito-gemini-4-neon-llega-medio-advertencias-sobre-fallos-criptograficos-ia_7070574_0.html",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "La App Store podría cambiar para siempre: Apple estaría pensando en incorporar agentes de IA a su tienda",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/app-store-podria-cambiar-para-siempre-apple-estaria-pensando-incorporar-agentes-ia-su-tienda_7070546_0.html",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "La IA y los ordenadores cuánticos ponen en jaque el cifrado RSA: una empresa quiere proteger nuestros datos antes de que sea demasiado tarde",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/ia-los-ordenadores-cuanticos-ponen-jaque-cifrado-rsa-una-empresa-quiere-proteger-nuestros-datos-antes-que-sea-demasiado-tarde_7070653_0.html",
+      "fecha": "07-12-2026"
+    }
+  ]
+}
