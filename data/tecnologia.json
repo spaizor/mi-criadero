@@ -1,195 +1,213 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "07-12-2026 15:11",
+  "actualizado": "08-12-2026 03:11",
   "destacadas": [
     {
-      "titulo": "SpaceX y Tesla abandonan su fusión por no ponerse de acuerdo en cuánto vale Tesla",
-      "resumen": "Tesla comunicó en un registro regulatorio que los comités especiales de ambas compañías, creados hace unos dos meses, no lograron acordar las condiciones, sobre todo la valoración, y dan por terminadas las conversaciones. En octubre valían unos 2 billones de dólares (SpaceX) y 1,5 billones (Tesla); el viernes, 1,8 y 1,62 billones. Las acciones de Tesla caían más de un 9 % antes de la apertura y las de SpaceX se mantenían estables.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-      "fecha": "07-12-2026 14:20"
+      "titulo": "La brecha de DoorDash afecta a más de 273 millones de clientes, según Have I Been Pwned",
+      "resumen": "Troy Hunt obtuvo una copia de los datos robados en un ataque de noviembre: nombres, correos, teléfonos y direcciones de entrega de más de 273 millones de clientes. DoorDash afirma que los atacantes usaron herramientas de IA, ha cortado el acceso y parcheado los sistemas, pero no ha precisado la vulnerabilidad ni cuántas personas ha notificado. Es su segunda brecha conocida, tras la de 2019 con 4,9 millones de registros.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "fecha": "07-12-2026 15:33"
     },
     {
-      "titulo": "Un ciberataque paraliza la red mundial de fábricas de LG que suministran baterías a Tesla, GM y Hyundai",
-      "resumen": "LG Energy Solution suspendió la producción en todas sus plantas tras detectar un ciberataque externo en la madrugada del domingo 6 de diciembre y desconectó sus redes de forma preventiva. El lunes, siete de sus 15 instalaciones ya habían reanudado la actividad, sin fecha para la recuperación completa. Un analista de Samsung Securities calcula una pérdida de unos 33 millones de dólares diarios en su negocio de almacenamiento energético.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/ciberataque-paraliza-fabricas-mundiales-lg-que-proveen-baterias-a-tesla-gm-hyundai",
-      "fecha": "07-12-2026 09:51"
+      "titulo": "Una cadena de fallos de gravedad máxima en TeamViewer permite ejecutar código remoto sin autenticarse",
+      "resumen": "La vulnerabilidad CVE-2026-125690 puntúa 10 sobre 10 en CVSS y afecta a TeamViewer Remote, Tensor y ONE. El boletín TV-2026-1017 pide actualizar de inmediato y retiene los detalles técnicos hasta que se instale el parche; por ahora no hay indicios de explotación. Como medida provisional, los dispositivos vulnerables solo aceptan conexiones de socios ya establecidos.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+      "fecha": "07-12-2026 20:02"
     },
     {
-      "titulo": "Starlink V4 promete multiplicar por diez la capacidad de V3 y Musk ya habla de superar a los cables submarinos",
-      "resumen": "Elon Musk escribió en X que Starlink V4 «debería poder batir al cable submarino», en respuesta al consejero delegado de JPMorgan, Jamie Dimon, que quería probarlo como respaldo. Según Musk, V4 llevaría láseres de 10 Tbps frente a los 100 Gbps actuales y una flota de hasta 100.000 satélites, aunque antes matizó que exigiría satélites más pequeños y cercanos. Hoy hay 11.207 satélites en órbita y V4 no tiene fecha ni especificaciones confirmadas.",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/redes/starlink-capacidad-cables-submarinos-elon-musk/",
-      "fecha": "07-12-2026 14:00"
+      "titulo": "Blue Origin levanta más de 10.000 millones de dólares en su primera ronda externa",
+      "resumen": "La ronda Serie A, liderada por Coatue y el propio Jeff Bezos, valora la compañía en más de 140.000 millones de dólares. Participan Accel, Fidelity, Goldman Sachs, JPMorgan, Khosla Ventures, Amazon, Nvidia y OpenAI, entre otros. El dinero irá al programa New Glenn, cuyo cohete explotó en una prueba en mayo y cuyo próximo lanzamiento se ha retrasado a 2027.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "fecha": "07-12-2026 19:37"
     },
     {
-      "titulo": "Europa aprueba nuevas reglas para fusiones: qué cambia para Movistar, Orange, Vodafone y Digi",
-      "resumen": "La Comisión Europea aprobó nuevas directrices de control de fusiones que sustituyen a las de 2004 y 2008, la mayor reforma en veinte años. Su primera prueba será la compra de SFR en Francia por 20.350 millones de euros por Orange, Bouygues y Free, con resolución prevista a comienzos de 2027. En España, una hipotética fusión Telefónica-Vodafone superaría el 45 % del mercado.",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/europa-nuevas-reglas-fusiones-movistar-orange-vodafone/",
-      "fecha": "07-12-2026 15:00"
-    },
-    {
-      "titulo": "El «Chips for China» de Jensen Huang: Nvidia retrasa su informe trimestral y el Congreso publica sus declaraciones",
-      "resumen": "Nvidia no pudo presentar a tiempo su informe trimestral a la SEC por «debilidades materiales» en sus controles internos, y el Congreso publicó las transcripciones de Huang a puerta cerrada, con 138 «no recuerdo». Senadores de ambos partidos piden citaciones a miembros del consejo y una remisión penal, mientras la acción cae cerca de un 40 % en un mes. El fiscal general dice no tener pruebas de delito.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
-      "fecha": "07-12-2026 12:00"
-    },
-    {
-      "titulo": "China completa el diseño del CR450 tras 600.000 km de pruebas y aspira al tren más rápido del mundo en servicio",
-      "resumen": "China State Railway Group anunció el 5 de diciembre que el diseño del CR450 está completo tras 70 ensayos de tipo y 600.000 km de evaluación de dos prototipos. Aspira a 400 km/h comerciales frente a los 350 del CR400, con un 10 % menos de peso y un 22 % menos de resistencia al avance. No hay fecha de servicio; en 2025 uno de los trenes llegó a 453 km/h.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/movilidad/china-completa-diseno-cr450-600-000-km-pruebas-aspira-a-tener-tren-rapido-mundo-servicio",
-      "fecha": "07-12-2026 12:57"
-    },
-    {
-      "titulo": "Windows 11 dice adiós a Apple FireWire y a más tecnologías antiguas",
-      "resumen": "Microsoft dejará de desarrollar soporte en Windows 11 para IEEE 1394 (FireWire, i.LINK) y para los controladores heredados de USB 1.1 y USB 2 (EHCI, OHCI y UHCI). Los drivers actuales seguirán funcionando hasta su retirada definitiva, para la que aún no hay fecha.",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/software/windows-11-dice-adios-a-apple-firewire-y-se-despide-de-mas-tecnologias-antiguas/",
-      "fecha": "07-12-2026 12:00"
-    },
-    {
-      "titulo": "Por qué tus próximos neumáticos podrían tener Bluetooth: el Cyber Tire de Pirelli",
-      "resumen": "Pirelli integra en la banda de rodadura módulos Bluetooth de baja energía de unos 14 gramos, con batería que dura lo que el neumático. En pruebas en Las Vegas Motor Speedway redujo 8,5 pies la frenada desde 50 mph de un Mercedes-AMG GT63 S. Se fabricarán en Rome (Georgia) y el sensor podría añadir entre 30 y 50 dólares por neumático.",
+      "titulo": "El pacto de Nvidia con el regulador chino fue más profundo de lo que Huang admitió ante el Senado",
+      "resumen": "Para comprar Mellanox en 2020, Pekín impuso a Nvidia siete condiciones, dos de ellas nunca publicadas: seguir suministrando GPU a China y mantener a los ingenieros de Mellanox en Israel. Según CBS News y el testimonio del asesor jurídico Tim Teter, en 2025 el regulador SAMR abrió una investigación por presunto incumplimiento. Huang había descrito el acuerdo como «no público» y no como secreto.",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/",
-      "fecha": "07-12-2026 13:30"
+      "enlace": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
+      "fecha": "08-12-2026 00:08"
+    },
+    {
+      "titulo": "The New York Times compra Letterboxd por unos 304 millones de euros",
+      "resumen": "El acuerdo se pagará en efectivo a Tiny Ltd y a los cofundadores y se cerrará en el primer trimestre de 2027, tras las autorizaciones regulatorias. Letterboxd seguirá como producto independiente, gratuito con publicidad y con suscripciones opcionales, y mantiene su sede en Auckland. Desde 2023 pasó de 10 a 35 millones de miembros y multiplicó sus ingresos por 3,8.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/letterboxd-cambia-dueno-the-new-york-times-compra-popular-red-social-los-amantes-cine_7070618_0.html",
+      "fecha": "07-12-2026 20:18"
+    },
+    {
+      "titulo": "La NASA publica las primeras siete imágenes del telescopio espacial Nancy Grace Roman",
+      "resumen": "Incluyen una imagen de 10 gigapíxeles del centro de la Vía Láctea, otra de mil millones de píxeles del complejo de la Nebulosa de Carina y la primera vista panorámica en alta resolución de la galaxia Fornax A. El administrador Jared Isaacman dijo que el telescopio, lanzado en agosto, podría revelar más de 100.000 exoplanetas nuevos. Sus sondeos buscarán también pistas sobre energía y materia oscuras.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "fecha": "08-12-2026 00:46"
+    },
+    {
+      "titulo": "Exchange recibe otra mitigación de emergencia mientras se explota un fallo sin parche",
+      "resumen": "Los atacantes explotan CVE-2026-145693, un XSS crítico en Exchange Server Subscription Edition que permite leer o enviar correo desde la sesión de Outlook web de la víctima con un mensaje manipulado. Microsoft ofrece una mitigación mediante su servicio Exchange Emergency Mitigation, sin parche ni fecha, con efectos secundarios en calendarios de OWA. Exchange 2016 y 2019 quedan permanentemente vulnerables; Exchange Online no está afectado.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998",
+      "fecha": "07-12-2026 18:03"
+    },
+    {
+      "titulo": "HarmonyOS supera los 100 millones de dispositivos, pero ahora llega lo difícil",
+      "resumen": "El sistema de Huawei alcanzó los 100 millones de dispositivos el 24 de noviembre entre móviles, tablets y ordenadores, con más de 460.000 aplicaciones y 12 millones de desarrolladores registrados. Según Counterpoint, superó a iOS en China a finales de 2024. Eric Xu afirmó que sin las sanciones de EE. UU. «no existiría HarmonyOS».",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/huawei-tiene-100-millones-dispositivos-android-ios-ahora-viene-verdaderamente-dificil",
+      "fecha": "07-12-2026 17:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "¿Recuerdas la semana en que el cielo se caía porque el cifrado estaba a punto de romperse? No era para tanto",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
-      "fecha": "07-12-2026"
+      "titulo": "Lego empieza a enviar piezas impresas en 3D, como la caja de engranajes de un reloj funcional",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "fecha": "08-12-2026"
     },
     {
-      "titulo": "La mayoría de los británicos desconoce el apagado de la telefonía fija en enero",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957",
-      "fecha": "07-12-2026"
+      "titulo": "Confirmado: el precio de 1.300 dólares de la consola portátil de Acer en Best Buy era demasiado bueno para ser verdad",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "fecha": "08-12-2026"
     },
     {
-      "titulo": "La escasez de hardware lleva a Docusign a pasar 300 TB de servidores propios a la nube",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896",
-      "fecha": "07-12-2026"
-    },
-    {
-      "titulo": "Linus Torvalds planea «arrastrar los pies» con el próximo kernel por su «hibernación navideña»",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/os-platforms/2026/12/07/linus-torvalds-plans-to-drag-my-feet-on-next-kernel-due-to-holiday-food-coma-hibernation-mode/5314887",
-      "fecha": "07-12-2026"
-    },
-    {
-      "titulo": "VMware demanda a Rimini Street por presuntos incumplimientos de licencia",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/virtualization/2026/12/07/vmware-sues-rimini-street-for-alleged-license-breaches/5314878",
-      "fecha": "07-12-2026"
-    },
-    {
-      "titulo": "La forma más fácil de añadir una pantalla CarPlay a tu moto",
+      "titulo": "Ya no tendrás que prepararte para reiniciar tras una actualización de Windows 11",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2335134/add-carplay-screen-motorcycle-easiest-way/",
+      "enlace": "https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "El CEO de Allstate dice que la caída tecnológica generalizada fue «necesaria» y «intencionada»",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Tres formas de personalizar la pantalla de bloqueo del iPhone en iOS 27",
+      "titulo": "California ordena a las operadoras publicar mapas precisos de intensidad de señal",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "El foro de War Thunder, famoso por filtrar secretos gubernamentales, cierra",
+      "fuente": "404 Media",
+      "enlace": "https://www.404media.co/war-thunder-shutting-down/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Google paga 75.000 dólares por ejecutar código a través de formularios de comentarios",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "La CPU de 52 núcleos que se rumorea de Intel podría batir a AMD en su propio terreno",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/",
+      "enlace": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Astrónomos publican el mapa 3D más detallado de la Vía Láctea",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+      "titulo": "Wing y DoorDash aceleran mientras el reparto con drones se vuelve corriente",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "ICE admite que suspendió una formación que sus altos cargos juraron que se impartía",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
+      "titulo": "Reddit endurece el acceso de los adolescentes al chat y al contenido para adultos",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Amancio Ortega supera a Bernard Arnault y cierra el año con mucho que celebrar: convertirse en la mayor fortuna de Europa",
+      "titulo": "Los libros de Kindle tendrán su versión del comentario del director con «Author Notes»",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Las «llaves del reino» de HashiCorp habrían sido robadas en un asalto a GitHub",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "China ha entregado un barco con seis velas que parecen chimeneas. Es una forma muy ingeniosa de aprovechar el viento",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/amancio-ortega-supera-a-bernard-arnault-cierra-ano-mucho-que-celebrar-convertirse-mayor-fortuna-europa",
+      "enlace": "https://www.xataka.com/movilidad/china-ha-entregado-barco-seis-velas-que-parecen-chimeneas-forma-muy-ingeniosa-aprovechar-viento",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Movistar Plus lo confirma: La Bola Negra llegará el próximo 1 de enero a la plataforma",
+      "titulo": "Pagar por 2 Gbps de fibra puede ser tirar el dinero si tu casa no está preparada para aprovecharlos",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/streaming-tv/movistar-plus-la-bola-negra-1-enero/",
+      "enlace": "https://www.adslzone.net/noticias/redes/fibra-gbps-requisitos-aprovechar-velocidad/",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Bill Gates, sobre la importancia del profesor en la educación: \"La tecnología es solo una herramienta, para conseguir que los niños trabajen juntos y motivarlos, el profesor es lo más importante\"",
+      "titulo": "Ni Android ni iOS: el móvil que quiere acabar con tu dependencia del smartphone estrena su propia tienda de aplicaciones",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/bill-gates-sobre-importancia-profesor-educacion-tecnologia-es-solo-una-herramienta-para-conseguir-que-los-ninos-trabajen-juntos-motivarlos-profesor-es-mas-importante_7059725_0.html",
+      "enlace": "https://computerhoy.20minutos.es/moviles/ni-android-ni-ios-movil-que-quiere-acabar-con-tu-dependencia-smartphone-estrena-su-propia-tienda-aplicaciones_7070666_0.html",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Esta tele MiniLED es enorme (85 pulgadas) y está casi a mitad de precio. Es ideal para cine o gaming y su panel es antirreflejos",
+      "titulo": "Aldi trae, el miércoles 9 de diciembre, una mochila de cabina de 27,5 litros por 14,99 euros pensada para viajar sin facturar",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/esta-tele-miniled-enorme-85-pulgadas-esta-casi-a-mitad-precio-ideal-para-cine-gaming-su-panel-antirreflejos",
+      "enlace": "https://www.xataka.com/seleccion/aldi-trae-miercoles-9-diciembre-mochila-cabina-27-5-litros-14-99-euros-pensada-para-viajar-facturar",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Android Auto estrena una función para controlar el motor del coche, detectar fallos y recibir alertas por voz",
+      "titulo": "Cuánto tarda en llegar una multa de radar y cuándo prescribe",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/android-auto-cuadro-mandos-motor-avisos-voz-fuelbeat/",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/multa-radar-cuanto-tarda-prescribe/",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Si ves estos dos iconos de WiFi en tu móvil, enhorabuena: tienes activado el \"baby WiFi\" y eso es algo bueno",
+      "titulo": "Windows 11 acaba con uno de sus errores más desesperantes: por fin te dirá qué programa impide borrar una carpeta",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/dos-iconos-wifi-movil-pantalla-smartphone-movil-android-significado-1487414_6660935_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/windows-11-acaba-con-uno-sus-errores-mas-desesperantes-por-fin-te-dira-que-programa-impide-borrar-una-carpeta_7070544_0.html",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "El \"efecto halo\": los votos a los partidos anti-inmigración no aumentan en las zonas con más población migrante",
+      "titulo": "El problema de los ultraprocesados no es solo lo que llevan, sino cómo se fabrican: así es como engañan al cerebro",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/efecto-halo-votos-a-partidos-anti-inmigracion-no-aumentan-zonas-poblacion-migrante",
+      "enlace": "https://www.xataka.com/medicina-y-salud/problema-ultraprocesados-no-solo-que-llevan-sino-como-se-fabrican-asi-como-enganan-al-cerebro",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Ya puedes enviar Bizum desde España a más países: Bulgaria se suma e Italia llegará pronto",
+      "titulo": "Digi explica por qué puedes perder calidad en tus llamadas WiFi pese a tener buena cobertura",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/fintech/bizum-bulgaria-enviar-dinero-movil-cinco-paises/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-vowifi-calidad-llamadas-ancho-banda/",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Pocos lo saben, pero Microsoft incluyó el Buscaminas en Windows por una razón oculta que nada tiene que ver con el juego",
+      "titulo": "Hackers roban más de 165.000 registros de clientes y 257.000 fotografías de hogares de una compañía global de seguros",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/pocos-saben-pero-microsoft-incluyo-buscaminas-windows-por-una-razon-oculta-que-nada-tiene-que-ver-con-juego_7063104_0.html",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/hackers-roban-mas-165-000-registros-clientes-257-000-fotografias-hogares-una-compania-global-seguros_7070576_0.html",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Estos auriculares son de Sony y cuestan 89 euros. Son muy cómodos y nunca han estado más baratos",
+      "titulo": "Lidl pone a la venta hoy un palomitero dos en uno con brazo agitador eléctrico por menos de 25 euros",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/estos-auriculares-sony-cuestan-89-euros-muy-comodos-nunca-han-estado-baratos",
+      "enlace": "https://www.xataka.com/seleccion/lidl-pone-a-venta-hoy-palomitero-dos-uno-brazo-agitador-electrico-25-euros",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "DIGI amplía la cobertura de su fibra de 2 Gbps a nuevos hogares que hasta ahora no podían contratarla",
+      "titulo": "¿Es buena idea cerrar algunos radiadores para ahorrar en la calefacción?",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/fintech/cerrar-radiadores-ahorrar-calefaccion/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "¿Elon Musk quiere fusionar Tesla con SpaceX? La verdad tras los rumores",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/digi-amplia-cobertura-fibra-2-gbps-nuevos-hogares-hasta-ahora-no-podian-contratarla_7067580_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/elon-musk-quiere-fusionar-tesla-con-spacex-verdad-tras-los-rumores_7070573_0.html",
       "fecha": "07-12-2026"
     },
     {
-      "titulo": "Controlar tus cortinas a distancia es muy sencillo con este invento fácil de instalar y sin obras",
+      "titulo": "En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/controlar-tus-cortinas-a-distancia-muy-sencillo-este-invento-facil-instalar-obras",
-      "fecha": "07-12-2026"
-    },
-    {
-      "titulo": "Salvador Orellana, experto electricista: \"La nueva normativa en España va a obligar a cambiar el cuadro eléctrico de las viviendas\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/salvador-orellana-experto-electricista-nueva-normativa-espana-va-obligar-cambiar-cuadro-electrico-las-viviendas_7069221_0.html",
+      "enlace": "https://www.xataka.com/magnet/1968-francia-perdio-submarino-52-hombres-51-anos-despues-pista-para-encontrarlo-tenian-delante-primer-dia",
       "fecha": "07-12-2026"
     }
   ]

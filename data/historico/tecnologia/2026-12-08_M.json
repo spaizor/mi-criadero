@@ -1,0 +1,214 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "08-12-2026 03:11",
+  "destacadas": [
+    {
+      "titulo": "La brecha de DoorDash afecta a más de 273 millones de clientes, según Have I Been Pwned",
+      "resumen": "Troy Hunt obtuvo una copia de los datos robados en un ataque de noviembre: nombres, correos, teléfonos y direcciones de entrega de más de 273 millones de clientes. DoorDash afirma que los atacantes usaron herramientas de IA, ha cortado el acceso y parcheado los sistemas, pero no ha precisado la vulnerabilidad ni cuántas personas ha notificado. Es su segunda brecha conocida, tras la de 2019 con 4,9 millones de registros.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "fecha": "07-12-2026 15:33"
+    },
+    {
+      "titulo": "Una cadena de fallos de gravedad máxima en TeamViewer permite ejecutar código remoto sin autenticarse",
+      "resumen": "La vulnerabilidad CVE-2026-125690 puntúa 10 sobre 10 en CVSS y afecta a TeamViewer Remote, Tensor y ONE. El boletín TV-2026-1017 pide actualizar de inmediato y retiene los detalles técnicos hasta que se instale el parche; por ahora no hay indicios de explotación. Como medida provisional, los dispositivos vulnerables solo aceptan conexiones de socios ya establecidos.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+      "fecha": "07-12-2026 20:02"
+    },
+    {
+      "titulo": "Blue Origin levanta más de 10.000 millones de dólares en su primera ronda externa",
+      "resumen": "La ronda Serie A, liderada por Coatue y el propio Jeff Bezos, valora la compañía en más de 140.000 millones de dólares. Participan Accel, Fidelity, Goldman Sachs, JPMorgan, Khosla Ventures, Amazon, Nvidia y OpenAI, entre otros. El dinero irá al programa New Glenn, cuyo cohete explotó en una prueba en mayo y cuyo próximo lanzamiento se ha retrasado a 2027.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "fecha": "07-12-2026 19:37"
+    },
+    {
+      "titulo": "El pacto de Nvidia con el regulador chino fue más profundo de lo que Huang admitió ante el Senado",
+      "resumen": "Para comprar Mellanox en 2020, Pekín impuso a Nvidia siete condiciones, dos de ellas nunca publicadas: seguir suministrando GPU a China y mantener a los ingenieros de Mellanox en Israel. Según CBS News y el testimonio del asesor jurídico Tim Teter, en 2025 el regulador SAMR abrió una investigación por presunto incumplimiento. Huang había descrito el acuerdo como «no público» y no como secreto.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
+      "fecha": "08-12-2026 00:08"
+    },
+    {
+      "titulo": "The New York Times compra Letterboxd por unos 304 millones de euros",
+      "resumen": "El acuerdo se pagará en efectivo a Tiny Ltd y a los cofundadores y se cerrará en el primer trimestre de 2027, tras las autorizaciones regulatorias. Letterboxd seguirá como producto independiente, gratuito con publicidad y con suscripciones opcionales, y mantiene su sede en Auckland. Desde 2023 pasó de 10 a 35 millones de miembros y multiplicó sus ingresos por 3,8.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/letterboxd-cambia-dueno-the-new-york-times-compra-popular-red-social-los-amantes-cine_7070618_0.html",
+      "fecha": "07-12-2026 20:18"
+    },
+    {
+      "titulo": "La NASA publica las primeras siete imágenes del telescopio espacial Nancy Grace Roman",
+      "resumen": "Incluyen una imagen de 10 gigapíxeles del centro de la Vía Láctea, otra de mil millones de píxeles del complejo de la Nebulosa de Carina y la primera vista panorámica en alta resolución de la galaxia Fornax A. El administrador Jared Isaacman dijo que el telescopio, lanzado en agosto, podría revelar más de 100.000 exoplanetas nuevos. Sus sondeos buscarán también pistas sobre energía y materia oscuras.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "fecha": "08-12-2026 00:46"
+    },
+    {
+      "titulo": "Exchange recibe otra mitigación de emergencia mientras se explota un fallo sin parche",
+      "resumen": "Los atacantes explotan CVE-2026-145693, un XSS crítico en Exchange Server Subscription Edition que permite leer o enviar correo desde la sesión de Outlook web de la víctima con un mensaje manipulado. Microsoft ofrece una mitigación mediante su servicio Exchange Emergency Mitigation, sin parche ni fecha, con efectos secundarios en calendarios de OWA. Exchange 2016 y 2019 quedan permanentemente vulnerables; Exchange Online no está afectado.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998",
+      "fecha": "07-12-2026 18:03"
+    },
+    {
+      "titulo": "HarmonyOS supera los 100 millones de dispositivos, pero ahora llega lo difícil",
+      "resumen": "El sistema de Huawei alcanzó los 100 millones de dispositivos el 24 de noviembre entre móviles, tablets y ordenadores, con más de 460.000 aplicaciones y 12 millones de desarrolladores registrados. Según Counterpoint, superó a iOS en China a finales de 2024. Eric Xu afirmó que sin las sanciones de EE. UU. «no existiría HarmonyOS».",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/huawei-tiene-100-millones-dispositivos-android-ios-ahora-viene-verdaderamente-dificil",
+      "fecha": "07-12-2026 17:00"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Lego empieza a enviar piezas impresas en 3D, como la caja de engranajes de un reloj funcional",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Confirmado: el precio de 1.300 dólares de la consola portátil de Acer en Best Buy era demasiado bueno para ser verdad",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Ya no tendrás que prepararte para reiniciar tras una actualización de Windows 11",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "El CEO de Allstate dice que la caída tecnológica generalizada fue «necesaria» y «intencionada»",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "California ordena a las operadoras publicar mapas precisos de intensidad de señal",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "El foro de War Thunder, famoso por filtrar secretos gubernamentales, cierra",
+      "fuente": "404 Media",
+      "enlace": "https://www.404media.co/war-thunder-shutting-down/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Google paga 75.000 dólares por ejecutar código a través de formularios de comentarios",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "La CPU de 52 núcleos que se rumorea de Intel podría batir a AMD en su propio terreno",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Wing y DoorDash aceleran mientras el reparto con drones se vuelve corriente",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Reddit endurece el acceso de los adolescentes al chat y al contenido para adultos",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Los libros de Kindle tendrán su versión del comentario del director con «Author Notes»",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Las «llaves del reino» de HashiCorp habrían sido robadas en un asalto a GitHub",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "China ha entregado un barco con seis velas que parecen chimeneas. Es una forma muy ingeniosa de aprovechar el viento",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/movilidad/china-ha-entregado-barco-seis-velas-que-parecen-chimeneas-forma-muy-ingeniosa-aprovechar-viento",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Pagar por 2 Gbps de fibra puede ser tirar el dinero si tu casa no está preparada para aprovecharlos",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/redes/fibra-gbps-requisitos-aprovechar-velocidad/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Ni Android ni iOS: el móvil que quiere acabar con tu dependencia del smartphone estrena su propia tienda de aplicaciones",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/ni-android-ni-ios-movil-que-quiere-acabar-con-tu-dependencia-smartphone-estrena-su-propia-tienda-aplicaciones_7070666_0.html",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Aldi trae, el miércoles 9 de diciembre, una mochila de cabina de 27,5 litros por 14,99 euros pensada para viajar sin facturar",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seleccion/aldi-trae-miercoles-9-diciembre-mochila-cabina-27-5-litros-14-99-euros-pensada-para-viajar-facturar",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Cuánto tarda en llegar una multa de radar y cuándo prescribe",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/multa-radar-cuanto-tarda-prescribe/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Windows 11 acaba con uno de sus errores más desesperantes: por fin te dirá qué programa impide borrar una carpeta",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/windows-11-acaba-con-uno-sus-errores-mas-desesperantes-por-fin-te-dira-que-programa-impide-borrar-una-carpeta_7070544_0.html",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "El problema de los ultraprocesados no es solo lo que llevan, sino cómo se fabrican: así es como engañan al cerebro",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/medicina-y-salud/problema-ultraprocesados-no-solo-que-llevan-sino-como-se-fabrican-asi-como-enganan-al-cerebro",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Digi explica por qué puedes perder calidad en tus llamadas WiFi pese a tener buena cobertura",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-vowifi-calidad-llamadas-ancho-banda/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Hackers roban más de 165.000 registros de clientes y 257.000 fotografías de hogares de una compañía global de seguros",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/hackers-roban-mas-165-000-registros-clientes-257-000-fotografias-hogares-una-compania-global-seguros_7070576_0.html",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "Lidl pone a la venta hoy un palomitero dos en uno con brazo agitador eléctrico por menos de 25 euros",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seleccion/lidl-pone-a-venta-hoy-palomitero-dos-uno-brazo-agitador-electrico-25-euros",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "¿Es buena idea cerrar algunos radiadores para ahorrar en la calefacción?",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/fintech/cerrar-radiadores-ahorrar-calefaccion/",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "¿Elon Musk quiere fusionar Tesla con SpaceX? La verdad tras los rumores",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/elon-musk-quiere-fusionar-tesla-con-spacex-verdad-tras-los-rumores_7070573_0.html",
+      "fecha": "07-12-2026"
+    },
+    {
+      "titulo": "En 1968, Francia perdió un submarino con 52 hombres. 51 años después, la pista para encontrarlo la tenían delante desde el primer día",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/1968-francia-perdio-submarino-52-hombres-51-anos-despues-pista-para-encontrarlo-tenian-delante-primer-dia",
+      "fecha": "07-12-2026"
+    }
+  ]
+}
