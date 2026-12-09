@@ -1,0 +1,129 @@
+{
+  "seccion": "ia",
+  "actualizado": "09-12-2026 04:09",
+  "destacadas": [
+    {
+      "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+      "resumen": "Brad Smith, presidente de Microsoft, presentó una propuesta de cinco puntos para que el Congreso de EE. UU. apruebe en el primer semestre de 2027 una ley bipartidista de seguridad de la IA. Plantea prohibir capacidades como la automejora recursiva sin control humano efectivo y exigir evaluaciones gubernamentales obligatorias antes de lanzar modelos punteros. También propone que los proveedores de nube verifiquen la identidad de quienes accedan a IA de alto riesgo o contraten grandes cantidades de cómputo, al estilo de la banca.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+      "fecha": "08-12-2026 21:00"
+    },
+    {
+      "titulo": "Google lanza Nano Banana 3, un modelo de imagen con capas y edición no destructiva para competir con Photoshop",
+      "resumen": "El modelo separa una imagen en capas, crea fondos transparentes, aísla sujetos como iconos o pegatinas y exporta SVG con texto editable; permite editar objetos tocando, dibujando o escribiendo sin alterar el resto. Está disponible en la app de Gemini, Búsqueda y Antigravity, y en Docs, Slides y Flow para suscriptores Pro y Ultra. Google asegura que los modelos Nano Banana han generado más de 50.000 millones de imágenes y que todas llevan marca SynthID.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "fecha": "08-12-2026 18:00"
+    },
+    {
+      "titulo": "Anthropic prohíbe el criptoanálisis con Claude mientras su propio matemático anuncia avances en teoría de números",
+      "resumen": "La política de uso de Anthropic veta ahora usar Claude para romper cifrado de uso extendido; los filtros ampliados afectan a Opus 5.5, Fable 5.2 y Mythos 5.2 y tocarían a menos del 0,006 % de las sesiones de Opus. Según el NYT, Anthropic halló en octubre una debilidad en la criptografía de curva elíptica y OpenAI la replicó en noviembre. El matemático Levent Alpöge afirma que Claude ayudó a resolver ocho temas de teoría de números, pero solo ha publicado 41 ficheros Lean que terminan en «sorry», es decir, con la prueba pendiente.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+      "fecha": "08-12-2026 22:03"
+    },
+    {
+      "titulo": "Justicia de EE. UU. vincula a Megaspeed con el presunto contrabando de chips de Nvidia a China",
+      "resumen": "Una acusación ampliada señala a Shuwei «Sam» Shao, que habría trabajado para Megaspeed para conseguir servidores con GPU de Nvidia y coordinar su envío a China, junto con el cofundador de Super Micro Wally Liaw y un directivo de ventas. Los fiscales dicen que los chips acabaron en clientes chinos, algunos con lazos militares. Jensen Huang, que compareció la semana pasada ante el Congreso, sostuvo que cree que Megaspeed no desvió chips, y el NYT informa de contactos de directivos de Megaspeed con la agencia de espionaje china.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "fecha": "08-12-2026 20:40"
+    },
+    {
+      "titulo": "Canva lanza Cora, un asistente de IA que diseña en toda su plataforma, tras despidos y menor crecimiento",
+      "resumen": "Cora crea pósteres, webs, hojas de cálculo, presentaciones y gráficos desde cualquier punto de Canva y se despliega esta semana a usuarios gratuitos y de pago. Funciona con modelos propios de generación y edición de imagen que, según la empresa, reducirán costes un 90 %. Llega después de que Canva despidiera al 22 % de su plantilla y recortara su previsión de crecimiento; más de 80 millones de personas han usado ya sus funciones de IA.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "fecha": "08-12-2026 19:00"
+    },
+    {
+      "titulo": "Un estudio halla más de 1.500 contratos que prohíben comparar el rendimiento, y las empresas de IA los usan cada vez más",
+      "resumen": "Investigadores de Stanford, la American Bar Foundation, Drexel y Chicago analizaron casi 100.000 condiciones de servicio y encontraron más de 1.500 con «cláusulas DeWitt» que impiden publicar pruebas comparativas. Su presencia creció un 70 % entre 2019 y 2026, con aceleración desde 2022, y es más frecuente en empresas que despliegan IA. Entre los ejemplos figuran el acuerdo de Nvidia y el de Cursor, adquirida por SpaceX por unos 60.000 millones de dólares.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
+      "fecha": "08-12-2026 17:00"
+    },
+    {
+      "titulo": "Niantic Spatial presenta Vega, un modelo de IA que reconstruye el mundo real en 3D",
+      "resumen": "Vega, de la empresa surgida del equipo de Pokémon Go, convierte fotos y datos de sensores en mapas 3D; reconstruye una escena a partir de un minuto de vídeo 360° unas 25 veces más rápido que el sistema anterior y localiza una foto con 17 cm de error medio. En un piloto con Flexion, un modelo de navegación entrenado con sus datos acertó el 98 % de las veces frente al 94 % con datos sintéticos. Está en acceso anticipado vía API, con despliegue más amplio en enero; Singapur ya lo usa.",
+      "fuente": "MIT Technology Review",
+      "enlace": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "fecha": "08-12-2026 18:00"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Un usuario descontento de Claude crea un benchmark para cazar a las IA que «se vuelven tontas»",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Concept levanta 18 millones de dólares para enseñar a los agentes de IA a ser buenos compañeros de trabajo",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Quiver estrena un lector de noticias que organiza los artículos por temas con IA",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Los centros de datos de IA se llevan los chips de los fabricantes de coches: subirán unos 300 dólares por vehículo en 2027",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Google quiere que el arte con IA madure y ficha a un exdiseñador de Apple para liderarlo",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Fortra retira licencias de Cobalt Strike tras una intrusión sospechosa con IA",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Nori lanza un agente de IA para ayudar a las familias con su día a día",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Nvidia sigue enterándose del desvío de chips por los periodistas",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Meta lanza en España Muse, su agente de IA gratuito capaz de realizar compras, gestionar correos y reservar viajes",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "¡Ten cuidado! Ciberdelincuentes suplantan ChatGPT, Zoom y Adobe para infectar tu ordenador",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/ten-cuidado-ciberdelincuentes-suplantan-chatgpt-zoom-adobe-para-infectar-tu-ordenador_7070811_0.html",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Nano Banana 3 ya es oficial y Google quiere cambiar la forma en la que creamos y editamos imágenes con inteligencia artificial",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/nano-banana-3-ya-es-oficial-google-quiere-cambiar-forma-que-creamos-editamos-imagenes-con-inteligencia-artificial_7070911_0.html",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Brad Smith, presidente de Microsoft, lanza una advertencia sobre la inteligencia artificial: \"Las empresas no deberían tener acceso a los modelos más peligrosos\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/brad-smith-presidente-microsoft-lanza-una-advertencia-sobre-inteligencia-artificial-las-empresas-no-deberian-tener-acceso-los-modelos-mas-peligrosos_7070871_0.html",
+      "fecha": "08-12-2026"
+    }
+  ]
+}
