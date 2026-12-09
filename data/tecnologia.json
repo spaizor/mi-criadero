@@ -1,194 +1,201 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "08-12-2026 15:11",
+  "actualizado": "09-12-2026 03:11",
   "destacadas": [
     {
-      "titulo": "Bruselas designa a AWS y Azure «guardianes» de la nube bajo la Ley de Mercados Digitales",
-      "resumen": "La Comisión Europea da seis meses a Amazon y Microsoft para adaptar sus negocios en la nube a la DMA, y convierte a ambas en los primeros servicios cloud sujetos a esas reglas tras dos investigaciones abiertas en noviembre del año pasado. Amazon ya anuncia que recurrirá ante los tribunales de la UE, y Microsoft protesta porque Google Cloud queda fuera pese a crecer un 103 % interanual. Bruselas alega que los servicios propietarios y la dificultad de cambiar de proveedor refuerzan su posición.",
+      "titulo": "Microsoft cierra 2026 con un Patch Tuesday de 1.329 CVE y dos zero-days bajo ataque",
+      "resumen": "Microsoft ha divulgado 1.329 CVE en diciembre, lo que lleva el total de 2026 por encima de 6.600, un récord anual (el anterior era de 1.250, en 2020). Dos zero-days están siendo explotados: uno crítico de Exchange Server (CVE-2026-145693), que solo tiene una mitigación de emergencia y para el que la CISA exige actuar antes del jueves, y otro de Azure API Management con CVSS 9.8, que obliga a rotar credenciales y secretos.",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
-      "fecha": "08-12-2026 15:00"
+      "enlace": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+      "fecha": "08-12-2026 22:46"
     },
     {
-      "titulo": "Reino Unido fija el 26 de mayo de 2027 como plazo para expulsar a los menores de 16 de las redes sociales",
-      "resumen": "El Gobierno británico presenta en el Parlamento las normas de la prohibición y nombra por primera vez a Discord y Pinterest, junto a YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads y Twitch. Quedan fuera la mensajería, la educación y la música en streaming, como Spotify, Duolingo o Strava. Las grandes plataformas deberán notificarlo a Ofcom antes del 29 de abril, y muchos adultos tendrán que acreditar su edad.",
+      "titulo": "Microsoft da marcha atrás: el Outlook clásico no se migrará automáticamente al nuevo en 2027",
+      "resumen": "Según la documentación actualizada el 4 de diciembre, Microsoft ya no migrará automáticamente a los usuarios al nuevo Outlook en la fase de marzo de 2027, que pasa a ser una fecha recomendada para migraciones controladas por los administradores. El Outlook clásico seguirá con soporte «al menos hasta 2029». Al nuevo Outlook aún le faltan funciones como las macros VBA o la sincronización de calendarios de SharePoint.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "fecha": "09-12-2026 00:09"
+    },
+    {
+      "titulo": "Apple prepara una versión robótica de su pantalla HomeView para 2027",
+      "resumen": "Según Bloomberg, tendría una pantalla rectangular de 9 pulgadas sobre un brazo robótico móvil y una base giratoria, y actuaría como asistente de IA con movimientos pensados para resultar «amigable». Apple habría hablado de presentarla en la WWDC de junio y aún no ha decidido el precio, que oscilaría entre «varios cientos de dólares» y 1.000 dólares.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "fecha": "08-12-2026 22:25"
+    },
+    {
+      "titulo": "Mecka, startup de datos para robótica, levanta 126 millones a una valoración de 1.400 millones",
+      "resumen": "La ronda Serie C, liderada por Lightspeed, llega solo dos meses después de una Serie B de 60 millones liderada por Sequoia. Fundada en abril de 2025, Mecka vende a laboratorios de IA vídeos en primera persona de humanos haciendo tareas para entrenar robots; supera los 100 millones de dólares de ingresos anualizados y prevé llegar a 300 millones a final de año.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "fecha": "08-12-2026 23:54"
+    },
+    {
+      "titulo": "Los Pixel 6 y Pixel 6 Pro se quedan sin actualizaciones de Android y de seguridad",
+      "resumen": "Los móviles de Google, lanzados en octubre de 2021, terminan sus cinco años de soporte con Android 17 QPR1 y una última actualización extraordinaria (CP3A.261005.002.A2) que mantiene el parche de octubre. No recibirán Android 18 ni nuevos parches; GrapheneOS recomienda abandonarlos porque parte del firmware depende de Google.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/google-dice-adios-dos-sus-moviles-mas-emblematicos-que-dejaran-recibir-actualizaciones-android-parches-seguridad_7070905_0.html",
+      "fecha": "08-12-2026 21:38"
+    },
+    {
+      "titulo": "Sony fija el 1 de diciembre de 2027 como fecha límite para pedir discos de juegos nuevos de PS5",
+      "resumen": "Sony anunció en julio que dejaría de producir discos de juegos nuevos de PlayStation desde enero de 2028 y ha dicho a las editoras que los pedidos deben llegar antes del 1 de diciembre de 2027, según Game File. Los juegos podrán lanzarse después si el pedido se hizo a tiempo, y se podrán reponer discos de títulos anteriores a la fecha.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "fecha": "08-12-2026 21:34"
+    },
+    {
+      "titulo": "Las descargas de LibreOffice se disparan por la desconfianza europea hacia la tecnología de EE. UU.",
+      "resumen": "Las descargas pasaron de unos 4 millones al mes en julio y agosto a 4,5 millones en septiembre, 5,5 millones en octubre y casi 6 millones en noviembre, más de un 45 % de crecimiento trimestral, y también suben las donaciones. La Document Foundation lo atribuye al interés por la soberanía digital; ya lo usan las Fuerzas Armadas austriacas, Schleswig-Holstein y organismos de España e Italia.",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248",
-      "fecha": "08-12-2026 12:03"
+      "enlace": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "fecha": "08-12-2026 21:42"
     },
     {
-      "titulo": "Los precios de la RAM suben un 89 % y la escasez durará al menos hasta 2030",
-      "resumen": "Los precios de la memoria RAM de consumo han subido un 89 % en un año por la demanda de los centros de datos de IA, que absorben la producción en chips HBM4. Fabricar una oblea HBM implica dejar de producir tres de memoria convencional, y Samsung y SK Hynix tienen reservas por debajo de 10 días de suministro. SK Hynix ingresó un récord de 104,61 billones de wones en el tercer trimestre.",
+      "titulo": "Seis fallos de memoria en 7-Zip y p7zip afectan a versiones antiguas en Linux",
+      "resumen": "El investigador Sujit Jaunjal detalló seis vulnerabilidades (corrupción de memoria con SquashFS y Qcow, bloqueos con DMG y VHD y fugas de memoria con HFS+ y PE) que pueden activarse con solo examinar un archivo malicioso. 7-Zip 24.05 ya los corrige, pero p7zip 16.02 en Ubuntu 18.04 a 22.04, Fedora y openSUSE siguen afectados; no se ha demostrado ejecución de código.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/los-precios-ram-han-subido-un-89-seguira-habiendo-escasez-menos-hasta-2030_7068133_0.html",
-      "fecha": "08-12-2026 07:00"
-    },
-    {
-      "titulo": "Instagram avisará a los padres cuando un adolescente interactúe con un posible estafador de sextorsión",
-      "resumen": "Meta enviará alertas a los padres cada vez que un adolescente reciba un aviso de seguridad por intentar seguir o hablar con una cuenta marcada como posible sextorsionador. También avisará a padres e hijos si una cuenta con la que interactuó es eliminada por sextorsión. Ya está disponible en EE. UU., Reino Unido, Canadá y Australia para padres con los controles parentales activados.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
-      "fecha": "08-12-2026 13:00"
-    },
-    {
-      "titulo": "WhatsApp estrena «Scam Alert», que avisa de mensajes fraudulentos de desconocidos",
-      "resumen": "La función interrumpe el chat con un aviso cuando detecta «patrones comunes de estafa» en un remitente desconocido, y muestra su ubicación y los grupos en común. Funciona con un modelo en el propio móvil, así que el cifrado de extremo a extremo se mantiene. Se despliega en países de habla inglesa, llegará a más idiomas en 2027 y se activa en Ajustes > Cuenta.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
-      "fecha": "08-12-2026 06:00"
-    },
-    {
-      "titulo": "XNULinux ejecuta el kernel de macOS dentro de Linux sin máquina virtual",
-      "resumen": "El proyecto de código abierto de Heyang Zhou carga el kernel XNU de Apple como módulo (xnu.ko y fki.ko) en un Linux convencional, y ejecuta Finder, Dock, Safari y Chrome sobre macOS 27. Superó una prueba de estrés de 30 minutos, pero es experimental: exige ARM64, 16 GB de RAM y una instalación propia de macOS.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/linux-ya-puede-ejecutar-kernel-macos-maquina-virtual-gracias-proyecto-codigo-abierto_7068522_0.html",
-      "fecha": "08-12-2026 06:00"
-    },
-    {
-      "titulo": "Life360 lanza una app para Apple Watch que localiza a niños sin smartphone",
-      "resumen": "La app, para EE. UU., muestra la ubicación del reloj en el mapa de Life360 junto al resto del Círculo, y requiere un Apple Watch GPS + Cellular con Configuración Familiar. Permite mensajes Quick Notes y alertas SOS. La empresa dice que no vende datos de menores de 18 años.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
-      "fecha": "08-12-2026 15:00"
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/cuidado-si-utilizas-7-zip-linux-descubren-seis-fallos-seguridad-que-podrian-poner-peligro-los-datos-tu-ordenador_7070867_0.html",
+      "fecha": "08-12-2026 18:50"
     }
   ],
   "titulares": [
     {
-      "titulo": "La nueva plataforma de Lucid se centra en el coste tras la eficiencia y el rendimiento",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+      "titulo": "Muere el fotógrafo de «Bliss», el fondo de pantalla de Windows XP",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2340266/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died/",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Raspberry Pi ya puede entrar en animación suspendida",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/personal-tech/2026/12/08/raspberry-pi-can-now-enter-suspended-animation/5315242",
-      "fecha": "08-12-2026"
-    },
-    {
-      "titulo": "El Commodore Callback, el teléfono plegable más resultón y funcional",
+      "titulo": "Vevo cerrará en 2027",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
+      "enlace": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "El año en que el rechazo a la tecnología llegó a los ayuntamientos",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
-      "fecha": "08-12-2026"
-    },
-    {
-      "titulo": "Los portátiles de 2026, divididos entre los que tienen y los que no",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
-      "fecha": "08-12-2026"
-    },
-    {
-      "titulo": "Las baterías térmicas se calientan como alternativa al ion-litio",
+      "titulo": "Qué hay detrás del miedo de Silicon Valley a que se rompa el cifrado web",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/",
+      "enlace": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "La industria de los centros de datos promete mejorar en agua y energía",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
-      "fecha": "08-12-2026"
-    },
-    {
-      "titulo": "Los clientes de SAP se preparan para superar el plazo de soporte de ECC en 2027",
+      "titulo": "El Departamento de Justicia añade a un asociado de Megaspeed al caso de contrabando de chips de Supermicro",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236",
+      "enlace": "https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Una cadena de supermercados se desconecta tras detectar actividad criminal «en más sistemas»",
+      "titulo": "Rode lanza sus primeros auriculares inalámbricos",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Vampire Survivors se une al catálogo de juegos para TV de Netflix",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Un grupo del sector de centros de datos fija nuevos estándares para las empresas",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Un fallo de hace nueve años en el kernel de Linux permitiría espiar y secuestrar tráfico de red",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
+      "enlace": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Un médico defensor del código abierto, apartado de un proyecto del NHS por sus críticas en redes",
+      "titulo": "SQLite 3.55.0 pone fin a la etapa de código escrito íntegramente por humanos",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/public-sector/2026/12/08/doctor-and-open-source-advocate-dumped-from-nhs-project-over-critical-social-media-posts/5314278",
+      "enlace": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Una góndola de aerogenerador se ha convertido en una casa de 35 m² con cocina, baño y paneles solares",
+      "titulo": "Xbox lleva GTA VI a las smart TV de Samsung sin necesidad de consola",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Uber respalda con 125 millones a Mottu, el nuevo unicornio de Brasil",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "Un motor de Oak Ridge prescinde de los imanes de tierras raras",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276",
+      "fecha": "08-12-2026"
+    },
+    {
+      "titulo": "En 2016, Suecia trasladó toda una ciudad en lugar de cerrar su mina. Literalmente, levantó sus edificios para colocarlos a tres kilómetros de distancia",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/gondola-aerogenerador-se-ha-convertido-casa-35-m2-cocina-bano-paneles-solares",
+      "enlace": "https://www.xataka.com/magnet/2016-suecia-traslado-toda-ciudad-lugar-cerrar-su-mina-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-distancia",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Los libros de Kindle van a cambiar gracias a una nueva función: llegan las notas de autor",
+      "titulo": "Movistar confirma el ajuste que debes activar para conectarte al 5G más rápido en tu smartphone",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/tecnologia/kindle-notas-autor-funcion/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-5g-independiente-iphone-esim/",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Steve Jobs, fundador de Apple, sobre volver a empezar desde cero: \"La única manera de hacer un gran trabajo es amar lo que haces\"",
+      "titulo": "WhatsApp ya puede avisarte si alguien intenta estafarte: así funciona su nueva protección de seguridad",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/steve-jobs-fundador-apple-sobre-volver-empezar-desde-cero-unica-manera-hacer-un-gran-trabajo-es-amar-que-haces_7040810_0.html",
+      "enlace": "https://computerhoy.20minutos.es/moviles/whatsapp-ya-puede-avisarte-si-alguien-intenta-estafarte-asi-funciona-su-nueva-proteccion-seguridad_7070810_0.html",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Chollazo en la tele Xiaomi para dormitorios o la cocina que cuenta con Fire TV y Alexa",
+      "titulo": "Lidl trae el 11 de diciembre la solución para iluminar caminos y jardines sin enchufes ni obras por menos de 10 euros",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/chollazo-tele-xiaomi-para-dormitorios-cocina-que-cuenta-fire-tv-alexa",
+      "enlace": "https://www.xataka.com/seleccion/lidl-trae-11-diciembre-solucion-para-iluminar-caminos-jardines-enchufes-obras-10-euros",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Ya es oficial: Trade Republic lanza las cuentas compartidas para ahorro e inversión",
+      "titulo": "El pueblo navideño más importante de España ilumina sus calles: tiene muralla con 14 torres medievales, un castillo y una gran historia con Ferrero Rocher",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/fintech/trade-republic-cuentas-compartidas-ahorro-inversion/",
+      "enlace": "https://www.adslzone.net/noticias/internet/morella-pueblo-navideno-premio-ferrero-rocher-castellon/",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Kent Beck, leyenda de la ingeniería de software: \"No soy un gran desarrollador; simplemente soy un buen programador con excelentes hábitos\"",
+      "titulo": "Actualización de GTA 6 soluciona errores críticos en misiones, guardados automáticos y clipping",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/kent-beck-leyenda-ingenieria-software-no-soy-un-gran-desarrollador-simplemente-soy-un-buen-programador-con-excelentes-habitos_7060187_0.html",
+      "enlace": "https://computerhoy.20minutos.es/gaming/actualizacion-gta-6-soluciona-errores-criticos-misiones-guardados-automaticos-clipping_7070850_0.html",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Los auriculares que regalaría por Navidad (o como autorregalo). Tienen buena cancelación de ruido y son comodísimos",
+      "titulo": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/auriculares-que-regalaria-navidad-como-autorregalo-tienen-buena-cancelacion-ruido-comodisimos",
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Android Auto tiene una nueva aplicación para ver vídeos y televisión en la pantalla del coche",
+      "titulo": "Todas las Smart TV ya tienen acceso a tres nuevos canales gratis desde una de sus plataformas más conocidas",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/layby-android-auto-videos-television/",
+      "enlace": "https://www.adslzone.net/noticias/tecnologia/plex-tv-tres-nuevos-canales-gratis-smart-tv/",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Linus Torvalds explica a todos los programadores qué hace que un código sea bueno: \"Ves el código, pero no tienes que pensar en él\"",
+      "titulo": "¿GTA VI será el nuevo GOTY?: cuándo y dónde ver los The Game Awards 2026 en España",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-explica-todos-programadores-que-hace-que-un-codigo-sea-bueno-ves-codigo-pero-no-tienes-que-pensar_7056560_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/gta-vi-sera-nuevo-goty-cuando-donde-ver-los-the-game-awards-2026-espana_7070849_0.html",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Aena está planeando su futuro en Brasil y no pasa solo por gestionar vuelos: incluye hoteles, hostelería y logística",
+      "titulo": "Cae de precio el altavoz inteligente de Amazon con Alexa y pantalla para ver Netflix o Prime Video",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/aena-ha-imaginado-su-futuro-brasil-no-pasa-solo-gestionar-vuelos-incluye-hoteles-hosteleria-logistica",
+      "enlace": "https://www.xataka.com/seleccion/cae-precio-altavoz-inteligente-amazon-alexa-pantalla-para-ver-netflix-prime-video",
       "fecha": "08-12-2026"
     },
     {
-      "titulo": "Todos tus cables USB-C parecen iguales, pero tu móvil Android puede decirte cuál es realmente el más rápido",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/todos-tus-cables-usb-c-parecen-iguales-pero-tu-movil-android-puede-decirte-cual-es-realmente-mas-rapido_7063607_0.html",
-      "fecha": "08-12-2026"
-    },
-    {
-      "titulo": "El móvil top en calidad-precio fabricado por Xiaomi. Tiene batería de 9.000 mAh y ahora es una ganga",
+      "titulo": "Dos amigos buceaban en una cala de Alicante cuando encontraron algo que parecía calderilla. Eran monedas romanas de oro",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/movil-top-calidad-precio-fabricado-xiaomi-tiene-bateria-9-000-mah-ahora-ganga",
-      "fecha": "08-12-2026"
-    },
-    {
-      "titulo": "Los bancos europeos lanzan nuevas tarjetas de crédito y débito que ya permiten pagar con la huella dactilar",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/bancos-europeos-lanzan-tarjetas-credito-debito-nuevas-pagar-huella-dactilar_7065080_0.html",
+      "enlace": "https://www.xataka.com/magnet/dos-amigos-buceaban-cala-alicante-cuando-encontraron-algo-que-parecia-calderilla-eran-monedas-romanas-oro",
       "fecha": "08-12-2026"
     }
   ]
