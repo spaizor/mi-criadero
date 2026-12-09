@@ -1,202 +1,214 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "09-12-2026 03:11",
+  "actualizado": "09-12-2026 15:11",
   "destacadas": [
     {
-      "titulo": "Microsoft cierra 2026 con un Patch Tuesday de 1.329 CVE y dos zero-days bajo ataque",
-      "resumen": "Microsoft ha divulgado 1.329 CVE en diciembre, lo que lleva el total de 2026 por encima de 6.600, un récord anual (el anterior era de 1.250, en 2020). Dos zero-days están siendo explotados: uno crítico de Exchange Server (CVE-2026-145693), que solo tiene una mitigación de emergencia y para el que la CISA exige actuar antes del jueves, y otro de Azure API Management con CVSS 9.8, que obliga a rotar credenciales y secretos.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
-      "fecha": "08-12-2026 22:46"
-    },
-    {
-      "titulo": "Microsoft da marcha atrás: el Outlook clásico no se migrará automáticamente al nuevo en 2027",
-      "resumen": "Según la documentación actualizada el 4 de diciembre, Microsoft ya no migrará automáticamente a los usuarios al nuevo Outlook en la fase de marzo de 2027, que pasa a ser una fecha recomendada para migraciones controladas por los administradores. El Outlook clásico seguirá con soporte «al menos hasta 2029». Al nuevo Outlook aún le faltan funciones como las macros VBA o la sincronización de calendarios de SharePoint.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-      "fecha": "09-12-2026 00:09"
-    },
-    {
-      "titulo": "Apple prepara una versión robótica de su pantalla HomeView para 2027",
-      "resumen": "Según Bloomberg, tendría una pantalla rectangular de 9 pulgadas sobre un brazo robótico móvil y una base giratoria, y actuaría como asistente de IA con movimientos pensados para resultar «amigable». Apple habría hablado de presentarla en la WWDC de junio y aún no ha decidido el precio, que oscilaría entre «varios cientos de dólares» y 1.000 dólares.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-      "fecha": "08-12-2026 22:25"
-    },
-    {
-      "titulo": "Mecka, startup de datos para robótica, levanta 126 millones a una valoración de 1.400 millones",
-      "resumen": "La ronda Serie C, liderada por Lightspeed, llega solo dos meses después de una Serie B de 60 millones liderada por Sequoia. Fundada en abril de 2025, Mecka vende a laboratorios de IA vídeos en primera persona de humanos haciendo tareas para entrenar robots; supera los 100 millones de dólares de ingresos anualizados y prevé llegar a 300 millones a final de año.",
+      "titulo": "Rivian lanza su asistente de conducción Point to Point y su robotaxi D2 asegura más inversión de Uber",
+      "resumen": "Rivian estrena Point to Point, una conducción asistida con manos libres que rivaliza con el FSD de Tesla: 2.500 dólares de pago único o 49,99 al mes, con acceso anticipado la próxima semana y disponibilidad general a mediados de 2027. El acuerdo con Uber prevé hasta 1.250 millones de dólares hasta 2031 (300 millones ya entregados) y este hito desbloquea otros 250 millones. El robotaxi D2, basado en el R2, debutará en la red de Uber en 2028 con San Francisco y Miami como primeras ciudades.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "fecha": "08-12-2026 23:54"
+      "enlace": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+      "fecha": "09-12-2026 15:00"
     },
     {
-      "titulo": "Los Pixel 6 y Pixel 6 Pro se quedan sin actualizaciones de Android y de seguridad",
-      "resumen": "Los móviles de Google, lanzados en octubre de 2021, terminan sus cinco años de soporte con Android 17 QPR1 y una última actualización extraordinaria (CP3A.261005.002.A2) que mantiene el parche de octubre. No recibirán Android 18 ni nuevos parches; GrapheneOS recomienda abandonarlos porque parte del firmware depende de Google.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/google-dice-adios-dos-sus-moviles-mas-emblematicos-que-dejaran-recibir-actualizaciones-android-parches-seguridad_7070905_0.html",
-      "fecha": "08-12-2026 21:38"
+      "titulo": "Spotify despide a 400 personas en una reestructuración global",
+      "resumen": "Spotify recorta unos 400 empleos, alrededor del 5 % de su plantilla, y cambia su liderazgo: los co-CEO Alex Norström y Gustav Söderström dirigirán un pequeño equipo de estrategia a largo plazo. Cerrará su oficina en los Países Bajos, reducirá ingeniería en Alemania y concentrará equipos en Estocolmo, Londres, São Paulo, Nueva York, Singapur y Los Ángeles; otros 250 puestos podrían verse afectados el próximo año. Llega tras un trimestre con 788 millones de usuarios activos y 306 millones de suscriptores de pago.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+      "fecha": "09-12-2026 13:15"
     },
     {
-      "titulo": "Sony fija el 1 de diciembre de 2027 como fecha límite para pedir discos de juegos nuevos de PS5",
-      "resumen": "Sony anunció en julio que dejaría de producir discos de juegos nuevos de PlayStation desde enero de 2028 y ha dicho a las editoras que los pedidos deben llegar antes del 1 de diciembre de 2027, según Game File. Los juegos podrán lanzarse después si el pedido se hizo a tiempo, y se podrán reponer discos de títulos anteriores a la fecha.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
-      "fecha": "08-12-2026 21:34"
-    },
-    {
-      "titulo": "Las descargas de LibreOffice se disparan por la desconfianza europea hacia la tecnología de EE. UU.",
-      "resumen": "Las descargas pasaron de unos 4 millones al mes en julio y agosto a 4,5 millones en septiembre, 5,5 millones en octubre y casi 6 millones en noviembre, más de un 45 % de crecimiento trimestral, y también suben las donaciones. La Document Foundation lo atribuye al interés por la soberanía digital; ya lo usan las Fuerzas Armadas austriacas, Schleswig-Holstein y organismos de España e Italia.",
+      "titulo": "Cloudflare sube un 23 % el almacenamiento de R2 pero mantiene gratis el tráfico saliente",
+      "resumen": "El almacenamiento Standard de R2 pasa de 0,015 a 0,0185 dólares por GB al mes, que Cloudflare atribuye al aumento del coste del hardware. La tarifa se aplica desde el 1 de enero de 2027 a suscripciones nuevas o reactivadas y desde marzo a las existentes. Infrequent Access y las operaciones no cambian, y sigue por debajo de los 0,023 dólares de AWS S3 Standard.",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-      "fecha": "08-12-2026 21:42"
+      "enlace": "https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545",
+      "fecha": "09-12-2026 15:03"
     },
     {
-      "titulo": "Seis fallos de memoria en 7-Zip y p7zip afectan a versiones antiguas en Linux",
-      "resumen": "El investigador Sujit Jaunjal detalló seis vulnerabilidades (corrupción de memoria con SquashFS y Qcow, bloqueos con DMG y VHD y fugas de memoria con HFS+ y PE) que pueden activarse con solo examinar un archivo malicioso. 7-Zip 24.05 ya los corrige, pero p7zip 16.02 en Ubuntu 18.04 a 22.04, Fedora y openSUSE siguen afectados; no se ha demostrado ejecución de código.",
+      "titulo": "Samsung compra Modexus, especialista en refrigeración de centros de datos, por 14.500 millones de dólares",
+      "resumen": "Samsung pagará 267,35 dólares por acción, un 38 % más que la cotización de 192 dólares al inicio de la sesión del martes. Modexus prevé que sus ingresos crezcan entre un 40 % y un 55 % de 2027 a 2029, con entre el 60 % y el 80 % procedente de centros de datos. Seguirá como filial y la operación debería cerrarse a mediados de 2027.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
+      "fecha": "09-12-2026 05:40"
+    },
+    {
+      "titulo": "Linus Torvalds arregla con una sola línea años de cortes de WiFi en Linux",
+      "resumen": "Torvalds activa la opción hw_restart_disconnect en el controlador Ath10k de Qualcomm Atheros, que dejaba el WiFi «conectado» pero sin datos tras reiniciarse el firmware. El cambio ya está en el desarrollo del kernel 7.4 y lleva casi un mes probándolo en su antiguo Dell XPS 13 sin reinicios manuales. Cree que podría aplicarse a más dispositivos con Ath10k, aunque solo lo ha probado en su equipo.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/cuidado-si-utilizas-7-zip-linux-descubren-seis-fallos-seguridad-que-podrian-poner-peligro-los-datos-tu-ordenador_7070867_0.html",
-      "fecha": "08-12-2026 18:50"
+      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-soluciona-anos-problemas-wifi-linux-cambiando-una-sola-linea-codigo-he-estado-ejecutando-esto-mi-antiguo-dell-xps-13-durante-casi-un-mes_7070976_0.html",
+      "fecha": "09-12-2026 11:09"
+    },
+    {
+      "titulo": "AirDrop en Android ya funciona en más de 70 móviles y tablets",
+      "resumen": "La compatibilidad de Quick Share con AirDrop duplica la lista de junio, cuando solo incluía Pixel y Galaxy, con 35 dispositivos nuevos. Debutan Motorola, Sony, Lenovo, Infinix y Realme; Samsung suma 10 terminales (Z Fold8, Z Flip8, A56 y seis tablets) y Google la serie Pixel 11 y el Pixel 8a. El iPhone debe tener AirDrop en «Todos durante 10 minutos».",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/moviles/airdrop-android-lista-completa-moviles-tablets-compatibles/",
+      "fecha": "09-12-2026 09:44"
+    },
+    {
+      "titulo": "Honor Magic 9 Pro Max llega con cámara de 200 MP desarrollada con ARRI desde 1.499 euros",
+      "resumen": "El móvil combina un sistema de cámaras duales de 200 MP con la ARRI Look Library (87 gradaciones de color) y el chip Honor Imaging Chip H1. Monta Snapdragon 8 Elite Extreme Gen 6 a 2 nm, pantalla LTPO OLED de 6,8 pulgadas y batería de 8.000 mAh con carga de 100 W. Cuesta 1.499 euros (12/256 GB) o 1.699 euros (512 GB) y sale a la venta el 14 de enero.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/honor-magic-9-pro-max-lleva-las-camaras-cine-arri-tu-mano-con-fotografia-video-profesional-impulsada-por-snapdragon_7069955_0.html",
+      "fecha": "09-12-2026 11:00"
+    },
+    {
+      "titulo": "Orange y Vodafone retoman el plan de compartir su red móvil en España",
+      "resumen": "Las operadoras reactivan las conversaciones para crear una sociedad mayorista (RANco) con sus activos de red, que podría operar en 2027 y quedaría en manos de Orange. Daría servicio a 37,2 millones de líneas (25,6 de Orange y 11,6 de Vodafone) frente a los 16,5 millones de Telefónica, con 8.850 estaciones base. Requeriría la aprobación de la Comisión Europea y la CNMC.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-orange-estudian-fusionar-red-movil/",
+      "fecha": "09-12-2026 07:33"
     }
   ],
   "titulares": [
     {
-      "titulo": "Muere el fotógrafo de «Bliss», el fondo de pantalla de Windows XP",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2340266/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died/",
-      "fecha": "08-12-2026"
+      "titulo": "Reino Unido planea armar a la policía con armamento por valor de 120 millones de libras",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Vevo cerrará en 2027",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-      "fecha": "08-12-2026"
-    },
-    {
-      "titulo": "Qué hay detrás del miedo de Silicon Valley a que se rompa el cifrado web",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
-      "fecha": "08-12-2026"
-    },
-    {
-      "titulo": "El Departamento de Justicia añade a un asociado de Megaspeed al caso de contrabando de chips de Supermicro",
+      "titulo": "Microsoft publica un hotpatch para otro hotpatch el mismo día",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Rode lanza sus primeros auriculares inalámbricos",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/",
-      "fecha": "08-12-2026"
+      "titulo": "Reino Unido prepara nuevos poderes para mantener a los sospechosos de hacking bajo control estricto",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Vampire Survivors se une al catálogo de juegos para TV de Netflix",
+      "titulo": "Qué caro se ha vuelto la tecnología este año",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Un grupo del sector de centros de datos fija nuevos estándares para las empresas",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-      "fecha": "08-12-2026"
+      "titulo": "Estuvo atrapado en un complejo de estafas y ahora es un premiado cazador de estafadores",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Un fallo de hace nueve años en el kernel de Linux permitiría espiar y secuestrar tráfico de red",
+      "titulo": "Cómo Elon Musk y Starlink contrataron lobistas para presionar a Sudáfrica y cambiar sus leyes de empoderamiento económico",
+      "fuente": "404 Media",
+      "enlace": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "El gasto del sector público británico con Capita cae un 62 % desde 2016",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "SQLite 3.55.0 pone fin a la etapa de código escrito íntegramente por humanos",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
-      "fecha": "08-12-2026"
-    },
-    {
-      "titulo": "Xbox lleva GTA VI a las smart TV de Samsung sin necesidad de consola",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-      "fecha": "08-12-2026"
-    },
-    {
-      "titulo": "Uber respalda con 125 millones a Mottu, el nuevo unicornio de Brasil",
+      "titulo": "La startup de fusión Realta supera un umbral clave de calor en su camino hacia una central",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-      "fecha": "08-12-2026"
+      "enlace": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Un motor de Oak Ridge prescinde de los imanes de tierras raras",
+      "titulo": "Talon entra en las pruebas de drones para portaaviones de la Royal Navy",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.theregister.com/offbeat/2026/12/09/talon-gets-its-claws-into-royal-navys-carrier-drone-trials/5315224",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "En 2016, Suecia trasladó toda una ciudad en lugar de cerrar su mina. Literalmente, levantó sus edificios para colocarlos a tres kilómetros de distancia",
+      "titulo": "OpenWrt acorta su periodo de soporte de seguridad por su equipo pequeño y a tiempo parcial",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "A precio de outlet este proyector con Google TV, altavoces Harman Kardon y batería para ver pelis en casa o fuera de ella",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/2016-suecia-traslado-toda-ciudad-lugar-cerrar-su-mina-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-distancia",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.xataka.com/seleccion/a-precio-outlet-este-proyector-google-tv-altavoces-harman-kardon-bateria-para-ver-pelis-casa-fuera-ella",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Movistar confirma el ajuste que debes activar para conectarte al 5G más rápido en tu smartphone",
+      "titulo": "Cuenta regresiva para el formato físico: Sony pone fecha final para encargar discos de PS5",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/videojuegos/juegos-de-ps5-sony-plazo-final-editoras-discos-formato-fisico/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Las cuentas conjuntas de Trade Republic y Revolut tienen diferencias importantes: te contamos las principales",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-5g-independiente-iphone-esim/",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/fintech/cuentas-conjuntas-trade-republic-revolut-diferencias/",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "WhatsApp ya puede avisarte si alguien intenta estafarte: así funciona su nueva protección de seguridad",
+      "titulo": "Berto Molina, experto en televisión y la TDT: \"Se ha producido el primer abandono en La Séptima\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/whatsapp-ya-puede-avisarte-si-alguien-intenta-estafarte-asi-funciona-su-nueva-proteccion-seguridad_7070810_0.html",
-      "fecha": "08-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/berto-molina-experto-television-tdt-se-ha-producido-primer-abandono-septima_7070979_0.html",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Lidl trae el 11 de diciembre la solución para iluminar caminos y jardines sin enchufes ni obras por menos de 10 euros",
+      "titulo": "España tenía todo preparado para presentar un submarino que no tiene nadie. Todo menos el acuerdo entre quienes lo fabrican y quienes lo reciben",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/lidl-trae-11-diciembre-solucion-para-iluminar-caminos-jardines-enchufes-obras-10-euros",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.xataka.com/magnet/espana-tenia-todo-preparado-para-presentar-submarino-que-no-tiene-nadie-todo-acuerdo-quienes-fabrican-quienes-reciben",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "El pueblo navideño más importante de España ilumina sus calles: tiene muralla con 14 torres medievales, un castillo y una gran historia con Ferrero Rocher",
+      "titulo": "Mundial 2026, Ceuta, farmear aura, ‘La Bola Negra’ y más: Google revela lo más buscado en España este año",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/internet/esto-ha-sido-lo-mas-buscado-en-google-espana-en-2026/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Si eres de Vodafone y vas a viajar fuera de España, atento a sus nuevos bonos internacionales",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/internet/morella-pueblo-navideno-premio-ferrero-rocher-castellon/",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-bonos-internacionales-roaming-latinoamerica/",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Actualización de GTA 6 soluciona errores críticos en misiones, guardados automáticos y clipping",
+      "titulo": "Ya puedes jugar a GTA 6 en tu Smart TV sin necesidad de comprar una consola PlayStation 5 o Xbox",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/gaming/actualizacion-gta-6-soluciona-errores-criticos-misiones-guardados-automaticos-clipping_7070850_0.html",
-      "fecha": "08-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/gaming/ya-puedes-jugar-gta-6-tu-smart-tv-sin-necesidad-comprar-una-consola-playstation-5-xbox_7070971_0.html",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
+      "titulo": "Brad Pitt sobre ser actor: \"Es muy intenso, trabajamos 14 horas al día durante meses y luego podemos relajarnos un poco\"",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.xataka.com/cine-y-tv/brad-pitt-ser-actor-muy-intenso-trabajamos-14-horas-al-dia-durante-meses-luego-podemos-relajarnos-poco",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Todas las Smart TV ya tienen acceso a tres nuevos canales gratis desde una de sus plataformas más conocidas",
+      "titulo": "El 6G no es más velocidad o menos latencia: son robots soldando barcos en Corea",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/tecnologia/plex-tv-tres-nuevos-canales-gratis-smart-tv/",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/redes/samsung-robots-soldadura-vigilancia-corea/",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "¿GTA VI será el nuevo GOTY?: cuándo y dónde ver los The Game Awards 2026 en España",
+      "titulo": "La TDT quiere recuperar su sitio en las Smart TV con un botón exclusivo en el mando: \"Cada vez más difícil para el usuario encontrarla o incluso hacer cosas como sintonizar o resintonizar una TV\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/gta-vi-sera-nuevo-goty-cuando-donde-ver-los-the-game-awards-2026-espana_7070849_0.html",
-      "fecha": "08-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/tdt-quiere-recuperar-su-sitio-las-smart-tv-con-un-boton-exclusivo-mando-cada-vez-mas-dificil-para-usuario-encontrarla-incluso-hacer-cosas-como-sintonizar-resintonizar-una-tv_7070970_0.html",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Cae de precio el altavoz inteligente de Amazon con Alexa y pantalla para ver Netflix o Prime Video",
+      "titulo": "Esta freidora de aire Cosori ha bajado tanto de precio que es perfecta para regalar en Navidad",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/cae-precio-altavoz-inteligente-amazon-alexa-pantalla-para-ver-netflix-prime-video",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.xataka.com/seleccion/esta-freidora-aire-cosori-ha-bajado-precio-que-perfecta-para-regalar-navidad",
+      "fecha": "09-12-2026"
     },
     {
-      "titulo": "Dos amigos buceaban en una cala de Alicante cuando encontraron algo que parecía calderilla. Eran monedas romanas de oro",
+      "titulo": "He aprovechado el puente para probar todas las apps para ver YouTube y películas en Android Auto: estas son las mejores",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/apps-youtube-peliculas-android-auto-probadas/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Andrew Harmel-Law, experto en arquitectura de software: \"Una arquitectura que nunca llega a producción no sirve de nada\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/andrew-harmel-law-experto-arquitectura-software-arquitectura-nunca-llega-produccion-no-sirve-nada_7069660_0.html",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Europa revive el fantasma del apagón: 27 minutos de tensión en la red por falta de viento y sol",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/dos-amigos-buceaban-cala-alicante-cuando-encontraron-algo-que-parecia-calderilla-eran-monedas-romanas-oro",
-      "fecha": "08-12-2026"
+      "enlace": "https://www.xataka.com/energia/europa-revive-fantasma-apagon-27-minutos-tension-red-falta-viento-sol",
+      "fecha": "09-12-2026"
     }
   ]
 }

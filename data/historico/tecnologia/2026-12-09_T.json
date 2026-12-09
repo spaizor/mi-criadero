@@ -1,0 +1,214 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "09-12-2026 15:11",
+  "destacadas": [
+    {
+      "titulo": "Rivian lanza su asistente de conducción Point to Point y su robotaxi D2 asegura más inversión de Uber",
+      "resumen": "Rivian estrena Point to Point, una conducción asistida con manos libres que rivaliza con el FSD de Tesla: 2.500 dólares de pago único o 49,99 al mes, con acceso anticipado la próxima semana y disponibilidad general a mediados de 2027. El acuerdo con Uber prevé hasta 1.250 millones de dólares hasta 2031 (300 millones ya entregados) y este hito desbloquea otros 250 millones. El robotaxi D2, basado en el R2, debutará en la red de Uber en 2028 con San Francisco y Miami como primeras ciudades.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+      "fecha": "09-12-2026 15:00"
+    },
+    {
+      "titulo": "Spotify despide a 400 personas en una reestructuración global",
+      "resumen": "Spotify recorta unos 400 empleos, alrededor del 5 % de su plantilla, y cambia su liderazgo: los co-CEO Alex Norström y Gustav Söderström dirigirán un pequeño equipo de estrategia a largo plazo. Cerrará su oficina en los Países Bajos, reducirá ingeniería en Alemania y concentrará equipos en Estocolmo, Londres, São Paulo, Nueva York, Singapur y Los Ángeles; otros 250 puestos podrían verse afectados el próximo año. Llega tras un trimestre con 788 millones de usuarios activos y 306 millones de suscriptores de pago.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+      "fecha": "09-12-2026 13:15"
+    },
+    {
+      "titulo": "Cloudflare sube un 23 % el almacenamiento de R2 pero mantiene gratis el tráfico saliente",
+      "resumen": "El almacenamiento Standard de R2 pasa de 0,015 a 0,0185 dólares por GB al mes, que Cloudflare atribuye al aumento del coste del hardware. La tarifa se aplica desde el 1 de enero de 2027 a suscripciones nuevas o reactivadas y desde marzo a las existentes. Infrequent Access y las operaciones no cambian, y sigue por debajo de los 0,023 dólares de AWS S3 Standard.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545",
+      "fecha": "09-12-2026 15:03"
+    },
+    {
+      "titulo": "Samsung compra Modexus, especialista en refrigeración de centros de datos, por 14.500 millones de dólares",
+      "resumen": "Samsung pagará 267,35 dólares por acción, un 38 % más que la cotización de 192 dólares al inicio de la sesión del martes. Modexus prevé que sus ingresos crezcan entre un 40 % y un 55 % de 2027 a 2029, con entre el 60 % y el 80 % procedente de centros de datos. Seguirá como filial y la operación debería cerrarse a mediados de 2027.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
+      "fecha": "09-12-2026 05:40"
+    },
+    {
+      "titulo": "Linus Torvalds arregla con una sola línea años de cortes de WiFi en Linux",
+      "resumen": "Torvalds activa la opción hw_restart_disconnect en el controlador Ath10k de Qualcomm Atheros, que dejaba el WiFi «conectado» pero sin datos tras reiniciarse el firmware. El cambio ya está en el desarrollo del kernel 7.4 y lleva casi un mes probándolo en su antiguo Dell XPS 13 sin reinicios manuales. Cree que podría aplicarse a más dispositivos con Ath10k, aunque solo lo ha probado en su equipo.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-soluciona-anos-problemas-wifi-linux-cambiando-una-sola-linea-codigo-he-estado-ejecutando-esto-mi-antiguo-dell-xps-13-durante-casi-un-mes_7070976_0.html",
+      "fecha": "09-12-2026 11:09"
+    },
+    {
+      "titulo": "AirDrop en Android ya funciona en más de 70 móviles y tablets",
+      "resumen": "La compatibilidad de Quick Share con AirDrop duplica la lista de junio, cuando solo incluía Pixel y Galaxy, con 35 dispositivos nuevos. Debutan Motorola, Sony, Lenovo, Infinix y Realme; Samsung suma 10 terminales (Z Fold8, Z Flip8, A56 y seis tablets) y Google la serie Pixel 11 y el Pixel 8a. El iPhone debe tener AirDrop en «Todos durante 10 minutos».",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/moviles/airdrop-android-lista-completa-moviles-tablets-compatibles/",
+      "fecha": "09-12-2026 09:44"
+    },
+    {
+      "titulo": "Honor Magic 9 Pro Max llega con cámara de 200 MP desarrollada con ARRI desde 1.499 euros",
+      "resumen": "El móvil combina un sistema de cámaras duales de 200 MP con la ARRI Look Library (87 gradaciones de color) y el chip Honor Imaging Chip H1. Monta Snapdragon 8 Elite Extreme Gen 6 a 2 nm, pantalla LTPO OLED de 6,8 pulgadas y batería de 8.000 mAh con carga de 100 W. Cuesta 1.499 euros (12/256 GB) o 1.699 euros (512 GB) y sale a la venta el 14 de enero.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/honor-magic-9-pro-max-lleva-las-camaras-cine-arri-tu-mano-con-fotografia-video-profesional-impulsada-por-snapdragon_7069955_0.html",
+      "fecha": "09-12-2026 11:00"
+    },
+    {
+      "titulo": "Orange y Vodafone retoman el plan de compartir su red móvil en España",
+      "resumen": "Las operadoras reactivan las conversaciones para crear una sociedad mayorista (RANco) con sus activos de red, que podría operar en 2027 y quedaría en manos de Orange. Daría servicio a 37,2 millones de líneas (25,6 de Orange y 11,6 de Vodafone) frente a los 16,5 millones de Telefónica, con 8.850 estaciones base. Requeriría la aprobación de la Comisión Europea y la CNMC.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-orange-estudian-fusionar-red-movil/",
+      "fecha": "09-12-2026 07:33"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Reino Unido planea armar a la policía con armamento por valor de 120 millones de libras",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Microsoft publica un hotpatch para otro hotpatch el mismo día",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Reino Unido prepara nuevos poderes para mantener a los sospechosos de hacking bajo control estricto",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Qué caro se ha vuelto la tecnología este año",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Estuvo atrapado en un complejo de estafas y ahora es un premiado cazador de estafadores",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Cómo Elon Musk y Starlink contrataron lobistas para presionar a Sudáfrica y cambiar sus leyes de empoderamiento económico",
+      "fuente": "404 Media",
+      "enlace": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "El gasto del sector público británico con Capita cae un 62 % desde 2016",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "La startup de fusión Realta supera un umbral clave de calor en su camino hacia una central",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Talon entra en las pruebas de drones para portaaviones de la Royal Navy",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/offbeat/2026/12/09/talon-gets-its-claws-into-royal-navys-carrier-drone-trials/5315224",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "OpenWrt acorta su periodo de soporte de seguridad por su equipo pequeño y a tiempo parcial",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "A precio de outlet este proyector con Google TV, altavoces Harman Kardon y batería para ver pelis en casa o fuera de ella",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seleccion/a-precio-outlet-este-proyector-google-tv-altavoces-harman-kardon-bateria-para-ver-pelis-casa-fuera-ella",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Cuenta regresiva para el formato físico: Sony pone fecha final para encargar discos de PS5",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/videojuegos/juegos-de-ps5-sony-plazo-final-editoras-discos-formato-fisico/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Las cuentas conjuntas de Trade Republic y Revolut tienen diferencias importantes: te contamos las principales",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/fintech/cuentas-conjuntas-trade-republic-revolut-diferencias/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Berto Molina, experto en televisión y la TDT: \"Se ha producido el primer abandono en La Séptima\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/berto-molina-experto-television-tdt-se-ha-producido-primer-abandono-septima_7070979_0.html",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "España tenía todo preparado para presentar un submarino que no tiene nadie. Todo menos el acuerdo entre quienes lo fabrican y quienes lo reciben",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/espana-tenia-todo-preparado-para-presentar-submarino-que-no-tiene-nadie-todo-acuerdo-quienes-fabrican-quienes-reciben",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Mundial 2026, Ceuta, farmear aura, ‘La Bola Negra’ y más: Google revela lo más buscado en España este año",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/internet/esto-ha-sido-lo-mas-buscado-en-google-espana-en-2026/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Si eres de Vodafone y vas a viajar fuera de España, atento a sus nuevos bonos internacionales",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-bonos-internacionales-roaming-latinoamerica/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Ya puedes jugar a GTA 6 en tu Smart TV sin necesidad de comprar una consola PlayStation 5 o Xbox",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/gaming/ya-puedes-jugar-gta-6-tu-smart-tv-sin-necesidad-comprar-una-consola-playstation-5-xbox_7070971_0.html",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Brad Pitt sobre ser actor: \"Es muy intenso, trabajamos 14 horas al día durante meses y luego podemos relajarnos un poco\"",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/cine-y-tv/brad-pitt-ser-actor-muy-intenso-trabajamos-14-horas-al-dia-durante-meses-luego-podemos-relajarnos-poco",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "El 6G no es más velocidad o menos latencia: son robots soldando barcos en Corea",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/redes/samsung-robots-soldadura-vigilancia-corea/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "La TDT quiere recuperar su sitio en las Smart TV con un botón exclusivo en el mando: \"Cada vez más difícil para el usuario encontrarla o incluso hacer cosas como sintonizar o resintonizar una TV\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/tdt-quiere-recuperar-su-sitio-las-smart-tv-con-un-boton-exclusivo-mando-cada-vez-mas-dificil-para-usuario-encontrarla-incluso-hacer-cosas-como-sintonizar-resintonizar-una-tv_7070970_0.html",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Esta freidora de aire Cosori ha bajado tanto de precio que es perfecta para regalar en Navidad",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seleccion/esta-freidora-aire-cosori-ha-bajado-precio-que-perfecta-para-regalar-navidad",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "He aprovechado el puente para probar todas las apps para ver YouTube y películas en Android Auto: estas son las mejores",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/apps-youtube-peliculas-android-auto-probadas/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Andrew Harmel-Law, experto en arquitectura de software: \"Una arquitectura que nunca llega a producción no sirve de nada\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/andrew-harmel-law-experto-arquitectura-software-arquitectura-nunca-llega-produccion-no-sirve-nada_7069660_0.html",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Europa revive el fantasma del apagón: 27 minutos de tensión en la red por falta de viento y sol",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/energia/europa-revive-fantasma-apagon-27-minutos-tension-red-falta-viento-sol",
+      "fecha": "09-12-2026"
+    }
+  ]
+}
