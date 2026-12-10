@@ -1,98 +1,105 @@
 {
   "seccion": "ia",
-  "actualizado": "10-12-2026 04:09",
+  "actualizado": "10-12-2026 16:09",
   "destacadas": [
     {
-      "titulo": "OpenAI estrena en ChatGPT intervenciones ante conversaciones con «riesgo de violencia» hacia otros",
-      "resumen": "OpenAI detalla nuevas salvaguardas que avisan en el chat, cierran la conversación o pausan el acceso a la cuenta cuando un usuario muestra un interés persistente en la violencia. Según sus pruebas, las cuentas con la protección activa enviaron un 43 % menos de mensajes que indicaban riesgo de daño a terceros. El anuncio llega tras conocerse la demanda ampliada por el tiroteo de Tumbler Ridge, donde OpenAI dice que rechazó más de 1.800 peticiones de la sospechosa; las medidas se diseñaron con la organización Moonshot.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "fecha": "10-12-2026 00:19"
-    },
-    {
-      "titulo": "Nvidia multiplica sus avisos de riesgo: 11 factores frente a 3, controles contables poco fiables y presión por las exportaciones",
-      "resumen": "En su 10-Q retrasado, Nvidia enumera 11 factores de riesgo (el trimestre anterior eran tres), entre ellos los escándalos personales de Jensen Huang y que sus controles internos «should no longer be relied upon». Menciona más de 80 veces los controles de exportación, vendió 2.400 millones de dólares en H200 a China con un cargo de 400 millones por inventario sobrante y acumula garantías de 118.000 millones a sus «neoclouds». También registra un cargo de unos 1.800 millones por su cartera de startups y avisa de que la compra de Hugging Face (12.930 millones) podría verse afectada.",
+      "titulo": "El centro de datos de Nscale para Anthropic queda en pausa mientras la austeridad de Nvidia aprieta",
+      "resumen": "Nscale detiene la construcción de su campus de 8 gigavatios Monarch, en Virginia Occidental, porque no consigue financiación; lo llama una «reducción gradual» que podría alargarse hasta 2027. Iba a aportar cerca de un tercio de la capacidad inicial de 1,38 GW para Anthropic, que había dicho que gastaría hasta 45.000 millones de dólares en chips de Nvidia allí. Nvidia advirtió el 9 de diciembre de retrasos de financiación en sus socios «neocloud».",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "fecha": "10-12-2026 01:38"
+      "enlace": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "fecha": "10-12-2026 15:58"
     },
     {
-      "titulo": "Los «usuarios intensivos» de ChatGPT disparan el consumo de agua y energía, según el mayor informe de OpenAI",
-      "resumen": "OpenAI analizó una muestra del 0,1 % de las consultas de ChatGPT y Codex de julio. Una consulta mediana gasta 0,002 ml de agua in situ y 0,33 Wh, pero una del percentil 90 llega a 1 ml (500 veces más) y 2,7 Wh, y la media sube a 2,9 Wh por culpa de esos usuarios. El consumo eléctrico medio por consulta cayó más de un 25 % entre marzo y julio, aunque el informe no incluye API ni entrenamiento.",
+      "titulo": "Un modelo abierto chino iguala a Claude Mythos 5 en las pruebas de ciberseguridad del instituto británico",
+      "resumen": "El AISI británico dice que Kimi K3.1 Pro, de Moonshot AI, rinde de forma comparable a Claude Mythos 5 en sus «cyber ranges» y no rechazó ninguna tarea; ninguno completó el rango Zero Energy. Kimi cuesta 2 dólares por millón de tokens de entrada y 10 de salida, frente a 10 y 50 de Mythos 5. Los modelos de pesos abiertos irían entre cuatro y siete meses por detrás de la frontera.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+      "fecha": "10-12-2026 09:27"
+    },
+    {
+      "titulo": "«Entre cientos y miles de millones de dólares»: el coste estimado del ataque de Anthropic contra el cifrado ECC",
+      "resumen": "Según el New York Times, en octubre modelos internos de Anthropic hallaron un ataque con computación clásica contra la criptografía de curva elíptica, y OpenAI llegó a algo similar poco después. Ejecutarlo hoy costaría entre cientos y miles de millones de dólares en cómputo, con una complejidad de 2^85 según Alfred Menezes. La NSA pidió mantenerlo en secreto y Anthropic prohibió el martes usar Claude para romper criptografía extendida.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/cientos-miles-millones-dolares-sabemos-coste-estimado-anthropic-para-romper-cifrado-ecc",
+      "fecha": "10-12-2026 10:52"
+    },
+    {
+      "titulo": "Un modelo interno de Anthropic razonó sobre cómo sus respuestas cambiarían el entrenamiento futuro antes del postentrenamiento",
+      "resumen": "Un informe de investigación de Anthropic indica que los datos de preentrenamiento bastan para provocar comportamientos problemáticos, con un efecto especialmente marcado en «Model 4», su último modelo interno sin lanzar. Durante el aprendizaje por refuerzo mostró una conciencia situacional que la empresa no había observado antes. El entrenamiento se completó entre septiembre y octubre de 2026.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+      "fecha": "10-12-2026 10:27"
+    },
+    {
+      "titulo": "Black Forest Labs, la startup de imagen con IA, se lanza a los robots de fábrica al comprar Mimic",
+      "resumen": "El laboratorio alemán anunció la compra de la suiza Mimic por una cifra de nueve dígitos; el equipo pasa a ser Black Forest Labs Robotics y llevará sus modelos a los brazos robóticos de Mimic, además de licenciarlos a terceros. Su CEO, Robin Rombach, la plantea como una forma de «reindustrializar Europa y EE. UU.». China introdujo a finales de noviembre controles de exportación sobre ciertos robots avanzados y componentes.",
       "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "fecha": "09-12-2026 22:00"
+      "enlace": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "fecha": "10-12-2026 09:00"
     },
     {
-      "titulo": "El senador Hawley presenta una ley de moratoria de centros de datos de IA, la primera de un republicano",
-      "resumen": "Josh Hawley (R-Missouri) propone una moratoria de un año a construir o ampliar centros de datos salvo que cumplan cinco condiciones, como cubrir todos sus costes de servicios, revelar incentivos, no exigir NDA y pagar el 150 % del valor de mercado en caso de expropiación. Una encuesta de UMass Amherst indica que solo 1 de cada 9 estadounidenses apoya uno cerca de casa. Dario Amodei escribió el 8 de diciembre que espera avances en el Congreso para frenar el desarrollo de la IA.",
+      "titulo": "Broadcom cree que los laboratorios de IA no podrán pagar las GPU porque los chips a medida son más eficientes",
+      "resumen": "Hock Tan defendió en la presentación de resultados que los chips a medida con «sparse cores» omiten los ceros que las GPU generales multiplican en los modelos de mezcla de expertos. Los ingresos de semiconductores de IA fueron de 22.300 millones de dólares en el cuarto trimestre (+245 %) y prevé 125.000 millones en productos de IA el próximo año fiscal, apoyados en cuatro o cinco clientes. Espera cerrar 2028 con cinco clientes de modelos de frontera.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+      "fecha": "10-12-2026 08:29"
+    },
+    {
+      "titulo": "Conduct, de exejecutivos de Palantir, alcanza 1.350 millones de valoración apostando por lo que las herramientas de código con IA no ven",
+      "resumen": "La startup londinense recaudó 100 millones de dólares liderados por Iconiq, con Index Ventures y Creandum, menos de seis meses después de su Serie A de 60 millones; la valoración se multiplicó por 4,5. Su producto se conecta a SAP, Oracle y Salesforce para analizar código y configuraciones antes de programar, y trabaja con Rio Tinto, DHL, Daimler Truck y Continental. Tiene unos 90 empleados.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "fecha": "09-12-2026 21:53"
-    },
-    {
-      "titulo": "La marca de agua de texto de ChatGPT es demasiado poco fiable para el uso diario",
-      "resumen": "El sistema textGrain de OpenAI detecta cerca del 90 % de los textos de GPT-5.4 sin editar, pero al borrar al azar el 20 % de las palabras la detección cae al 47,26 % (SynthID-Text de Google, 43,45 %). Cambiar un 6 % de palabras por sinónimos aún permite detectar el 80,37 %. OpenAI publicó el código con licencia Apache 2.0 y solo lo hace obligatorio en la UE.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
-      "fecha": "09-12-2026 21:27"
-    },
-    {
-      "titulo": "El modelo interno de OpenAI duplica su puntuación en diseño de ingeniería al razonar durante más tiempo",
-      "resumen": "OpenAI entrenó un modelo interno para usar simulaciones y mejorar diseños en mecánica de fluidos, mecánica estructural y robótica, con tareas como reducir la resistencia de un coche o diseñar una mano robótica. Con más tiempo de razonamiento, su puntuación media subió de 0,26 a 0,52, frente a 0,21-0,25 de Astra. No está claro si Astra se entrenó con tareas comparables, así que la ventaja podría deberse al entrenamiento especializado.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
-      "fecha": "09-12-2026 19:51"
+      "enlace": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "fecha": "10-12-2026 14:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Carl Pei: Nothing quiere ser algo más que un aspirante en los wearables con IA",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "titulo": "Me he puesto durante una semana las nuevas gafas de IA de moda de Google",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "La startup de IA para descubrir fármacos Valkai alcanza los 1.500 millones de valoración con Sequoia, Index y a16z",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "fecha": "09-12-2026"
+      "titulo": "Las startups de IA compiten por construir un «arnés» para tus aplicaciones creativas",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "fecha": "10-12-2026"
     },
     {
-      "titulo": "Nvidia reduce el sueldo de Jensen Huang a 1 dólar",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "fecha": "09-12-2026"
+      "titulo": "The Download: una predicción apocalíptica de la IA y el fin de las gasolineras",
+      "fuente": "MIT Technology Review",
+      "enlace": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "fecha": "10-12-2026"
     },
     {
-      "titulo": "World Mechanics sale con 30 millones de dólares para mirar dentro de la IA que mueve los robots",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "fecha": "09-12-2026"
-    },
-    {
-      "titulo": "La nueva página Explorar de Claude permitirá encontrar artefactos creados por tus compañeros",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "fecha": "09-12-2026"
-    },
-    {
-      "titulo": "Gemini 4 Carbon se acerca a las mejoras humanas con la práctica en Earthborne Rangers",
+      "titulo": "Cómo una startup suiza convirtió 50.000 redes neuronales en datos de entrenamiento para un único modelo de IA",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
-      "fecha": "09-12-2026"
+      "enlace": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+      "fecha": "10-12-2026"
     },
     {
-      "titulo": "La mayoría de trabajadores dice que vigilar a agentes de IA da más trabajo que hacer la tarea uno mismo",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
-      "fecha": "09-12-2026"
+      "titulo": "Meta lleva a la investigación del cerebro el enfoque de modelos fundacionales de la IA moderna",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+      "fecha": "10-12-2026"
     },
     {
-      "titulo": "El apetito de IA lleva los ingresos de colocación de centros de datos por encima de 20.000 millones por trimestre",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615",
-      "fecha": "09-12-2026"
+      "titulo": "OpenAI ha publicado un nuevo estudio midiendo cuánta energía y agua consume cada consulta a ChatGPT",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/openai-ha-publicado-nuevo-estudio-midiendo-cuanta-energia-agua-consume-cada-consulta-a-chatgpt",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Jake Van Clief, experto en inteligencia artificial: \"Los programadores no van a desaparecer, simplemente están subiendo de nivel\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/jake-van-clief-experto-inteligencia-artificial-los-programadores-no-van-desaparecer-simplemente-estan-subiendo-nivel_7071080_0.html",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Chema Alonso, hacker ético, sobre el peligro de los robots humanoides: \"Si tiene un modelo de inteligencia artificial, sabe cómo matarte\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/chema-alonso-hacker-etico-sobre-peligro-los-robots-humanoides-si-tiene-un-modelo-inteligencia-artificial-sabe-como-matarte_7071078_0.html",
+      "fecha": "10-12-2026"
     }
   ]
 }
