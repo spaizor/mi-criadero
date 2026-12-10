@@ -1,0 +1,214 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "10-12-2026 03:11",
+  "destacadas": [
+    {
+      "titulo": "Un fallo crítico de IIS, NemesIIS, es explotado en masa pocas horas después de hacerse público",
+      "resumen": "Microsoft divulgó en el Patch Tuesday de diciembre la vulnerabilidad NemesIIS (CVE-2026-142748), un fallo crítico de ejecución remota de código sin autenticación en IIS y .NET Framework, que Searchlight Cyber y OpenAI le habían reportado el 2 de diciembre. Según Huntress, los atacantes han comprometido más de 1.400 organizaciones en 36 horas y se contaban 1.579 servidores IIS vulnerados. CISA ha dado hasta el sábado a las agencias federales para parchear, y los atacantes despliegan criptomineros XMRig, webshells y balizas de Cobalt Strike.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+      "fecha": "09-12-2026 21:52"
+    },
+    {
+      "titulo": "Nvidia atribuye la filtración del grupo de ransomware a un proveedor externo",
+      "resumen": "Nvidia asegura que la mayor parte de los datos que The Gentlemen publicó el 9 de diciembre procede del entorno de un proveedor externo no identificado, sin indicios de datos de clientes ni empleados. El grupo afirma haber publicado «todos los datos de Nvidia», con documentos de ingeniería y decenas de miles de correos robados en noviembre, y critica que la empresa no informara a inversores ni reguladores. El 3 de diciembre otro grupo, Inc Ransomware, dijo haber robado unos 650 GB, sin confirmación de Nvidia.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+      "fecha": "10-12-2026 01:08"
+    },
+    {
+      "titulo": "Apple recurre en los tribunales su multa de 2.000 millones de dólares de la UE",
+      "resumen": "Apple apela la multa antimonopolio de 1.840 millones de euros impuesta por la Comisión Europea en marzo de 2024 tras una denuncia de Spotify de 2019. La Comisión defiende que la sanción se compone de 40 millones de base y 1.800 millones disuasorios, mientras Apple sostiene que el streaming prospera bajo sus normas. Además, Apple recurrió en julio de 2025 otra multa de 500 millones de euros bajo la Ley de Mercados Digitales.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
+      "fecha": "09-12-2026 23:30"
+    },
+    {
+      "titulo": "Microsoft rehace por fin la búsqueda de Windows 11 tras años de quejas",
+      "resumen": "La actualización KB5135566 del 8 de diciembre hace permanentes los cambios de una actualización opcional de noviembre. La búsqueda abandona WebView2 por WinUI 3 para mejorar rendimiento y memoria, y permite filtrar los resultados web de Bing y de Microsoft Store desde Configuración > Privacidad y seguridad > Búsqueda. También desaparece el aluvión de contenido como «Imagen del día» o «Búsquedas populares».",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "fecha": "09-12-2026 23:18"
+    },
+    {
+      "titulo": "Google instalará en 2028 un ordenador cuántico en el MIT",
+      "resumen": "Google construirá su primer ordenador cuántico en las instalaciones de un cliente, en el nuevo Quantum Systems Laboratory del MIT; la instalación empieza el año próximo y la puesta en marcha es para 2028. Tendrá algo más de 100 qubits con el procesador superconductor más reciente de Google, que lo construirá, operará y mantendrá por una cantidad no revelada. Estará disponible para personal, estudiantes e investigadores de otras instituciones.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+      "fecha": "09-12-2026 21:36"
+    },
+    {
+      "titulo": "Una filtración apunta a un Galaxy S27 con 128 GB de base por la crisis de la memoria",
+      "resumen": "Según una entrada de base de datos filtrada por Roland Quandt, Samsung estudia un modelo base de 128 GB para el Galaxy S27, tras haber subido el S26 a 256 GB. Los fabricantes pagan entre un 7 % y un 10 % más por la memoria por la demanda de la IA. Otra filtración sitúa los precios en 1.149 € (S27), 1.399 € (S27+), 1.550 € (S27 Pro) y 1.650 € (S27 Ultra).",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/mobile/samsung-galaxy-s27-128-gb-memoria-rumor/",
+      "fecha": "09-12-2026 21:44"
+    },
+    {
+      "titulo": "LibreOffice critica a Euro-Office por priorizar los formatos de Microsoft",
+      "resumen": "The Document Foundation, responsable de LibreOffice, reprocha a Nextcloud que Euro-Office promocione DOCX, XLSX y PPTX desde la pantalla inicial mientras el estándar abierto ODF queda en segundo plano. Defiende mantener la compatibilidad, pero propone que ODF sea el formato predeterminado, que los administradores puedan elegirlo al desplegar o que haya explicaciones sobre las diferencias.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/libreoffice-carga-contra-euro-office-por-dar-prioridad-los-formatos-microsoft-su-alternativa-europea_7071257_0.html",
+      "fecha": "09-12-2026 21:20"
+    },
+    {
+      "titulo": "Oura sufre un revés de patentes en EE. UU. en su disputa con Ultrahuman",
+      "resumen": "La Oficina de Patentes de EE. UU. rechazó el 8 de diciembre las 10 reivindicaciones que Ultrahuman había impugnado en enero, incluidas las cinco que sustentaban la prohibición de importación de 2025 contra el Ring Air. La decisión no anula automáticamente el veto de la ITC y Oura defenderá su patente y recurrirá ante el PTAB si hace falta. Ultrahuman recurre la resolución de la ITC y las vistas se esperan en la primera mitad de 2027.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+      "fecha": "09-12-2026 22:43"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "El orbitador Mars Odyssey de la NASA se queda sin combustible tras 25 años",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Europa lleva años intentando limitar el poder de las big tech. Amazon y Microsoft se han hecho con las llaves de su nube",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Nvidia avisa a los inversores de posibles daños financieros por el escándalo de Jensen Huang",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Polymarket alega la Primera Enmienda para evitar su prohibición en Utah",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Quizá haya un iPhone Duo para estas fiestas después de todo",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "El fallo catastrófico de New Glenn parece haber transformado a Blue Origin",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "YouTube ya muestra miniaturas distintas a cada persona",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Un cliente de Backblaze halla un píxel de rastreo que enviaba nombres de archivos a LinkedIn",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Windows Subsystem for macOS: una forma descarada de ejecutar apps de Mac en Windows",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/os-platforms/2026/12/09/windows-subsystem-for-macos-a-cheeky-new-way-to-run-mac-apps-on-windows/5315676",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Los modelos de pesos abiertos ya dominan OpenRouter",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Una brecha en Hargreaves Lansdown expone datos de inversores y saldos de sus carteras",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Cloudflare asegura que funciona con normalidad pese a lo que quieren hacer creer promotores de criptomonedas",
+      "fuente": "404 Media",
+      "enlace": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "La agencia espacial italiana construirá un hábitat para la base lunar de la NASA",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2341033/the-italian-space-agency-will-build-a-habitat-for-nasas-moon-base/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Kodak resucita una tecnología de hace un siglo para salvar los archivos del futuro",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/tecnologia/kodak-revive-microfilm-preservacion-documentos-ciberataques/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Los 7 motivos por los que puedes pedir la jubilación anticipada involuntaria incluso si no te han despedido",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/fintech/jubilacion-anticipada-involuntaria-siete-causas/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Antonio Cañavate, ingeniero telemático, advierte a los clientes de DIGI: \"Amplía su fibra de 2 Gbps, pero no será igual para todos\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/antonio-canavate-ingeniero-telematico-advierte-los-clientes-digi-amplia-su-fibra-2-gbps-pero-no-sera-igual-para-todos_7071088_0.html",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Europa se ha asomado esta semana a un \"apagón\". La pregunta es si debemos culpar a las nucleares o a las renovables",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/energia/crisis-electrica-europea-7-diciembre-fallaron-nucleares-francesas-quedo-al-descubierto-vulnerabilidad-sistema-energetico-aleman",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "AirDrop ya es compatible con más de 70 móviles Android: la lista completa de dispositivos",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/mobile/airdrop-android-70-moviles-compatibles-lista-completa/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "O2, Digi o Lowi: la mejor tarifa para ahorrar en 2027",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-lowi-comparativa-tarifas-fibra-movil/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Un modder ha duplicado la memoria de una gráfica NVIDIA de 30 euros utilizando una plancha de ropa",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/un-modder-ha-duplicado-memoria-una-grafica-nvidia-30-euros-utilizando-una-plancha-ropa_7071259_0.html",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "El ube latte es la nueva bebida de moda. Los estudios sobre sus propiedades tienen una pega importante",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/medicina-y-salud/ube-latte-nueva-bebida-moda-estudios-sus-propiedades-tienen-pega-importante",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "No basta con tener un buen router: comprueba si tus dispositivos aprovechan los 160 MHz del WiFi",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/redes/comprobar-160-mhz-wifi-dispositivos/",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Juan Andrés Creations, experto en Linux y tecnología: \"Microsoft tiene su propio Linux y Windows 11 lo usa\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/juan-andres-creations-experto-linux-tecnologia-microsoft-tiene-su-propio-linux-windows-11-usa_7071079_0.html",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Lidl tiene, desde el viernes 11 por 3,99 euros, un accesorio imprescindible para controlar la humedad de casa en invierno",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seleccion/lidl-tiene-viernes-11-3-99-euros-accesorio-imprescindible-para-controlar-humedad-casa-invierno",
+      "fecha": "09-12-2026"
+    },
+    {
+      "titulo": "Todo lo que cambia para los conductores el 1 de enero de 2027",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/cambios-conductores-1-enero-2027/",
+      "fecha": "09-12-2026"
+    }
+  ]
+}
