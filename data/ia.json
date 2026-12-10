@@ -1,98 +1,97 @@
 {
   "seccion": "ia",
-  "actualizado": "09-12-2026 16:09",
+  "actualizado": "10-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "Google lanza los Gemini Minis, subagentes con forma de blob integrados en Workspace",
-      "resumen": "Google presenta los «Minis», subagentes de Gemini de colores vivos que llegan tras los avatares Muse de Meta y los Dots de OpenAI. Cada uno tiene su propio correo y cuenta de Google Drive, según Jamie de Guerre, de Cloud AI. Forman parte de una actualización del agente Gemini de octubre, que ahora funciona con apps de terceros como Slack y deja elegir el modelo para cada tarea.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "fecha": "09-12-2026 15:30"
-    },
-    {
-      "titulo": "La CIA crea una unidad secreta para ayudar a Anthropic, OpenAI, Google y Meta frente a China",
-      "resumen": "Según The Washington Post, la CIA comparte con laboratorios de IA estadounidenses informes secretos sobre los avances de China. Dos fuentes citan a OpenAI, Anthropic, Google, Meta y xAI, aunque el diario no pudo confirmar cuáles participan. Choca con una orden ejecutiva de Biden de 2022, que veta recopilar secretos comerciales extranjeros para favorecer a empresas de EE. UU.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china",
-      "fecha": "09-12-2026 15:16"
-    },
-    {
-      "titulo": "El malware que Irán usó contra las depuradoras de EE. UU. era simple y probablemente escrito con IA",
-      "resumen": "Dragos ha analizado Turntag, la herramienta usada en los ataques de julio contra más de un centenar de empresas de agua en al menos nueve estados. Alteraba la configuración de más de 300 PLC de Rockwell Automation, también en petróleo, gas e industria. Está hecha en Python sobre la librería Pylogic y probablemente en parte con IA, lo que según Dragos muestra lo bajo que es ya el listón para atacar infraestructuras críticas.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "fecha": "09-12-2026 14:00"
-    },
-    {
-      "titulo": "Reflection Robotics presenta RM-1, un modelo que busca aprender tareas de fabricación electrónica de una sola demostración",
-      "resumen": "RM-1 es el primer modelo fundacional basado en transformers de Reflection Robotics, pensado para los millones de brazos industriales ya instalados. Aprende tareas como clasificar o atornillar tras una breve demostración, se entrena con decenas de miles de horas de vídeo y logra precisión submilimétrica con una cámara propia. La startup, que levantó 12 millones de dólares en julio, ya lo prueba con varios grandes fabricantes.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "fecha": "09-12-2026 13:00"
-    },
-    {
-      "titulo": "La gobernadora de Nueva York dice que ha hecho «más de 500» reformas con ayuda de la IA",
-      "resumen": "El borrador de Kathy Hochul recoge 516 cambios regulatorios en 42 agencias, que eliminan normas obsoletas como el telégrafo para avisar a las agencias o tasas por vender helados. La IA revisó los 18 millones de palabras de la normativa del estado y expertos humanos revisaron después sus sugerencias, sin que se sepa cuántas salieron de la IA. Llegarán más propuestas en los próximos meses.",
+      "titulo": "OpenAI estrena en ChatGPT intervenciones ante conversaciones con «riesgo de violencia» hacia otros",
+      "resumen": "OpenAI detalla nuevas salvaguardas que avisan en el chat, cierran la conversación o pausan el acceso a la cuenta cuando un usuario muestra un interés persistente en la violencia. Según sus pruebas, las cuentas con la protección activa enviaron un 43 % menos de mensajes que indicaban riesgo de daño a terceros. El anuncio llega tras conocerse la demanda ampliada por el tiroteo de Tumbler Ridge, donde OpenAI dice que rechazó más de 1.800 peticiones de la sospechosa; las medidas se diseñaron con la organización Moonshot.",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "fecha": "09-12-2026 13:00"
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "fecha": "10-12-2026 00:19"
     },
     {
-      "titulo": "Una propiedad poco clara y controles superficiales dejan a las empresas semanas por detrás de los atacantes con IA",
-      "resumen": "Un análisis de Sean Sosnowski para la firma SACR sostiene que los agentes de IA autónomos han abaratado el descubrimiento de vulnerabilidades, mientras las empresas tardan semanas en corregirlas. SACR atribuye la brecha a que no está claro quién es responsable de la seguridad, a controles superficiales que dan una falsa sensación de protección y a un mercado fragmentado.",
+      "titulo": "Nvidia multiplica sus avisos de riesgo: 11 factores frente a 3, controles contables poco fiables y presión por las exportaciones",
+      "resumen": "En su 10-Q retrasado, Nvidia enumera 11 factores de riesgo (el trimestre anterior eran tres), entre ellos los escándalos personales de Jensen Huang y que sus controles internos «should no longer be relied upon». Menciona más de 80 veces los controles de exportación, vendió 2.400 millones de dólares en H200 a China con un cargo de 400 millones por inventario sobrante y acumula garantías de 118.000 millones a sus «neoclouds». También registra un cargo de unos 1.800 millones por su cartera de startups y avisa de que la compra de Hugging Face (12.930 millones) podría verse afectada.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "fecha": "10-12-2026 01:38"
+    },
+    {
+      "titulo": "Los «usuarios intensivos» de ChatGPT disparan el consumo de agua y energía, según el mayor informe de OpenAI",
+      "resumen": "OpenAI analizó una muestra del 0,1 % de las consultas de ChatGPT y Codex de julio. Una consulta mediana gasta 0,002 ml de agua in situ y 0,33 Wh, pero una del percentil 90 llega a 1 ml (500 veces más) y 2,7 Wh, y la media sube a 2,9 Wh por culpa de esos usuarios. El consumo eléctrico medio por consulta cayó más de un 25 % entre marzo y julio, aunque el informe no incluye API ni entrenamiento.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "fecha": "09-12-2026 22:00"
+    },
+    {
+      "titulo": "El senador Hawley presenta una ley de moratoria de centros de datos de IA, la primera de un republicano",
+      "resumen": "Josh Hawley (R-Missouri) propone una moratoria de un año a construir o ampliar centros de datos salvo que cumplan cinco condiciones, como cubrir todos sus costes de servicios, revelar incentivos, no exigir NDA y pagar el 150 % del valor de mercado en caso de expropiación. Una encuesta de UMass Amherst indica que solo 1 de cada 9 estadounidenses apoya uno cerca de casa. Dario Amodei escribió el 8 de diciembre que espera avances en el Congreso para frenar el desarrollo de la IA.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "fecha": "09-12-2026 21:53"
+    },
+    {
+      "titulo": "La marca de agua de texto de ChatGPT es demasiado poco fiable para el uso diario",
+      "resumen": "El sistema textGrain de OpenAI detecta cerca del 90 % de los textos de GPT-5.4 sin editar, pero al borrar al azar el 20 % de las palabras la detección cae al 47,26 % (SynthID-Text de Google, 43,45 %). Cambiar un 6 % de palabras por sinónimos aún permite detectar el 80,37 %. OpenAI publicó el código con licencia Apache 2.0 y solo lo hace obligatorio en la UE.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
-      "fecha": "09-12-2026 10:49"
+      "enlace": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+      "fecha": "09-12-2026 21:27"
     },
     {
-      "titulo": "Nothing presenta los Ear (note), auriculares con IA que graban conversaciones y resumen reuniones",
-      "resumen": "Los Ear (note) llevan un estuche con micrófono Super Mic que capta conversaciones a hasta 5 metros y 512 MB de almacenamiento, unas 53 horas de grabación. La plataforma Essential transcribe, identifica participantes, traduce y sugiere tareas, y es compatible con MCP. Incluyen LED y aviso de voz al grabar, y llegan primero a EE. UU. por 199 dólares.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/dispositivos/nothing-presenta-los-ear-note-los-auriculares-con-ia-que-graban-tus-conversaciones-hacen-resumenes-tus-reuniones_7070989_0.html",
-      "fecha": "09-12-2026 10:28"
+      "titulo": "El modelo interno de OpenAI duplica su puntuación en diseño de ingeniería al razonar durante más tiempo",
+      "resumen": "OpenAI entrenó un modelo interno para usar simulaciones y mejorar diseños en mecánica de fluidos, mecánica estructural y robótica, con tareas como reducir la resistencia de un coche o diseñar una mano robótica. Con más tiempo de razonamiento, su puntuación media subió de 0,26 a 0,52, frente a 0,21-0,25 de Astra. No está claro si Astra se entrenó con tareas comparables, así que la ventaja podría deberse al entrenamiento especializado.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+      "fecha": "09-12-2026 19:51"
     }
   ],
   "titulares": [
     {
-      "titulo": "The Download: la IA que cartografía el mundo y la teoría de juegos inversa",
-      "fuente": "MIT Technology Review",
-      "enlace": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "titulo": "Carl Pei: Nothing quiere ser algo más que un aspirante en los wearables con IA",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "La startup de IA para descubrir fármacos Valkai alcanza los 1.500 millones de valoración con Sequoia, Index y a16z",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
       "fecha": "09-12-2026"
     },
     {
-      "titulo": "Microsoft ha pedido que regulen la IA. Lo que de verdad propone es que el control pase por su nube",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/microsoft-ha-pedido-que-regulen-ia-que-verdad-propone-que-control-pase-su-nube",
+      "titulo": "Nvidia reduce el sueldo de Jensen Huang a 1 dólar",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
       "fecha": "09-12-2026"
     },
     {
-      "titulo": "Brad Smith, presidente de Microsoft, advierte: \"La humanidad ha perdido el control de la IA\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/brad-smith-presidente-microsoft-advierte-humanidad-ha-perdido-control-ia_7070978_0.html",
+      "titulo": "World Mechanics sale con 30 millones de dólares para mirar dentro de la IA que mueve los robots",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "fecha": "09-12-2026"
     },
     {
-      "titulo": "Pensaba que una lavadora con IA era una tontería, pero el ecosistema de Samsung me ha cambiado la vida",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/tecnologia/pensaba-que-una-lavadora-con-ia-era-una-tonteria-pero-el-ecosistema-de-samsung-me-ha-cambiado-la-vida/",
+      "titulo": "La nueva página Explorar de Claude permitirá encontrar artefactos creados por tus compañeros",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
       "fecha": "09-12-2026"
     },
     {
-      "titulo": "He usado una RTX 5090 durante un mes solo para IA: es hoy la mejor forma de tener una IA local potente y muy, muy rápida",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/analisis/he-usado-rtx-5090-durante-mes-solo-para-ia-hoy-mejor-forma-tener-ia-local-potente-muy-muy-rapida",
+      "titulo": "Gemini 4 Carbon se acerca a las mejoras humanas con la práctica en Earthborne Rangers",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
       "fecha": "09-12-2026"
     },
     {
-      "titulo": "Los investigadores reaccionan a la prohibición de Claude de investigar el cifrado de internet: \"Han prohibido las matemáticas\"",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/han-prohibido-matematicas-anthropic-prohibe-usar-claude-para-investigar-como-romper-cifrado-internet",
+      "titulo": "La mayoría de trabajadores dice que vigilar a agentes de IA da más trabajo que hacer la tarea uno mismo",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
       "fecha": "09-12-2026"
     },
     {
-      "titulo": "Samsung acaba de anunciar la mayor compra de su historia. No es una empresa de chips ni de inteligencia artificial",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/samsung-acaba-anunciar-mayor-compra-su-historia-no-empresa-chips-inteligencia-artificial",
+      "titulo": "El apetito de IA lleva los ingresos de colocación de centros de datos por encima de 20.000 millones por trimestre",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615",
       "fecha": "09-12-2026"
     }
   ]
