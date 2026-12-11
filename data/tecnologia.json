@@ -1,201 +1,213 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "10-12-2026 15:11",
+  "actualizado": "11-12-2026 03:11",
   "destacadas": [
     {
-      "titulo": "Sistemas de inmigración de seis países expusieron pasaportes y datos de viaje de millones de personas",
-      "resumen": "El investigador Eaton Zveare presentó en Black Hat Europe (Londres) fallos en el código web de los portales de inmigración de Nigeria, Etiopía, Fiji, Ghana, Sri Lanka y Zambia, que permitían controlar visados, listas de vigilancia y datos de pasajeros. Entre los datos expuestos había los de Sam Altman, que visitó Nigeria en 2023, y los de 1.200 norcoreanos procesados por Zambia. Los fallos ya están corregidos, pero en un caso los atacantes habían vulnerado y desfigurado parte del backend.",
+      "titulo": "Apple permitirá a los prestamistas restringir tu iPhone si dejas de pagar",
+      "resumen": "La función Managed Financing de Apple deja que el prestamista active un «Modo restringido» si el usuario se retrasa en los pagos. Solo está disponible con revendedores participantes en Sudáfrica. En ese modo siguen accesibles Teléfono, Mensajes, Ajustes, App Store, Wallet o Salud, y el resto de apps se atenúan.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
+      "fecha": "10-12-2026 21:04"
+    },
+    {
+      "titulo": "Meta prohíbe a Instinct, rival de Muse, usar WhatsApp en EE. UU. y la mayoría de países",
+      "resumen": "Según el fundador de Instinct, Noah Shinn, desde el 14 de diciembre Meta restringe cómo los asistentes personales de IA usan la API de WhatsApp Business. Instinct seguirá en Europa, Brasil y Turquía, y sus «millones» de usuarios podrán migrar a Telegram, iMessage o Google Messages. La Comisión Europea ya ordenó este año admitir chatbots de terceros y el regulador británico investiga el bloqueo desde el 9 de diciembre.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+      "fecha": "10-12-2026 23:50"
+    },
+    {
+      "titulo": "Cisco avisa de que atacantes explotan un fallo en Secure Email Gateway que da acceso root",
+      "resumen": "La vulnerabilidad CVE-2026-131530 está en el motor anti-spam de AsyncOS y permite obtener privilegios de root sin autenticarse. Afecta a equipos físicos, virtuales y en la nube con un motor anterior a la 3.13.3-118. No hay solución alternativa, pero existe un parche que se aplica sin reiniciar. Cisco la califica de crítica aunque su CVSS es 6,5.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+      "fecha": "10-12-2026 18:10"
+    },
+    {
+      "titulo": "Google pone TensorFlow en modo mantenimiento y deja de añadir funciones",
+      "resumen": "Con la versión 2.22 TensorFlow solo recibirá correcciones de errores críticos y actualizaciones de dependencias. Incluye soporte para Python 3.14 y CUDA 12.5 y 13.0, y los usuarios de TensorFlow Lite deberán migrar a LiteRT. La biblioteca nació en noviembre de 2015 y perdió terreno frente a PyTorch; Hugging Face dejó de darle soporte en enero.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+      "fecha": "11-12-2026 00:26"
+    },
+    {
+      "titulo": "Un ciberataque al FBI en septiembre expuso datos de al menos 100.000 personas",
+      "resumen": "El demócrata Jamie Raskin atribuye el ataque al grupo ShinyHunters: se robaron nombres, direcciones, cargos y números de Seguro Social. También acusa al director Kash Patel de encubrir una segunda brecha, en noviembre, en la base de datos NCIC, con más de 18 millones de registros. El FBI sostiene que avisó al Congreso antes del plazo legal.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-      "fecha": "10-12-2026 14:00"
+      "enlace": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "fecha": "10-12-2026 22:09"
     },
     {
-      "titulo": "Jensen Huang renunció a 189 millones de dólares y volverá a Nvidia con un salario de un dólar",
-      "resumen": "El comité de compensación de Nvidia fijó en 1 dólar el salario de Huang tras su regreso como CEO (antes cobraba 1,5 millones) y este perdió unos 189 millones en acciones no consolidadas al dimitir; no recibirá premios hasta el año fiscal 2029. Según el 8-K del 9 de diciembre, Nvidia afronta demandas por la relación de Huang con Alice Huang, exejecutiva de Megaspeed, y revisa envíos a Taiwán, con multas que considera «razonablemente posibles» y potencialmente materiales. Huang comparece este jueves ante el Comité de Inteligencia de la Cámara de EE. UU.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
-      "fecha": "10-12-2026 06:27"
+      "titulo": "Google permitirá comprar directamente desde los anuncios de YouTube",
+      "resumen": "Google actualiza su Universal Commerce Protocol, estándar abierto desarrollado con Shopify, Amazon, Salesforce, Square y Microsoft. El pago con Google Pay desde anuncios de YouTube en móvil y TV llega esta semana a todo EE. UU., y Shopify extiende su checkout con UCP a comercios de EE. UU., Canadá y Australia. Según Adyen, los agentes de IA fueron menos del 0,5 % de las transacciones en Black Friday y Cyber Monday.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+      "fecha": "10-12-2026 18:00"
     },
     {
-      "titulo": "Nvidia lanza por fin Reflex 2 para reducir la latencia en todas las RTX, casi dos años después",
-      "resumen": "Reflex 2 llega hoy a The Finals y se extiende a todas las GPU RTX y dispositivos RTX Spark, cuando iba a ser exclusivo de la serie 50. Usa «Frame Warp» para reajustar el fotograma a la última posición de cámara; en una RTX 5070 con un Ryzen 7 9800X3D, la latencia baja de 50 ms sin Reflex y 26 ms con el Reflex original a 13 ms, un 74 % menos. No es compatible con Frame Generation y Nvidia publica el SDK, con Valorant prometido sin fecha.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "fecha": "10-12-2026 11:00"
-    },
-    {
-      "titulo": "Chat Control 2.0 vuelve a fracasar: la séptima negociación europea termina sin acuerdo",
-      "resumen": "La séptima ronda entre Parlamento Europeo, Consejo y Comisión sobre Chat Control acabó sin pacto. El Consejo ya no exige escaneos obligatorios, pero quiere análisis voluntarios y permanentes de mensajes, mientras el Parlamento solo admite vigilar a sospechosos con autorización judicial. Los gobiernos rechazaron mantener hasta 2028 el permiso temporal de escaneo y las negociaciones podrían retomarse en 2027.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/chat-control-2-0-queria-ser-arma-definitiva-redes-pederastia-europa-ha-vuelto-a-fracasar",
-      "fecha": "10-12-2026 13:11"
-    },
-    {
-      "titulo": "Microsoft reconoce un fallo de Windows 11 que congela la velocidad de la CPU en el Administrador de tareas",
-      "resumen": "Microsoft lo incluye en las notas de la compilación 26340.10147 (4 de diciembre) del canal Experimental, y ya figuraba en la 26340.10032 del 20 de noviembre. Usuarios con Intel y AMD lo ven también tras la actualización opcional KB5132057: uno con 1,33-1,37 GHz en el Administrador frente a 4,07 GHz en CPU-Z. Microsoft no ha dado causa ni fecha de arreglo; es solo un error de lectura, no una CPU más lenta.",
+      "titulo": "WhatsApp prepara cifrado poscuántico y un icono de átomo para los mensajes protegidos",
+      "resumen": "Una beta de WhatsApp para Android muestra un icono de átomo junto a la hora del mensaje para señalar que usa criptografía resistente a ordenadores cuánticos. La protección cubrirá texto, notas de voz y archivos multimedia. No implica un cifrado separado ni una amenaza inmediata: cambia la tecnología del cifrado de extremo a extremo. Sigue en desarrollo para Android y iOS.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-reconoce-un-fallo-windows-11-que-congela-velocidad-cpu-administrador-tareas_7071528_0.html",
-      "fecha": "10-12-2026 10:50"
+      "enlace": "https://computerhoy.20minutos.es/moviles/simbolo-atomo-llega-whatsapp-va-proteger-tus-chats-los-futuros-ordenadores-cuanticos-asi-funciona_7071825_0.html",
+      "fecha": "10-12-2026 23:42"
     },
     {
-      "titulo": "El Xiaomi 18 llega a China con las cámaras de 200 MP de los Pro y un Snapdragon 8 Elite Gen 6",
-      "resumen": "Comparte con los 18 Pro la cámara principal de 200 MP (f/1.67, sensor de 1/1.28 pulgadas) y el teleobjetivo de 200 MP (1/1.56 pulgadas), pero prescinde de la pantalla trasera secundaria. Tiene pantalla OLED de 6,4 pulgadas a 120 Hz, batería de 7.250 mAh y precio desde 5.499 yuanes (unos 825 dólares). No hay fecha fuera de China, aunque el Xiaomi 17 llegó en el MWC de marzo.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price",
-      "fecha": "10-12-2026 14:48"
-    },
-    {
-      "titulo": "Panmnesia y One Stop Systems ofrecen memoria conectada por red para aliviar la escasez de RAM",
-      "resumen": "La startup surcoreana Panmnesia se alía con One Stop Systems para fabricar una bandeja de switches CXL que agrupa memoria DDR en equipos compartidos por todo el centro de datos. Su PanSwitch tiene 256 lanes compatibles con PCIe 6.4 y CXL 3.2, el doble que un Epyc o Xeon típico. AMD ya envía Epyc Venice con CXL 3.1 e Intel seguirá en 2027 con Diamond Rapids.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726",
-      "fecha": "10-12-2026 14:37"
-    },
-    {
-      "titulo": "Movistar empieza a bloquear SMS fraudulentos antes de que lleguen al móvil, pero hay que activarlo",
-      "resumen": "El filtro «SMS Fraudulentos» es gratuito, no requiere instalación y se activa desde la app Mi Movistar, solo en líneas de contrato. Complementa la obligación de bloquear numeración no asignada desde marzo de 2025 y el registro de alias de la CNMC, que solo comprueban el remitente y no el contenido. Telefónica asegura haber bloqueado desde marzo de 2025 más de 241 millones de llamadas y 28 millones de SMS fraudulentos.",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-bloqueo-sms-fraudulentos-activarlo/",
-      "fecha": "10-12-2026 11:46"
+      "titulo": "Huawei lleva su plegable Pura X Max al mercado global sin servicios de Google",
+      "resumen": "Ocho meses después de su debut en China, llega con chip Kirin 9030 Pro, 12 GB de RAM, batería de 5.300 mAh y pantallas de 7,7 y 5,4 pulgadas. Pesa unos 229 g y monta tres cámaras traseras: 50 MP principal, 12,5 MP gran angular y teleobjetivo periscópico de 50 MP con zoom 3,5x. La versión internacional usa EMUI 16 y no hay fecha ni precio para España.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/moviles/huawei-pura-x-max-ficha-tecnica-caracteristicas-fotos",
+      "fecha": "10-12-2026 17:55"
     }
   ],
   "titulares": [
     {
-      "titulo": "Uber lanza funciones de carga de coches eléctricos para que más conductores se pasen al eléctrico",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Un desarrollador da una razón para arrancar de nuevo a una estación de trabajo Sun antigua",
+      "titulo": "Muere Chris Curry, cofundador de Acorn que impulsó el procesador Arm",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597",
-      "fecha": "10-12-2026"
+      "enlace": "https://www.theregister.com/systems/2026/12/10/acorn-computers-co-founder-chris-curry-ushered-in-the-arm-processor/5315952",
+      "fecha": "11-12-2026"
     },
     {
-      "titulo": "Diputados británicos presionan al lobby de los centros de datos sobre agua, soberanía y comunidad local",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Una tienda online ató el 2FA al móvil de un empleado y perdió el acceso a sus cuentas cuando este se fue",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "La factura anual del sector público británico con Microsoft supera los 2.000 millones de libras",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/public-sector/2026/12/10/uk-public-sectors-annual-microsoft-bill-tops-2b/5315526",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "La cámara de coche de Baseus con energía solar vigila tu coche aparcado durante dos semanas",
+      "titulo": "El próximo BioShock será un shooter nuevo llamado Memento Mori",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+      "enlace": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+      "fecha": "11-12-2026"
+    },
+    {
+      "titulo": "Jensen Huang explica a los legisladores qué hará NVIDIA contra el desvío de chips a China",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "Un ministro australiano compara los ciberataques con los incendios: manejables pero inevitables",
+      "titulo": "Webs de desempleo de al menos 17 estados de EE. UU. sufren grandes ciberataques",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Quick Share de Android puede copiar fotos automáticamente a PC con Windows",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "YouTube crea un espacio dedicado a audiolibros y libros gratuitos",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Cloudflare dejará un servicio DNS belga antes que hacer de policía del copyright",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
+      "enlace": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "He probado los FreeClip 2 Color Play y entiendo por qué Huawei sigue llevando ventaja en los auriculares de clip",
+      "titulo": "Runlayer recauda 90 millones con Iconiq, Satya Nadella y Mustafa Suleyman",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Rocket Money pagará 27,5 millones para cerrar las reclamaciones de la FTC",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Allstate vuelve a caerse mientras sus agentes denuncian fallos continuos",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "La FCC no logra frenar el último modelo de DJI, que se vende en EE. UU. pese al veto",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "La PlayStation 5 vuelve a estar en stock, probablemente por muy poco tiempo",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/analisis/he-probado-freeclip-2-color-play-entiendo-que-huawei-sigue-llevando-ventaja-auriculares-clip",
+      "enlace": "https://www.xataka.com/aplicaciones/linus-torvalds-llevaba-anos-sufriendo-cortes-wifi-su-portatil-ha-arreglado-tocando-linea-codigo",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "El JAECOO 7 SHS se renueva con una versión híbrida enchufable con tracción total y 354 CV",
+      "titulo": "Ni uno, ni dos: Apple prepara cuatro iPhone Pro para 2027",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/movilidad/el-jaecoo-7-shs-version-hibrida-enchufable/",
+      "enlace": "https://hipertextual.com/apple/apple-prepara-cuatro-iphone-pro-2027/",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "Tu router de DIGI podría estar desactualizado sin que lo sepas: así puedes comprobarlo",
+      "titulo": "O2 aclara cómo se contrata la fibra de 2 Gbps y estrenar el router WiFi 7 gratis",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/router-digi-actualizado/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/o2-aclara-contratar-fibra-2-gbps-router-wifi-7-gratis/",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "El Samsung Galaxy S27 podría dar un paso atrás y recuperar la configuración con solo 128 GB de almacenamiento",
+      "titulo": "Los hackers han encontrado una forma de dejar tu antivirus completamente inútil antes de atacar el PC",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/samsung-galaxy-s27-podria-dar-un-paso-atras-recuperar-configuracion-con-solo-128-gb-almacenamiento_7071532_0.html",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/los-hackers-han-encontrado-una-forma-dejar-tu-antivirus-completamente-inutil-antes-atacar-pc_7071826_0.html",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "Jensen Huang no sale indemne de su escándalo con Nvidia: pierde 189 millones de dólares y su salario será de un dólar",
+      "titulo": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/jensen-huang-no-sale-indemne-su-escandalo-nvidia-pierde-189-millones-dolares-su-salario-sera-dolar",
+      "enlace": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "Recargar tu coche eléctrico con Zunder ya puede salirte más caro que repostar gasolina: así son los nuevos precios",
+      "titulo": "Huawei presenta el WATCH Air, un reloj inteligente premium con un diseño ultrafino, aunque no es la única novedad",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/tecnologia/huawei-watch-air/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Ni pagando el plan más caro de ING conseguirás lo que Trade Republic ofrece gratis",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-marcas-modelos/zunder-cambio-precios-recargar-coche-electrico/",
+      "enlace": "https://www.adslzone.net/noticias/fintech/ing-planes-suscripcion-trade-republic-gratis/",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "\"¿Cómo podremos conservar la dignidad humana?\": Bill Gates perdió contra una máquina al Buscaminas y su reflexión fue absolutamente premonitoria",
+      "titulo": "Satélites consiguen fotografiar el interior de Shenlong, el misterioso y ultrasecreto avión espacial chino",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/como-podremos-conservar-dignidad-humana-bill-gates-perdio-contra-una-maquina-buscaminas-su-reflexion-fue-absolutamente-premonitoria_7071516_0.html",
+      "enlace": "https://computerhoy.20minutos.es/ciencia/satelites-consiguen-fotografiar-interior-shenlong-misterioso-ultrasecreto-avion-espacial-chino_7071641_0.html",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "Nvidia Reflex 2 ya está aquí: la tecnología promete reducir la latencia en todas las tarjetas gráficas GeForce RTX",
+      "titulo": "España recortó las ayudas a las renovables hace una década y ahora tres empresas le persiguen para cobrar 49 millones",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/videojuegos/nvidia-reflex-2-esta-aqui-tecnologia-promete-reducir-latencia-todas-tarjetas-graficas-geforce-rtx",
+      "enlace": "https://www.xataka.com/energia/espana-recorto-ayudas-a-renovables-hace-decada-ahora-tres-empresas-persiguen-estados-unidos-para-cobrar-49-millones",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "Linux quiere conquistar el espacio y España tendrá un papel clave en los ordenadores que controlan los satélites y las naves espaciales",
+      "titulo": "HUAWEI presenta los FreeClip 2 en un diseño colorido y rompedor, manteniendo su tecnología de auriculares abiertos",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/tecnologia/huawei-presenta-los-freeclip-2-en-un-diseno-colorido-y-rompedor-manteniendo-su-tecnologia-de-auriculares-abiertos/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "LaLiga pidió bloquear 217.080 webs a Proton VPN en 14 minutos: “Es desproporcionado, y España demuestra que no funciona”",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/ciencia/linux-espacio-space-grade-linux-foundation/",
+      "enlace": "https://www.adslzone.net/noticias/seguridad/laliga-proton-vpn-bloquear-217080-webs/",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "Carl Pei, CEO de Nothing, advierte a sus rivales: \"El futuro no está solo en los smartphones\"",
+      "titulo": "Qué es y cómo funciona DVB-I, la tecnología exclusiva de Astra TV para la TDT por satélite en España",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/carl-pei-ceo-nothing-advierte-sus-rivales-futuro-no-esta-solo-los-smartphones_7071527_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/que-es-como-funciona-dvb-i-tecnologia-exclusiva-astra-tv-para-tdt-por-satelite-espana_7071639_0.html",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "El comandante militar de EEUU, sobre China y la isla de Taiwán: “La hora se acerca y su confianza está aumentando\"",
+      "titulo": "La solución barata para automatizar las luces navideñas de casa se instala en segundos, se controla con la voz y sale por menos de 20 euros",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/comandante-militar-eeuu-china-isla-taiwan-hora-se-acerca-su-confianza-esta-aumentando",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "España vs Senegal gratis en TV: horario y dónde ver las semifinales del Mundial sub-17",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/streaming-tv/espana-senegal-gratis-horario-tv-horario/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Sergi Ferré, experto en televisión, sobre la primera gran crisis de La Séptima: \"Ella ha pedido la cabeza ya\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/entretenimiento/sergi-ferre-experto-television-sobre-primera-gran-crisis-septima-ella-ha-pedido-cabeza-ya_7071529_0.html",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "China está mezclando dos generaciones de reactores nucleares y el objetivo va mucho más allá de producir electricidad",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/china-esta-mezclando-dos-generaciones-reactores-nucleares-objetivo-va-mucho-alla-producir-electricidad",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "WhatsApp quiere que puedas programar tu vida para no olvidarte: primero mensajes y ahora esto",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/whatsapp/whatsapp-programar-estados-android-beta/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "El lavado de cara de este móvil lo hace muy distinto a cualquier otro smartphone, pero eso también es mérito de su cámara",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/lavado-cara-honor-magic-9-pro-max-hace-muy-distinto-cualquier-otro-smartphone-pero-eso-tambien-es-merito-su-camara_7070632_0.html",
+      "enlace": "https://www.xataka.com/seleccion/solucion-barata-para-automatizar-luces-navidenas-casa-se-instala-segundos-se-controla-voz-sale-20-euros",
       "fecha": "10-12-2026"
     }
   ]
