@@ -1,135 +1,81 @@
 {
   "seccion": "ia",
-  "actualizado": "11-12-2026 04:09",
+  "actualizado": "11-12-2026 16:09",
   "destacadas": [
     {
-      "titulo": "Anthropic lanza oficialmente Claude Duet en más de 150 países y elimina la lista de espera",
-      "resumen": "Anthropic ha terminado la vista previa de investigación de su agente Claude Duet, que funciona por defecto con Claude Opus 5.5 y está disponible en iOS, Android, Mac y web para suscriptores Pro, Max, Ultra y Team. Vigila correo, calendarios y chats, inicia tareas por su cuenta, envía un resumen matutino y ofrece más de 15.000 integraciones en el Claude Marketplace; pide aprobación explícita antes de pagos o borrados. Todavía no llega al Espacio Económico Europeo, el Reino Unido ni Suiza, donde ya operan Muse de Meta y Dots de OpenAI.",
+      "titulo": "Anthropic eleva a «incierto» el riesgo de la investigación automatizada en IA tras superar su modelo interno «Model 7» un umbral de alerta",
+      "resumen": "Anthropic ha subido de «bajo» a «incierto» el riesgo catastrófico de la investigación automatizada en IA después de que Model 7, un modelo interno, cruzara el umbral de alerta según el progreso observado. El riesgo de alineación sigue en «bajo», aunque la empresa admite que ha aumentado desde agosto y que ningún desarrollador puntero tiene defensas suficientes contra el robo de pesos. Ha aplazado hasta enero el preentrenamiento de su próximo modelo insignia, y METR ya avisó en noviembre de que el umbral pudo cruzarse en julio.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-      "fecha": "10-12-2026 21:20"
+      "enlace": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "fecha": "11-12-2026 13:29"
     },
     {
-      "titulo": "Un tribunal británico dictamina que un modelo de IA entrenado con fotos protegidas no es en sí una copia infractora",
-      "resumen": "El Tribunal de Apelación de Inglaterra y Gales ha rechazado por unanimidad el recurso de Getty Images contra Stability AI: los pesos de Stable Diffusion importados al Reino Unido no son una «copia infractora». El juez Arnold argumenta que las normas de importación de la ley de 1988 se aplican a objetos físicos, no a descargas, y que un modelo que no contiene copias de las fotos no puede ser una copia. El tribunal admite que otros casos podrían resolverse distinto, y contrasta con un fallo de Múnich, aún no firme, sobre letras de canciones.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-      "fecha": "10-12-2026 20:01"
-    },
-    {
-      "titulo": "El plan de Jensen Huang para frenar el desvío de chips de Nvidia",
-      "resumen": "Tras su tercera comparecencia ante el Congreso en diciembre, esta vez a puerta cerrada ante el Comité de Inteligencia de la Cámara, Huang anunció que Nvidia venderá sistemas completos a los proveedores de nube y seguirá siendo su propietaria, con inspecciones físicas y obligación de revelar a los usuarios finales. Los neoclouds fuera de EE. UU. tendrán que usar Fleet Intelligence, un programa de código abierto que rastrea la actividad de las GPU. Huang asegura que esto habría evitado el caso Megaspeed, y el senador Mark Warner quiere volver a citarle en enero.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "fecha": "10-12-2026 22:20"
-    },
-    {
-      "titulo": "Un ingeniero de Google dimite por el «ritmo imprudente» del desarrollo de la IA",
-      "resumen": "Jeff Klingner, 14 años en Google, ha renunciado públicamente alegando que la empresa ha incumplido su promesa de no desarrollar IA para armas y que el ritmo de los laboratorios es imprudente, sobre todo ahora que se usa IA para mejorar la propia IA. Recuerda que Google firmó este año un contrato para dar IA al Pentágono y que la comunidad interna de seguridad tuvo «mucho discurso y poca acción». Dice dimitir en solidaridad con otros investigadores que dejaron laboratorios, siguiendo el llamamiento de Yoshua Bengio.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "fecha": "10-12-2026 22:14"
-    },
-    {
-      "titulo": "Gemini Notebook pasa a Gemini 4 y promete un 93 % menos de alucinaciones",
-      "resumen": "Google ha migrado Gemini Notebook, antes NotebookLM, a los modelos Gemini 4. Según su prueba interna NotebookBench, las alucinaciones totales bajan un 93 % y la precisión de las citas mejora un 21 %; las respuestas simples salen un 13 % más rápido y las complejas un 33 %. Admite bibliotecas de hasta 600 fuentes y añade un interruptor para desactivar la búsqueda web; por ahora Gemini 4 en Notebook es solo para suscriptores de Google AI.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "fecha": "10-12-2026 18:25"
-    },
-    {
-      "titulo": "Google lanza Gemini Transcribe 1 y Gemini Transcribe Live 1, integrados en la app de Gemini",
-      "resumen": "Los dos nuevos modelos de transcripción de audio permiten añadir hasta 1.000 términos personalizados. Transcribe Live 1 está pensado para agentes de voz en tiempo real y llamadas telefónicas, y Transcribe 1 para audio de hasta 8 horas, con marcas de tiempo por palabra y hasta 8 hablantes en grabaciones de menos de 15 minutos. Google dice que Transcribe 1 es un 30 % más rápido que Gemini 3.5 Transcribe, y llegarán también a YouTube, Chrome y Antigravity.",
+      "titulo": "Elizabeth Warren prepara una ofensiva regulatoria contra la industria de la IA, con cárcel para directivos incluida",
+      "resumen": "La senadora Warren, que presidirá la comisión bancaria del Senado cuando los demócratas recuperen la mayoría el 3 de enero, propone un regulador de IA propio, prohibir los modelos que se automejoran y bloquear el lanzamiento de modelos que no cumplan estándares públicos de seguridad. Defiende que los directivos respondan civil y penalmente por los daños de su IA y estudia pedir una remisión penal contra Jensen Huang por su testimonio sobre el control de chips. La semana próxima interrogará al secretario de Comercio Howard Lutnick sobre los controles de exportación.",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "fecha": "10-12-2026 20:29"
+      "enlace": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "fecha": "11-12-2026 14:00"
     },
     {
-      "titulo": "Gemini para el hogar estrena memoria para recordar dónde dejas las cosas",
-      "resumen": "Gemini for Home incorpora «Saved Info», una función de memoria que guarda datos del hogar y de la familia que el usuario le pide recordar. Llega primero a EE. UU. para suscriptores de Google Home Premium, y las búsquedas personalizadas con cámaras, como localizar un objeto o una mascota, exigen Premium Advanced. Aún no hay detalles para España ni Latinoamérica.",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/",
-      "fecha": "10-12-2026 19:10"
+      "titulo": "Los ingresos de la industria de servidores casi se duplican por la IA y rozan los 227.600 millones de dólares en un trimestre",
+      "resumen": "Según IDC, el mercado mundial de servidores alcanzó un récord de 227.600 millones de dólares en el tercer trimestre de 2026, un 97,3 % más que un año antes. Los sistemas con aceleradores GPU suponen 130.400 millones (57,3 %), con envíos un 30,7 % mayores y un precio medio de venta un 51 % más alto. Dell lidera con un 14 %, por delante de Supermicro (7,9 %), Lenovo (5,1 %) y HPE (3,3 %).",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
+      "fecha": "11-12-2026 14:26"
+    },
+    {
+      "titulo": "Dario Amodei lanza un dardo a Jensen Huang y Mark Zuckerberg: «No creo que entiendan la naturaleza de estos sistemas»",
+      "resumen": "En una entrevista en 60 Minutes de CBS con Ross Douthat, el CEO de Anthropic dijo que los ejecutivos de chips y de software tradicional no entienden la naturaleza de la IA; al preguntarle por Huang y Zuckerberg respondió «Gente así». Huang ya había dicho en VivaTech 2025 que discrepaba de «casi todo» lo que dice Amodei. Anthropic prohibirá además usar sus modelos para romper cifrados de uso extendido y se comprometió el mes pasado a esperar 14 días antes de usar un modelo avanzado nuevo para desarrollar a sus sucesores.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-lanza-dardo-indirecto-a-jensen-huang-a-mark-zuckerberg-no-creo-que-entiendan-naturaleza-estos-sistemas",
+      "fecha": "11-12-2026 12:59"
+    },
+    {
+      "titulo": "Los modelos de IA sesgan sus búsquedas al adivinar la respuesta y buscar fuentes que la confirmen",
+      "resumen": "Dan Shapiro, CEO de Glowforge e investigador de Wharton, llama «search smuggling» a que un modelo adivine un resultado y lo busque en la web: ChatGPT respondió 250 dólares al percentil 95 de tarifas de terapeutas en Seattle y sus búsquedas ya incluían 250 y 275. En una prueba con 11 modelos de Anthropic, OpenAI y Google, con 1.075 ejecuciones y 13.248 búsquedas, más de la mitad sembró sus búsquedas con un precio adivinado. El problema desapareció cuando el modelo leyó el blog de Shapiro.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
+      "fecha": "11-12-2026 12:02"
+    },
+    {
+      "titulo": "La IA se cuela en la fecundación in vitro sin que se sepa si de verdad ayuda",
+      "resumen": "En un ensayo aleatorizado con 1.066 personas, la tasa de embarazo fue del 46,5 % con la herramienta de IA Ivy y del 48,2 % sin ella, según el equipo de Christos Venetis. Helen O'Neill (UCL) señala que los modelos Mistral y Claude inventaron evidencias en el 59 % y el 83 % de los casos, y Jacques Cohen, de Conceivable Life Sciences, reconoce que sus ventajas en FIV aún no están demostradas.",
+      "fuente": "MIT Technology Review",
+      "enlace": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "fecha": "11-12-2026 11:00"
+    },
+    {
+      "titulo": "Tras las protestas, Chamberlain da marcha atrás: el entrenamiento de IA con tus vídeos será opcional",
+      "resumen": "Chamberlain ha editado los términos de MyQ que entran en vigor el 6 de enero: ahora dicen que el usuario conserva la propiedad de su contenido y que el entrenamiento de IA con sus vídeos será opt-in. La licencia «perpetua, irrevocable» pasa a ser «no exclusiva, libre de regalías y mundial», y se puede desactivar el procesamiento de vídeo con IA en cualquier momento. Sigue sin aclarar si entrenará IA que no use vídeo y mantiene la prohibición de integraciones automatizadas como Home Assistant.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "fecha": "11-12-2026 10:07"
     }
   ],
   "titulares": [
     {
-      "titulo": "Las acciones de Nvidia devuelven por completo el impulso que les dio Huang",
+      "titulo": "El agente de IA Instinct lanza su propia app antes de su retirada de WhatsApp",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "enlace": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "fecha": "11-12-2026"
     },
     {
-      "titulo": "La primera gran actualización de HomeView permite chatear con asistentes de IA como ChatGPT y Claude",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "fecha": "10-12-2026"
+      "titulo": "The Download: la apuesta de la IA en la FIV y el plan antibandidaje de chips de Nvidia",
+      "fuente": "MIT Technology Review",
+      "enlace": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "fecha": "11-12-2026"
     },
     {
-      "titulo": "Amazon lanzará dispositivos móviles con IA en 2027: los clientes «lo quieren», dice Panay",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Black Forest Labs lanza Flung 8B, su primer modelo de lenguaje, creado con su técnica de generación de imagen Flux",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Gemini en Chrome ya aplica automáticamente las habilidades de IA guardadas",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Solo la IA entiende el «neuralés»: un problema para los humanos",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Claude ayudó a un investigador a encontrar un candidato a planeta enano escondido en datos públicos",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Instinct lleva su agente de IA a Google Messages con soporte RCS",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Los agentes de IA de frontera callan sus indiscreciones pasadas",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Muse se integra ahora con Adobe, HubSpot y más plataformas empresariales",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "La app de correo con IA de Sunflower busca hacer de tu bandeja de entrada un lugar más tranquilo",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Primero pagamos la IA, ahora nos toca pagar sus consecuencias",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/primero-pagamos-ia-ahora-nos-toca-pagar-sus-consecuencias",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Jim VandeHei, CEO de Axios: \"No hace falta ser un genio, el 98% de las personas obtendrán un valor marginal de la IA\"",
+      "titulo": "Barack Obama, expresidente de los Estados Unidos, sobre la inteligencia artificial: \"Elon Musk, Sam Altman y Dario Amodei piensan realmente que la IA puede destruir a la humanidad\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/jim-vandehei-ceo-axios-no-hace-falta-ser-un-genio-98-las-personas-obtendran-un-valor-marginal-ia_7071632_0.html",
-      "fecha": "10-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/barack-obama-expresidente-los-estados-unidos-sobre-inteligencia-artificial-elon-musk-sam-altman-dario-amodei-piensan-realmente-que-ia-puede-destruir-humanidad_7071640_0.html",
+      "fecha": "11-12-2026"
+    },
+    {
+      "titulo": "Elon Musk advierte de los problemas económicos que se avecinan para las empresas de inteligencia artificial: \"Hay pocas esperanzas\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/elon-musk-advierte-los-problemas-economicos-que-se-avecinan-para-las-empresas-inteligencia-artificial-hay-pocas-esperanzas_7071642_0.html",
+      "fecha": "11-12-2026"
     }
   ]
 }
