@@ -90,6 +90,14 @@ python3 scripts/noticias.py vigilar                las tres comprobaciones, desd
     no son de esta seccion.
   - Sin red no dice nada: no hay con que comparar, y `candidatos` ya avisa de
     los feeds caidos.
+- `anteriores` **ensena los enlaces sin parametros de seguimiento** (`utm_*`,
+  `traffic_source`). Los prompts piden leer su salida entera desde el 05-12-2026,
+  y Bash en Claude Code la corta hacia los 30.000 caracteres. Medido el
+  11-12-2026 sobre todo el historico: geopolitica llegaba a 28.681 y tecnologia a
+  28.327, nunca por encima. Esos parametros solo salen en geopolitica (RT, CGTN,
+  SCMP, Al Jazeera) y quitarlos la deja en 27.881 de maximo; a tecnologia no le
+  cambia nada. Solo se quitan en esta salida: el historico y `validar` siguen con
+  el enlace tal cual.
 
 ## El comando `titulares`: los medios espanoles no pasan por el modelo
 

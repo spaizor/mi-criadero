@@ -1079,6 +1079,24 @@ def cmd_titulares(args):
 # --------------------------------------------------------------------------
 # anteriores: que se publico en los ultimos turnos, para no repetirlo
 # --------------------------------------------------------------------------
+#
+# La salida se lee entera (PASO 1 de los prompts) y Bash en Claude Code la corta
+# hacia los 30.000 caracteres. Medido el 11-12-2026: geopolitica llega a 28.700.
+# Los parametros de seguimiento (utm_* de RT, CGTN y SCMP; traffic_source de Al
+# Jazeera) no cambian la noticia, asi que aqui no se ensenan. Solo en esta
+# salida: el historico y `validar` siguen con el enlace tal cual.
+
+def quitar_seguimiento(enlace):
+    partes = urllib.parse.urlsplit(enlace)
+    if not partes.query:
+        return enlace
+    # Se corta el texto tal cual, sin parse_qsl/urlencode, para que lo que
+    # queda no cambie de codificacion.
+    quedan = [trozo for trozo in partes.query.split("&")
+              if not trozo.lower().startswith("utm_")
+              and not trozo.lower().startswith("traffic_source=")]
+    return urllib.parse.urlunsplit(partes._replace(query="&".join(quedan)))
+
 
 def cmd_anteriores(args):
     al_dia = poner_al_dia()
@@ -1098,7 +1116,8 @@ def cmd_anteriores(args):
         for clave in ("destacadas", "titulares", "noticias"):
             for noticia in datos.get(clave, []):
                 if noticia.get("enlace"):
-                    titulos.setdefault(noticia["enlace"], noticia.get("titulo", ""))
+                    titulos.setdefault(quitar_seguimiento(noticia["enlace"]),
+                                       noticia.get("titulo", ""))
 
     print(f"Ya publicado en los ultimos {len(entradas)} turnos "
           f"({len(titulos)} noticias). No repitas nada de esto, ni la misma "
