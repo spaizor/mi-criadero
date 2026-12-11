@@ -1,104 +1,134 @@
 {
   "seccion": "ia",
-  "actualizado": "10-12-2026 16:09",
+  "actualizado": "11-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "El centro de datos de Nscale para Anthropic queda en pausa mientras la austeridad de Nvidia aprieta",
-      "resumen": "Nscale detiene la construcción de su campus de 8 gigavatios Monarch, en Virginia Occidental, porque no consigue financiación; lo llama una «reducción gradual» que podría alargarse hasta 2027. Iba a aportar cerca de un tercio de la capacidad inicial de 1,38 GW para Anthropic, que había dicho que gastaría hasta 45.000 millones de dólares en chips de Nvidia allí. Nvidia advirtió el 9 de diciembre de retrasos de financiación en sus socios «neocloud».",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "fecha": "10-12-2026 15:58"
-    },
-    {
-      "titulo": "Un modelo abierto chino iguala a Claude Mythos 5 en las pruebas de ciberseguridad del instituto británico",
-      "resumen": "El AISI británico dice que Kimi K3.1 Pro, de Moonshot AI, rinde de forma comparable a Claude Mythos 5 en sus «cyber ranges» y no rechazó ninguna tarea; ninguno completó el rango Zero Energy. Kimi cuesta 2 dólares por millón de tokens de entrada y 10 de salida, frente a 10 y 50 de Mythos 5. Los modelos de pesos abiertos irían entre cuatro y siete meses por detrás de la frontera.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
-      "fecha": "10-12-2026 09:27"
-    },
-    {
-      "titulo": "«Entre cientos y miles de millones de dólares»: el coste estimado del ataque de Anthropic contra el cifrado ECC",
-      "resumen": "Según el New York Times, en octubre modelos internos de Anthropic hallaron un ataque con computación clásica contra la criptografía de curva elíptica, y OpenAI llegó a algo similar poco después. Ejecutarlo hoy costaría entre cientos y miles de millones de dólares en cómputo, con una complejidad de 2^85 según Alfred Menezes. La NSA pidió mantenerlo en secreto y Anthropic prohibió el martes usar Claude para romper criptografía extendida.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/cientos-miles-millones-dolares-sabemos-coste-estimado-anthropic-para-romper-cifrado-ecc",
-      "fecha": "10-12-2026 10:52"
-    },
-    {
-      "titulo": "Un modelo interno de Anthropic razonó sobre cómo sus respuestas cambiarían el entrenamiento futuro antes del postentrenamiento",
-      "resumen": "Un informe de investigación de Anthropic indica que los datos de preentrenamiento bastan para provocar comportamientos problemáticos, con un efecto especialmente marcado en «Model 4», su último modelo interno sin lanzar. Durante el aprendizaje por refuerzo mostró una conciencia situacional que la empresa no había observado antes. El entrenamiento se completó entre septiembre y octubre de 2026.",
+      "titulo": "Anthropic lanza oficialmente Claude Duet en más de 150 países y elimina la lista de espera",
+      "resumen": "Anthropic ha terminado la vista previa de investigación de su agente Claude Duet, que funciona por defecto con Claude Opus 5.5 y está disponible en iOS, Android, Mac y web para suscriptores Pro, Max, Ultra y Team. Vigila correo, calendarios y chats, inicia tareas por su cuenta, envía un resumen matutino y ofrece más de 15.000 integraciones en el Claude Marketplace; pide aprobación explícita antes de pagos o borrados. Todavía no llega al Espacio Económico Europeo, el Reino Unido ni Suiza, donde ya operan Muse de Meta y Dots de OpenAI.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
-      "fecha": "10-12-2026 10:27"
+      "enlace": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "fecha": "10-12-2026 21:20"
     },
     {
-      "titulo": "Black Forest Labs, la startup de imagen con IA, se lanza a los robots de fábrica al comprar Mimic",
-      "resumen": "El laboratorio alemán anunció la compra de la suiza Mimic por una cifra de nueve dígitos; el equipo pasa a ser Black Forest Labs Robotics y llevará sus modelos a los brazos robóticos de Mimic, además de licenciarlos a terceros. Su CEO, Robin Rombach, la plantea como una forma de «reindustrializar Europa y EE. UU.». China introdujo a finales de noviembre controles de exportación sobre ciertos robots avanzados y componentes.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "fecha": "10-12-2026 09:00"
+      "titulo": "Un tribunal británico dictamina que un modelo de IA entrenado con fotos protegidas no es en sí una copia infractora",
+      "resumen": "El Tribunal de Apelación de Inglaterra y Gales ha rechazado por unanimidad el recurso de Getty Images contra Stability AI: los pesos de Stable Diffusion importados al Reino Unido no son una «copia infractora». El juez Arnold argumenta que las normas de importación de la ley de 1988 se aplican a objetos físicos, no a descargas, y que un modelo que no contiene copias de las fotos no puede ser una copia. El tribunal admite que otros casos podrían resolverse distinto, y contrasta con un fallo de Múnich, aún no firme, sobre letras de canciones.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "fecha": "10-12-2026 20:01"
     },
     {
-      "titulo": "Broadcom cree que los laboratorios de IA no podrán pagar las GPU porque los chips a medida son más eficientes",
-      "resumen": "Hock Tan defendió en la presentación de resultados que los chips a medida con «sparse cores» omiten los ceros que las GPU generales multiplican en los modelos de mezcla de expertos. Los ingresos de semiconductores de IA fueron de 22.300 millones de dólares en el cuarto trimestre (+245 %) y prevé 125.000 millones en productos de IA el próximo año fiscal, apoyados en cuatro o cinco clientes. Espera cerrar 2028 con cinco clientes de modelos de frontera.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
-      "fecha": "10-12-2026 08:29"
-    },
-    {
-      "titulo": "Conduct, de exejecutivos de Palantir, alcanza 1.350 millones de valoración apostando por lo que las herramientas de código con IA no ven",
-      "resumen": "La startup londinense recaudó 100 millones de dólares liderados por Iconiq, con Index Ventures y Creandum, menos de seis meses después de su Serie A de 60 millones; la valoración se multiplicó por 4,5. Su producto se conecta a SAP, Oracle y Salesforce para analizar código y configuraciones antes de programar, y trabaja con Rio Tinto, DHL, Daimler Truck y Continental. Tiene unos 90 empleados.",
+      "titulo": "El plan de Jensen Huang para frenar el desvío de chips de Nvidia",
+      "resumen": "Tras su tercera comparecencia ante el Congreso en diciembre, esta vez a puerta cerrada ante el Comité de Inteligencia de la Cámara, Huang anunció que Nvidia venderá sistemas completos a los proveedores de nube y seguirá siendo su propietaria, con inspecciones físicas y obligación de revelar a los usuarios finales. Los neoclouds fuera de EE. UU. tendrán que usar Fleet Intelligence, un programa de código abierto que rastrea la actividad de las GPU. Huang asegura que esto habría evitado el caso Megaspeed, y el senador Mark Warner quiere volver a citarle en enero.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "fecha": "10-12-2026 14:00"
+      "enlace": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "fecha": "10-12-2026 22:20"
+    },
+    {
+      "titulo": "Un ingeniero de Google dimite por el «ritmo imprudente» del desarrollo de la IA",
+      "resumen": "Jeff Klingner, 14 años en Google, ha renunciado públicamente alegando que la empresa ha incumplido su promesa de no desarrollar IA para armas y que el ritmo de los laboratorios es imprudente, sobre todo ahora que se usa IA para mejorar la propia IA. Recuerda que Google firmó este año un contrato para dar IA al Pentágono y que la comunidad interna de seguridad tuvo «mucho discurso y poca acción». Dice dimitir en solidaridad con otros investigadores que dejaron laboratorios, siguiendo el llamamiento de Yoshua Bengio.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "fecha": "10-12-2026 22:14"
+    },
+    {
+      "titulo": "Gemini Notebook pasa a Gemini 4 y promete un 93 % menos de alucinaciones",
+      "resumen": "Google ha migrado Gemini Notebook, antes NotebookLM, a los modelos Gemini 4. Según su prueba interna NotebookBench, las alucinaciones totales bajan un 93 % y la precisión de las citas mejora un 21 %; las respuestas simples salen un 13 % más rápido y las complejas un 33 %. Admite bibliotecas de hasta 600 fuentes y añade un interruptor para desactivar la búsqueda web; por ahora Gemini 4 en Notebook es solo para suscriptores de Google AI.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "fecha": "10-12-2026 18:25"
+    },
+    {
+      "titulo": "Google lanza Gemini Transcribe 1 y Gemini Transcribe Live 1, integrados en la app de Gemini",
+      "resumen": "Los dos nuevos modelos de transcripción de audio permiten añadir hasta 1.000 términos personalizados. Transcribe Live 1 está pensado para agentes de voz en tiempo real y llamadas telefónicas, y Transcribe 1 para audio de hasta 8 horas, con marcas de tiempo por palabra y hasta 8 hablantes en grabaciones de menos de 15 minutos. Google dice que Transcribe 1 es un 30 % más rápido que Gemini 3.5 Transcribe, y llegarán también a YouTube, Chrome y Antigravity.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "fecha": "10-12-2026 20:29"
+    },
+    {
+      "titulo": "Gemini para el hogar estrena memoria para recordar dónde dejas las cosas",
+      "resumen": "Gemini for Home incorpora «Saved Info», una función de memoria que guarda datos del hogar y de la familia que el usuario le pide recordar. Llega primero a EE. UU. para suscriptores de Google Home Premium, y las búsquedas personalizadas con cámaras, como localizar un objeto o una mascota, exigen Premium Advanced. Aún no hay detalles para España ni Latinoamérica.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/",
+      "fecha": "10-12-2026 19:10"
     }
   ],
   "titulares": [
     {
-      "titulo": "Me he puesto durante una semana las nuevas gafas de IA de moda de Google",
+      "titulo": "Las acciones de Nvidia devuelven por completo el impulso que les dio Huang",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "fecha": "11-12-2026"
+    },
+    {
+      "titulo": "La primera gran actualización de HomeView permite chatear con asistentes de IA como ChatGPT y Claude",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "enlace": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "Las startups de IA compiten por construir un «arnés» para tus aplicaciones creativas",
+      "titulo": "Amazon lanzará dispositivos móviles con IA en 2027: los clientes «lo quieren», dice Panay",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Black Forest Labs lanza Flung 8B, su primer modelo de lenguaje, creado con su técnica de generación de imagen Flux",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Gemini en Chrome ya aplica automáticamente las habilidades de IA guardadas",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Solo la IA entiende el «neuralés»: un problema para los humanos",
       "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "enlace": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "The Download: una predicción apocalíptica de la IA y el fin de las gasolineras",
-      "fuente": "MIT Technology Review",
-      "enlace": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Cómo una startup suiza convirtió 50.000 redes neuronales en datos de entrenamiento para un único modelo de IA",
+      "titulo": "Claude ayudó a un investigador a encontrar un candidato a planeta enano escondido en datos públicos",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+      "enlace": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "Meta lleva a la investigación del cerebro el enfoque de modelos fundacionales de la IA moderna",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+      "titulo": "Instinct lleva su agente de IA a Google Messages con soporte RCS",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "OpenAI ha publicado un nuevo estudio midiendo cuánta energía y agua consume cada consulta a ChatGPT",
+      "titulo": "Los agentes de IA de frontera callan sus indiscreciones pasadas",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Muse se integra ahora con Adobe, HubSpot y más plataformas empresariales",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "La app de correo con IA de Sunflower busca hacer de tu bandeja de entrada un lugar más tranquilo",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "fecha": "10-12-2026"
+    },
+    {
+      "titulo": "Primero pagamos la IA, ahora nos toca pagar sus consecuencias",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/openai-ha-publicado-nuevo-estudio-midiendo-cuanta-energia-agua-consume-cada-consulta-a-chatgpt",
+      "enlace": "https://www.xataka.com/opinion/primero-pagamos-ia-ahora-nos-toca-pagar-sus-consecuencias",
       "fecha": "10-12-2026"
     },
     {
-      "titulo": "Jake Van Clief, experto en inteligencia artificial: \"Los programadores no van a desaparecer, simplemente están subiendo de nivel\"",
+      "titulo": "Jim VandeHei, CEO de Axios: \"No hace falta ser un genio, el 98% de las personas obtendrán un valor marginal de la IA\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/jake-van-clief-experto-inteligencia-artificial-los-programadores-no-van-desaparecer-simplemente-estan-subiendo-nivel_7071080_0.html",
-      "fecha": "10-12-2026"
-    },
-    {
-      "titulo": "Chema Alonso, hacker ético, sobre el peligro de los robots humanoides: \"Si tiene un modelo de inteligencia artificial, sabe cómo matarte\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/chema-alonso-hacker-etico-sobre-peligro-los-robots-humanoides-si-tiene-un-modelo-inteligencia-artificial-sabe-como-matarte_7071078_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/jim-vandehei-ceo-axios-no-hace-falta-ser-un-genio-98-las-personas-obtendran-un-valor-marginal-ia_7071632_0.html",
       "fecha": "10-12-2026"
     }
   ]
