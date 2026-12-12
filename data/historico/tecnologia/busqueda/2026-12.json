@@ -3,6 +3,237 @@
   "mes": "2026-12",
   "noticias": [
     {
+      "titulo": "Microsoft lanza un parche de emergencia para otro fallo crítico de IIS que ya está siendo explotado",
+      "fuente": "The Register",
+      "fecha": "11-12-2026 20:31",
+      "enlace": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Discord abandona Electron y estrena Phoenix, un cliente nuevo escrito en Rust",
+      "fuente": "Ars Technica",
+      "fecha": "11-12-2026 23:24",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "GitLab inyecta instrucciones ocultas a los agentes de IA de sus usuarios para que usen su CLI",
+      "fuente": "The Register",
+      "fecha": "11-12-2026 18:56",
+      "enlace": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "La UE cierra el acuerdo del euro digital: piloto en 2027 y posible emisión en 2029",
+      "fuente": "Xataka",
+      "fecha": "11-12-2026 20:17",
+      "enlace": "https://www.xataka.com/empresas-y-economia/ue-da-luz-verde-al-euro-digital-prepara-camino-para-su-entrada-vigor",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Volkswagen diseñará sus propios chips con la familia Lambda 51°",
+      "fuente": "Hipertextual",
+      "fecha": "11-12-2026 21:20",
+      "enlace": "https://hipertextual.com/movilidad/volkswagen-chips-propios-coches-futuro/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Android Auto empieza a recibir su mayor rediseño en años",
+      "fuente": "ComputerHoy",
+      "fecha": "11-12-2026 22:43",
+      "enlace": "https://computerhoy.20minutos.es/movilidad/android-auto-estrena-por-fin-su-mayor-cambio-visual-anos-asi-es-nueva-interfaz-que-ya-esta-llegando_7072391_0.html",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Motorola prepara unos auriculares con cámaras que podrían presentarse en el CES",
+      "fuente": "Hipertextual",
+      "fecha": "11-12-2026 20:15",
+      "enlace": "https://hipertextual.com/tecnologia/motorola-se-adelanta-a-los-airpods-prepara-sus-propios-auriculares-con-camaras/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Matic, la marca del robot aspirador, prepara un robot doméstico con brazos",
+      "fuente": "The Verge",
+      "fecha": "11-12-2026 21:46",
+      "enlace": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Meta y Nvidia se alían para acelerar el entrenamiento en PyTorch de Muse",
+      "fuente": "The Register",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "VMware exigirá «inicios de sesión con derecho verificado» para acceder a sus artículos de soporte",
+      "fuente": "Ars Technica",
+      "fecha": "11-12-2026",
+      "enlace": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "La Voyager 1 dejó de comunicarse y la NASA probó a apagarla y encenderla de nuevo",
+      "fuente": "Ars Technica",
+      "fecha": "11-12-2026",
+      "enlace": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "LiveWire, la filial de motos eléctricas de Harley-Davidson, se declara en quiebra",
+      "fuente": "The Verge",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Las quejas por ruido se disparan a medida que los drones de reparto llegan a más ciudades de EE. UU.",
+      "fuente": "Ars Technica",
+      "fecha": "11-12-2026",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Netflix emitirá en EE. UU. los dos próximos Mundiales de la FIFA",
+      "fuente": "Engadget",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "myQ revisa sus condiciones tras pedir derechos «irrevocables» sobre las grabaciones de los usuarios",
+      "fuente": "Ars Technica",
+      "fecha": "11-12-2026",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Los mandos Logitech Harmony responden lento o nada por un fallo continuo de servidores",
+      "fuente": "The Verge",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Threads estrena su propia versión de «Mejores amigos» de Instagram",
+      "fuente": "TechCrunch",
+      "fecha": "11-12-2026",
+      "enlace": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "GitHub pide perdón por un «error de facturación» que cobraba comisiones altas en donaciones puntuales a mantenedores",
+      "fuente": "The Register",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Ellison culpa a las diferencias entre hospitales mientras el Congreso aprieta a Oracle por el sobrecoste de 17.000 millones del contrato con Veteranos",
+      "fuente": "The Register",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Escocia quiere construir el mayor parque eólico flotante del mundo: 265 aerogeneradores en mitad del mar",
+      "fuente": "Xataka",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.xataka.com/energia/escocia-quiere-construir-mayor-parque-eolico-flotante-mundo-265-aerogeneradores-mitad-mar-electricidad-para-seis-millones-hogares",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Digi no bloquea las llamadas fraudulentas, pero tiene un método mejor para identificarlas de una forma muy sencilla",
+      "fuente": "ADSLZone",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-identificar-llamadas-fraudulentas-metodo/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "\"Cosechar ahora, descifrar después\", los hackers están robando millones de emails, pero no los abrirán hasta el año 2030",
+      "fuente": "ComputerHoy",
+      "fecha": "11-12-2026",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/cosechar-ahora-descifrar-despues-los-hackers-estan-robando-millones-emails-pero-no-los-abriran-hasta-ano-2030_7072196_0.html",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Encontrar una consola para jugar a ‘GTA VI’ es misión (casi) imposible, pero no la necesitas si tienes una tele compatible",
+      "fuente": "Xataka",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.xataka.com/seleccion/encontrar-consola-para-jugar-a-gta-vi-mision-casi-imposible-no-necesitas-tienes-tele-compatible",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Así quedan las 10 plataformas de streaming más vistas de España y la mitad te deja ver contenidos gratis",
+      "fuente": "ADSLZone",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.adslzone.net/noticias/streaming-tv/comparativa-ranking-plataformas-mas-vistas-2026/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Si Linux es gratis, ¿por qué todos los portátiles y ordenadores de sobremesa vienen con Windows?",
+      "fuente": "ComputerHoy",
+      "fecha": "11-12-2026",
+      "enlace": "https://computerhoy.20minutos.es/software/si-linux-es-gratis-por-que-todos-los-portatiles-ordenadores-sobremesa-vienen-con-windows_7072186_0.html",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Unos investigadores andaluces han desarrollado un fluido derivado de cáscaras de cítricos para mejorar los sistemas de refrigeración",
+      "fuente": "Xataka",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.xataka.com/investigacion/unos-investigadores-andaluces-han-desarrollado-fluido-derivado-cascaras-citricos-para-mejorar-sistemas-refrigeracion",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Motos por el arcén en los atascos: la DGT explica cuándo es legal y cuándo hay multa",
+      "fuente": "ADSLZone",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/dgt-motos-arcen-atascos-legal-multa/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Thomas Majchrzak, experto en coches, al probar un nuevo coche chino: \"Es el primer análisis que me hace llorar; de verdad, ¿es el fin de la industria automovilística occidental?\"",
+      "fuente": "ComputerHoy",
+      "fecha": "11-12-2026",
+      "enlace": "https://computerhoy.20minutos.es/movilidad/thomas-majchrzak-experto-coches-probar-un-nuevo-coche-chino-es-primer-analisis-que-me-hace-llorar-verdad-es-fin-industria-automovilistica-occidental_7072193_0.html",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Ya está en Leroy Merlin este potente foco solar de 1.000 lúmenes con detector de movimiento por 19,99 euros",
+      "fuente": "Xataka",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.xataka.com/seleccion/esta-leroy-merlin-este-potente-foco-solar-1-000-lumenes-detector-movimiento-19-99-euros",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Orange confirma una mejora de GB en roaming desde el 14 de diciembre a sus clientes",
+      "fuente": "ADSLZone",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.adslzone.net/noticias/operadores/orange-mejora-gb-roaming-clientes/",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Linux está en todos lados, es el motor de internet pero... ¿por qué casi nadie lo usa?",
+      "fuente": "ComputerHoy",
+      "fecha": "11-12-2026",
+      "enlace": "https://computerhoy.20minutos.es/software/linux-esta-todos-lados-es-motor-internet-pero-por-que-casi-nadie-usa_7072183_0.html",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Castilla y León ha encontrado la solución al problema del lobo: matar 2.000 ejemplares y esperar que funcione",
+      "fuente": "Xataka",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.xataka.com/magnet/plan-para-abatir-cerca-2-000-ejemplares-cuatro-anos-enfrenta-a-castilla-leon-organizaciones-agrarias-cientificos-colectivos-ecologistas",
+      "turno": "2026-12-12_M"
+    },
+    {
+      "titulo": "Un nuevo mercado de Navidad abre mañana con multitud de actividades para toda la familia",
+      "fuente": "ADSLZone",
+      "fecha": "11-12-2026",
+      "enlace": "https://www.adslzone.net/noticias/internet/mercado-navidad-ibiza-sa-peixateria-inauguracion/",
+      "turno": "2026-12-12_M"
+    },
+    {
       "titulo": "Nvidia dejará de vender GPU a «proveedores de nube regionales» y les alquilará sistemas completos",
       "fuente": "The Register",
       "fecha": "11-12-2026 04:57",
