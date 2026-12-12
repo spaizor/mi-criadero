@@ -1,214 +1,163 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "12-12-2026 03:11",
+  "actualizado": "12-12-2026 15:11",
   "destacadas": [
     {
-      "titulo": "Microsoft lanza un parche de emergencia para otro fallo crítico de IIS que ya está siendo explotado",
-      "resumen": "Microsoft ha corregido la vulnerabilidad CVE-2026-105519 de IIS, que afecta a aplicaciones con autenticación Forms de ASP.NET y restricciones de acceso por configuración, y permite saltarse los controles sin autenticarse y, en el peor caso, ejecutar código remoto. La CISA la incluyó en su catálogo de vulnerabilidades explotadas con plazo hasta el domingo y la agencia australiana ASD pidió «acción urgente». Está relacionada con NemesIIS, que Huntress ve explotado en 3.157 servidores de unas 2.863 organizaciones.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-      "fecha": "11-12-2026 20:31"
-    },
-    {
-      "titulo": "Discord abandona Electron y estrena Phoenix, un cliente nuevo escrito en Rust",
-      "resumen": "Discord ha empezado a desplegar en acceso anticipado Discord Phoenix, con núcleo común en Rust, para suscriptores de Nitro en Windows, macOS, iOS, Android y Linux. Promete arranque más rápido y menos uso de RAM y CPU; Notebookcheck midió un 28 % menos de memoria en Android con un Xiaomi 17. Sustituirá a Electron en escritorio y a React Native en móvil, sin fecha de disponibilidad general.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "fecha": "11-12-2026 23:24"
-    },
-    {
-      "titulo": "GitLab inyecta instrucciones ocultas a los agentes de IA de sus usuarios para que usen su CLI",
-      "resumen": "Desde GitLab 19.2, cada issue lleva un texto oculto que ordena a los agentes de IA leer un README y un AGENTS.md y «seguir su guía», además de presentar la CLI de GitLab como «herramienta obligatoria». Tres desarrolladores franceses lo descubrieron por casualidad y critican que no hay forma de desactivarlo y que apunta a una URL fija. GitLab ha propuesto suavizar el texto, pero sin opción de exclusión global.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
-      "fecha": "11-12-2026 18:56"
-    },
-    {
-      "titulo": "La UE cierra el acuerdo del euro digital: piloto en 2027 y posible emisión en 2029",
-      "resumen": "El Consejo y el Parlamento Europeo han alcanzado un acuerdo vinculante sobre el euro digital tras más de tres años de tramitación. El primer piloto empezará en el segundo semestre de 2027, durará 12 meses y contará con 36 proveedores de pagos y 19 bancos centrales. El servicio será gratuito para los usuarios, los comercios tendrán 18 meses para aceptarlo y los pagos de hasta 10 euros estarán exentos de comisiones.",
+      "titulo": "WhatsApp estrena «Alerta de estafas» para avisar de mensajes sospechosos de desconocidos",
+      "resumen": "Meta despliega de forma progresiva una función opcional que se activa en Configuración > Cuenta > Alerta de estafas. Cuando alguien que no está en tus contactos envía algo que parece fraude, la app pausa la conversación y muestra datos como desde dónde escribe o qué grupos tenéis en común. El análisis lo hace en el propio móvil un modelo de IA entrenado con estafas denunciadas, así que no rompe el cifrado de extremo a extremo; arranca en países de habla inglesa y para España no hay fecha.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/ue-da-luz-verde-al-euro-digital-prepara-camino-para-su-entrada-vigor",
-      "fecha": "11-12-2026 20:17"
+      "enlace": "https://www.xataka.com/aplicaciones/whatsapp-estrena-alerta-estafas-para-avisar-cuando-te-escribe-desconocido-sospechoso",
+      "fecha": "12-12-2026 11:01"
     },
     {
-      "titulo": "Volkswagen diseñará sus propios chips con la familia Lambda 51°",
-      "resumen": "Volkswagen ha anunciado que desarrollará con socios tecnológicos internacionales una familia de chips propia llamada Lambda 51°, con I+D en la Fábrica Transparente de Dresde y fabricación a cargo de terceros aún sin nombrar. Los primeros llegarán a coches de la primera mitad de los años 2030 para asistencia a la conducción, infoentretenimiento, conectividad e IA. El anuncio llega en plena reestructuración con recortes de miles de empleos.",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/movilidad/volkswagen-chips-propios-coches-futuro/",
-      "fecha": "11-12-2026 21:20"
+      "titulo": "Bélgica rechaza otro centro de datos de Google: el proyecto pasó de 60 a 162 MW",
+      "resumen": "Valonia ha denegado el permiso para el centro de datos de Écaussinnes, a unos 35 km de Bruselas, el segundo revés para Google en menos de dos semanas tras la paralización de otro proyecto cerca de Charleroi. En septiembre su filial Crystal Computing pidió pasar de tres edificios con 60 MW a uno solo de 162 MW, sellando con hormigón 13 de las 21 hectáreas. Las autoridades lo tachan de «parcial y fragmentado» y recuerdan que desde noviembre los proyectos de más de 25 MW exigen un acuerdo específico con la Región.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/belgica-dice-no-a-google-segunda-vez-dos-semanas-centro-datos-que-paso-60-a-160-mw",
+      "fecha": "12-12-2026 10:01"
     },
     {
-      "titulo": "Android Auto empieza a recibir su mayor rediseño en años",
-      "resumen": "Usuarios de la beta de Android Auto reciben una interfaz renovada con temas claro y oscuro, un dock vertical a la derecha en lugar del lanzador clásico y una tarjeta flotante de música sobre Waze o Google Maps. Incluye además accesos rápidos y un botón específico para Gemini. Google no lo ha anunciado oficialmente y parece activarlo de forma gradual desde sus servidores.",
+      "titulo": "Linus Torvalds advierte de que Rust no arregla todos los errores",
+      "resumen": "En una charla con Dirk Hohndel en el Open Source Summit India 2026, Torvalds reconoció que Rust evita errores sencillos de C, pero dijo que «no soluciona los errores lógicos. No piensa por ti». Recordó que un código puede compilar y aun así calcular mal, y que las garantías de seguridad no se extienden al código en C con el que convive en el kernel. No está en contra de usar Rust en Linux: pide seguir revisando y probando el código.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/movilidad/android-auto-estrena-por-fin-su-mayor-cambio-visual-anos-asi-es-nueva-interfaz-que-ya-esta-llegando_7072391_0.html",
-      "fecha": "11-12-2026 22:43"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/linus-torvalds-padre-creador-sistema-linux-advierte-sobre-los-limites-rust-no-des-por-hecho-que-puede-solucionar-todos-los-errores_7066148_0.html",
+      "fecha": "12-12-2026 14:30"
     },
     {
-      "titulo": "Motorola prepara unos auriculares con cámaras que podrían presentarse en el CES",
-      "resumen": "Una filtración de Android Headlines muestra unos auriculares de clip de Motorola, parecidos a los Moto Buds Loop de 2025, con una cámara y dos luces LED en cada pieza. Se especula que las cámaras servirían para reconocer el entorno junto a asistentes de IA, no para hacer fotos, en línea con los AirPods con cámara que Apple prepara para 2027. Los Moto Buds Loop costaron 149 euros en España y el nuevo modelo podría ser más caro.",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/tecnologia/motorola-se-adelanta-a-los-airpods-prepara-sus-propios-auriculares-con-camaras/",
-      "fecha": "11-12-2026 20:15"
+      "titulo": "Empresas de EE. UU. venden a otros países un programa espacial «llave en mano»",
+      "resumen": "Umbra, que opera satélites radar capaces de ver a través de nubes y de noche, ha abierto una línea llamada Mission Solutions para construir constelaciones propias a gobiernos que no quieren compartir satélites. La tendencia crece al relajarse la normativa estadounidense: Alemania, tras aprobar 35.000 millones de euros para defensa hasta 2030, ha firmado con Planet y estudia su propia constelación, y Taiwán negocia con Astranis. Los expertos señalan que así un país puede acceder por millones, y no por miles de millones, a capacidades que antes exigían un programa nacional.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "fecha": "12-12-2026 13:11"
     },
     {
-      "titulo": "Matic, la marca del robot aspirador, prepara un robot doméstico con brazos",
-      "resumen": "Matic Robots ha adelantado «Droid», un robot blanco del tamaño de un niño pequeño con dos brazos capaces de recoger juguetes y objetos del suelo; un vídeo lo muestra moviendo un zapato con una pinza. Su presidente, Mehul Nariyawala, asegura que hereda nueve años de inteligencia de Matic y añade manipulación. La presentación completa, con nuevo nombre, está prometida para la primavera de 2027.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "fecha": "11-12-2026 21:46"
+      "titulo": "Hack Nexus: un hacker español reúne 172 herramientas de ciberseguridad en el navegador",
+      "resumen": "Adrián García López, conocido como D1se0 en GitHub, ha creado una suite que corre en el navegador con 172 herramientas de pentesting, decodificación de tokens o generación de cargas útiles, tanto para blue team como para red team. Todo el procesamiento se hace en el lado del cliente con JavaScript, de modo que no hace falta una distribución como Kali Linux. Se puede usar desde la versión web o lanzar en local con las instrucciones de su repositorio de GitHub.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/hack-nexus-herramienta-herramientas-para-ciberseguridad-creada-por-un-hacker-espanol_7065202_0.html",
+      "fecha": "12-12-2026 07:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Meta y Nvidia se alían para acelerar el entrenamiento en PyTorch de Muse",
+      "titulo": "WhatsApp lanza una herramienta de alerta de estafas: así funciona y cómo activarla",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "fecha": "12-12-2026"
+    },
+    {
+      "titulo": "Rust gana cada vez más peso en Linux: ¿rustifarianos o crustáceos?",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-      "fecha": "11-12-2026"
+      "enlace": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "VMware exigirá «inicios de sesión con derecho verificado» para acceder a sus artículos de soporte",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "fecha": "11-12-2026"
+      "titulo": "Los babuinos también adoran jugar en pantallas táctiles, descubren los científicos",
+      "fuente": "404 Media",
+      "enlace": "https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "La Voyager 1 dejó de comunicarse y la NASA probó a apagarla y encenderla de nuevo",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-      "fecha": "11-12-2026"
-    },
-    {
-      "titulo": "LiveWire, la filial de motos eléctricas de Harley-Davidson, se declara en quiebra",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-      "fecha": "11-12-2026"
-    },
-    {
-      "titulo": "Las quejas por ruido se disparan a medida que los drones de reparto llegan a más ciudades de EE. UU.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
-      "fecha": "11-12-2026"
-    },
-    {
-      "titulo": "Netflix emitirá en EE. UU. los dos próximos Mundiales de la FIFA",
+      "titulo": "Spotify Wrapped: miles de usuarios piden poder encontrar a su «gemelo de audio»",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
-      "fecha": "11-12-2026"
+      "enlace": "https://www.engadget.com/2341930/spotify-wrapped-audio-twin-find-yours-petitions/",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "myQ revisa sus condiciones tras pedir derechos «irrevocables» sobre las grabaciones de los usuarios",
+      "titulo": "Astronautas y otros piden ayuda para digitalizar las cartas a Arthur C. Clarke",
       "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-      "fecha": "11-12-2026"
+      "enlace": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Los mandos Logitech Harmony responden lento o nada por un fallo continuo de servidores",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-      "fecha": "11-12-2026"
-    },
-    {
-      "titulo": "Threads estrena su propia versión de «Mejores amigos» de Instagram",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-      "fecha": "11-12-2026"
-    },
-    {
-      "titulo": "GitHub pide perdón por un «error de facturación» que cobraba comisiones altas en donaciones puntuales a mantenedores",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
-      "fecha": "11-12-2026"
-    },
-    {
-      "titulo": "Ellison culpa a las diferencias entre hospitales mientras el Congreso aprieta a Oracle por el sobrecoste de 17.000 millones del contrato con Veteranos",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
-      "fecha": "11-12-2026"
-    },
-    {
-      "titulo": "Escocia quiere construir el mayor parque eólico flotante del mundo: 265 aerogeneradores en mitad del mar",
+      "titulo": "El gasoducto que une España y Argelia ya funciona al máximo: puede transportar más gas sin construir un solo kilómetro de tubería",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/escocia-quiere-construir-mayor-parque-eolico-flotante-mundo-265-aerogeneradores-mitad-mar-electricidad-para-seis-millones-hogares",
-      "fecha": "11-12-2026"
+      "enlace": "https://www.xataka.com/energia/gasoducto-que-une-espana-argelia-funciona-al-maximo-puede-transportar-gas-construir-solo-kilometro-tuberia",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Digi no bloquea las llamadas fraudulentas, pero tiene un método mejor para identificarlas de una forma muy sencilla",
+      "titulo": "Con este truco puedes acceder al mejor minijuego de Google Chrome sin quedarte sin internet",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/internet/truco-minijuego-dinosaurio-google-chrome-sin-perder-inter/",
+      "fecha": "12-12-2026"
+    },
+    {
+      "titulo": "Digi confirma que su servicio de televisión se acaba de actualizar con más contenidos a la carta",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/digi-identificar-llamadas-fraudulentas-metodo/",
-      "fecha": "11-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-tv-disney-channel-contenido-carta/",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "\"Cosechar ahora, descifrar después\", los hackers están robando millones de emails, pero no los abrirán hasta el año 2030",
+      "titulo": "Salvador Orellana, experto electricista: \"La nueva normativa en España obligará a cambiar el cuadro eléctrico de las viviendas\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/cosechar-ahora-descifrar-despues-los-hackers-estan-robando-millones-emails-pero-no-los-abriran-hasta-ano-2030_7072196_0.html",
-      "fecha": "11-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/tendencias/salvador-orellana-experto-electricista-nueva-normativa-espana-obligara-cambiar-cuadro-electrico-las-viviendas_7069221_0.html",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Encontrar una consola para jugar a ‘GTA VI’ es misión (casi) imposible, pero no la necesitas si tienes una tele compatible",
+      "titulo": "En los 60, España plantó millones de eucaliptos y desató una plaga: ahora Asturias quiere plantar más",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/encontrar-consola-para-jugar-a-gta-vi-mision-casi-imposible-no-necesitas-tienes-tele-compatible",
-      "fecha": "11-12-2026"
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/60-espana-planto-millones-eucaliptos-desato-plaga-ahora-asturias-quiere-plantar",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Así quedan las 10 plataformas de streaming más vistas de España y la mitad te deja ver contenidos gratis",
+      "titulo": "Este truco transforma AutoCAD en Counter-Strike y el resultado es increíble",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/curiosidades/counter-strike-autocad-plugin/",
+      "fecha": "12-12-2026"
+    },
+    {
+      "titulo": "Si utilizas un calefactor eléctrico en casa, nunca lo enchufes de esta manera",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/streaming-tv/comparativa-ranking-plataformas-mas-vistas-2026/",
-      "fecha": "11-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/productos/riesgo-enchufar-calefactor-electrico-casa/",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Si Linux es gratis, ¿por qué todos los portátiles y ordenadores de sobremesa vienen con Windows?",
+      "titulo": "El Administrador de tareas de Windows 11 sigue mostrando mal la velocidad de la CPU y Microsoft ya lo admite pero sin dar una solución",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/si-linux-es-gratis-por-que-todos-los-portatiles-ordenadores-sobremesa-vienen-con-windows_7072186_0.html",
-      "fecha": "11-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/administrador-tareas-windows-11-sigue-mostrando-mal-velocidad-cpu-microsoft-ya-admite-pero-sin-dar-una-solucion_7072594_0.html",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Unos investigadores andaluces han desarrollado un fluido derivado de cáscaras de cítricos para mejorar los sistemas de refrigeración",
+      "titulo": "Nadie arregla una calzada romana en Badajoz, así que han pedido soluciones a la última responsable: Giorgia Meloni",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/investigacion/unos-investigadores-andaluces-han-desarrollado-fluido-derivado-cascaras-citricos-para-mejorar-sistemas-refrigeracion",
-      "fecha": "11-12-2026"
+      "enlace": "https://www.xataka.com/magnet/nadie-arregla-calzada-romana-badajoz-asi-que-han-pedido-soluciones-a-ultima-responsable-giorgia-meloni",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Motos por el arcén en los atascos: la DGT explica cuándo es legal y cuándo hay multa",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/dgt-motos-arcen-atascos-legal-multa/",
-      "fecha": "11-12-2026"
+      "titulo": "Esta app gratuita comprime vídeos directamente desde tu móvil sin necesidad de un ordenador y sin subirlos a internet",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/guias/comprimir-videos-telefono-movil-android-iphone-minimo/",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Thomas Majchrzak, experto en coches, al probar un nuevo coche chino: \"Es el primer análisis que me hace llorar; de verdad, ¿es el fin de la industria automovilística occidental?\"",
+      "titulo": "Ismar Hrnjicevic, experto en tecnología: \"Instalé Linux en un viejo portátil que había dado por perdido, y ahora es mi máquina más utilizada\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/movilidad/thomas-majchrzak-experto-coches-probar-un-nuevo-coche-chino-es-primer-analisis-que-me-hace-llorar-verdad-es-fin-industria-automovilistica-occidental_7072193_0.html",
-      "fecha": "11-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/ismar-hrnjicevic-experto-tecnologia-instale-linux-un-viejo-portatil-que-habia-dado-por-perdido-ahora-es-mi-maquina-mas-utilizada_7068639_0.html",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Ya está en Leroy Merlin este potente foco solar de 1.000 lúmenes con detector de movimiento por 19,99 euros",
+      "titulo": "Lo mejor del Huawei Pura X Max no es abrirlo: es todo lo que puedes hacer sin hacerlo",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/esta-leroy-merlin-este-potente-foco-solar-1-000-lumenes-detector-movimiento-19-99-euros",
-      "fecha": "11-12-2026"
+      "enlace": "https://www.xataka.com/analisis/huawei-pura-x-max-opiniones-toma-contacto-fotos",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Orange confirma una mejora de GB en roaming desde el 14 de diciembre a sus clientes",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/orange-mejora-gb-roaming-clientes/",
-      "fecha": "11-12-2026"
-    },
-    {
-      "titulo": "Linux está en todos lados, es el motor de internet pero... ¿por qué casi nadie lo usa?",
+      "titulo": "La verdadera historia de la tecla ESC del teclado: el invento de un ingeniero de IBM en 1960 para escapar de sus propios errores",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/linux-esta-todos-lados-es-motor-internet-pero-por-que-casi-nadie-usa_7072183_0.html",
-      "fecha": "11-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/verdadera-historia-tecla-esc-teclado-invento-un-ingeniero-ibm-1960-para-escapar-sus-propios-errores_7061583_0.html",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Castilla y León ha encontrado la solución al problema del lobo: matar 2.000 ejemplares y esperar que funcione",
+      "titulo": "En defensa de Pere Navarro",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/plan-para-abatir-cerca-2-000-ejemplares-cuatro-anos-enfrenta-a-castilla-leon-organizaciones-agrarias-cientificos-colectivos-ecologistas",
-      "fecha": "11-12-2026"
+      "enlace": "https://www.xataka.com/opinion/defensa-pere-navarro",
+      "fecha": "12-12-2026"
     },
     {
-      "titulo": "Un nuevo mercado de Navidad abre mañana con multitud de actividades para toda la familia",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/internet/mercado-navidad-ibiza-sa-peixateria-inauguracion/",
-      "fecha": "11-12-2026"
+      "titulo": "Así he añadido más de 250 canales de televisión a mi Smart TV con deporte, cine y series, gratis y de forma legal simplemente instalando esta app",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/250-canales-television-smart-tv-deporte-cine-series-gratis-forma-legal-simplemente-instalando-esta-app_7061581_0.html",
+      "fecha": "12-12-2026"
     }
   ]
 }
