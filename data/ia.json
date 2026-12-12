@@ -1,80 +1,98 @@
 {
   "seccion": "ia",
-  "actualizado": "11-12-2026 16:09",
+  "actualizado": "12-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "Anthropic eleva a «incierto» el riesgo de la investigación automatizada en IA tras superar su modelo interno «Model 7» un umbral de alerta",
-      "resumen": "Anthropic ha subido de «bajo» a «incierto» el riesgo catastrófico de la investigación automatizada en IA después de que Model 7, un modelo interno, cruzara el umbral de alerta según el progreso observado. El riesgo de alineación sigue en «bajo», aunque la empresa admite que ha aumentado desde agosto y que ningún desarrollador puntero tiene defensas suficientes contra el robo de pesos. Ha aplazado hasta enero el preentrenamiento de su próximo modelo insignia, y METR ya avisó en noviembre de que el umbral pudo cruzarse en julio.",
+      "titulo": "OpenAI lanza GPT-6.3 Astra, que entiende vídeo y audio de forma nativa y trae un modo «persistente» de hasta 24 horas",
+      "resumen": "El nuevo modelo insignia de OpenAI procesa audio y vídeo directamente, sin pasarlos antes a imágenes y transcripciones, y gasta menos tokens al analizar los fotogramas en conjunto. OpenAI asegura que supera a Gemini 4 Neon y Claude Fable 5.2 en Terminal-Bench 4.1 y añade un modo persistente en Codex y la API Responses para trabajar en una tarea más de 24 horas. Se despliega ya en ChatGPT y Codex para Plus, Pro, Business, Edu y Enterprise, con el triple de uso que GPT-6.2 Astra, y mantiene el umbral «crítico» en ciberseguridad.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "fecha": "11-12-2026 20:00"
+    },
+    {
+      "titulo": "Casi todos los escenarios del nuevo estudio de Anthropic acaban en una explosión de IA antes de 2029",
+      "resumen": "Seis autores modelaron 219 escenarios con el índice AECI y datos de los modelos Claude de 2024 a finales de 2026, y todos muestran un progreso más rápido en los próximos dos años. Si el cómputo gana importancia, el 94 % alcanza los 300 puntos a finales de 2028 (mediana: enero de 2028); si se mantiene igual, lo hace el 44 %. Los autores ven más probable que no que la IA supere con creces a los mejores humanos en casi todas las tareas cognitivas a finales de 2028, aunque avisan de que las cifras son inciertas.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-      "fecha": "11-12-2026 13:29"
+      "enlace": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "fecha": "11-12-2026 20:28"
     },
     {
-      "titulo": "Elizabeth Warren prepara una ofensiva regulatoria contra la industria de la IA, con cárcel para directivos incluida",
-      "resumen": "La senadora Warren, que presidirá la comisión bancaria del Senado cuando los demócratas recuperen la mayoría el 3 de enero, propone un regulador de IA propio, prohibir los modelos que se automejoran y bloquear el lanzamiento de modelos que no cumplan estándares públicos de seguridad. Defiende que los directivos respondan civil y penalmente por los daños de su IA y estudia pedir una remisión penal contra Jensen Huang por su testimonio sobre el control de chips. La semana próxima interrogará al secretario de Comercio Howard Lutnick sobre los controles de exportación.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "fecha": "11-12-2026 14:00"
-    },
-    {
-      "titulo": "Los ingresos de la industria de servidores casi se duplican por la IA y rozan los 227.600 millones de dólares en un trimestre",
-      "resumen": "Según IDC, el mercado mundial de servidores alcanzó un récord de 227.600 millones de dólares en el tercer trimestre de 2026, un 97,3 % más que un año antes. Los sistemas con aceleradores GPU suponen 130.400 millones (57,3 %), con envíos un 30,7 % mayores y un precio medio de venta un 51 % más alto. Dell lidera con un 14 %, por delante de Supermicro (7,9 %), Lenovo (5,1 %) y HPE (3,3 %).",
+      "titulo": "Más de 100 criptógrafos piden a OpenAI y Anthropic acceso a sus últimos modelos pese a las nuevas restricciones",
+      "resumen": "Una carta abierta firmada por más de 100 investigadores, entre ellos Martin Hellman, Vincent Rijmen y Joan Daemen, sostiene que las restricciones de uso dificultan la búsqueda de vulnerabilidades. Llega tras el anuncio conjunto de OpenAI y Anthropic de que hallaron debilidades en la criptografía que protege internet y tras la decisión de Anthropic de prohibir usar Claude para romper criptografía. Piden acceso a modelos de vanguardia con salvaguardas acotadas.",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
-      "fecha": "11-12-2026 14:26"
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "fecha": "11-12-2026 22:14"
     },
     {
-      "titulo": "Dario Amodei lanza un dardo a Jensen Huang y Mark Zuckerberg: «No creo que entiendan la naturaleza de estos sistemas»",
-      "resumen": "En una entrevista en 60 Minutes de CBS con Ross Douthat, el CEO de Anthropic dijo que los ejecutivos de chips y de software tradicional no entienden la naturaleza de la IA; al preguntarle por Huang y Zuckerberg respondió «Gente así». Huang ya había dicho en VivaTech 2025 que discrepaba de «casi todo» lo que dice Amodei. Anthropic prohibirá además usar sus modelos para romper cifrados de uso extendido y se comprometió el mes pasado a esperar 14 días antes de usar un modelo avanzado nuevo para desarrollar a sus sucesores.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-lanza-dardo-indirecto-a-jensen-huang-a-mark-zuckerberg-no-creo-que-entiendan-naturaleza-estos-sistemas",
-      "fecha": "11-12-2026 12:59"
+      "titulo": "Midjourney vuelve con V9: texto y diagramas legibles, modo de razonamiento y reescalado a 4K",
+      "resumen": "V9 sustituye a V8.2 y maneja prompts más largos y complejos, con capacidad para generar tipografía, párrafos de texto y diagramas simples. Añade un «thinking mode», un modelo de edición que mantiene la coherencia de rostros y personajes entre escenas y un upscaler 4K que reemplaza al de 2K. También estrena interfaz web con vista previa en vivo y carpetas compartibles, y permite volver a V8.2.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "fecha": "11-12-2026 20:43"
     },
     {
-      "titulo": "Los modelos de IA sesgan sus búsquedas al adivinar la respuesta y buscar fuentes que la confirmen",
-      "resumen": "Dan Shapiro, CEO de Glowforge e investigador de Wharton, llama «search smuggling» a que un modelo adivine un resultado y lo busque en la web: ChatGPT respondió 250 dólares al percentil 95 de tarifas de terapeutas en Seattle y sus búsquedas ya incluían 250 y 275. En una prueba con 11 modelos de Anthropic, OpenAI y Google, con 1.075 ejecuciones y 13.248 búsquedas, más de la mitad sembró sus búsquedas con un precio adivinado. El problema desapareció cuando el modelo leyó el blog de Shapiro.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
-      "fecha": "11-12-2026 12:02"
+      "titulo": "Otro mal día de Jensen Huang en el Congreso: los legisladores no se creen su plan contra el contrabando de chips",
+      "resumen": "El jueves 10 de diciembre el CEO de Nvidia fue interrogado durante horas por el Comité de Inteligencia de la Cámara en una audiencia clasificada. El republicano Pat Fallon dijo no saber si era «actividad criminal o negligencia increíble» y Dan Crenshaw afirmó que sale igual de preocupado. Según el Wall Street Journal, los legisladores usan el caso Megaspeed para investigar cómo el Departamento de Comercio ha gestionado los controles de exportación.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "fecha": "11-12-2026 16:59"
     },
     {
-      "titulo": "La IA se cuela en la fecundación in vitro sin que se sepa si de verdad ayuda",
-      "resumen": "En un ensayo aleatorizado con 1.066 personas, la tasa de embarazo fue del 46,5 % con la herramienta de IA Ivy y del 48,2 % sin ella, según el equipo de Christos Venetis. Helen O'Neill (UCL) señala que los modelos Mistral y Claude inventaron evidencias en el 59 % y el 83 % de los casos, y Jacques Cohen, de Conceivable Life Sciences, reconoce que sus ventajas en FIV aún no están demostradas.",
-      "fuente": "MIT Technology Review",
-      "enlace": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "fecha": "11-12-2026 11:00"
-    },
-    {
-      "titulo": "Tras las protestas, Chamberlain da marcha atrás: el entrenamiento de IA con tus vídeos será opcional",
-      "resumen": "Chamberlain ha editado los términos de MyQ que entran en vigor el 6 de enero: ahora dicen que el usuario conserva la propiedad de su contenido y que el entrenamiento de IA con sus vídeos será opt-in. La licencia «perpetua, irrevocable» pasa a ser «no exclusiva, libre de regalías y mundial», y se puede desactivar el procesamiento de vídeo con IA en cualquier momento. Sigue sin aclarar si entrenará IA que no use vídeo y mantiene la prohibición de integraciones automatizadas como Home Assistant.",
+      "titulo": "El detector SynthID de Google ya reconoce también las credenciales de contenido C2PA",
+      "resumen": "SynthID Detector podrá marcar más contenido generado o editado con IA al leer metadatos C2PA, compatibles con Photoshop o cámaras de Canon, Nikon y Sony y que indican quién creó el archivo y con qué herramientas. SynthID solo lo usan por ahora OpenAI, Nvidia, Kakao y Apple, y HeyGen se suma. Google Cloud, además, hace disponible la API Verify AI para imágenes.",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "fecha": "11-12-2026 10:07"
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "fecha": "12-12-2026 00:13"
+    },
+    {
+      "titulo": "Sans AI, la tipografía australiana que convierte los textos en ruido para los rastreadores de IA",
+      "resumen": "Desarrollada por la Universidad RMIT junto a TBWA\\Australia, el gremio australiano de escritores y el estudio Public Letters, asigna a cada carácter un código aleatorio que solo la fuente interpreta, así que las personas leen con normalidad y los rastreadores obtienen símbolos sin sentido. Incluye 395 caracteres, se aplica con una extensión gratuita de Chrome o un conversor de PDF y no frena a quien fotografíe el texto y use reconocimiento visual.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/sans-ai-nueva-tipografia-que-convierte-los-textos-ruido-para-ia-sin-afectar-lectura-humana_7072187_0.html",
+      "fecha": "11-12-2026 22:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "El agente de IA Instinct lanza su propia app antes de su retirada de WhatsApp",
+      "titulo": "El proyecto del cofundador de Zoox: un robot de reparto que cambia de forma",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "enlace": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "fecha": "12-12-2026"
+    },
+    {
+      "titulo": "SpaceX levanta un muro de 19 metros alrededor de su centro de datos: ¿acallará las quejas?",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "fecha": "11-12-2026"
     },
     {
-      "titulo": "The Download: la apuesta de la IA en la FIV y el plan antibandidaje de chips de Nvidia",
-      "fuente": "MIT Technology Review",
-      "enlace": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "titulo": "El equipo Qwen de Alibaba presenta Qwen-SVG, un modelo que genera imágenes, animación, texto y sonido como código",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
       "fecha": "11-12-2026"
     },
     {
-      "titulo": "Barack Obama, expresidente de los Estados Unidos, sobre la inteligencia artificial: \"Elon Musk, Sam Altman y Dario Amodei piensan realmente que la IA puede destruir a la humanidad\"",
+      "titulo": "Una startup inspirada en SpaceX levanta 320 millones de dólares para refrigerar centros de datos con bombas de calor",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "fecha": "11-12-2026"
+    },
+    {
+      "titulo": "Un veterano de Google abandona la empresa después de 14 años: no quiere participar en la carrera de la IA que podría acabar con la humanidad",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/barack-obama-expresidente-los-estados-unidos-sobre-inteligencia-artificial-elon-musk-sam-altman-dario-amodei-piensan-realmente-que-ia-puede-destruir-humanidad_7071640_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/un-veterano-google-abandona-empresa-despues-14-anos-no-quiere-participar-carrera-ia-que-podria-acabar-con-humanidad_7072392_0.html",
       "fecha": "11-12-2026"
     },
     {
-      "titulo": "Elon Musk advierte de los problemas económicos que se avecinan para las empresas de inteligencia artificial: \"Hay pocas esperanzas\"",
+      "titulo": "Tu móvil podría estar cambiando tus recuerdos sin que te des cuenta",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/ia-cambiando-recuerdos-experiencias-fotos/",
+      "fecha": "11-12-2026"
+    },
+    {
+      "titulo": "Michael Dell, CEO de Dell Technologies: \"2027 es el año en que la IA pasará de responder preguntas a realizar tareas. ¡Prepárense!\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/elon-musk-advierte-los-problemas-economicos-que-se-avecinan-para-las-empresas-inteligencia-artificial-hay-pocas-esperanzas_7071642_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/michael-dell-ceo-dell-technologies-2027-es-ano-que-ia-pasara-responder-preguntas-realizar-tareas-preparense_7072194_0.html",
       "fecha": "11-12-2026"
     }
   ]

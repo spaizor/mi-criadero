@@ -1,0 +1,99 @@
+{
+  "seccion": "ia",
+  "actualizado": "12-12-2026 04:09",
+  "destacadas": [
+    {
+      "titulo": "OpenAI lanza GPT-6.3 Astra, que entiende vídeo y audio de forma nativa y trae un modo «persistente» de hasta 24 horas",
+      "resumen": "El nuevo modelo insignia de OpenAI procesa audio y vídeo directamente, sin pasarlos antes a imágenes y transcripciones, y gasta menos tokens al analizar los fotogramas en conjunto. OpenAI asegura que supera a Gemini 4 Neon y Claude Fable 5.2 en Terminal-Bench 4.1 y añade un modo persistente en Codex y la API Responses para trabajar en una tarea más de 24 horas. Se despliega ya en ChatGPT y Codex para Plus, Pro, Business, Edu y Enterprise, con el triple de uso que GPT-6.2 Astra, y mantiene el umbral «crítico» en ciberseguridad.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "fecha": "11-12-2026 20:00"
+    },
+    {
+      "titulo": "Casi todos los escenarios del nuevo estudio de Anthropic acaban en una explosión de IA antes de 2029",
+      "resumen": "Seis autores modelaron 219 escenarios con el índice AECI y datos de los modelos Claude de 2024 a finales de 2026, y todos muestran un progreso más rápido en los próximos dos años. Si el cómputo gana importancia, el 94 % alcanza los 300 puntos a finales de 2028 (mediana: enero de 2028); si se mantiene igual, lo hace el 44 %. Los autores ven más probable que no que la IA supere con creces a los mejores humanos en casi todas las tareas cognitivas a finales de 2028, aunque avisan de que las cifras son inciertas.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "fecha": "11-12-2026 20:28"
+    },
+    {
+      "titulo": "Más de 100 criptógrafos piden a OpenAI y Anthropic acceso a sus últimos modelos pese a las nuevas restricciones",
+      "resumen": "Una carta abierta firmada por más de 100 investigadores, entre ellos Martin Hellman, Vincent Rijmen y Joan Daemen, sostiene que las restricciones de uso dificultan la búsqueda de vulnerabilidades. Llega tras el anuncio conjunto de OpenAI y Anthropic de que hallaron debilidades en la criptografía que protege internet y tras la decisión de Anthropic de prohibir usar Claude para romper criptografía. Piden acceso a modelos de vanguardia con salvaguardas acotadas.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "fecha": "11-12-2026 22:14"
+    },
+    {
+      "titulo": "Midjourney vuelve con V9: texto y diagramas legibles, modo de razonamiento y reescalado a 4K",
+      "resumen": "V9 sustituye a V8.2 y maneja prompts más largos y complejos, con capacidad para generar tipografía, párrafos de texto y diagramas simples. Añade un «thinking mode», un modelo de edición que mantiene la coherencia de rostros y personajes entre escenas y un upscaler 4K que reemplaza al de 2K. También estrena interfaz web con vista previa en vivo y carpetas compartibles, y permite volver a V8.2.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "fecha": "11-12-2026 20:43"
+    },
+    {
+      "titulo": "Otro mal día de Jensen Huang en el Congreso: los legisladores no se creen su plan contra el contrabando de chips",
+      "resumen": "El jueves 10 de diciembre el CEO de Nvidia fue interrogado durante horas por el Comité de Inteligencia de la Cámara en una audiencia clasificada. El republicano Pat Fallon dijo no saber si era «actividad criminal o negligencia increíble» y Dan Crenshaw afirmó que sale igual de preocupado. Según el Wall Street Journal, los legisladores usan el caso Megaspeed para investigar cómo el Departamento de Comercio ha gestionado los controles de exportación.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "fecha": "11-12-2026 16:59"
+    },
+    {
+      "titulo": "El detector SynthID de Google ya reconoce también las credenciales de contenido C2PA",
+      "resumen": "SynthID Detector podrá marcar más contenido generado o editado con IA al leer metadatos C2PA, compatibles con Photoshop o cámaras de Canon, Nikon y Sony y que indican quién creó el archivo y con qué herramientas. SynthID solo lo usan por ahora OpenAI, Nvidia, Kakao y Apple, y HeyGen se suma. Google Cloud, además, hace disponible la API Verify AI para imágenes.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "fecha": "12-12-2026 00:13"
+    },
+    {
+      "titulo": "Sans AI, la tipografía australiana que convierte los textos en ruido para los rastreadores de IA",
+      "resumen": "Desarrollada por la Universidad RMIT junto a TBWA\\Australia, el gremio australiano de escritores y el estudio Public Letters, asigna a cada carácter un código aleatorio que solo la fuente interpreta, así que las personas leen con normalidad y los rastreadores obtienen símbolos sin sentido. Incluye 395 caracteres, se aplica con una extensión gratuita de Chrome o un conversor de PDF y no frena a quien fotografíe el texto y use reconocimiento visual.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/sans-ai-nueva-tipografia-que-convierte-los-textos-ruido-para-ia-sin-afectar-lectura-humana_7072187_0.html",
+      "fecha": "11-12-2026 22:00"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "El proyecto del cofundador de Zoox: un robot de reparto que cambia de forma",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "fecha": "12-12-2026"
+    },
+    {
+      "titulo": "SpaceX levanta un muro de 19 metros alrededor de su centro de datos: ¿acallará las quejas?",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "fecha": "11-12-2026"
+    },
+    {
+      "titulo": "El equipo Qwen de Alibaba presenta Qwen-SVG, un modelo que genera imágenes, animación, texto y sonido como código",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "fecha": "11-12-2026"
+    },
+    {
+      "titulo": "Una startup inspirada en SpaceX levanta 320 millones de dólares para refrigerar centros de datos con bombas de calor",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "fecha": "11-12-2026"
+    },
+    {
+      "titulo": "Un veterano de Google abandona la empresa después de 14 años: no quiere participar en la carrera de la IA que podría acabar con la humanidad",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/un-veterano-google-abandona-empresa-despues-14-anos-no-quiere-participar-carrera-ia-que-podria-acabar-con-humanidad_7072392_0.html",
+      "fecha": "11-12-2026"
+    },
+    {
+      "titulo": "Tu móvil podría estar cambiando tus recuerdos sin que te des cuenta",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/ia-cambiando-recuerdos-experiencias-fotos/",
+      "fecha": "11-12-2026"
+    },
+    {
+      "titulo": "Michael Dell, CEO de Dell Technologies: \"2027 es el año en que la IA pasará de responder preguntas a realizar tareas. ¡Prepárense!\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/michael-dell-ceo-dell-technologies-2027-es-ano-que-ia-pasara-responder-preguntas-realizar-tareas-preparense_7072194_0.html",
+      "fecha": "11-12-2026"
+    }
+  ]
+}
