@@ -4,8 +4,8 @@
 
 Abierta el **28-08-2026**. Medios de fuera del bloque occidental: rusos, chinos,
 turcos, iranies, asiaticos y latinoamericanos, mas la prensa occidental no
-alineada. Es la seccion **mas ancha del proyecto**: 32 medios vivos y **236
-candidatos por turno**, contra los 84 de tecnologia y los 18 de `ia`. Por eso
+alineada. Es la seccion **mas ancha del proyecto**: 29 medios vivos (32 hasta el
+13-12-2026, ver `medios.md`) y **unos 240 candidatos por turno**, contra los 84 de tecnologia y los 18 de `ia`. Por eso
 lleva **10 destacadas**, dos mas que nintendo (fueron 8 hasta el 02-10-2026):
 aqui el numero lo permite lo que hay, al reves que en `ia`, que lleva una menos
 que las demas porque no da.
@@ -80,13 +80,13 @@ Sputnik no se puede: cuelgan todo de una ruta unica y **sus feeds de seccion no
 existen**, se probaron y dan 404.
 
 **`min_medios` sube a 8 por la manana** en vez de los 5 de las demas. El tope de 5
-titulares por medio ya reparte, pero con 32 medios cubriendo las mismas cinco
+titulares por medio ya reparte, pero con 29 medios cubriendo las mismas cinco
 noticias del dia la seccion se puede llenar con TASS, RT y tres mas y quedar contada
-por un solo bloque. Exigir 8 es gratis teniendo 32 vivos.
+por un solo bloque. Exigir 8 es gratis teniendo 29 vivos.
 
 ## `descartado`: el aviso que salia siempre
 
-Los 11 medios sondeados y dejados fuera se quedan en `medios.json` para no volver a
+Los 14 medios sondeados y dejados fuera se quedan en `medios.json` para no volver a
 probarlos, pero llevan **`"descartado": true`** y por eso no salen como `SIN FEED` en
 el parte de `candidatos`. `SIN FEED` es para el medio al que todavia hay que buscarle
 el RSS o abrir a mano, o sea una tarea; una decision ya tomada repetida en las dos
@@ -107,8 +107,8 @@ Su feed da `/article/e12d692b1e86` en las 100 entradas, no la URL entera, y asi
 llegaba al JSON: un enlace roto en la web. Lo caza `validar`, pero para entonces
 la noticia ya esta escrita y hay que rehacerla. Desde el 28-08-2026
 `entradas_del_feed` acepta la portada del medio como base y resuelve el enlace con
-`urljoin`, que no toca los que ya son absolutos. Es el unico medio de los 32 que lo
-hace, pero el arreglo va en el sitio comun porque el siguiente feed que lo haga
+`urljoin`, que no toca los que ya son absolutos. Es el unico medio de la seccion que
+lo hace, pero el arreglo va en el sitio comun porque el siguiente feed que lo haga
 entraria igual de callado.
 
 ## El ruido de los medios en espanol: `excluir_categorias`

@@ -729,21 +729,27 @@
           "web": "https://www.tehrantimes.com/",
           "feed": "https://www.tehrantimes.com/rss",
           "idioma": "en",
-          "comprobado": true
+          "comprobado": false,
+          "nota": "Fuera desde el 13-12-2026: desde la nube de las rutinas corta la conexion (Connection reset) y no habia publicado ni una noticia. Los tres reintentos costaban unos 45 s. Desde Espana responde.",
+          "descartado": true
         },
         {
           "nombre": "Mehr News",
           "web": "https://en.mehrnews.com/",
           "feed": "https://en.mehrnews.com/rss",
           "idioma": "en",
-          "comprobado": true
+          "comprobado": false,
+          "nota": "Fuera desde el 13-12-2026: desde la nube de las rutinas corta la conexion (Connection reset) y no habia publicado ni una noticia. Los tres reintentos costaban unos 45 s. Desde Espana responde.",
+          "descartado": true
         },
         {
           "nombre": "IRNA",
           "web": "https://en.irna.ir/",
           "feed": "https://en.irna.ir/rss",
           "idioma": "en",
-          "comprobado": true
+          "comprobado": false,
+          "nota": "Fuera desde el 13-12-2026: desde la nube de las rutinas corta la conexion (Connection reset) y no habia publicado ni una noticia. Los tres reintentos costaban unos 45 s. Desde Espana da error de certificado.",
+          "descartado": true
         },
         {
           "nombre": "Al Jazeera",

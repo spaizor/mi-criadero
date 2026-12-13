@@ -36,6 +36,23 @@ La lista es el **minimo**, no el techo: si un dia da poco, se busca ademas por
 fuera. Y `candidatos` no cubre las destacadas, que siguen exigiendo abrir y
 leer el articulo.
 
+## Feeds que responden desde casa y no desde la nube
+
+Tehran Times, Mehr News e IRNA (geopolitica) se dejaron fuera el 13-12-2026, con
+`descartado`. Desde la nube de las rutinas cortaban la conexion (`Connection
+reset`) en los turnos mirados, del 09 al 13-12, y en todo el historico no habia
+ni una noticia suya. Desde Espana, el 13-12, Tehran Times y Mehr respondian en
+menos de 1 s e IRNA daba error de certificado.
+
+No era solo un aviso de mas. Cada intento tardaba unos 13 s en fallar y
+`descargar` hace tres: ~45 s por feed, ~135 s en total. Con eso `candidatos`
+pasaba de los 120 s que aguanta un comando en la rutina, se iba a segundo plano
+y el modelo tenia que esperarlo como podia (el 12-12 lo mato y escribio su
+propio envoltorio). Sin los tres, ese dia tardo menos de 40 s.
+
+**`comprobado` se mide desde casa y quien descarga es la nube.** Un medio nuevo
+hay que mirarlo tambien en el parte del primer turno (`FEED CAIDO`).
+
 ## Feeds que solo cubren unas horas: `paginas`
 
 Hay feeds que solo traen las ultimas 10 entradas, y en un medio que publica
