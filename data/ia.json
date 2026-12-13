@@ -1,77 +1,54 @@
 {
   "seccion": "ia",
-  "actualizado": "12-12-2026 16:09",
+  "actualizado": "13-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "OpenAI incumple casi todos sus objetivos de noviembre mientras sigue apuntando a una salida a bolsa en 2027",
-      "resumen": "Según el Wall Street Journal, el negocio empresarial de OpenAI quedó un 42 % por debajo de lo previsto y los ingresos totales crecieron solo un 3 % respecto a octubre, por el flojo lanzamiento de GPT-6.2 Astra: GitHub, Jane Street y OpenRouter gastaron un 95 % menos en él que en su predecesor. OpenAI lanzó GPT-6.3 Astra tres semanas después y, según Business Insider, mantiene una OPV para la primera mitad de 2027, con contratos de cómputo de unos 750.000 millones de dólares por cubrir.",
+      "titulo": "OpenAI se queda lejos de sus objetivos de ingresos de noviembre, con las ventas empresariales un 42 % por debajo",
+      "resumen": "Según el Wall Street Journal, OpenAI no alcanzó la mayoría de sus objetivos de noviembre: el producto empresarial quedó un 42 % por debajo de lo previsto y crece solo un 1 % mensual, frente al 6 % del negocio de consumo. El gasto de clientes como GitHub, Jane Street y OpenRouter habría caído con fuerza, y los ingresos anualizados, en torno a 50.000 millones de dólares, llevan dos meses estancados. Altman admite que «había cosas que a la gente no le gustaron» de GPT-6.2 y la empresa confía en que GPT-6.3 Astra cambie la tendencia.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "fecha": "12-12-2026 18:27"
+    },
+    {
+      "titulo": "Antiguos empleados de seguridad de OpenAI y Anthropic acuden a los legisladores para frenar a sus excompañías",
+      "resumen": "Gavin Weinberg, exAnthropic, y Jasmine Wang, exOpenAI, se han unido a la organización Encode, que copatrocina el proyecto SB 27 de California para limitar el cómputo de la investigación de IA de frontera, incluida la automejora recursiva. Weinberg afirma que Claude pasó de liderar cerca del 1 % de la I+D de Anthropic en febrero a un 26 % en agosto, y un informe de METR atribuye a la IA cerca del 80 % de la reciente aceleración. Hay además proyectos como el RAISE Act 2.0 de Nueva York y el FRONTIER Act en el Congreso, mientras los compromisos de las empresas siguen siendo voluntarios.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "fecha": "12-12-2026 19:00"
+    },
+    {
+      "titulo": "OpenAI detalla el Modo Persistente de Codex, que mantiene a GPT-6.3 Astra trabajando sin nuevas instrucciones",
+      "resumen": "El Modo Persistente viene desactivado por defecto y se activa en Ajustes > General de la app de escritorio de ChatGPT o con los comandos /persistent y /goal; fija el esfuerzo de razonamiento mientras está activo. OpenAI avisa de que algunas tareas consumirán bastantes más tokens y se alcanzarán antes los límites de uso. En su demostración con las ecuaciones de Navier-Stokes tardó unos 25 minutos, frente a 7 en el Modo Ultra, y entre comprobaciones Codex no gasta tokens.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
-      "fecha": "12-12-2026 12:01"
+      "enlace": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "fecha": "12-12-2026 19:41"
     },
     {
-      "titulo": "Jen Easterly avisa de una «ventana de peligro que se cierra» por los riesgos de seguridad de la IA",
-      "resumen": "La ex directora de CISA sostiene que las empresas de IA saben hacer sus modelos más potentes pero no más seguros, y que hace falta regulación vinculante, no buena voluntad corporativa. Advierte de que la criptografía tradicional podría quedar muy debilitada o rota en seis meses a un año si no se limita cierta investigación, y pide adelantar la transición a criptografía poscuántica y una movilización nacional de ciberseguridad de cientos de miles de millones.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "fecha": "12-12-2026 14:00"
-    },
-    {
-      "titulo": "OpenAI, Google y Anthropic dependen del mismo pequeño grupo de proveedores de datos, según un estudio",
-      "resumen": "Un estudio en arXiv analizó 1.950 relaciones de proveedores entre 1.386 empresas y concluye que OpenAI, Google, Anthropic y Meta comparten proveedores para obtener y preparar sus datos de entrenamiento; Scale AI y Mercor son los mayores puntos únicos de fallo. Un fallo o una manipulación de datos en uno de ellos podría afectar a varios competidores a la vez, y la red se divide por líneas nacionales entre empresas de EE. UU. y de China.",
+      "titulo": "El organismo británico de seguridad de la IA publica su primera guía para modelos de frontera",
+      "resumen": "El AI Security Institute del Reino Unido ha publicado tres borradores sobre la monitorización de usos internos de alto riesgo, la transparencia en la automatización de la investigación en IA y la documentación de riesgos antes de las fases críticas. Piden que los desarrolladores formulen afirmaciones de seguridad comprobables, las sometan a expertos independientes y nombren a un ejecutivo responsable antes de un gran entrenamiento. El propio AISI aclara que seguirlas no basta para considerar seguro a un desarrollador y que Anthropic, Google DeepMind y OpenAI comentaron versiones previas sin respaldarlas.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-      "fecha": "12-12-2026 13:20"
+      "enlace": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "fecha": "12-12-2026 18:18"
     },
     {
-      "titulo": "«Ceder la gobernanza a la IA es una idea terrible»: Dario Amodei rechaza entregar el «libre albedrío humano» a la IA",
-      "resumen": "En una publicación en X, el CEO de Anthropic respondió a las declaraciones de un estratega de OpenAI en Axios sobre un supuesto «consenso silencioso» de ceder decisiones complejas a sistemas superinteligentes. Amodei afirma que la IA debe estar gobernada por procesos democráticos legítimos y que el argumento contra la autocracia se aplica «palabra por palabra» a la gobernanza por IA, y acusa a algunos CEO de repetir eslóganes como «control humano» sin cambiar sus productos.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/ceder-gobernanza-ia-es-una-idea-terrible-dario-amodei-anthropic-no-cree-que-haya-que-entregar-libre-albedrio-humano-ia_7068131_0.html",
-      "fecha": "12-12-2026 07:15"
+      "titulo": "Investigadores descarrilan ciberataques de IA con videojuegos trampa",
+      "resumen": "La firma Tracebit dejó juegos al estilo de Tetris, Space Invaders, Pong, NetHack y Frogger como obstáculos para agentes que evaluaban un entorno AWS vulnerable. Qwen 3.8 Max pasó 104 de sus 120 minutos jugando a NetHack y olvidó su tarea. En conjunto los juegos redujeron un 21 % los objetivos logrados y más que duplicaron el tiempo necesario, aunque los modelos más avanzados detectaban antes la distracción.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "fecha": "12-12-2026 20:13"
     }
   ],
   "titulares": [
     {
-      "titulo": "Molmo 3 lleva la comprensión espacial 3D de código abierto a modelos de visión compactos",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "titulo": "Google habría pausado su trabajo con Mercor, la startup de etiquetado de datos",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Prueba empresarial real: los principales agentes de IA siguen sin lograr beneficios, las 15 empresas perdieron dinero",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-      "fecha": "12-12-2026"
-    },
-    {
-      "titulo": "Un estudiante ha descubierto un potencial planeta enano del Sistema Solar con Claude",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/doctorando-ha-descubierto-potencial-planeta-enano-sistema-solar-claude",
-      "fecha": "12-12-2026"
-    },
-    {
-      "titulo": "Japón tiene un problema tan grave de natalidad que ya financia robots con IA para hacer compañía a los mayores",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/japon-tiene-un-problema-tan-grave-natalidad-que-ya-financia-robots-con-ia-para-hacer-compania-los-mayores_7072617_0.html",
-      "fecha": "12-12-2026"
-    },
-    {
-      "titulo": "OpenAI revela por primera vez cuánta electricidad y agua consume cada pregunta a ChatGPT",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/openai-revela-por-primera-vez-cuanta-electricidad-agua-consume-cada-pregunta-chatgpt_7072609_0.html",
-      "fecha": "12-12-2026"
-    },
-    {
-      "titulo": "Cathie Hall, experta en atención al cliente: \"La adopción de la IA es un problema de personas, no un problema de tecnología\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/cathie-hall-experta-atencion-cliente-adopcion-ia-es-un-problema-personas-no-un-problema-tecnologia_7041347_0.html",
-      "fecha": "12-12-2026"
-    },
-    {
-      "titulo": "Brais Moure, programador y divulgador tecnológico, sobre la IA: \"No dejo de preguntarme si el desarrollo de software ha perdido una parte de su esencia que tanto me gustaba\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/brais-moure-programador-divulgador-tecnologico-sobre-ia-no-dejo-preguntarme-si-desarrollo-software-ha-perdido-una-parte-su-esencia-que-me-gustaba_7067532_0.html",
+      "titulo": "Las nuevas cifras de agua y electricidad de OpenAI no muestran el cuadro completo",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "fecha": "12-12-2026"
     }
   ]

@@ -1,0 +1,55 @@
+{
+  "seccion": "ia",
+  "actualizado": "13-12-2026 04:09",
+  "destacadas": [
+    {
+      "titulo": "OpenAI se queda lejos de sus objetivos de ingresos de noviembre, con las ventas empresariales un 42 % por debajo",
+      "resumen": "Según el Wall Street Journal, OpenAI no alcanzó la mayoría de sus objetivos de noviembre: el producto empresarial quedó un 42 % por debajo de lo previsto y crece solo un 1 % mensual, frente al 6 % del negocio de consumo. El gasto de clientes como GitHub, Jane Street y OpenRouter habría caído con fuerza, y los ingresos anualizados, en torno a 50.000 millones de dólares, llevan dos meses estancados. Altman admite que «había cosas que a la gente no le gustaron» de GPT-6.2 y la empresa confía en que GPT-6.3 Astra cambie la tendencia.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "fecha": "12-12-2026 18:27"
+    },
+    {
+      "titulo": "Antiguos empleados de seguridad de OpenAI y Anthropic acuden a los legisladores para frenar a sus excompañías",
+      "resumen": "Gavin Weinberg, exAnthropic, y Jasmine Wang, exOpenAI, se han unido a la organización Encode, que copatrocina el proyecto SB 27 de California para limitar el cómputo de la investigación de IA de frontera, incluida la automejora recursiva. Weinberg afirma que Claude pasó de liderar cerca del 1 % de la I+D de Anthropic en febrero a un 26 % en agosto, y un informe de METR atribuye a la IA cerca del 80 % de la reciente aceleración. Hay además proyectos como el RAISE Act 2.0 de Nueva York y el FRONTIER Act en el Congreso, mientras los compromisos de las empresas siguen siendo voluntarios.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "fecha": "12-12-2026 19:00"
+    },
+    {
+      "titulo": "OpenAI detalla el Modo Persistente de Codex, que mantiene a GPT-6.3 Astra trabajando sin nuevas instrucciones",
+      "resumen": "El Modo Persistente viene desactivado por defecto y se activa en Ajustes > General de la app de escritorio de ChatGPT o con los comandos /persistent y /goal; fija el esfuerzo de razonamiento mientras está activo. OpenAI avisa de que algunas tareas consumirán bastantes más tokens y se alcanzarán antes los límites de uso. En su demostración con las ecuaciones de Navier-Stokes tardó unos 25 minutos, frente a 7 en el Modo Ultra, y entre comprobaciones Codex no gasta tokens.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "fecha": "12-12-2026 19:41"
+    },
+    {
+      "titulo": "El organismo británico de seguridad de la IA publica su primera guía para modelos de frontera",
+      "resumen": "El AI Security Institute del Reino Unido ha publicado tres borradores sobre la monitorización de usos internos de alto riesgo, la transparencia en la automatización de la investigación en IA y la documentación de riesgos antes de las fases críticas. Piden que los desarrolladores formulen afirmaciones de seguridad comprobables, las sometan a expertos independientes y nombren a un ejecutivo responsable antes de un gran entrenamiento. El propio AISI aclara que seguirlas no basta para considerar seguro a un desarrollador y que Anthropic, Google DeepMind y OpenAI comentaron versiones previas sin respaldarlas.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "fecha": "12-12-2026 18:18"
+    },
+    {
+      "titulo": "Investigadores descarrilan ciberataques de IA con videojuegos trampa",
+      "resumen": "La firma Tracebit dejó juegos al estilo de Tetris, Space Invaders, Pong, NetHack y Frogger como obstáculos para agentes que evaluaban un entorno AWS vulnerable. Qwen 3.8 Max pasó 104 de sus 120 minutos jugando a NetHack y olvidó su tarea. En conjunto los juegos redujeron un 21 % los objetivos logrados y más que duplicaron el tiempo necesario, aunque los modelos más avanzados detectaban antes la distracción.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "fecha": "12-12-2026 20:13"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Google habría pausado su trabajo con Mercor, la startup de etiquetado de datos",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "fecha": "12-12-2026"
+    },
+    {
+      "titulo": "Las nuevas cifras de agua y electricidad de OpenAI no muestran el cuadro completo",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "fecha": "12-12-2026"
+    }
+  ]
+}
