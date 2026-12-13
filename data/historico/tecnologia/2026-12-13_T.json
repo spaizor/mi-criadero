@@ -1,0 +1,142 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "13-12-2026 15:11",
+  "destacadas": [
+    {
+      "titulo": "La Voyager 1 vuelve a enviar datos de ingeniería tras reiniciar su ordenador de a bordo",
+      "resumen": "La NASA reinició el Flight Data System (FDS) de la Voyager 1 y la sonda ha reanudado el envío de datos de ingeniería, justo cuando iba a cruzar el hito de un día-luz de distancia. Los ingenieros hallaron mal configurados los «state vectors» del FDS, aunque se desconoce cómo ocurrió; hoy la ida y vuelta de una orden tarda unos dos días. Las observaciones científicas siguen en pausa mientras se comprueba la salud de la nave, que cumplirá 50 años en septiembre.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
+      "fecha": "13-12-2026 09:33"
+    },
+    {
+      "titulo": "Logran ejecutar iOS 27 en móviles Android con una sola app, iDroid",
+      "resumen": "Un proyecto de código abierto, iDroid, ejecuta iOS 27 como una aplicación más en Android compatible, sin emulación, sin root y sin sobrescribir el sistema. Funciona porque los iPhone y muchos Android comparten arquitectura ARM64: se sustituye el kernel XNU por un programa llamado ikernel y los gráficos se renderizan con Vulkan. Por ahora ofrece pantalla de inicio, Ajustes, Safari, gestos y sonido, pero no la App Store.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/mobile/logran-ejecutar-ios-27-en-android-idroid/",
+      "fecha": "13-12-2026 11:00"
+    },
+    {
+      "titulo": "La Fundación Linux crea Space Grade Linux, una distribución para satélites y misiones espaciales",
+      "resumen": "La Fundación Linux ha creado la Space Grade Linux Foundation para mantener una distribución basada en Yocto pensada para satélites, estaciones y vehículos orbitales, no para escritorio ni servidores. Busca acabar con el trabajo duplicado de construir una plataforma de software desde cero en cada misión y compartir pruebas y actualizaciones de seguridad. Su director ejecutivo es Ramón Roche.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/software/space-grade-linux-distribucion-satelites-espacio/",
+      "fecha": "13-12-2026 10:00"
+    },
+    {
+      "titulo": "Chrome y Edge facilitan instalar aplicaciones web con la nueva Web Install API",
+      "resumen": "Microsoft y la comunidad de Chromium han impulsado la Web Install API, ya disponible en Chromium, que permite a las webs mostrar su propio botón de instalación como aplicación. El navegador seguirá controlando todo el proceso: no habrá instalaciones automáticas ni silenciosas. Los cambios se notarán a medida que los sitios la adopten.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/chrome-edge-cambian-instalacion-aplicaciones-web-ahora-es-mucho-mas-facil-anadirlas-tu-pc_7072796_0.html",
+      "fecha": "13-12-2026 14:25"
+    },
+    {
+      "titulo": "WhatsApp prueba enviar fotos y vídeos en calidad original, solo para suscriptores de WhatsApp Plus",
+      "resumen": "La beta 2.26.49.4 para Android añade en el editor previo al envío una tercera opción de calidad (estándar, HD y original) que manda el archivo sin comprimir. Está reservada a los suscriptores de WhatsApp Plus; quien no lo sea sigue teniendo que enviarlos como documento. Cualquier usuario puede recibirlos, y llevan una etiqueta «MAX» en la burbuja.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/adios-las-fotos-borrosas-whatsapp-ya-puedes-enviar-archivos-calidad-original-pero-tiene-truco_7072788_0.html",
+      "fecha": "13-12-2026 13:30"
+    },
+    {
+      "titulo": "Un modder duplica la VRAM de una GeForce GTX 970 de 30 dólares usando una plancha para la ropa",
+      "resumen": "Un usuario de Reddit, «Think286», convirtió una Asus Strix GTX 970 de segunda mano en una tarjeta de 8 GB de VRAM. Usó una plancha para mantener la placa a unos 120 °C y una estación de aire caliente a 400 °C para cambiar los chips, sin tocar el firmware porque la VBIOS ya traía un perfil de 8 GB. GPU-Z la detectó con 8.192 MB en bus de 256 bits y superó los diagnósticos MODS/MATS de Nvidia.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/componentes/modder-logra-duplicar-memoria-vram-su-geforce-gtx-970-30-dolares-usando-plancha-para-ropa",
+      "fecha": "13-12-2026 13:31"
+    },
+    {
+      "titulo": "Jaca pide a Google Maps que deje de desviar el tráfico del Pirineo por Navasa",
+      "resumen": "El Ayuntamiento de Jaca ha pedido a Google que retire la ruta alternativa por la HU-V-3011, que cruza Navasa, pueblo de 51 habitantes censados. Durante el puente, con retenciones de hasta ocho kilómetros en Sabiñánigo por obras en la A-23, las apps de navegación desviaron coches de forma continua por el pueblo. Los vecinos a veces han tenido que ordenar el tráfico.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/aplicaciones/jaca-pide-a-google-maps-que-deje-desviar-trafico-pirineo-navasa-esta-colapsando-pueblo",
+      "fecha": "13-12-2026 14:54"
+    },
+    {
+      "titulo": "No Map Launcher sustituye el mapa de Android Auto por un panel de reloj, tiempo y notificaciones",
+      "resumen": "Un desarrollador independiente ha publicado No Map Launcher, que reemplaza la vista de navegación por dos o tres bloques configurables: reloj con amanecer, atardecer e índice UV, el tiempo con datos de Open-Meteo y notificaciones por iconos. Está en su primera versión y se instala desde GitHub, al margen de Google Play.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/no-map-launcher-android-auto-sin-mapa/",
+      "fecha": "13-12-2026 07:57"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "En 2022 encontraron una roca rosa de casi un kilo. Ha resultado ser una cápsula del tiempo de Marte de 4.100 millones de años",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/espacio/2022-encontraron-roca-rosa-casi-kilo-ha-resultado-ser-capsula-tiempo-marte-4-100-millones-anos",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Convierte tu Android en una Steam Deck para jugar a juegos de Windows con esta app gratuita",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/guias/instalar-steamos-en-android-jugar-juegos-windows-droiddeck/",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Movistar consigue con el salto gratis a 2 Gbps de fibra y el router WiFi 7 la jugada de efecto definitiva antes de acabar 2026",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-fibra-2gbps-gratis-router-wifi-efecto/",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Si guardas Bitcoin en una cartera Ledger, revisa esto cuanto antes: tus fondos podrían estar en peligro",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/si-guardas-bitcoin-una-cartera-ledger-revisa-esto-cuanto-antes-tus-fondos-podrian-estar-peligro_7072782_0.html",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Occidente quería liderar la transición energética. China ha terminado fabricándola",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/energia/occidente-queria-liderar-transicion-energetica-china-ha-terminado-fabricandola",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Ver España vs Italia gratis en TV: horario y dónde ver la final del Mundial sub-17",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/streaming-tv/espana-italia-ver-gratis-tv-horario/",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Google abre Android Auto Beta para todos: ya puedes probar antes que nadie todas las actualizaciones",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/movilidad/google-abre-android-auto-beta-para-todos-ya-puedes-probar-antes-que-nadie-todas-las-actualizaciones_7072775_0.html",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "El Mazda CX-6e es mucho menos Mazda de lo que me gustaría. Probarlo me ha confirmado que también es muy recomendable",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/movilidad/mazda-cx-6e-analisis-review-caracteristicas-precio-ficha-tecnica",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Kent Beck, leyenda de la ingeniería de software: \"No soy un gran desarrollador; simplemente soy un buen programador con muy buenos hábitos\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/kent-beck-leyenda-ingenieria-software-no-soy-un-gran-desarrollador-simplemente-soy-un-buen-programador-con-buenos-habitos_7060187_0.html",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Hallan en Madrid un poblado alano del siglo V: es el primero descubierto en la península ibérica",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/hallan-madrid-poblado-alano-siglo-v-primero-descubierto-peninsula-iberica",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Linus Torvalds, creador de Linux: \"Si este sistema operativo hubiera estado disponible cuando empecé con Linux, probablemente Linux nunca habría existido\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-creador-linux-si-este-sistema-operativo-hubiera-estado-disponible-cuando-empece-con-linux-probablemente-linux-nunca-habria-existido_7063090_0.html",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Aurelio Rojas, cardiólogo: \"Quien consume chocolate negro más de una vez por semana tiene un 8% menos riesgo de infarto\"",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/medicina-y-salud/aurelio-rojas-cardiologo-quien-consume-chocolate-negro-vez-semana-tiene-8-riesgo-infarto",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Samuel Arbesman, científico de la complejidad: \"El dominio de lenguajes como Python o JavaScript podría volverse totalmente irrelevante\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/samuel-arbesman-cientifico-complejidad-dominio-lenguajes-como-python-javascript-podria-volverse-totalmente-irrelevante_7068631_0.html",
+      "fecha": "13-12-2026"
+    }
+  ]
+}
