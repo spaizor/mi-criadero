@@ -1,162 +1,151 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "12-12-2026 15:11",
+  "actualizado": "13-12-2026 03:11",
   "destacadas": [
     {
-      "titulo": "WhatsApp estrena «Alerta de estafas» para avisar de mensajes sospechosos de desconocidos",
-      "resumen": "Meta despliega de forma progresiva una función opcional que se activa en Configuración > Cuenta > Alerta de estafas. Cuando alguien que no está en tus contactos envía algo que parece fraude, la app pausa la conversación y muestra datos como desde dónde escribe o qué grupos tenéis en común. El análisis lo hace en el propio móvil un modelo de IA entrenado con estafas denunciadas, así que no rompe el cifrado de extremo a extremo; arranca en países de habla inglesa y para España no hay fecha.",
+      "titulo": "HM Hospitales avisa de una filtración con DNI, teléfono y datos clínicos de pacientes expuestos en internet",
+      "resumen": "HM Hospitales reconoce que terceros han publicado sin autorización datos de sus pacientes: nombre completo, DNI, número de paciente, teléfono, correo, dirección y datos de salud. El grupo supo del incidente el 4 de diciembre pero no lo hizo público hasta el 11, y dice haber avisado a la AEPD, el INCIBE y las fuerzas de seguridad. Aún no se sabe cuántos pacientes ni qué centros están afectados, ni cómo se produjo el acceso.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/aplicaciones/whatsapp-estrena-alerta-estafas-para-avisar-cuando-te-escribe-desconocido-sospechoso",
-      "fecha": "12-12-2026 11:01"
+      "enlace": "https://www.xataka.com/seguridad/hm-hospitales-avisa-filtracion-dni-telefono-datos-historia-clinica-pacientes-expuestos-internet",
+      "fecha": "12-12-2026 19:02"
     },
     {
-      "titulo": "Bélgica rechaza otro centro de datos de Google: el proyecto pasó de 60 a 162 MW",
-      "resumen": "Valonia ha denegado el permiso para el centro de datos de Écaussinnes, a unos 35 km de Bruselas, el segundo revés para Google en menos de dos semanas tras la paralización de otro proyecto cerca de Charleroi. En septiembre su filial Crystal Computing pidió pasar de tres edificios con 60 MW a uno solo de 162 MW, sellando con hormigón 13 de las 21 hectáreas. Las autoridades lo tachan de «parcial y fragmentado» y recuerdan que desde noviembre los proyectos de más de 25 MW exigen un acuerdo específico con la Región.",
+      "titulo": "Ledger pide a los usuarios de Taproot que muevan sus fondos tras detectar un fallo en versiones antiguas de su app Bitcoin",
+      "resumen": "Ledger confirma un fallo en las versiones de su app de Bitcoin anteriores a la 2.6.0 que deja vulnerables las direcciones Taproot (bc1p) desde las que se haya enviado bitcoin. Galaxy Research, que lo identificó, estima unos 1.200 BTC en riesgo y localizó 22 direcciones vaciadas a principios de diciembre. La frase secreta de recuperación no se ve afectada.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "fecha": "12-12-2026 18:20"
+    },
+    {
+      "titulo": "Google Play usará por defecto la huella o el rostro para confirmar compras en Android",
+      "resumen": "Google avisa por correo de que en las próximas semanas dejará de pedir la contraseña de la cuenta como método predeterminado para comprar en Play Store y pasará a la autenticación biométrica del dispositivo. No afectará a quien haya elegido otro método ni a móviles sin sensor o sin huella o rostro configurados. Cualquier huella registrada en el teléfono, también la de un familiar, podrá autorizar compras.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/google-play-cambia-para-siempre-forma-comprar-android-ahora-tendras-que-usar-tu-huella-tu-cara_7072686_0.html",
+      "fecha": "12-12-2026 21:10"
+    },
+    {
+      "titulo": "La escasez de memoria por la IA encarecerá los coches unos 300 dólares en 2027",
+      "resumen": "Según el WSJ, el coste medio de un coche subirá unos 300 dólares en 2027 porque las tecnológicas acaparan los chips de memoria para sus centros de datos de IA, a veces pagando hasta diez veces el precio normal. Subaru ya paró una fábrica entre octubre y noviembre por falta de chips, y GM y Ford han firmado acuerdos directos con Micron para asegurar suministro.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/movilidad/crisis-memoria-encarece-coches-2027/",
+      "fecha": "12-12-2026 18:00"
+    },
+    {
+      "titulo": "Chrome 160 será la última versión compatible con Windows 10 anteriores a la 1809",
+      "resumen": "Google confirma que Chrome 160 es el último que funcionará en ediciones de Windows 10 previas a la versión 1809 (2018). La mayoría de usuarios, con Windows 10 22H2, no se ve afectada, y quien tenga una edición antigua puede pasar a 22H2 sin cambiar de equipo. Microsoft ha ampliado el soporte de Windows 10 hasta octubre de 2027 y Google no ha anunciado retirar Chrome de 22H2.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/chrome-dejara-actualizarse-algunos-pc-con-windows-10-estas-son-las-versiones-afectadas_7072687_0.html",
+      "fecha": "12-12-2026 21:40"
+    },
+    {
+      "titulo": "El mundo no sabe qué hacer con el 43% de las baterías agotadas, según el primer informe mundial de la ONU",
+      "resumen": "El informe de UNITAR cifra en 25,8 millones de toneladas las baterías comercializadas en 2024, frente a 11,1 millones en 2010, y prevé 38 millones en 2030. De los 15,6 millones de toneladas de residuos generados en 2024, solo el 57% tuvo una gestión conforme a la normativa; del 43% restante no hay datos de destino. Los residuos podrían llegar a 22 millones de toneladas anuales en 2030.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/belgica-dice-no-a-google-segunda-vez-dos-semanas-centro-datos-que-paso-60-a-160-mw",
-      "fecha": "12-12-2026 10:01"
-    },
-    {
-      "titulo": "Linus Torvalds advierte de que Rust no arregla todos los errores",
-      "resumen": "En una charla con Dirk Hohndel en el Open Source Summit India 2026, Torvalds reconoció que Rust evita errores sencillos de C, pero dijo que «no soluciona los errores lógicos. No piensa por ti». Recordó que un código puede compilar y aun así calcular mal, y que las garantías de seguridad no se extienden al código en C con el que convive en el kernel. No está en contra de usar Rust en Linux: pide seguir revisando y probando el código.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/linus-torvalds-padre-creador-sistema-linux-advierte-sobre-los-limites-rust-no-des-por-hecho-que-puede-solucionar-todos-los-errores_7066148_0.html",
-      "fecha": "12-12-2026 14:30"
-    },
-    {
-      "titulo": "Empresas de EE. UU. venden a otros países un programa espacial «llave en mano»",
-      "resumen": "Umbra, que opera satélites radar capaces de ver a través de nubes y de noche, ha abierto una línea llamada Mission Solutions para construir constelaciones propias a gobiernos que no quieren compartir satélites. La tendencia crece al relajarse la normativa estadounidense: Alemania, tras aprobar 35.000 millones de euros para defensa hasta 2030, ha firmado con Planet y estudia su propia constelación, y Taiwán negocia con Astranis. Los expertos señalan que así un país puede acceder por millones, y no por miles de millones, a capacidades que antes exigían un programa nacional.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "fecha": "12-12-2026 13:11"
-    },
-    {
-      "titulo": "Hack Nexus: un hacker español reúne 172 herramientas de ciberseguridad en el navegador",
-      "resumen": "Adrián García López, conocido como D1se0 en GitHub, ha creado una suite que corre en el navegador con 172 herramientas de pentesting, decodificación de tokens o generación de cargas útiles, tanto para blue team como para red team. Todo el procesamiento se hace en el lado del cliente con JavaScript, de modo que no hace falta una distribución como Kali Linux. Se puede usar desde la versión web o lanzar en local con las instrucciones de su repositorio de GitHub.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/hack-nexus-herramienta-herramientas-para-ciberseguridad-creada-por-un-hacker-espanol_7065202_0.html",
-      "fecha": "12-12-2026 07:00"
+      "enlace": "https://www.xataka.com/energia/mundo-fabrica-cada-vez-baterias-tiene-problema-no-sabe-que-hacer-43-cuando-se-agotan",
+      "fecha": "12-12-2026 17:31"
     }
   ],
   "titulares": [
     {
-      "titulo": "WhatsApp lanza una herramienta de alerta de estafas: así funciona y cómo activarla",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "titulo": "La sala Pioneer Works de Brooklyn pide perdón por acoger una fiesta de Palantir",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Rust gana cada vez más peso en Linux: ¿rustifarianos o crustáceos?",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
+      "titulo": "¿Hartos de Spotify Wrapped? Conoce a sus imitadores",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Los babuinos también adoran jugar en pantallas táctiles, descubren los científicos",
-      "fuente": "404 Media",
-      "enlace": "https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/",
+      "titulo": "¿Sobrevivirá el espíritu aventurero de Rivian a la era del robotaxi?",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Spotify Wrapped: miles de usuarios piden poder encontrar a su «gemelo de audio»",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2341930/spotify-wrapped-audio-twin-find-yours-petitions/",
+      "titulo": "Skylight Buddy, un gadget infantil que convierte tareas y rutinas en un juego",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Astronautas y otros piden ayuda para digitalizar las cartas a Arthur C. Clarke",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "titulo": "Por qué se rompió la fusión entre SpaceX y Tesla",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "El gasoducto que une España y Argelia ya funciona al máximo: puede transportar más gas sin construir un solo kilómetro de tubería",
+      "titulo": "En 1962 un remoto pueblo de Tanzania sufrió una epidemia de risas. A día de hoy todavía no hemos logrado curarla",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/gasoducto-que-une-espana-argelia-funciona-al-maximo-puede-transportar-gas-construir-solo-kilometro-tuberia",
+      "enlace": "https://www.xataka.com/magnet/1962-remoto-pueblo-tanzania-sufrio-epidemia-risas-a-dia-hoy-todavia-no-hemos-logrado-curarla-1",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Con este truco puedes acceder al mejor minijuego de Google Chrome sin quedarte sin internet",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/internet/truco-minijuego-dinosaurio-google-chrome-sin-perder-inter/",
-      "fecha": "12-12-2026"
-    },
-    {
-      "titulo": "Digi confirma que su servicio de televisión se acaba de actualizar con más contenidos a la carta",
+      "titulo": "Movistar aclara cómo saber si el amplificador está bien vinculado al router: “Debe tener las cuatro luces fijas”",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/digi-tv-disney-channel-contenido-carta/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-amplificador-cuatro-luces-vinculacion/",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Salvador Orellana, experto electricista: \"La nueva normativa en España obligará a cambiar el cuadro eléctrico de las viviendas\"",
+      "titulo": "Ni disipadores ni ventiladores: un usuario rebaja 36 grados la temperatura de su SSD con una solución tan extraña como efectiva",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/salvador-orellana-experto-electricista-nueva-normativa-espana-obligara-cambiar-cuadro-electrico-las-viviendas_7069221_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/ni-disipadores-ni-ventiladores-un-usuario-rebaja-36-grados-temperatura-su-ssd-con-una-solucion-tan-extrana-como-efectiva_7072688_0.html",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "En los 60, España plantó millones de eucaliptos y desató una plaga: ahora Asturias quiere plantar más",
+      "titulo": "En 1966, un pozo de gas llevaba tres años ardiendo en Uzbekistán: la URSS lo apagó en 23 segundos con una bomba nuclear",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/60-espana-planto-millones-eucaliptos-desato-plaga-ahora-asturias-quiere-plantar",
+      "enlace": "https://www.xataka.com/magnet/1963-pozo-gas-llevaba-tres-anos-ardiendo-uzbekistan-urss-apago-23-segundos-bomba-nuclear",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Este truco transforma AutoCAD en Counter-Strike y el resultado es increíble",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/curiosidades/counter-strike-autocad-plugin/",
-      "fecha": "12-12-2026"
-    },
-    {
-      "titulo": "Si utilizas un calefactor eléctrico en casa, nunca lo enchufes de esta manera",
+      "titulo": "Android Auto Beta ya está disponible para todo el mundo con una gran cantidad de cambios",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/productos/riesgo-enchufar-calefactor-electrico-casa/",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/android-auto-beta-disponible-todos/",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "El Administrador de tareas de Windows 11 sigue mostrando mal la velocidad de la CPU y Microsoft ya lo admite pero sin dar una solución",
+      "titulo": "Compra un SSD Samsung de más de 1.000 euros y recibe una caja vacía",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/administrador-tareas-windows-11-sigue-mostrando-mal-velocidad-cpu-microsoft-ya-admite-pero-sin-dar-una-solucion_7072594_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/compra-un-ssd-samsung-mas-1-000-euros-recibe-una-caja-vacia_7072684_0.html",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Nadie arregla una calzada romana en Badajoz, así que han pedido soluciones a la última responsable: Giorgia Meloni",
+      "titulo": "Entrenar en invierno parece un atajo metabólico perfecto. Hasta que miras lo que pasa con tu fuerza y tu hidratación",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/nadie-arregla-calzada-romana-badajoz-asi-que-han-pedido-soluciones-a-ultima-responsable-giorgia-meloni",
+      "enlace": "https://www.xataka.com/medicina-y-salud/entrenar-invierno-parece-atajo-metabolico-perfecto-que-miras-que-pasa-tu-fuerza-tu-hidratacion",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Esta app gratuita comprime vídeos directamente desde tu móvil sin necesidad de un ordenador y sin subirlos a internet",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/guias/comprimir-videos-telefono-movil-android-iphone-minimo/",
+      "titulo": "Si ves Orange TV y no tienes deco 4K, así puedes pedirlo casi gratis",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/conseguir-deco-orange-tv/",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Ismar Hrnjicevic, experto en tecnología: \"Instalé Linux en un viejo portátil que había dado por perdido, y ahora es mi máquina más utilizada\"",
+      "titulo": "Microsoft lanza nuevos fondos de pantalla para Windows 11 y uno de ellos tiene un guiño inesperado a Windows XP",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/ismar-hrnjicevic-experto-tecnologia-instale-linux-un-viejo-portatil-que-habia-dado-por-perdido-ahora-es-mi-maquina-mas-utilizada_7068639_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-lanza-nuevos-fondos-pantalla-para-windows-11-uno-ellos-tiene-un-guino-inesperado-windows-xp_7072635_0.html",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "Lo mejor del Huawei Pura X Max no es abrirlo: es todo lo que puedes hacer sin hacerlo",
+      "titulo": "Por primera vez desde hace 14 años, en el año que viene no se presentará ningún nuevo pueblo más bonito de España",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/analisis/huawei-pura-x-max-opiniones-toma-contacto-fotos",
+      "enlace": "https://www.xataka.com/magnet/primera-vez-hace-14-anos-ano-que-viene-no-se-presentara-ningun-nuevo-pueblo-bonito-espana",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "La verdadera historia de la tecla ESC del teclado: el invento de un ingeniero de IBM en 1960 para escapar de sus propios errores",
+      "titulo": "Si dejas de pagar tu iPhone, Apple podría bloquear gran parte de sus funciones",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/verdadera-historia-tecla-esc-teclado-invento-un-ingeniero-ibm-1960-para-escapar-sus-propios-errores_7061583_0.html",
+      "enlace": "https://computerhoy.20minutos.es/dispositivos/si-dejas-pagar-tu-iphone-apple-podria-bloquear-gran-parte-sus-funciones_7072633_0.html",
       "fecha": "12-12-2026"
     },
     {
-      "titulo": "En defensa de Pere Navarro",
+      "titulo": "Ni 'Star Wars' ni 'Dune': quedan apenas cuatro meses para la mejor película de ciencia ficción de 2027",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/defensa-pere-navarro",
-      "fecha": "12-12-2026"
-    },
-    {
-      "titulo": "Así he añadido más de 250 canales de televisión a mi Smart TV con deporte, cine y series, gratis y de forma legal simplemente instalando esta app",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/entretenimiento/250-canales-television-smart-tv-deporte-cine-series-gratis-forma-legal-simplemente-instalando-esta-app_7061581_0.html",
+      "enlace": "https://www.xataka.com/cine-y-tv/star-wars-dune-quedan-apenas-cuatro-meses-para-mejor-pelicula-ciencia-ficcion-2027",
       "fecha": "12-12-2026"
     }
   ]
