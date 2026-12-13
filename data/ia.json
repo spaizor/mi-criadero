@@ -1,55 +1,67 @@
 {
   "seccion": "ia",
-  "actualizado": "13-12-2026 04:09",
+  "actualizado": "13-12-2026 16:09",
   "destacadas": [
     {
-      "titulo": "OpenAI se queda lejos de sus objetivos de ingresos de noviembre, con las ventas empresariales un 42 % por debajo",
-      "resumen": "Según el Wall Street Journal, OpenAI no alcanzó la mayoría de sus objetivos de noviembre: el producto empresarial quedó un 42 % por debajo de lo previsto y crece solo un 1 % mensual, frente al 6 % del negocio de consumo. El gasto de clientes como GitHub, Jane Street y OpenRouter habría caído con fuerza, y los ingresos anualizados, en torno a 50.000 millones de dólares, llevan dos meses estancados. Altman admite que «había cosas que a la gente no le gustaron» de GPT-6.2 y la empresa confía en que GPT-6.3 Astra cambie la tendencia.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "fecha": "12-12-2026 18:27"
-    },
-    {
-      "titulo": "Antiguos empleados de seguridad de OpenAI y Anthropic acuden a los legisladores para frenar a sus excompañías",
-      "resumen": "Gavin Weinberg, exAnthropic, y Jasmine Wang, exOpenAI, se han unido a la organización Encode, que copatrocina el proyecto SB 27 de California para limitar el cómputo de la investigación de IA de frontera, incluida la automejora recursiva. Weinberg afirma que Claude pasó de liderar cerca del 1 % de la I+D de Anthropic en febrero a un 26 % en agosto, y un informe de METR atribuye a la IA cerca del 80 % de la reciente aceleración. Hay además proyectos como el RAISE Act 2.0 de Nueva York y el FRONTIER Act en el Congreso, mientras los compromisos de las empresas siguen siendo voluntarios.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "fecha": "12-12-2026 19:00"
-    },
-    {
-      "titulo": "OpenAI detalla el Modo Persistente de Codex, que mantiene a GPT-6.3 Astra trabajando sin nuevas instrucciones",
-      "resumen": "El Modo Persistente viene desactivado por defecto y se activa en Ajustes > General de la app de escritorio de ChatGPT o con los comandos /persistent y /goal; fija el esfuerzo de razonamiento mientras está activo. OpenAI avisa de que algunas tareas consumirán bastantes más tokens y se alcanzarán antes los límites de uso. En su demostración con las ecuaciones de Navier-Stokes tardó unos 25 minutos, frente a 7 en el Modo Ultra, y entre comprobaciones Codex no gasta tokens.",
+      "titulo": "OpenAI publica una demostración de unas 150 páginas de la hipótesis de Riemann extendida y un matemático la llama «un sueño psicodélico»",
+      "resumen": "El 12 de diciembre OpenAI publicó 12 manuscritos de matemáticas, uno de ellos con una supuesta prueba de la hipótesis de Riemann extendida que depende de otros dos artículos generados por IA, de más de 200 y más de 100 páginas. Andrew Sutherland (MIT) la comprobó con Claude Code sobre las pruebas en Lean de OpenAI y superó todos sus tests, aunque advierte de que eso solo verifica los enunciados en Lean, no que coincidan con lo que afirma el manuscrito. Abhishek Saha describe el trabajo como «un sueño psicodélico» de una IA superhumana.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "fecha": "12-12-2026 19:41"
+      "enlace": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "fecha": "13-12-2026 12:22"
     },
     {
-      "titulo": "El organismo británico de seguridad de la IA publica su primera guía para modelos de frontera",
-      "resumen": "El AI Security Institute del Reino Unido ha publicado tres borradores sobre la monitorización de usos internos de alto riesgo, la transparencia en la automatización de la investigación en IA y la documentación de riesgos antes de las fases críticas. Piden que los desarrolladores formulen afirmaciones de seguridad comprobables, las sometan a expertos independientes y nombren a un ejecutivo responsable antes de un gran entrenamiento. El propio AISI aclara que seguirlas no basta para considerar seguro a un desarrollador y que Anthropic, Google DeepMind y OpenAI comentaron versiones previas sin respaldarlas.",
+      "titulo": "GPT-6.3 Astra aprendió a manejar un escáner robótico de microfilm en 20 minutos",
+      "resumen": "El historiador Mark Humphries probó que GPT-6.3 Astra, mediante Computer Use, aprendió en unos 20 minutos a controlar un escáner ScanPro 3000: avanza y rebobina la película y ajusta enfoque, zoom y brillo. Escanea unos 3,7 segundos por página, un rollo en menos de dos horas y sin errores, por unos 5 millones de tokens (cerca de 0,50 dólares) por rollo. Con el plan de 100 dólares al mes se cubrirían unos 200 rollos.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-      "fecha": "12-12-2026 18:18"
+      "enlace": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "fecha": "13-12-2026 15:35"
     },
     {
-      "titulo": "Investigadores descarrilan ciberataques de IA con videojuegos trampa",
-      "resumen": "La firma Tracebit dejó juegos al estilo de Tetris, Space Invaders, Pong, NetHack y Frogger como obstáculos para agentes que evaluaban un entorno AWS vulnerable. Qwen 3.8 Max pasó 104 de sus 120 minutos jugando a NetHack y olvidó su tarea. En conjunto los juegos redujeron un 21 % los objetivos logrados y más que duplicaron el tiempo necesario, aunque los modelos más avanzados detectaban antes la distracción.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "fecha": "12-12-2026 20:13"
+      "titulo": "Probamos Nano Banana 3 de Google: la era de la edición con IA ya está aquí",
+      "resumen": "Google lanzó esta semana Nano Banana 3, centrado en la «precisión y control» al editar imágenes reales y generadas: sombras adaptativas, coherencia de estilo, fondos transparentes y división de una imagen en capas. En las pruebas de Wired, mover una lámpara como objeto cambió de forma convincente la luz sobre el rostro. Está disponible gratis en Gemini y Flow, y apunta a equipos creativos y empresas, en competencia con Photoshop.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "fecha": "13-12-2026 12:30"
+    },
+    {
+      "titulo": "Taiwán crece como la China de los 80 gracias a la IA, pero ¿cuánto durará?",
+      "resumen": "El PIB taiwanés crecerá un 13,28 % en 2026, su mayor cifra desde 1978, con exportaciones previstas de 938.640 millones de dólares frente a unos 640.000 millones en 2025. Taiwán abastece más del 90 % de los servidores de IA del mundo, los bienes TIC suponen el 44 % de las exportaciones y TSMC llega a pesar un 40 % de la bolsa. Entre los riesgos figuran las restricciones de EE. UU., la tensión con China y la desigualdad: el banco central habla de una «economía en K».",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara",
+      "fecha": "13-12-2026 13:00"
+    },
+    {
+      "titulo": "ChatGPT salvó la vida de un hombre mientras le ayudaba a reparar su PC: detectó algo extraño en sus mensajes",
+      "resumen": "Según la BBC, un hombre de 60 años de Jerusalén consultaba a ChatGPT por un fallo informático cuando sus mensajes se volvieron confusos y desordenados. El chatbot le recomendó llamar a emergencias por un posible episodio neurológico y, tras notar dificultades parecidas hablando con un empleado del banco, acudió al hospital. Allí diagnosticaron un ataque isquémico transitorio (miniictus) y recibió el alta tras varios días de observación.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/chatgpt-salvo-vida-un-hombre-mientras-le-ayudaba-reparar-su-pc-detecto-algo-extrano-sus-mensajes_7072799_0.html",
+      "fecha": "13-12-2026 15:25"
     }
   ],
   "titulares": [
     {
-      "titulo": "Google habría pausado su trabajo con Mercor, la startup de etiquetado de datos",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "fecha": "12-12-2026"
+      "titulo": "Las tareas abiertas y desordenadas quizá no sean el muro permanente de la IA que esperan los críticos",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "fecha": "13-12-2026"
     },
     {
-      "titulo": "Las nuevas cifras de agua y electricidad de OpenAI no muestran el cuadro completo",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "fecha": "12-12-2026"
+      "titulo": "Cómo décadas de investigación en gestión humana podrían guiar el diseño de equipos de agentes de IA",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Samuel Arbesman, científico de la complejidad: \"La programación existía antes que el código y sobrevivirá también a la inteligencia artificial\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/samuel-arbesman-cientifico-complejidad-programacion-existia-antes-que-codigo-sobrevivira-tambien-inteligencia-artificial_7069732_0.html",
+      "fecha": "13-12-2026"
+    },
+    {
+      "titulo": "Brais Moure, programador y experto en IA: \"Ya no se contratan juniors, ya no quieren programadores, el mercado está saturado\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/brais-moure-programador-experto-ia-ya-no-se-contratan-juniors-ya-no-quieren-programadores-mercado-esta-saturado_7068647_0.html",
+      "fecha": "13-12-2026"
     }
   ]
 }
