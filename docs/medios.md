@@ -50,6 +50,9 @@ pasaba de los 120 s que aguanta un comando en la rutina, se iba a segundo plano
 y el modelo tenia que esperarlo como podia (el 12-12 lo mato y escribio su
 propio envoltorio). Sin los tres, ese dia tardo menos de 40 s.
 
+Comprobado en el primer turno sin ellos (14-12-2026, 5:30): `candidatos` tardo
+unos 25 s, con 29 medios de 29 y sin pasar a segundo plano.
+
 **`comprobado` se mide desde casa y quien descarga es la nube.** Un medio nuevo
 hay que mirarlo tambien en el parte del primer turno (`FEED CAIDO`).
 

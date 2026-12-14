@@ -380,6 +380,11 @@ convertidos: sin ellos se queda en 7,49 (Epic) del 20-10 al 02-11.
 de `data/steam.json` de hoy con las de su historial en git. Hasta el 05-11 eran
 16, y la ultima en aparecer fue Gamesporium.
 
+**Repaso del 14-12-2026: JoyBuggy (desde el 20-11) y Gamer Thor (desde el
+11-12) se quedan.** Sus precios de tarifa acaban todos en .99 y coinciden con
+los de Steam, o sea que cotizan en euros. Los de JoyBuggy con centimos raros
+salen de su cupon.
+
 **2. Fuera GOG, DRM-Free y Microsoft Store**, que son copias que no se van a
 usar: su precio no es mas barato, es otra cosa. Cuesta un 12% (de 34 juegos mas
 baratos fuera se pasa a 29) y ningun juego se queda sin ofertas.
