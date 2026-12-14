@@ -1,6 +1,6 @@
 {
   "seccion": "steam",
-  "actualizado": "14-12-2026 07:48",
+  "actualizado": "14-12-2026 23:56",
   "serie_desde": "2026-09",
   "juegos": [
     {
@@ -19,7 +19,7 @@
           "base": 29.99,
           "descuento": 80,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 2.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -110,7 +110,7 @@
           "base": 49.99,
           "descuento": 80,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 9.99,
           "minimo_fecha": "10-12-2026"
         }
@@ -151,8 +151,20 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 12.99,
-          "caduca": "2026-12-14T17:00:00+01:00",
+          "caduca": "2026-12-17T19:00:00+01:00",
           "enlace": "https://itad.link/01906e5d-9598-71db-a2cc-4cf42682bc69/?app=opyd8c"
+        },
+        {
+          "tienda": "PlanetPlay",
+          "precio": 44.99,
+          "base": 49.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 15,
+          "caduca": null,
+          "enlace": "https://itad.link/019852bb-4392-718d-bf6b-6d7684659590/?app=opyd8c"
         },
         {
           "tienda": "GameBillet",
@@ -177,18 +189,6 @@
           "minimo_tienda": 14.99,
           "caduca": null,
           "enlace": "https://itad.link/01933222-15a7-710c-83e0-fc4d16b81648/?app=opyd8c"
-        },
-        {
-          "tienda": "PlanetPlay",
-          "precio": 49.99,
-          "base": 49.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 15,
-          "caduca": null,
-          "enlace": "https://itad.link/019852bb-4392-718d-bf6b-6d7684659590/?app=opyd8c"
         },
         {
           "tienda": "GreenManGaming",
@@ -225,7 +225,7 @@
           "base": 24.99,
           "descuento": 90,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 2.49,
           "minimo_fecha": "02-10-2026"
         },
@@ -238,7 +238,7 @@
           "base": 34.99,
           "descuento": 90,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 3.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -319,6 +319,18 @@
           "enlace": "https://itad.link/01941e05-97a6-70b5-806b-32b98de1c1fb/?app=opyd8c"
         },
         {
+          "tienda": "PlanetPlay",
+          "precio": 22.49,
+          "base": 24.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 6.25,
+          "caduca": null,
+          "enlace": "https://itad.link/019852bb-4205-708d-82eb-9176bbf47b1d/?app=opyd8c"
+        },
+        {
           "tienda": "GameBillet",
           "precio": 23.49,
           "base": 24.99,
@@ -391,18 +403,6 @@
           "enlace": "https://itad.link/018d959e-683b-73ce-ac27-0c1d9bee6a5f/?app=opyd8c"
         },
         {
-          "tienda": "PlanetPlay",
-          "precio": 24.99,
-          "base": 24.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 6.25,
-          "caduca": null,
-          "enlace": "https://itad.link/019852bb-4205-708d-82eb-9176bbf47b1d/?app=opyd8c"
-        },
-        {
           "tienda": "Gamer Thor",
           "precio": 24.99,
           "base": 24.99,
@@ -437,7 +437,7 @@
           "base": 9.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 4.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -478,7 +478,7 @@
           "base": 22.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 11.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -544,7 +544,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 17.99,
           "minimo_fecha": "02-10-2026"
         },
@@ -558,7 +558,7 @@
           "base": 89.98,
           "descuento": 8,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 33.1,
           "minimo_fecha": "02-10-2026",
           "bundleid": "32470"
@@ -600,7 +600,7 @@
           "base": 29.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 9.89,
           "minimo_fecha": "02-10-2026"
         }
@@ -669,6 +669,18 @@
           "enlace": "https://itad.link/01985269-5dda-7098-b583-170e635ad642/?app=opyd8c"
         },
         {
+          "tienda": "PlanetPlay",
+          "precio": 26.99,
+          "base": 29.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 4.5,
+          "caduca": null,
+          "enlace": "https://itad.link/019852bb-6df9-7213-afa2-1a319487987a/?app=opyd8c"
+        },
+        {
           "tienda": "PlayerLand",
           "precio": 26.99,
           "base": 29.99,
@@ -717,18 +729,6 @@
           "enlace": "https://itad.link/018d9386-4d11-73e6-8455-76af5e6ff530/?app=opyd8c"
         },
         {
-          "tienda": "PlanetPlay",
-          "precio": 29.99,
-          "base": 29.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 4.5,
-          "caduca": null,
-          "enlace": "https://itad.link/019852bb-6df9-7213-afa2-1a319487987a/?app=opyd8c"
-        },
-        {
           "tienda": "Gamer Thor",
           "precio": 29.99,
           "base": 29.99,
@@ -762,7 +762,7 @@
           "base": 69.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 34.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -776,7 +776,7 @@
           "base": 99.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 49.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -789,7 +789,7 @@
           "base": 119.99,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 71.99,
           "minimo_fecha": "10-12-2026"
         }
@@ -818,7 +818,7 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 34.99,
-          "caduca": "2026-12-20T17:00:00+01:00",
+          "caduca": "2026-12-17T19:00:00+01:00",
           "enlace": "https://itad.link/01978de4-4489-70f7-916b-228d5aa33928/?app=opyd8c"
         },
         {
@@ -832,6 +832,18 @@
           "minimo_tienda": 39.89,
           "caduca": null,
           "enlace": "https://itad.link/0199a676-3170-7181-9909-cd866dd87e80/?app=opyd8c"
+        },
+        {
+          "tienda": "PlanetPlay",
+          "precio": 62.99,
+          "base": 69.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 39.89,
+          "caduca": null,
+          "enlace": "https://itad.link/019852bb-4374-7177-9f8e-0f81358db23b/?app=opyd8c"
         },
         {
           "tienda": "GameBillet",
@@ -882,18 +894,6 @@
           "enlace": "https://itad.link/01978947-0824-7052-82dc-e6d3aa2b458f/?app=opyd8c"
         },
         {
-          "tienda": "PlanetPlay",
-          "precio": 69.99,
-          "base": 69.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 39.89,
-          "caduca": null,
-          "enlace": "https://itad.link/019852bb-4374-7177-9f8e-0f81358db23b/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 69.99,
           "base": 69.99,
@@ -927,7 +927,7 @@
           "base": 49.99,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 29.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -940,7 +940,7 @@
           "base": 79.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 55.99,
           "minimo_fecha": "24-11-2026"
         },
@@ -954,7 +954,7 @@
           "base": 119.99,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 71.99,
           "minimo_fecha": "10-12-2026"
         }
@@ -995,8 +995,20 @@
           "cupon": "FANATICAL15",
           "marca": null,
           "minimo_tienda": 26.49,
-          "caduca": "2027-03-24T17:00:00+01:00",
+          "caduca": "2026-12-17T19:00:00+01:00",
           "enlace": "https://itad.link/019001a4-fb36-7299-805a-19000f151aa2/?app=opyd8c"
+        },
+        {
+          "tienda": "PlanetPlay",
+          "precio": 44.99,
+          "base": 49.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 29.99,
+          "caduca": null,
+          "enlace": "https://itad.link/019852bb-6e97-704d-a7c0-f7988c46ffa0/?app=opyd8c"
         },
         {
           "tienda": "GameBillet",
@@ -1033,18 +1045,6 @@
           "minimo_tienda": 28.49,
           "caduca": null,
           "enlace": "https://itad.link/019c0b72-809f-713b-9aa3-a473df03751b/?app=opyd8c"
-        },
-        {
-          "tienda": "PlanetPlay",
-          "precio": 49.99,
-          "base": 49.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 29.99,
-          "caduca": null,
-          "enlace": "https://itad.link/019852bb-6e97-704d-a7c0-f7988c46ffa0/?app=opyd8c"
         },
         {
           "tienda": "Humble Store",
@@ -1093,7 +1093,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 19.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1159,7 +1159,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 59.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -1173,7 +1173,7 @@
           "base": 79.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 79.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -1186,7 +1186,7 @@
           "base": 99.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 99.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -1213,8 +1213,20 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 31.79,
-          "caduca": "2026-12-20T17:00:00+01:00",
+          "caduca": "2026-12-17T19:00:00+01:00",
           "enlace": "https://itad.link/018d9386-5634-71ca-ac17-8fff41b3730d/?app=opyd8c"
+        },
+        {
+          "tienda": "PlanetPlay",
+          "precio": 53.99,
+          "base": 59.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 38.99,
+          "caduca": null,
+          "enlace": "https://itad.link/019852bb-6ebe-70b6-be9c-396adb014988/?app=opyd8c"
         },
         {
           "tienda": "PlayerLand",
@@ -1265,18 +1277,6 @@
           "enlace": "https://itad.link/018d9386-5633-7086-a2fa-f903bd96cde7/?app=opyd8c"
         },
         {
-          "tienda": "PlanetPlay",
-          "precio": 59.99,
-          "base": 59.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 38.99,
-          "caduca": null,
-          "enlace": "https://itad.link/019852bb-6ebe-70b6-be9c-396adb014988/?app=opyd8c"
-        },
-        {
           "tienda": "GreenManGaming",
           "precio": 59.99,
           "base": 59.99,
@@ -1323,7 +1323,7 @@
           "base": 24.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 12.49,
           "minimo_fecha": "27-11-2026"
         }
@@ -1376,7 +1376,7 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 14.36,
-          "caduca": "2026-12-14T17:00:00+01:00",
+          "caduca": "2026-12-21T17:00:00+01:00",
           "enlace": "https://itad.link/019eda01-afe3-73f9-9958-0798d8548e3a/?app=opyd8c"
         },
         {
@@ -1462,7 +1462,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 14.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1528,7 +1528,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 19.99,
           "minimo_fecha": "19-09-2026"
         },
@@ -1542,7 +1542,7 @@
           "base": 69.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 27.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1621,7 +1621,7 @@
           "base": 12.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 5.19,
           "minimo_fecha": "19-09-2026"
         }
@@ -1688,7 +1688,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -1741,7 +1741,7 @@
           "cupon": "FANATICAL15",
           "marca": null,
           "minimo_tienda": 17.49,
-          "caduca": "2027-03-24T17:00:00+01:00",
+          "caduca": "2026-12-17T18:00:00+01:00",
           "enlace": "https://itad.link/018d9386-6c96-73a3-8151-d9e681a571d7/?app=opyd8c"
         },
         {
@@ -1839,7 +1839,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 23.99,
           "minimo_fecha": "02-10-2026"
         },
@@ -1852,7 +1852,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 27.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -1881,8 +1881,20 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 14.79,
-          "caduca": "2026-12-14T17:00:00+01:00",
+          "caduca": "2026-12-17T19:00:00+01:00",
           "enlace": "https://itad.link/01987b08-9f2e-72f3-8b29-b44fc7d65e84/?app=opyd8c"
+        },
+        {
+          "tienda": "PlanetPlay",
+          "precio": 35.99,
+          "base": 39.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 23.99,
+          "caduca": null,
+          "enlace": "https://itad.link/0198e469-1ddf-7113-9938-ed6202e20b8b/?app=opyd8c"
         },
         {
           "tienda": "GameBillet",
@@ -1907,18 +1919,6 @@
           "minimo_tienda": 23.99,
           "caduca": null,
           "enlace": "https://itad.link/01955d58-ea8d-715f-a15b-4fff42a61913/?app=opyd8c"
-        },
-        {
-          "tienda": "PlanetPlay",
-          "precio": 39.99,
-          "base": 39.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 23.99,
-          "caduca": null,
-          "enlace": "https://itad.link/0198e469-1ddf-7113-9938-ed6202e20b8b/?app=opyd8c"
         },
         {
           "tienda": "GreenManGaming",
@@ -1954,7 +1954,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 19.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -1967,7 +1967,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 24.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -1981,7 +1981,7 @@
           "base": 64.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 32.49,
           "minimo_fecha": "17-11-2026"
         }
@@ -2010,16 +2010,16 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 13.49,
-          "caduca": "2026-12-18T17:00:00+01:00",
+          "caduca": "2026-12-17T19:00:00+01:00",
           "enlace": "https://itad.link/018d9386-4b52-72ca-8211-6e6e9193d0e5/?app=opyd8c"
         },
         {
           "tienda": "PlanetPlay",
-          "precio": 39.99,
+          "precio": 35.99,
           "base": 39.99,
-          "descuento": 0,
+          "descuento": 10,
           "plataforma": "Steam",
-          "cupon": null,
+          "cupon": "HOLIDAYS",
           "marca": null,
           "minimo_tienda": 15,
           "caduca": null,
@@ -2072,7 +2072,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 29.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2125,7 +2125,7 @@
           "cupon": "FANATICAL15",
           "marca": null,
           "minimo_tienda": 26.99,
-          "caduca": "2027-03-24T17:00:00+01:00",
+          "caduca": "2026-12-17T18:00:00+01:00",
           "enlace": "https://itad.link/018e61d5-1655-701d-a746-8a51cc3b44c4/?app=opyd8c"
         },
         {
@@ -2211,7 +2211,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 24.99,
           "minimo_fecha": "20-11-2026"
         }
@@ -2264,7 +2264,7 @@
           "cupon": "FANATICAL15",
           "marca": null,
           "minimo_tienda": 26.49,
-          "caduca": "2027-03-24T17:00:00+01:00",
+          "caduca": "2026-12-17T18:00:00+01:00",
           "enlace": "https://itad.link/0192c443-8ef1-71b2-ac75-a1a06ae8d9d5/?app=opyd8c"
         },
         {
@@ -2362,7 +2362,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2403,7 +2403,7 @@
           "base": 4.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 4.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -2444,7 +2444,7 @@
           "base": 14.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 4.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -2485,7 +2485,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 23.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2586,7 +2586,7 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 20.99,
-          "caduca": null,
+          "caduca": "2026-12-17T18:00:00+01:00",
           "enlace": "https://itad.link/018d9386-9338-71ed-919d-2325141aac33/?app=opyd8c"
         },
         {
@@ -2636,7 +2636,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2689,7 +2689,7 @@
           "cupon": "FANATICAL15",
           "marca": null,
           "minimo_tienda": 17.49,
-          "caduca": "2027-03-24T17:00:00+01:00",
+          "caduca": "2026-12-17T18:00:00+01:00",
           "enlace": "https://itad.link/018d9386-9338-71ed-919d-2324f98b675a/?app=opyd8c"
         },
         {
@@ -2787,7 +2787,7 @@
           "base": 28.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 20.29,
           "minimo_fecha": "06-12-2026"
         }
@@ -2814,7 +2814,7 @@
           "base": 28.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 9.56,
           "minimo_fecha": "18-09-2026"
         }
@@ -2869,7 +2869,7 @@
           "base": 13.29,
           "descuento": 66,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 4.51,
           "minimo_fecha": "18-09-2026"
         }
@@ -2896,7 +2896,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 23.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -2963,7 +2963,7 @@
           "base": 29.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 11.99,
           "minimo_fecha": "02-12-2026"
         }
@@ -3016,7 +3016,7 @@
           "base": 39.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 27.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -3043,7 +3043,7 @@
           "base": 19.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 9.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -3110,7 +3110,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 17.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3123,7 +3123,7 @@
           "base": 69.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 20.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3136,7 +3136,7 @@
           "base": 89.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 26.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -3165,8 +3165,20 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 18.59,
-          "caduca": "2026-12-18T17:00:00+01:00",
+          "caduca": "2026-12-17T19:00:00+01:00",
           "enlace": "https://itad.link/018d9386-ab69-7259-a00d-8e36a83dc0bc/?app=opyd8c"
+        },
+        {
+          "tienda": "PlanetPlay",
+          "precio": 53.99,
+          "base": 59.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 21,
+          "caduca": null,
+          "enlace": "https://itad.link/0198e50e-0195-7234-b6b8-19f9b8698295/?app=opyd8c"
         },
         {
           "tienda": "GameBillet",
@@ -3191,18 +3203,6 @@
           "minimo_tienda": 20.99,
           "caduca": null,
           "enlace": "https://itad.link/018d9386-ab69-7259-a00d-8e36992e9dd7/?app=opyd8c"
-        },
-        {
-          "tienda": "PlanetPlay",
-          "precio": 59.99,
-          "base": 59.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 21,
-          "caduca": null,
-          "enlace": "https://itad.link/0198e50e-0195-7234-b6b8-19f9b8698295/?app=opyd8c"
         },
         {
           "tienda": "GreenManGaming",
@@ -3239,7 +3239,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 17.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3252,7 +3252,7 @@
           "base": 79.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 19.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -3281,8 +3281,20 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 16.19,
-          "caduca": "2026-12-18T17:00:00+01:00",
+          "caduca": "2026-12-17T19:00:00+01:00",
           "enlace": "https://itad.link/018d9386-ab6d-72c0-a49d-1c6b2abf9b3c/?app=opyd8c"
+        },
+        {
+          "tienda": "PlanetPlay",
+          "precio": 53.99,
+          "base": 59.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 18,
+          "caduca": null,
+          "enlace": "https://itad.link/0198e50e-0197-7120-ab5f-0cc21d8d420a/?app=opyd8c"
         },
         {
           "tienda": "GameBillet",
@@ -3295,18 +3307,6 @@
           "minimo_tienda": 18,
           "caduca": null,
           "enlace": "https://itad.link/018d9386-ab6d-72c0-a49d-1c6b247f9a8f/?app=opyd8c"
-        },
-        {
-          "tienda": "PlanetPlay",
-          "precio": 59.99,
-          "base": 59.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 18,
-          "caduca": null,
-          "enlace": "https://itad.link/0198e50e-0197-7120-ab5f-0cc21d8d420a/?app=opyd8c"
         },
         {
           "tienda": "GreenManGaming",
@@ -3343,7 +3343,7 @@
           "base": 19.5,
           "descuento": 80,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 3.9,
           "minimo_fecha": "02-10-2026"
         }
@@ -3370,7 +3370,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 23.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -3423,7 +3423,7 @@
           "cupon": "FANATICAL15",
           "marca": null,
           "minimo_tienda": 20.99,
-          "caduca": "2027-03-24T17:00:00+01:00",
+          "caduca": "2026-12-17T18:00:00+01:00",
           "enlace": "https://itad.link/018d9386-b5e9-70cd-8576-c9e1f5d8d523/?app=opyd8c"
         },
         {
@@ -3521,7 +3521,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 19.79,
           "minimo_fecha": "02-10-2026"
         }
@@ -3586,7 +3586,7 @@
           "cupon": "FANATICAL15",
           "marca": null,
           "minimo_tienda": 17.99,
-          "caduca": "2027-03-24T17:00:00+01:00",
+          "caduca": "2026-12-17T18:00:00+01:00",
           "enlace": "https://itad.link/018d9386-b8f6-71f0-9974-87af4055edb9/?app=opyd8c"
         },
         {
@@ -3672,7 +3672,7 @@
           "base": 24.5,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 9.8,
           "minimo_fecha": "02-10-2026"
         }
@@ -3739,7 +3739,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 19.79,
           "minimo_fecha": "02-10-2026"
         }
@@ -3792,7 +3792,7 @@
           "cupon": "FANATICAL15",
           "marca": null,
           "minimo_tienda": 17.39,
-          "caduca": "2027-03-24T17:00:00+01:00",
+          "caduca": "2026-12-17T18:00:00+01:00",
           "enlace": "https://itad.link/018d9386-bf9b-70b1-92cf-d32ddbd1658b/?app=opyd8c"
         },
         {
@@ -3890,7 +3890,7 @@
           "base": 39.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 23.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -3903,26 +3903,12 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 35.99,
           "minimo_fecha": "02-10-2026"
         }
       ],
       "tiendas": [
-        {
-          "tienda": "Instant Gaming",
-          "precio": 21.69,
-          "base": null,
-          "descuento": 41,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": null,
-          "caduca": null,
-          "enlace": "https://www.instant-gaming.com/es/18299-comprar-sonic-racing-crossworlds-pc-steam/",
-          "nombre_en_tienda": "Sonic Racing: CrossWorlds",
-          "disponible": true
-        },
         {
           "tienda": "Fanatical",
           "precio": 34.79,
@@ -3932,8 +3918,20 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 14.79,
-          "caduca": "2026-12-14T17:00:00+01:00",
+          "caduca": "2026-12-17T19:00:00+01:00",
           "enlace": "https://itad.link/019981a4-32c0-728c-91ab-36e6e091d242/?app=opyd8c"
+        },
+        {
+          "tienda": "PlanetPlay",
+          "precio": 35.99,
+          "base": 39.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 23.99,
+          "caduca": null,
+          "enlace": "https://itad.link/019984c5-2945-72e8-b35e-36159c1e4ec1/?app=opyd8c"
         },
         {
           "tienda": "GameBillet",
@@ -3972,18 +3970,6 @@
           "enlace": "https://itad.link/0197d675-8231-73c7-9dec-9fba7952b96a/?app=opyd8c"
         },
         {
-          "tienda": "PlanetPlay",
-          "precio": 39.99,
-          "base": 39.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 23.99,
-          "caduca": null,
-          "enlace": "https://itad.link/019984c5-2945-72e8-b35e-36159c1e4ec1/?app=opyd8c"
-        },
-        {
           "tienda": "GreenManGaming",
           "precio": 39.99,
           "base": 39.99,
@@ -4018,7 +4004,7 @@
           "base": 29.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 5.99,
           "minimo_fecha": "02-11-2026"
         }
@@ -4109,7 +4095,7 @@
           "base": 69.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 46.89,
           "minimo_fecha": "02-10-2026"
         },
@@ -4122,7 +4108,7 @@
           "base": 89.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 60.29,
           "minimo_fecha": "02-10-2026"
         }
@@ -4187,7 +4173,7 @@
           "cupon": "FANATICAL15",
           "marca": null,
           "minimo_tienda": 42.34,
-          "caduca": "2027-03-24T17:00:00+01:00",
+          "caduca": "2026-12-17T18:00:00+01:00",
           "enlace": "https://itad.link/01971760-1377-713c-9761-1b7a5ac8fdca/?app=opyd8c"
         },
         {
@@ -4279,7 +4265,7 @@
           "base": 49.99,
           "descuento": 72,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 13.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -4293,7 +4279,7 @@
           "base": 49.99,
           "descuento": 72,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 13.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -4306,7 +4292,7 @@
           "base": 69.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 39.89,
           "minimo_fecha": "30-11-2026"
         }
@@ -4333,8 +4319,20 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 12.89,
-          "caduca": "2026-12-14T17:00:00+01:00",
+          "caduca": "2026-12-17T19:00:00+01:00",
           "enlace": "https://itad.link/018d9386-dab1-7214-8b89-6ea20e6539d3/?app=opyd8c"
+        },
+        {
+          "tienda": "PlanetPlay",
+          "precio": 44.99,
+          "base": 49.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 15,
+          "caduca": null,
+          "enlace": "https://itad.link/019852bb-4398-7050-9fc0-7ec91aece30d/?app=opyd8c"
         },
         {
           "tienda": "JoyBuggy",
@@ -4373,18 +4371,6 @@
           "enlace": "https://itad.link/018d9386-dab1-7214-8b89-6ea20eed477f/?app=opyd8c"
         },
         {
-          "tienda": "PlanetPlay",
-          "precio": 49.99,
-          "base": 49.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 15,
-          "caduca": null,
-          "enlace": "https://itad.link/019852bb-4398-7050-9fc0-7ec91aece30d/?app=opyd8c"
-        },
-        {
           "tienda": "GameBillet",
           "precio": 56.39,
           "base": 59.99,
@@ -4419,7 +4405,7 @@
           "base": 39.99,
           "descuento": 75,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 9.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -4432,7 +4418,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 14.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -4473,8 +4459,20 @@
           "cupon": null,
           "marca": null,
           "minimo_tienda": 8.59,
-          "caduca": "2026-12-14T17:00:00+01:00",
+          "caduca": "2026-12-17T19:00:00+01:00",
           "enlace": "https://itad.link/0192ddcc-f217-73c7-a925-006e515f3abd/?app=opyd8c"
+        },
+        {
+          "tienda": "PlanetPlay",
+          "precio": 35.99,
+          "base": 39.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 10,
+          "caduca": null,
+          "enlace": "https://itad.link/019852bb-4388-7100-b456-b1183b979fe6/?app=opyd8c"
         },
         {
           "tienda": "JoyBuggy",
@@ -4513,18 +4511,6 @@
           "enlace": "https://itad.link/0192e2e2-4026-71b5-b192-0103ccc279cb/?app=opyd8c"
         },
         {
-          "tienda": "PlanetPlay",
-          "precio": 39.99,
-          "base": 39.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 10,
-          "caduca": null,
-          "enlace": "https://itad.link/019852bb-4388-7100-b456-b1183b979fe6/?app=opyd8c"
-        },
-        {
           "tienda": "GreenManGaming",
           "precio": 39.99,
           "base": 39.99,
@@ -4559,7 +4545,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 50.39,
           "minimo_fecha": "18-09-2026"
         },
@@ -4572,7 +4558,7 @@
           "base": 71.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 50.39,
           "minimo_fecha": "18-09-2026"
         }
@@ -4599,7 +4585,7 @@
           "base": 59.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 29.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -4664,7 +4650,7 @@
           "cupon": "FANATICAL15",
           "marca": null,
           "minimo_tienda": 26.39,
-          "caduca": "2027-03-24T17:00:00+01:00",
+          "caduca": "2026-12-17T18:00:00+01:00",
           "enlace": "https://itad.link/018d9386-89c4-71dd-b17f-8af97701ef55/?app=opyd8c"
         },
         {
@@ -4750,7 +4736,7 @@
           "base": 16.79,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 10.07,
           "minimo_fecha": "18-09-2026"
         }
@@ -4777,7 +4763,7 @@
           "base": 12.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 9.09,
           "minimo_fecha": "02-10-2026"
         }
@@ -4830,7 +4816,7 @@
           "base": 29.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 9.89,
           "minimo_fecha": "10-12-2026"
         }
@@ -4911,6 +4897,18 @@
           "enlace": "https://itad.link/018d9386-e8a3-7224-92ad-75f304afa6d9/?app=opyd8c"
         },
         {
+          "tienda": "PlanetPlay",
+          "precio": 26.99,
+          "base": 29.99,
+          "descuento": 10,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 12,
+          "caduca": null,
+          "enlace": "https://itad.link/01a16c23-639d-714c-bd7f-6df96181251e/?app=opyd8c"
+        },
+        {
           "tienda": "GameBillet",
           "precio": 28.19,
           "base": 29.99,
@@ -4921,18 +4919,6 @@
           "minimo_tienda": 12,
           "caduca": null,
           "enlace": "https://itad.link/018d9386-e8a3-7224-92ad-75f2fdbe1dd6/?app=opyd8c"
-        },
-        {
-          "tienda": "PlanetPlay",
-          "precio": 29.99,
-          "base": 29.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 12,
-          "caduca": null,
-          "enlace": "https://itad.link/01a16c23-639d-714c-bd7f-6df96181251e/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -4957,7 +4943,7 @@
           "base": 49.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 16.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -5010,7 +4996,7 @@
           "cupon": "FANATICAL15",
           "marca": null,
           "minimo_tienda": 14.49,
-          "caduca": "2027-03-24T17:00:00+01:00",
+          "caduca": "2026-12-17T18:00:00+01:00",
           "enlace": "https://itad.link/018d9386-ec0a-705a-9d23-73f71cf8c466/?app=opyd8c"
         },
         {
@@ -5107,7 +5093,7 @@
           "base": 24.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 9.99,
           "minimo_fecha": "19-09-2026"
         },
@@ -5121,7 +5107,7 @@
           "base": 40.98,
           "descuento": 3,
           "estado": "ok",
-          "consultado": "14-12-2026 07:48",
+          "consultado": "14-12-2026 23:56",
           "minimo": 15.89,
           "minimo_fecha": "19-09-2026",
           "bundleid": "9112"
