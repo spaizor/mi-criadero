@@ -1,21 +1,99 @@
 {
   "seccion": "ia",
-  "actualizado": "14-12-2026 04:08",
+  "actualizado": "14-12-2026 16:09",
   "destacadas": [
     {
-      "titulo": "Lo que más piden los usuarios de Claude a Anthropic es una IA más segura",
-      "resumen": "Anthropic entrevistó a 490.074 usuarios de Claude y Claude Code de 180 países en lo que llama el mayor estudio cualitativo jamás hecho. El 32 % pide desarrollar la IA de forma más segura y el 27 % mejorar su acceso; en los países pobres pesa más la queja de que es cara. Más del 80 % valora positivamente el efecto en su propia vida pero negativo en quienes le rodean, y los autores advierten del sesgo de autoselección de los voluntarios.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "fecha": "13-12-2026 20:33"
+      "titulo": "Corea del Sur lanza un servicio de IA gratuito y público para rivalizar con ChatGPT",
+      "resumen": "El Ministerio de Ciencia surcoreano presenta «AI for All», desarrollado con SK Telecom, KT y Kakao y basado solo en modelos nacionales, que se lanza el martes en apps, web, teléfono, mensajes y televisores. El ministro Bae Kyung-hoon asegura que rinde casi el 90 % de los servicios de pago extranjeros, aunque no explica cómo lo midió; Artificial Analysis le da entre 8 y 11 puntos frente a los 65 del mejor modelo de Anthropic. El Gobierno prevé gastar unos 189 millones de dólares en 2027, sobre todo en GPUs, y habrá una prueba pública del 15 al 30 de diciembre.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+      "fecha": "14-12-2026 15:31"
     },
     {
-      "titulo": "El «viking slop» de la IA: vídeos y canciones que recuperan el imaginario vikingo de la extrema derecha",
-      "resumen": "Circulan vídeos y canciones generados por IA, como «One Day Little Viking», con padres e hijos arengando a multitudes de guerreros. La artista sintética Bjorn Bonebreaker suma más de 850.000 oyentes mensuales en Spotify. Historiadores como Matthew Gabriele (Virginia Tech) y Claire Aubin (Yale) alertan de que la estética conecta con la apropiación vikinga por movimientos supremacistas y de que la IA facilita fabricar historia atractiva para el reclutamiento.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "fecha": "13-12-2026 17:00"
+      "titulo": "El proyecto secreto de Meta para escanear libros convierte a los escáneres en la siguiente víctima del auge de la IA",
+      "resumen": "Según Politico, Meta planeaba escanear hasta 20 millones de libros con el «Project Vellum» para entrenar sus modelos Muse-Spark, y junto a sus contratistas compró o reservó durante dos meses toda la oferta de escáneres nuevos. Los editores que demandan a Meta sostienen que compraba copias impresas porque salían más baratas que las licencias, y que pruebas selladas vinculan al proyecto con Zuckerberg, Alexandr Wang y Susan Li. Un tribunal federal dictaminó en el caso de Anthropic que ese uso era «fair use», pero que usar copias piratas probablemente era ilegal.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+      "fecha": "14-12-2026 15:25"
+    },
+    {
+      "titulo": "Dario Amodei asegura que Anthropic no retiene ningún modelo por considerarlo demasiado arriesgado",
+      "resumen": "En una entrevista en «60 Minutes» (CBS), el CEO de Anthropic explicó que los lanzamientos se retrasan para comprobar que el modelo no ayuda a crear armas biológicas, hackear sistemas ni escapar al control humano. Un día después de grabarla, Anthropic publicó un informe sobre Model 7, un sistema interno sin lanzar con «fuertes capacidades encubiertas», aunque con riesgo catastrófico «bajo». Amodei rechazó la estimación de Evan Hubinger de más de un 10 % de probabilidad de que la IA acabe con la humanidad en una década.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/dario-amodei-ceo-anthropic-confirma-que-ninguno-sus-modelos-presenta-riesgo-excesivo-como-para-no-lanzarlo-al-mercado",
+      "fecha": "14-12-2026 11:57"
+    },
+    {
+      "titulo": "La IA necesita cada vez más electricidad y Europa no tiene claro de dónde sacarla",
+      "resumen": "Un estudio de Beyond Fossil Fuels calcula que triplicar la capacidad de los centros de datos europeos podría elevar su consumo anual hasta 358,21 TWh en 2032, unos 230 TWh más que el escenario de partida y comparable al consumo eléctrico de España en 2025. El despliegue adicional costaría 73.560 millones de euros; si la mitad de la demanda extra se cubriera con gas, las emisiones rondarían los 205 millones de toneladas de CO2 equivalente. Bruselas estima 114 TWh en 2030 (el 3,2 % de la demanda) y ENTSO-E prevé un crecimiento superior al 50 % hasta ese año.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/energia/ia-necesita-cada-vez-electricidad-europa-se-enfrenta-a-problema-no-tiene-claro-donde-va-a-sacarla",
+      "fecha": "14-12-2026 14:52"
+    },
+    {
+      "titulo": "Startups pagan a médicos 500 dólares la hora por crear clones de IA de sí mismos",
+      "resumen": "Empresas como Brox pagan a más de 1.000 médicos por entrenar réplicas de IA suyas: los oncólogos cobran unos 3.000 dólares por clon. Brox cobra a farmacéuticas como Pfizer hasta 2 millones de dólares al año y asegura que sus clones coinciden con los médicos reales en un 87 %, frente al 48 % de una IA genérica. Un estudio de Olivier Toubia (Columbia) con 2.000 gemelos digitales halló que apenas mejoraban a una IA general con datos demográficos básicos.",
+      "fuente": "MIT Technology Review",
+      "enlace": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "fecha": "14-12-2026 11:00"
+    },
+    {
+      "titulo": "Los «buitres de la IA» se alimentan de empresas en quiebra y de los datos de sus empleados",
+      "resumen": "Tras la quiebra de Spirit, un tribunal aprobó vender sus datos laborales a Google con Tonic.ai como encargada de anonimizarlos, y todavía no se ha nombrado al socio que evaluará el riesgo de reidentificación. Tonic.ai dice que la demanda de laboratorios como Anthropic, Google, Meta y OpenAI, que «han comprometido en silencio miles de millones», crece, y que sustituye nombres por identidades sintéticas. Una abogada de los trabajadores sigue escéptica: «decir que habrá anonimización es insuficiente», y Handshake AI admite que ningún proceso elimina del todo ese riesgo.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "fecha": "14-12-2026 13:00"
+    },
+    {
+      "titulo": "La IA triplica la factura de hardware de la Fundación Wikimedia en un año",
+      "resumen": "La fundación pasará de gastar entre 4 y 5 millones de dólares anuales en hardware a 13 millones este ejercicio, por la escasez de chips de memoria, procesadores y almacenamiento que provocan los centros de datos de IA, y no ve alivio cercano. Sus 2.500 servidores también soportan el tráfico de bots y rastreadores de IA. Responde comprando equipo por adelantado, añadiendo proveedores y alargando la vida útil de los servidores, y prepara LLMs propios, como un verificador de fuentes para Wikipedia, que exigirán GPUs.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+      "fecha": "14-12-2026 07:12"
     }
   ],
-  "titulares": []
+  "titulares": [
+    {
+      "titulo": "El jefe de Stack Overflow insiste en que la web no está muriendo",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "fecha": "14-12-2026"
+    },
+    {
+      "titulo": "Qué pasó cuando la industria de IA de Shanghái creció demasiado rápido para el Partido",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+      "fecha": "14-12-2026"
+    },
+    {
+      "titulo": "Los chips de IA a medida podrían enseñar a los clientes de Broadcom a prescindir de ella",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+      "fecha": "14-12-2026"
+    },
+    {
+      "titulo": "Logran detener ciberataques generados por la IA utilizando juegos antiguos como Tetris o Arkanoid",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/logran-detener-ciberataques-generados-por-ia-utilizando-juegos-antiguos-como-tetris-arkanoid_7072996_0.html",
+      "fecha": "14-12-2026"
+    },
+    {
+      "titulo": "Jen Easterly, exjefa de ciberseguridad de EEUU, lanza una advertencia sobre la IA: \"Se nos acaba el tiempo\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/jen-easterly-exjefa-ciberseguridad-eeuu-lanza-una-advertencia-sobre-ia-se-nos-acaba-tiempo_7072991_0.html",
+      "fecha": "14-12-2026"
+    },
+    {
+      "titulo": "Bill Gates anticipa un 2027 terrorífico por culpa de la IA: \"No es marketing catastrofista, habrá un ciberataque cada semana\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/bill-gates-anticipa-un-2027-terrorifico-por-culpa-ia-no-es-marketing-catastrofista-habra-un-ciberataque-cada-semana_7072982_0.html",
+      "fecha": "14-12-2026"
+    },
+    {
+      "titulo": "Darío Amodei, fundador y CEO de Anthropic: \"La industria mintió sobre la IA, existen grandes peligros reales\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/dario-amodei-fundador-ceo-anthropic-industria-mintio-sobre-ia-existen-grandes-peligros-reales_7071604_0.html",
+      "fecha": "14-12-2026"
+    }
+  ]
 }

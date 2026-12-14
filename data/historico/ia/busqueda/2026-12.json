@@ -3,6 +3,104 @@
   "mes": "2026-12",
   "noticias": [
     {
+      "titulo": "Corea del Sur lanza un servicio de IA gratuito y público para rivalizar con ChatGPT",
+      "fuente": "The Decoder",
+      "fecha": "14-12-2026 15:31",
+      "enlace": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "El proyecto secreto de Meta para escanear libros convierte a los escáneres en la siguiente víctima del auge de la IA",
+      "fuente": "The Decoder",
+      "fecha": "14-12-2026 15:25",
+      "enlace": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "Dario Amodei asegura que Anthropic no retiene ningún modelo por considerarlo demasiado arriesgado",
+      "fuente": "Xataka",
+      "fecha": "14-12-2026 11:57",
+      "enlace": "https://www.xataka.com/robotica-e-ia/dario-amodei-ceo-anthropic-confirma-que-ninguno-sus-modelos-presenta-riesgo-excesivo-como-para-no-lanzarlo-al-mercado",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "La IA necesita cada vez más electricidad y Europa no tiene claro de dónde sacarla",
+      "fuente": "Xataka",
+      "fecha": "14-12-2026 14:52",
+      "enlace": "https://www.xataka.com/energia/ia-necesita-cada-vez-electricidad-europa-se-enfrenta-a-problema-no-tiene-claro-donde-va-a-sacarla",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "Startups pagan a médicos 500 dólares la hora por crear clones de IA de sí mismos",
+      "fuente": "MIT Technology Review",
+      "fecha": "14-12-2026 11:00",
+      "enlace": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "Los «buitres de la IA» se alimentan de empresas en quiebra y de los datos de sus empleados",
+      "fuente": "Ars Technica",
+      "fecha": "14-12-2026 13:00",
+      "enlace": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "La IA triplica la factura de hardware de la Fundación Wikimedia en un año",
+      "fuente": "The Register",
+      "fecha": "14-12-2026 07:12",
+      "enlace": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "El jefe de Stack Overflow insiste en que la web no está muriendo",
+      "fuente": "The Verge",
+      "fecha": "14-12-2026",
+      "enlace": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "Qué pasó cuando la industria de IA de Shanghái creció demasiado rápido para el Partido",
+      "fuente": "The Decoder",
+      "fecha": "14-12-2026",
+      "enlace": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "Los chips de IA a medida podrían enseñar a los clientes de Broadcom a prescindir de ella",
+      "fuente": "The Register",
+      "fecha": "14-12-2026",
+      "enlace": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "Logran detener ciberataques generados por la IA utilizando juegos antiguos como Tetris o Arkanoid",
+      "fuente": "ComputerHoy",
+      "fecha": "14-12-2026",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/logran-detener-ciberataques-generados-por-ia-utilizando-juegos-antiguos-como-tetris-arkanoid_7072996_0.html",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "Jen Easterly, exjefa de ciberseguridad de EEUU, lanza una advertencia sobre la IA: \"Se nos acaba el tiempo\"",
+      "fuente": "ComputerHoy",
+      "fecha": "14-12-2026",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/jen-easterly-exjefa-ciberseguridad-eeuu-lanza-una-advertencia-sobre-ia-se-nos-acaba-tiempo_7072991_0.html",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "Bill Gates anticipa un 2027 terrorífico por culpa de la IA: \"No es marketing catastrofista, habrá un ciberataque cada semana\"",
+      "fuente": "ComputerHoy",
+      "fecha": "14-12-2026",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/bill-gates-anticipa-un-2027-terrorifico-por-culpa-ia-no-es-marketing-catastrofista-habra-un-ciberataque-cada-semana_7072982_0.html",
+      "turno": "2026-12-14_T"
+    },
+    {
+      "titulo": "Darío Amodei, fundador y CEO de Anthropic: \"La industria mintió sobre la IA, existen grandes peligros reales\"",
+      "fuente": "ComputerHoy",
+      "fecha": "14-12-2026",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/dario-amodei-fundador-ceo-anthropic-industria-mintio-sobre-ia-existen-grandes-peligros-reales_7071604_0.html",
+      "turno": "2026-12-14_T"
+    },
+    {
       "titulo": "Lo que más piden los usuarios de Claude a Anthropic es una IA más segura",
       "fuente": "TechCrunch",
       "fecha": "13-12-2026 20:33",
