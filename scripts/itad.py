@@ -135,6 +135,18 @@ TIENDAS_FUERA = {
     "Gamesporium", "AllYouPlay",
 }
 
+# Las que ya se han mirado con esa cuenta y cotizan en euros. No filtra nada:
+# sirve para que 'steam.py tiendas' avise de una que no este ni aqui ni arriba,
+# porque ITAD no avisa de las altas. No se puede sacar del historial en cada
+# pasada: una tienda sin ofertas un dia pareceria nueva al volver.
+# Instant Gaming no viene de ITAD, pero se publica en la misma lista.
+TIENDAS_REVISADAS = {
+    "DLGamer", "Epic Game Store", "Fanatical", "GameBillet", "Gamer Thor",
+    "GamersGate", "Gamesload", "GreenManGaming", "Humble Store",
+    "IndieGala Store", "Instant Gaming", "JoyBuggy", "PlanetPlay",
+    "PlayerLand", "Playsum", "Ubisoft Store",
+}
+
 # La tienda Steam se ignora aqui aunque ITAD la traiga, y no es un descuido: su
 # precio ya esta en 'ediciones' de data/steam.json, sacado de la API de la
 # propia Steam y en esta misma pasada. Publicarlo dos veces dejaria dos numeros

@@ -20,6 +20,7 @@ noticias.py y al reves que precios.py, que necesita Playwright.
     python3 scripts/steam.py probar <appid>     una ficha suelta, sin publicar
     python3 scripts/steam.py descubrir          rellena el catalogo
     python3 scripts/steam.py frescura           la pasada de hoy, ha salido?
+    python3 scripts/steam.py tiendas            hay alguna tienda sin revisar?
 
 Lo que NO hace, y no es un descuido:
 
@@ -1170,6 +1171,44 @@ def cmd_frescura(args, escribir=print):
     return 1
 
 
+# --------------------------------------------------------------------------
+# tiendas: hay alguna sin revisar?
+# --------------------------------------------------------------------------
+#
+# Una tienda que no cotiza en euros llega de ITAD convertida y con 'currency:
+# EUR', asi que nada falla (ver TIENDAS_FUERA en itad.py). Se mira lo
+# PUBLICADO: la que los filtros ya tiran no puede hacer dano.
+
+CENTIMOS_DE_ESCAPARATE = (0, 49, 95, 99)
+
+
+def cmd_tiendas(args, escribir=print):
+    import itad
+
+    conocidas = itad.TIENDAS_REVISADAS | itad.TIENDAS_FUERA
+    nuevas = {}
+    for juego in leer_json(SALIDA).get("juegos", []):
+        for oferta in juego.get("tiendas", []):
+            nombre = oferta.get("tienda", "?")
+            if nombre not in conocidas:
+                nuevas.setdefault(nombre, []).append(oferta.get("base"))
+
+    if not nuevas:
+        escribir("Ninguna tienda sin revisar en data/steam.json.")
+        return 0
+
+    for nombre, bases in sorted(nuevas.items()):
+        hay = [b for b in bases if b is not None]
+        redondas = sum(1 for b in hay
+                       if round(b * 100) % 100 in CENTIMOS_DE_ESCAPARATE)
+        escribir(f"AVISO: tienda sin revisar: {nombre}. {redondas} de "
+                 f"{len(hay)} precios de tarifa acaban en .00, .49, .95 o .99.")
+    escribir("Si cotiza en euros (casi todas redondas), apuntala en "
+             "TIENDAS_REVISADAS; si convierte, en TIENDAS_FUERA. Las dos estan "
+             "en scripts/itad.py, y este aviso se repite hasta entonces.")
+    return 1
+
+
 def cmd_probar_ig(args):
     """Una ficha de Instant Gaming, para comprobar un id antes de pegarlo.
 
@@ -1239,6 +1278,8 @@ def main():
     frescura.add_argument("--margen", type=float, default=None,
                           help="horas de retraso perdonadas (0 = ya toca)")
 
+    ordenes.add_parser("tiendas", help="hay alguna tienda sin revisar?")
+
     args = partes.parse_args()
     return {
         "consultar": cmd_consultar,
@@ -1246,6 +1287,7 @@ def main():
         "probar": cmd_probar,
         "probar-ig": cmd_probar_ig,
         "frescura": cmd_frescura,
+        "tiendas": cmd_tiendas,
     }[args.orden](args)
 
 

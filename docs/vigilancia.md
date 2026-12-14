@@ -393,3 +393,11 @@ medias se vea en el mismo correo y no en el de doce horas despues.
 lleva un huevo por seccion y `iconos.py` se planta por encima de ocho, que es
 donde el huevo deja de llegar a un pixel en la pestana. Antes eran cuatro
 cuadros en rejilla y se planto con geopolitica, ver mas abajo.
+
+## `steam.py tiendas`: la tienda que nadie ha mirado
+
+Anadido el **14-12-2026**. Es el ultimo paso de `vigilancia.yml` y no vigila que
+algo haya corrido, sino que ITAD no haya metido una tienda sin revisar, que
+podria cotizar en otra moneda sin que nada falle. No entra en
+`noticias.py vigilar`: eso relanza pasadas perdidas, y aqui no hay nada que
+relanzar. El detalle esta en `docs/seccion-steam.md`.

@@ -12,6 +12,7 @@ python3 scripts/steam.py probar <appid>    una ficha suelta, sin publicar
 python3 scripts/steam.py probar-ig <id>    una ficha de Instant Gaming
 python3 scripts/steam.py descubrir         rellena nombre, id y ediciones
 python3 scripts/steam.py frescura          ha salido la pasada de hoy?
+python3 scripts/steam.py tiendas           hay alguna tienda sin revisar?
 ```
 
 La actualiza `.github/workflows/steam.yml`, no una rutina de Claude: aqui no
@@ -376,9 +377,15 @@ Gamesporium una sola vez (Aeterna Noctis a 2,99 el 31-10). Se corrigio ademas
 la serie del grafico de ese juego, que tenia guardados los cuatro puntos
 convertidos: sin ellos se queda en 7,49 (Epic) del 20-10 al 02-11.
 
-**Como ver si hay una tienda nueva**, que ITAD no avisa: comparar las tiendas
-de `data/steam.json` de hoy con las de su historial en git. Hasta el 05-11 eran
-16, y la ultima en aparecer fue Gamesporium.
+**El aviso de tienda nueva (14-12-2026).** ITAD no avisa de las altas, y antes
+habia que acordarse de comparar el historial a mano. `steam.py tiendas` compara
+lo publicado en `data/steam.json` con `TIENDAS_REVISADAS` y `TIENDAS_FUERA`
+(`scripts/itad.py`) y sale con 1 si queda alguna sin clasificar. Lo lanza
+`vigilancia.yml`, asi que llega por correo, y se repite hasta apuntarla en una
+de las dos listas. No filtra nada: la tienda nueva se publica mientras tanto.
+
+La lista va escrita y no se deduce de la pasada anterior porque una tienda sin
+ofertas un dia (le pasaba a DLGamer el 14-12) pareceria nueva al volver.
 
 **Repaso del 14-12-2026: JoyBuggy (desde el 20-11) y Gamer Thor (desde el
 11-12) se quedan.** Sus precios de tarifa acaban todos en .99 y coinciden con

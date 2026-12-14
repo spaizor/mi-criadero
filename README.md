@@ -212,6 +212,7 @@ python3 scripts/precios.py frescura       ¿falta la pasada de precios que tocab
 python3 scripts/precios.py tiendas        ¿alguna tienda lleva días sin dar precio?
 python3 scripts/steam.py consultar        lo mismo para Steam
 python3 scripts/steam.py probar <appid>   un juego suelto, sin publicar nada
+python3 scripts/steam.py tiendas          avisa de una tienda sin revisar
 ```
 
 Los precios de Ofertas necesitan Playwright para las tiendas que piden

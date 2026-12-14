@@ -95,3 +95,11 @@ jobs:
       - name: Frescura de los precios de Steam
         if: always()
         run: python3 scripts/steam.py frescura
+
+      # Una tienda que ITAD acaba de dar de alta y no cotiza en euros se
+      # publica convertida y nada falla. 'tiendas' sale con 1 mientras haya
+      # alguna sin revisar, o sea que el correo se repite hasta apuntarla en
+      # scripts/itad.py.
+      - name: Tiendas de Steam sin revisar
+        if: always()
+        run: python3 scripts/steam.py tiendas

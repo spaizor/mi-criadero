@@ -160,7 +160,7 @@ python3 scripts/noticias.py hecho      <seccion>   si el turno de ahora ya salio
 python3 scripts/noticias.py vigilar                las tres comprobaciones, desde la rutina
 
 python3 scripts/precios.py  consultar | probar | frescura | tiendas | sembrar | lanzar
-python3 scripts/steam.py    consultar | probar <appid> | probar-ig <id> | descubrir | frescura
+python3 scripts/steam.py    consultar | probar <appid> | probar-ig <id> | descubrir | frescura | tiendas
 python3 scripts/iconos.py                          regenera los iconos (favicon, PNG, SVG)
 ```
 
