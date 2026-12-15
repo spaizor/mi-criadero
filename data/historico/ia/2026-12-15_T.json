@@ -1,0 +1,129 @@
+{
+  "seccion": "ia",
+  "actualizado": "15-12-2026 16:09",
+  "destacadas": [
+    {
+      "titulo": "Nvidia frena los envíos a China de cuatro chips de IA, incluso los que cumplen las normas de exportación de EEUU",
+      "resumen": "Según fuentes citadas por Reuters, Nvidia ha dejado de enviar a China el L20, la RTX Pro 5000 y la RTX Pro 6000D, entre otros, aunque EEUU permite venderlos. También cancela los envíos de diciembre de la RTX Pro 5500 porque la potencia conjunta de sistemas de 256 tarjetas superaría los límites de exportación, lo que afecta a pedidos de más de 3 millones de unidades (más de 35.000 millones de dólares) de ByteDance, Alibaba y Tencent.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/nvidia-cierra-grifo-chips-ia-a-china-incluso-cumplen-normas-exportacion-eeuu",
+      "fecha": "15-12-2026 15:45"
+    },
+    {
+      "titulo": "El regulador británico ordena a Meta dejar entrar a agentes de IA rivales en WhatsApp",
+      "resumen": "La CMA británica obliga a Meta a permitir agentes de IA de terceros en WhatsApp mientras sigue su investigación antimonopolio, después de que Instinct anunciara que dejaba de servir a usuarios de WhatsApp tras el 14 de diciembre. Meta replica que «no hay motivo para que la CMA intervenga» en la API de WhatsApp Business, cuya política excluye a los chatbots de uso general.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "fecha": "15-12-2026 13:41"
+    },
+    {
+      "titulo": "Claude Enterprise estrena un enrutador automático que elige entre Haiku, Sonnet y Opus",
+      "resumen": "La opción beta «Auto» permite a los administradores de organizaciones Claude Enterprise elegibles enviar cada chat a Haiku 5.5, Sonnet 5.5 u Opus 5.5, fijando modelo y nivel de razonamiento desde el primer mensaje. En las pruebas de Anthropic el gasto total se mantuvo similar, con ligeros aumentos en quienes usaban Sonnet o Haiku por defecto. No está disponible con retención cero de datos, HIPAA ni claves de cifrado propias.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+      "fecha": "15-12-2026 14:13"
+    },
+    {
+      "titulo": "Claude permite crear widgets personalizados en iOS y Android",
+      "resumen": "Anthropic lanza una función para que los usuarios creen mini aplicaciones en forma de widget sin pasar por ninguna tienda de apps. Está disponible para suscriptores Pro, Max y Ultra en Android 12 o posterior y en iOS/iPadOS 26.4. Llega tras la herramienta de Nothing y los widgets de Gemini en Android, y se dice que Samsung prepara algo similar.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "fecha": "15-12-2026 13:24"
+    },
+    {
+      "titulo": "El primer ministro británico avisa de que un incidente peligroso de IA podría estar a semanas, pero quiere IA en todos los servicios públicos",
+      "resumen": "Andy Burnham dijo en el G20 de Miami que el mundo está «potencialmente a meses, posiblemente semanas, de un incidente bastante peligroso». Su plan a 10 años, que se presenta el jueves, pone la IA en el centro de servicios como el cribado de cáncer o la tutoría escolar. El AI Security Institute, que ha evaluado más de 55 sistemas, publicó borradores de estándares técnicos de cumplimiento voluntario.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+      "fecha": "15-12-2026 13:45"
+    },
+    {
+      "titulo": "Perplexity: combinar una IA potente con otra barata supera a los enrutadores automáticos en tareas de agentes",
+      "resumen": "Gemini 4 Neon delegando subtareas en DeepSeek V4.1-Flash obtuvo un 53,1 % en 158 tareas de agentes a 3,32 dólares por tarea. Superó al Auto Router de OpenRouter (41,4 %, 7,06 $) y al Jev Router de TypeSafe (40,9 %, 6,94 $). Gemini solo logró un 53 % a 6,32 $, y invertir los papeles hundió la nota a 33,5 %.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+      "fecha": "15-12-2026 12:45"
+    },
+    {
+      "titulo": "Backblaze: la escasez de discos por la IA limita los modelos que puede comprar",
+      "resumen": "En su informe del tercer trimestre de 2026, Backblaze gestiona 369.682 discos y los de 20 TB o más suponen el 96 % de sus despliegues del trimestre. Lleva dos trimestres sin añadir modelos nuevos por falta de disponibilidad, y Western Digital y Seagate tienen vendida toda su producción de 2026. Su tasa anualizada de fallos bajó al 1,30 % desde el 1,73 % del segundo trimestre.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+      "fecha": "15-12-2026 15:07"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Freebuff capta 15 millones apostando a que la publicidad pueda pagar herramientas de IA gratuitas",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Neuralwatt asegura que puede duplicar la capacidad de inferencia sin nuevas centrales eléctricas",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Fujifilm lanza una advertencia tras hacerse viral un firmware «vibe-coded»",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Los manuales de fábrica siempre estaban desfasados: ahora una IA observa a los operarios con cámaras en la cabeza",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Un desarrollador obtiene un título universitario real mientras un agente de IA hacía sus tareas y exámenes",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "El último modelo de IA de Google, Nano Banana 3, permitió desnudar un selfi",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Android Auto despliega su mayor rediseño en años: modo claro, mapas a pantalla completa y un Gemini menos invasivo",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/automovil/android-auto-despliega-su-mayor-rediseno-anos-modo-claro-mapas-a-pantalla-completa-gemini-invasivo",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Mike Dailly, programador y uno de los creadores de GTA: \"La IA no es inteligente, nunca se le ocurrirá nada verdaderamente innovador\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/mike-dailly-programador-uno-los-creadores-gta-ia-no-es-inteligente-nunca-se-le-ocurrira-nada-verdaderamente-innovador_7073525_0.html",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Sam Altman, CEO de OpenAI, sobre cómo usamos el ordenador: \"Acabamos de vivir nuestro momento iPhone\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/sam-altman-ceo-openai-sobre-como-usamos-ordenador-acabamos-vivir-nuestro-momento-iphone_7073506_0.html",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Skydive de OpenAI es la demo de IA más impresionante del año. También es una de las más caras de usar",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/skydive-openai-demo-ia-impresionante-ano-tambien-caras-usar",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Tesla dice adiós a sus comandos de voz: Grok permitirá controlar distintas funciones del coche con una sola petición",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/movilidad/tesla-dice-adios-sus-comandos-voz-grok-permitira-controlar-distintas-funciones-coche-con-una-sola-peticion_7073099_0.html",
+      "fecha": "15-12-2026"
+    }
+  ]
+}
