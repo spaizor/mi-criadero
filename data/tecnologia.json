@@ -1,214 +1,196 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "15-12-2026 03:11",
+  "actualizado": "15-12-2026 15:11",
   "destacadas": [
     {
-      "titulo": "Redsys confirma un ciberataque que afecta a unas 500.000 tarjetas en España",
-      "resumen": "Redsys, la plataforma de pagos que usan los grandes bancos españoles, detectó el ataque el 30 de noviembre, en pleno Cyber Monday, pero no lo reconoció hasta el 14 de diciembre. Estima unas 500.000 tarjetas afectadas, aunque fuentes bancarias citadas por El Confidencial hablan de entre dos y tres millones, con números de tarjeta, caducidad y CVV. La empresa descarta afectación en datáfonos físicos, Bizum y tarjetas guardadas, y dice no haber detectado fraude.",
+      "titulo": "Indra desconecta la plataforma de pagos Nuek tras un ciberataque, horas después del caso Redsys",
+      "resumen": "Nuek, la empresa de pagos de Minsait (filial de Indra), apagó de forma preventiva parte de sus servidores tras un incidente de seguridad que afectó a varios clientes, entre ellos Getnet (Banco Santander) y entidades latinoamericanas como Falabella o Rappi. Parte de la plataforma ya está restablecida y espera tener todos los servicios de pago recuperados a lo largo del día. La compañía asegura que no hay evidencia de accesos no autorizados ni robo de datos, aunque la investigación sigue abierta.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
-      "fecha": "14-12-2026 22:30"
+      "enlace": "https://www.xataka.com/seguridad/indra-ha-tenido-que-desconectar-su-plataforma-pagos-ciberataque-ha-puesto-jaque-a-nuek",
+      "fecha": "15-12-2026 13:21"
     },
     {
-      "titulo": "Una de las vulnerabilidades más críticas de Windows sigue siendo explotada: NemesIIS",
-      "resumen": "NemesIIS (CVE-2026-142748, gravedad 9,8) permite ejecutar código en el servidor web IIS de Windows y se explota desde horas después del parche de Microsoft. Huntress contabilizó más de 3.000 servidores comprometidos, y hasta 90 webs .gov de EE. UU. fueron infectadas con webshells, entre ellas agencias como la NASA y el Departamento de Energía según Reuters. Los atacantes, de habla china, habrían usado el marco de IA Artex, y ESET detectó además un gusano que busca servidores vulnerables.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "fecha": "14-12-2026 22:38"
-    },
-    {
-      "titulo": "Un mes después del «Código Rojo», Microsoft sufre otra caída de Azure de más de 11 horas",
-      "resumen": "La caída de Azure Storage duró desde el 13 de diciembre a las 17:20 UTC hasta las 04:30 UTC del día 14 y se debió a fallos del agente RDAgent, con indicios de corrupción de memoria. Microsoft descarta un ciberataque. IndiGo canceló cientos de vuelos en India, con unos 51.264 pasajeros afectados, y el incidente llega un mes después del fallo de Microsoft 365 del 12 de noviembre que motivó los memorandos internos de «Código Rojo».",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-      "fecha": "14-12-2026 20:47"
-    },
-    {
-      "titulo": "Oracle revendió de inmediato las GPU que Microsoft abandonó",
-      "resumen": "Oracle confirmó en su llamada de resultados del 14 de diciembre que Microsoft dio por terminado un gran contrato de nube, un clúster de GPU para Bing contratado hace unos tres años. Oracle revendió el clúster con una prima del 12 % sobre lo que pagó Microsoft y lo reasignó a un nuevo cliente en 6,5 horas. La empresa firmó otros 42.000 millones de dólares en contratos en el trimestre, con Google y Meta, mientras el mercado duda de la capacidad de pago de OpenAI.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-      "fecha": "15-12-2026 02:06"
-    },
-    {
-      "titulo": "Operación Dystopia: la policía incauta 3 millones en rescates y tumba más de 300 servidores de Akira",
-      "resumen": "Las fuerzas de 12 países, con el FBI y Europol, culminaron el 9 de diciembre una operación contra el grupo de ransomware Akira: detuvieron en Rumanía a un presunto proveedor de alojamiento a prueba de balas, analizaron más de 750 servidores y se incautaron unos 3 millones de dólares en criptomonedas. Desde noviembre de 2025 avisaron a más de 1.650 víctimas. Akira activo desde marzo de 2023 ha golpeado a más de 12.000 organizaciones y acumula unos 241 millones de dólares desde septiembre de 2025.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
-      "fecha": "14-12-2026 18:10"
-    },
-    {
-      "titulo": "Ubuntu, primera distro en probar protecciones contra ataques cuánticos",
-      "resumen": "Canonical ofrece un repositorio PPA experimental con OpenSSL 3.5 para Ubuntu 24.04 LTS que incluye criptografía poscuántica estandarizada por el NIST: ML-KEM para claves y ML-DSA y SLH-DSA para firmas. En TLS 1.3 usa por defecto el intercambio híbrido X25519MLKEM768. Busca detectar incompatibilidades antes de producción y frenar ataques de «cosechar ahora, descifrar después».",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/ubuntu-linux-se-convierte-primera-distro-activar-protecciones-contra-ataques-cuanticos_7073095_0.html",
-      "fecha": "14-12-2026 21:21"
-    },
-    {
-      "titulo": "Llega la nueva app Salud de Apple con iOS 27.3",
-      "resumen": "iOS 27.3 estrena la app Salud rediseñada, con pestaña Insights con resúmenes de Apple Intelligence y pestaña Longevidad con «Edad de salud» a partir del Apple Watch. Permite pruebas físicas con la cámara del iPhone (flexibilidad, fuerza, equilibrio y VO2 máx) y cribados en unos 2.000 centros de Quest Diagnostics en EE. UU. por 119 dólares. Safari añade pestañas verticales, y las funciones Audio Intelligence del Apple Watch se retrasan.",
+      "titulo": "Francia multa a Meta con 275 millones de euros por vetar a una empresa de verificación publicitaria",
+      "resumen": "La Autorité de la concurrence francesa considera que Meta abusó de su posición dominante en la publicidad online al rechazar varias veces a Adloox (hoy P39) en su programa de verificación de anuncios, lo que fue fatal para el negocio de esa empresa. La multa es de 275 millones de euros, unos 295 millones de dólares. Se suma a la orden del Reino Unido de abrir WhatsApp a agentes de IA de terceros y a la multa de 887 millones de dólares de Italia en noviembre.",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
-      "fecha": "14-12-2026 20:00"
+      "enlace": "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/",
+      "fecha": "15-12-2026 12:49"
     },
     {
-      "titulo": "ClickHouse levanta 500 millones de dólares con una valoración de 25.000 millones",
-      "resumen": "La ronda Serie E, liderada por Goldman Sachs Alternatives, eleva la valoración desde los 15.000 millones de enero. La empresa de bases de datos para agentes de IA tenía en mayo unos ingresos anualizados de 250 millones y ya supera los 5.000 clientes, entre ellos Cisco, Meta, Tesla y Visa. Tras la ronda de enero adquirió Langfuse, plataforma de observabilidad de LLM.",
+      "titulo": "Cloudflare lanza «Everywhere» para ejecutar su plataforma en centros de datos propios y firma un contrato de 8.600 millones",
+      "resumen": "Cloudflare ofrecerá sus Workers y Durable Objects en nubes privadas o centros de datos locales, solo para «empresas y entidades soberanas seleccionadas», con el argumento de que no hay CPU suficientes para dar a miles de millones de agentes de IA su propia máquina virtual. Sus servidores de 13.ª generación llevan un EPYC Turin de 192 núcleos y 768 GB de RAM, y un equipo similar costaría unos 110.000 dólares. La empresa también anunció un acuerdo de 8.600 millones con una empresa estadounidense de IA, con 7.900 millones en infraestructura de CPU.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+      "fecha": "15-12-2026 04:44"
+    },
+    {
+      "titulo": "La UE aprueba la conducción asistida de Tesla, que llegará a España cuando la Comisión publique la decisión",
+      "resumen": "Los estados miembros han votado a favor de extender la homologación del sistema Tesla Assisted Driving (el FSD supervisado, rebautizado en Europa) a toda la Unión. Hasta ahora estaba desplegado en una docena de países, como Países Bajos, Italia o Finlandia. El despliegue empezará cuando la Comisión Europea publique la aprobación, y la suscripción costará 99 euros al mes.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-marcas-modelos/tesla-ue-aprobada-conduccion-asistida/",
+      "fecha": "15-12-2026 12:38"
+    },
+    {
+      "titulo": "Shine Fusion capta más de 300 millones con una vía poco ortodoxa hacia la fusión nuclear",
+      "resumen": "Shine ha cerrado una Serie F con 187 millones en capital y 130 millones en deuda, con Fidelity, Deerfield y Baillie Gifford entre los inversores. En lugar de una demostración de central, construye máquinas de fusión que producen isótopos médicos como el molibdeno-99 por un 80 % menos que los métodos actuales. El dinero, junto a un préstamo de 263 millones del Departamento de Energía, servirá para terminar su planta Chrysalis, con seis dispositivos en la primera fase.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-      "fecha": "14-12-2026 20:20"
+      "enlace": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+      "fecha": "15-12-2026 12:00"
+    },
+    {
+      "titulo": "Microsoft confirma que Windows exigirá firmware UEFI desde enero de 2027 y dejará atrás la BIOS heredada",
+      "resumen": "Según el blog de Windows Insider, las nuevas compilaciones dejarán de arrancar en equipos con BIOS heredada, incluidas las máquinas virtuales Hyper-V de generación 1. Quienes ya tengan Windows 11 en esos equipos podrán seguir usándolo con actualizaciones de seguridad, pero no podrán pasar a la versión 27H2 prevista para finales de 2027. Microsoft recomienda revisar la configuración de arranque.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/adios-las-bios-heredadas-windows-microsoft-confirma-que-firmware-uefi-sera-obligatorio-desde-2027_7073516_0.html",
+      "fecha": "15-12-2026 10:59"
+    },
+    {
+      "titulo": "Amazon reserva al menos 70 lanzamientos en el Terran R de Relativity Space, un cohete que nunca ha volado",
+      "resumen": "Con el New Glenn y el Vulcan en tierra tras sus fallos, Amazon Leo cierra con Relativity 28 lanzamientos para 2028, con opción hasta 70. El Terran R mide 86,6 metros, lleva 23.500 kg a órbita baja con recuperación y debería debutar en 2027. Amazon necesita cumplir con la FCC los 3.232 satélites en 2029 y quiere depender menos de SpaceX, que lanzará 24 satélites de Leo el 19 de diciembre.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/espacio/amazon-se-asegura-al-70-lanzamientos-cohete-que-no-ha-volado-nunca",
+      "fecha": "15-12-2026 14:57"
+    },
+    {
+      "titulo": "Logran ejecutar Arch Linux con KDE Plasma en una Nintendo Switch 2 sin tocar su sistema original",
+      "resumen": "El proyecto NX2Linux (v0.5.1 beta) usa un videojuego comercial como Mario Kart World como plataforma de lanzamiento y carga Arch Linux ARM con kernel 6.18 y KDE Plasma 6.8.4 como biblioteca dentro del juego, sin alterar el firmware. Con Civilization VII solo hay terminal Bash por falta de memoria. Crea una unidad virtual de 8 GiB en la microSD y aprovecha la conexión de la consola.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/gaming/logran-ejecutar-linux-una-nintendo-switch-2-sin-eliminar-sistema-original-consola_7073517_0.html",
+      "fecha": "15-12-2026 11:50"
     }
   ],
   "titulares": [
     {
-      "titulo": "Kodiak lanza rutas diarias de carga sin conductor en Texas",
+      "titulo": "Insta360 Toast, un marco de fotos de tinta electrónica en color del tamaño de un bolsillo",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "La EPA se prepara para eliminar 30 años de registros medioambientales",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-      "fecha": "14-12-2026"
+      "titulo": "Microsoft vuelve a parchear en caliente un parche en caliente",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Apple retrasa Siri Recap y Live Rewind en los Apple Watch más nuevos",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
-      "fecha": "14-12-2026"
-    },
-    {
-      "titulo": "Una ley de seguridad infantil haría de usar cifrado un riesgo legal para las empresas",
+      "titulo": "Cuánta energía haría falta para hacer realidad el centro de datos espacial de Elon Musk",
       "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "La policía explica por qué buscó en miles de cámaras Flock: «Porque sí»",
-      "fuente": "404 Media",
-      "enlace": "https://www.404media.co/just-because-cops-explain-why-they-searched-thousands-of-flock-cameras/",
-      "fecha": "14-12-2026"
-    },
-    {
-      "titulo": "El incierto cumplimiento de Apple con las sanciones a Rusia golpea a desarrolladores que se fueron del país",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-      "fecha": "14-12-2026"
-    },
-    {
-      "titulo": "El próximo vuelo de Starship apagará los motores principales un segundo antes",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "fecha": "14-12-2026"
-    },
-    {
-      "titulo": "Investigadores señalan a un proveedor estadounidense como fuente de los 0-day del spyware Predator",
+      "titulo": "La soberanía satelital gana terreno mientras los compradores europeos buscan control local",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "El alivio en el precio de la memoria podría llegar a principios de 2027",
+      "titulo": "AJ Bell admite que un intruso accedió a información de cuentas de clientes",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Windows Server 2016 y Win 10 LTSC 2021 llegan a su fin de soporte el próximo mes",
+      "titulo": "El nuevo kit de migración de máquinas virtuales de Red Hat apunta al Hyper-V de Microsoft",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Disney+ incluirá pronto vídeos de TikTok de fans y creadores",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
-      "fecha": "14-12-2026"
-    },
-    {
-      "titulo": "Meta quería un «ejército de contratistas» para escanear libros",
-      "fuente": "404 Media",
-      "enlace": "https://www.404media.co/meta-project-vellum/",
-      "fecha": "14-12-2026"
-    },
-    {
-      "titulo": "España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red",
+      "titulo": "Uno de los lagos más altos del mundo está desapareciendo. El problema no es que llueva menos, sino que el 93% de su agua se evapora",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/espana-quiere-que-sus-plantas-solares-ayuden-a-evitar-otro-apagon-paso-acabar-sobrecoste-electrico-casi-800-millones-euros",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/uno-lagos-altos-mundo-esta-desapareciendo-problema-no-que-llueva-sino-que-93-su-agua-se-evapora",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Ahora tienes que pagar para jugar al Solitario de Windows sin ver anuncios",
+      "titulo": "Cinco ideas para regalar estas Navidades por menos de 50 euros",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/software/solitario-de-windows-anuncios-suscripcion/",
-      "fecha": "14-12-2026"
+      "enlace": "https://hipertextual.com/ofertas-descuentos/regalar-menos-50-euros/",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Movistar mejora gratis tu fibra a 2 Gbps, pero la velocidad depende de dónde vives",
+      "titulo": "Regala UGREEN esta Navidad: tecnología que nos acompaña en los mejores momentos en familia",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-mejora-fibra-2-gbps-velocidad/",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/marcas/regala-ugreen-navidad-tecnologia/",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Sergio Llorente, electricista: \"Tu tele de 5.000 eurazos se jo** en dos días y la garantía no lo cubre; si no haces POP, eso es lo que puede pasar\"",
+      "titulo": "Ya está disponible iOS 27.3 y tu iPhone está a punto de cambiar para siempre: estas son todas las novedades",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/sergio-llorente-electricista-tu-tele-5-000-eurazos-se-jo-dos-dias-garantia-no-cubre-si-no-haces-pop-eso-es-que-puede-pasar_7073098_0.html",
-      "fecha": "14-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/moviles/ya-esta-disponible-ios-27-3-tu-iphone-esta-punto-cambiar-para-siempre-estas-son-todas-las-novedades_7073507_0.html",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Hay gente obsesionándose en redes con un cubo de plástico de 19 litros: \"Olvídate de la singularidad, tenemos cubo nuevo\"",
+      "titulo": "Muchas devoluciones del Black Friday van a parar al outlet de MediaMarkt con rebajas top en consolas, móviles, Mac Mini y más",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/hay-gente-obsesionandose-redes-cubo-plastico-19-litros-olvidate-singularidad-tenemos-cubo-nuevo",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.xataka.com/seleccion/muchas-devoluciones-black-friday-van-a-parar-al-outlet-mediamarkt-rebajas-top-consolas-moviles-mac-mini",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Robo masivo de tarjetas en España: hasta 3 millones de clientes afectados tras comprar en el Black Friday",
+      "titulo": "La Séptima no despide a Alba Carrillo, pero ahora tiene un problema: los espectadores se cansan de la política",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/seguridad/robo-tarjetas-redsys-black-friday/",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/streaming-tv/septima-alba-carrillo-cansancio-politica/",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Salva Orellana, electricista, sobre el peligro de dañar tu móvil al enchufarlo: \"Solo si utilizas algunos de estos cargadores, no debes preocuparte\"",
+      "titulo": "Linus Torvalds, creador de Linux, vuelve a perder la paciencia con los desarrolladores : \"No hay ninguna ventaja en ser tontos y aceptar basura que no es realista\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/salva-orellana-electricista-sobre-peligro-danar-tu-movil-enchufarlo-solo-si-utilizas-algunos-estos-cargadores-no-debes-preocuparte_7073093_0.html",
-      "fecha": "14-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-creador-linux-vuelve-perder-paciencia-con-los-desarrolladores-no-hay-ninguna-ventaja-ser-tontos-aceptar-basura-que-no-es-realista_7073518_0.html",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Stallone, sobre por qué 'Rocky' y 'El Padrino' no podrían hacerse hoy: \"Los jóvenes ahora tienen una cultura totalmente distinta\"",
+      "titulo": "Manuela Carmena, sobre el problema de la vivienda: “Franco construyó muchas casas y respetó mucho los alquileres”",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/cine-y-tv/stallone-que-rocky-padrino-no-podrian-hacerse-hoy-jovenes-ahora-tienen-cultura-totalmente-distinta",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.xataka.com/magnet/manuela-carmena-problema-vivienda-franco-construyo-muchas-casas-respeto-mucho-alquileres",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "He comparado Starlink con mi fibra para Navidad y el resultado es claro: “No es para ti”",
+      "titulo": "Vodafone mejora sus tarifas móviles con más GB en roaming antes de acabar 2026",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/redes/starlink-frente-fibra-latencia-subida-estabilidad/",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-mejora-roaming-tarifas-moviles/",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Héctor Martín, el hacker español que liberó Wii, Kinect, llevó Linux a la PS4 y consiguió sacar de sus casillas a Linus Torvalds: \"Quizás el problema seas tú\"",
+      "titulo": "¿Eres cliente de DIGI? Enhorabuena, tienes nuevos beneficios adicionales gratis y una nueva rebaja de tarifas sin hacer nada",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/hector-martin-hacker-espanol-que-libero-wii-kinect-llevo-linux-ps4-consiguio-sacar-sus-casillas-linus-torvalds-quizas-problema-seas-tu_7073097_0.html",
-      "fecha": "14-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/moviles/eres-cliente-digi-enhorabuena-tienes-nuevos-beneficios-adicionales-gratis-una-nueva-rebaja-tarifas-sin-hacer-nada_7073504_0.html",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "La compañía española iLovePDF sufre una brecha de seguridad que ha podido comprometer datos personales de usuarios",
+      "titulo": "En Barcelona han llevado las peleas clandestinas de animales a otro nivel: ahora también las organizan con peces de acuario",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.xataka.com/magnet/desmantelada-organizacion-peleas-clandestinas-peces-luchadores-barcelona",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Digi tiene una ventaja al instalar la fibra en tu casa: “El técnico debe asesoraros sobre cuál es la mejor ubicación”",
+      "titulo": "Si compraste por Internet en Black Friday, comprueba esto: así puedes saber si han robado los datos de tu tarjeta tras el hackeo a Redsys",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/digi-instalacion-fibra-mejor-ubicacion-router/",
-      "fecha": "14-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/seguridad/redsys-comprobar-tarjeta-robada-black-friday/",
+      "fecha": "15-12-2026"
     },
     {
-      "titulo": "Linus Torvalds, desarrollador y creador de Linux: \"Ya casi no leo código, ya no soy programador, soy un líder de desarrollo\"",
+      "titulo": "ZTE Nubia Neo 5 GT Special Edition, un smartphone para gamers con refrigeración líquida activa",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-desarrollador-creador-linux-ya-casi-no-leo-codigo-ya-no-soy-programador-soy-un-lider-desarrollo_7073094_0.html",
-      "fecha": "14-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/moviles/zte-nubia-neo-5-special-edition-un-smartphone-para-gamers-con-refrigeracion-liquida-activa_7073502_0.html",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Tales de Mileto: \"Lo más difícil es conocerse a uno mismo; lo más fácil, dar consejos a otros\"",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/tales-mileto-dificil-conocerse-a-uno-facil-dar-consejos-a-otros",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "No vas a poder desactivar Muse de tu WhatsApp, pero todavía tienes una posibilidad para proteger la privacidad de tu smartphone",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/whatsapp/desactivar-muse-whatsapp-privacidad/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "UDIT y Movistar KOI se unen para conectar la industria del gaming y los eSports con las aulas",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/gaming/udit-movistar-koi-se-unen-para-conectar-industria-gaming-los-esports-con-las-aulas_7073544_0.html",
+      "fecha": "15-12-2026"
     }
   ]
 }
