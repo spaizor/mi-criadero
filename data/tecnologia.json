@@ -1,195 +1,213 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "15-12-2026 15:11",
+  "actualizado": "16-12-2026 03:11",
   "destacadas": [
     {
-      "titulo": "Indra desconecta la plataforma de pagos Nuek tras un ciberataque, horas después del caso Redsys",
-      "resumen": "Nuek, la empresa de pagos de Minsait (filial de Indra), apagó de forma preventiva parte de sus servidores tras un incidente de seguridad que afectó a varios clientes, entre ellos Getnet (Banco Santander) y entidades latinoamericanas como Falabella o Rappi. Parte de la plataforma ya está restablecida y espera tener todos los servicios de pago recuperados a lo largo del día. La compañía asegura que no hay evidencia de accesos no autorizados ni robo de datos, aunque la investigación sigue abierta.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/indra-ha-tenido-que-desconectar-su-plataforma-pagos-ciberataque-ha-puesto-jaque-a-nuek",
-      "fecha": "15-12-2026 13:21"
-    },
-    {
-      "titulo": "Francia multa a Meta con 275 millones de euros por vetar a una empresa de verificación publicitaria",
-      "resumen": "La Autorité de la concurrence francesa considera que Meta abusó de su posición dominante en la publicidad online al rechazar varias veces a Adloox (hoy P39) en su programa de verificación de anuncios, lo que fue fatal para el negocio de esa empresa. La multa es de 275 millones de euros, unos 295 millones de dólares. Se suma a la orden del Reino Unido de abrir WhatsApp a agentes de IA de terceros y a la multa de 887 millones de dólares de Italia en noviembre.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/",
-      "fecha": "15-12-2026 12:49"
-    },
-    {
-      "titulo": "Cloudflare lanza «Everywhere» para ejecutar su plataforma en centros de datos propios y firma un contrato de 8.600 millones",
-      "resumen": "Cloudflare ofrecerá sus Workers y Durable Objects en nubes privadas o centros de datos locales, solo para «empresas y entidades soberanas seleccionadas», con el argumento de que no hay CPU suficientes para dar a miles de millones de agentes de IA su propia máquina virtual. Sus servidores de 13.ª generación llevan un EPYC Turin de 192 núcleos y 768 GB de RAM, y un equipo similar costaría unos 110.000 dólares. La empresa también anunció un acuerdo de 8.600 millones con una empresa estadounidense de IA, con 7.900 millones en infraestructura de CPU.",
+      "titulo": "Explotan un fallo crítico de VMware vCenter para secuestrar el directorio SSO y robar la clave de firma SAML",
+      "resumen": "Un atacante asistido por IA explotó el CVE-2026-123903 (CVSS 9,8), un salto de autenticación en el servicio de directorio de vCenter, apenas cinco días después de que Broadcom lo corrigiera. Con una conexión LDAP secuestrada creó un administrador falso llamado «Service Monitor», volcó en 69 segundos un directorio de más de 1.500 entradas y robó la clave privada de firma SAML. La CISA lo ha añadido a su catálogo de vulnerabilidades explotadas, con plazo hasta el viernes para parchear.",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
-      "fecha": "15-12-2026 04:44"
+      "enlace": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "fecha": "15-12-2026 23:21"
     },
     {
-      "titulo": "La UE aprueba la conducción asistida de Tesla, que llegará a España cuando la Comisión publique la decisión",
-      "resumen": "Los estados miembros han votado a favor de extender la homologación del sistema Tesla Assisted Driving (el FSD supervisado, rebautizado en Europa) a toda la Unión. Hasta ahora estaba desplegado en una docena de países, como Países Bajos, Italia o Finlandia. El despliegue empezará cuando la Comisión Europea publique la aprobación, y la suscripción costará 99 euros al mes.",
+      "titulo": "Un investigador renuncia a su recompensa y publica un 0-day de escape del sandbox de iOS",
+      "resumen": "Un investigador que firma como lostfnm ha publicado en GitHub la cadena «hotd0g», que permite a una app maliciosa salir de su sandbox y leer o escribir en los contenedores de otras apps. Combina una falta de comprobación de permisos en siriactionsd, la validación deficiente de marcadores de archivo y un fallo de path traversal en PhotosFileProvider. Asegura que Apple tenía el informe desde el 24 de julio y que sigue sin corregirse en iOS 27.3.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+      "fecha": "15-12-2026 22:58"
+    },
+    {
+      "titulo": "Hackean a LaLiga y acceden a los datos de sus aficionados",
+      "resumen": "LaLiga detectó el 18 de noviembre un acceso no autorizado y avisó por correo a los afectados casi un mes después. Confirma que se vieron afectados el ID de usuario y el correo, y posiblemente alias, nombre, teléfono y país si el usuario los facilitó. Dice que no se tocaron contraseñas ni datos bancarios, y que ha avisado a la AEPD y denunciado ante la Policía Nacional.",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-marcas-modelos/tesla-ue-aprobada-conduccion-asistida/",
-      "fecha": "15-12-2026 12:38"
+      "enlace": "https://www.adslzone.net/noticias/seguridad/hackean-laliga-robo-datos-aficionados/",
+      "fecha": "15-12-2026 15:49"
     },
     {
-      "titulo": "Shine Fusion capta más de 300 millones con una vía poco ortodoxa hacia la fusión nuclear",
-      "resumen": "Shine ha cerrado una Serie F con 187 millones en capital y 130 millones en deuda, con Fidelity, Deerfield y Baillie Gifford entre los inversores. En lugar de una demostración de central, construye máquinas de fusión que producen isótopos médicos como el molibdeno-99 por un 80 % menos que los métodos actuales. El dinero, junto a un préstamo de 263 millones del Departamento de Energía, servirá para terminar su planta Chrysalis, con seis dispositivos en la primera fase.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
-      "fecha": "15-12-2026 12:00"
-    },
-    {
-      "titulo": "Microsoft confirma que Windows exigirá firmware UEFI desde enero de 2027 y dejará atrás la BIOS heredada",
-      "resumen": "Según el blog de Windows Insider, las nuevas compilaciones dejarán de arrancar en equipos con BIOS heredada, incluidas las máquinas virtuales Hyper-V de generación 1. Quienes ya tengan Windows 11 en esos equipos podrán seguir usándolo con actualizaciones de seguridad, pero no podrán pasar a la versión 27H2 prevista para finales de 2027. Microsoft recomienda revisar la configuración de arranque.",
+      "titulo": "La Guardia Civil gasta 2,5 millones en un sistema para acceder remotamente a móviles Android e iPhone",
+      "resumen": "El BOE recoge la compra a la empresa madrileña Fortier Europe, única oferente por tener la distribución exclusiva, sin concurso público. Es un sistema de registro remoto que opera mediante software instalado en el móvil investigado. Se desconoce el nombre del programa, su compatibilidad y si lee WhatsApp o Signal. La Ley de Enjuiciamiento Criminal lo limita a delitos concretos, con un mes inicial ampliable a tres por orden judicial.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/adios-las-bios-heredadas-windows-microsoft-confirma-que-firmware-uefi-sera-obligatorio-desde-2027_7073516_0.html",
-      "fecha": "15-12-2026 10:59"
+      "enlace": "https://computerhoy.20minutos.es/moviles/guardia-civil-gasta-2-5-millones-euros-un-sistema-que-permite-acceder-remotamente-moviles-android-iphone_7073656_0.html",
+      "fecha": "15-12-2026 18:35"
     },
     {
-      "titulo": "Amazon reserva al menos 70 lanzamientos en el Terran R de Relativity Space, un cohete que nunca ha volado",
-      "resumen": "Con el New Glenn y el Vulcan en tierra tras sus fallos, Amazon Leo cierra con Relativity 28 lanzamientos para 2028, con opción hasta 70. El Terran R mide 86,6 metros, lleva 23.500 kg a órbita baja con recuperación y debería debutar en 2027. Amazon necesita cumplir con la FCC los 3.232 satélites en 2029 y quiere depender menos de SpaceX, que lanzará 24 satélites de Leo el 19 de diciembre.",
+      "titulo": "Un juez obliga a Proton VPN a acatar los bloqueos de LaLiga aunque «puedan contener errores»",
+      "resumen": "Un juzgado de Córdoba exige a Proton cumplir ya el bloqueo de las URL que indiquen LaLiga y Telefónica Audiovisual Digital, al dar por hecho que sus medidas técnicas estaban listas desde el 16 de noviembre. El propio juez admite que las listas incluyen webs ajenas al fútbol, como logos de DAZN o banderas. Proton lo califica de «resolución kafkiana», dice que invierte la carga de la prueba y anuncia que recurrirá.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/amazon-se-asegura-al-70-lanzamientos-cohete-que-no-ha-volado-nunca",
-      "fecha": "15-12-2026 14:57"
+      "enlace": "https://www.xataka.com/legislacion-y-derechos/proton-vpn-recurre-a-justicia-bloqueos-laliga-juez-le-responde-que-acate-puedan-contener-errores",
+      "fecha": "15-12-2026 18:22"
     },
     {
-      "titulo": "Logran ejecutar Arch Linux con KDE Plasma en una Nintendo Switch 2 sin tocar su sistema original",
-      "resumen": "El proyecto NX2Linux (v0.5.1 beta) usa un videojuego comercial como Mario Kart World como plataforma de lanzamiento y carga Arch Linux ARM con kernel 6.18 y KDE Plasma 6.8.4 como biblioteca dentro del juego, sin alterar el firmware. Con Civilization VII solo hay terminal Bash por falta de memoria. Crea una unidad virtual de 8 GiB en la microSD y aprovecha la conexión de la consola.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/gaming/logran-ejecutar-linux-una-nintendo-switch-2-sin-eliminar-sistema-original-consola_7073517_0.html",
-      "fecha": "15-12-2026 11:50"
+      "titulo": "LG presenta su Micro RGB de cuatro colores para el CES 2027, con un televisor de 116 pulgadas",
+      "resumen": "El LG Quad Color Micro RGB AI añade LEDs cian a los rojos, verdes y azules de la retroiluminación y promete cubrir hasta el 130 % del espacio BT.2020. Usa el procesador Alpha 11 AI y admite hasta 180 Hz. LG lo mostrará en el CES de enero. No hay precio, pero el primer Micro RGB de la marca costó 5.000 dólares en preventa.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
+      "fecha": "16-12-2026 02:00"
+    },
+    {
+      "titulo": "Apple permite a los desarrolladores ofrecer suscripciones grupales en el App Store",
+      "resumen": "Las compras grupales permiten pagar varios puestos de la suscripción de una app en una sola compra: quien paga ocupa el primer puesto e invita a otros con su cuenta de Apple. Cada grupo admite hasta 100 personas y los puestos son reasignables. La función, presentada en la WWDC de junio, llega activada por defecto en App Store Connect. Apple también estrena «App Replacement» para migrar usuarios a otra app.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+      "fecha": "15-12-2026 17:07"
+    },
+    {
+      "titulo": "Bluesky prueba por fin un botón de editar publicaciones",
+      "resumen": "La función está en beta y se activa en Ajustes > Funciones beta. Da cinco minutos para corregir el texto de una publicación tras enviarla; no se pueden cambiar imágenes ni vídeo, pero sí el texto alternativo. El historial de ediciones es público, las publicaciones editadas llevan la marca «Edited» y las citas avisan de que el original se editó después.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+      "fecha": "15-12-2026 20:15"
     }
   ],
   "titulares": [
     {
-      "titulo": "Insta360 Toast, un marco de fotos de tinta electrónica en color del tamaño de un bolsillo",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+      "titulo": "Tres antiguos inversores de Sequoia levantan 335 millones para apostar por 20 fundadores indios",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Halter, la empresa de collares inteligentes para vacas, se valora ya en 5.300 millones",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "La FDA aprueba un análisis de sangre sin probar para varios cánceres y los expertos desconfían",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Motorola presentará un móvil plegable el 6 de enero en el CES 2027",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Microsoft vuelve a parchear en caliente un parche en caliente",
+      "titulo": "Spotify amplía sus audiolibros con un complemento de 30 horas y un catálogo de escucha ilimitada",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Sequoia levanta un nuevo fondo enorme solo para Stripe mientras la empresa no da señales de salir a bolsa",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Los movimientos de un MacBook captados por sensores permiten a investigadores registrar pulsaciones de teclado",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
+      "enlace": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Cuánta energía haría falta para hacer realidad el centro de datos espacial de Elon Musk",
+      "titulo": "Mailbird pide a los usuarios de Windows reinstalar el sistema tras hallar malware en sus descargas oficiales",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Windows 11 da problemas con el TPM tras la actualización de noviembre",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Science Corp. desarrolla un implante cerebral «vivo»",
       "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+      "enlace": "https://www.wired.com/story/science-corp-living-brain-implant/",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "La soberanía satelital gana terreno mientras los compradores europeos buscan control local",
+      "titulo": "Ladrones de datos apuntan a los pedidos navideños de comida de Sainsbury's",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
+      "enlace": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "AJ Bell admite que un intruso accedió a información de cuentas de clientes",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+      "titulo": "MetLife confirma una filtración de datos tras el ciberataque de noviembre",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "El nuevo kit de migración de máquinas virtuales de Red Hat apunta al Hyper-V de Microsoft",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
-      "fecha": "15-12-2026"
-    },
-    {
-      "titulo": "Uno de los lagos más altos del mundo está desapareciendo. El problema no es que llueva menos, sino que el 93% de su agua se evapora",
+      "titulo": "La CNMC lanza su comparador de tarifas eléctricas para móviles: así puedes saber si estás pagando de más por la luz y el gas",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/uno-lagos-altos-mundo-esta-desapareciendo-problema-no-que-llueva-sino-que-93-su-agua-se-evapora",
+      "enlace": "https://www.xataka.com/energia/cnmc-lanza-su-comparador-tarifas-electricas-para-moviles-asi-puedes-saber-estas-pagando-luz-gas",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Cinco ideas para regalar estas Navidades por menos de 50 euros",
+      "titulo": "Tras años de espera, NVIDIA estaría preparando un nuevo Shield TV",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/ofertas-descuentos/regalar-menos-50-euros/",
+      "enlace": "https://hipertextual.com/tecnologia/nuevo-nvidia-shield-tv-en-camino-tras-anos-espera/",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Regala UGREEN esta Navidad: tecnología que nos acompaña en los mejores momentos en familia",
+      "titulo": "O2 tiene un truco para comprobar si puedes tener la fibra de 2 Gbps en casa",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/marcas/regala-ugreen-navidad-tecnologia/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/o2-comprobar-cobertura-fibra-2-gbps/",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Ya está disponible iOS 27.3 y tu iPhone está a punto de cambiar para siempre: estas son todas las novedades",
+      "titulo": "Marta Barrio, experta en ciberseguridad y hacking: \"Así puedes saber si tu WiFi es hackeable o no; es como dejar las llaves puestas\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/ya-esta-disponible-ios-27-3-tu-iphone-esta-punto-cambiar-para-siempre-estas-son-todas-las-novedades_7073507_0.html",
+      "enlace": "https://computerhoy.20minutos.es/dispositivos/marta-barrio-experta-ciberseguridad-hacking-asi-puedes-saber-si-tu-wifi-es-hackeable-no-es-como-dejar-las-llaves-puestas_7073655_0.html",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Muchas devoluciones del Black Friday van a parar al outlet de MediaMarkt con rebajas top en consolas, móviles, Mac Mini y más",
+      "titulo": "El Ayuntamiento de Sevilla la lía y filtra los datos de usuarios de la empresa de aguas en un correo masivo",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seleccion/muchas-devoluciones-black-friday-van-a-parar-al-outlet-mediamarkt-rebajas-top-consolas-moviles-mac-mini",
+      "enlace": "https://www.xataka.com/magnet/ayuntamiento-sevilla-lia-filtra-datos-usuarios-empresa-aguas-correo-masivo",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "La Séptima no despide a Alba Carrillo, pero ahora tiene un problema: los espectadores se cansan de la política",
+      "titulo": "Ojo, tu próximo teléfono podría tener RAM y almacenamiento de segunda mano",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/mobile/mas-moviles-usaran-ram-de-segunda-mano-en-2027/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Tener la caja de fibra de Digi en tu edificio no garantiza que puedas contratar su Fibra SMART, y hay una razón que lo explica",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/streaming-tv/septima-alba-carrillo-cansancio-politica/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-caja-edificio-fibra-smart-cobertura/",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Linus Torvalds, creador de Linux, vuelve a perder la paciencia con los desarrolladores : \"No hay ninguna ventaja en ser tontos y aceptar basura que no es realista\"",
+      "titulo": "Karmela Padavic-Callaghan, experta en física: \"Las computadoras cuánticas están ahora más cerca que nunca de ser útiles... y peligrosas\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-creador-linux-vuelve-perder-paciencia-con-los-desarrolladores-no-hay-ninguna-ventaja-ser-tontos-aceptar-basura-que-no-es-realista_7073518_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/karmela-padavic-callaghan-experta-fisica-las-computadoras-cuanticas-estan-ahora-mas-cerca-que-nunca-ser-utiles-peligrosas_7073639_0.html",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Manuela Carmena, sobre el problema de la vivienda: “Franco construyó muchas casas y respetó mucho los alquileres”",
+      "titulo": "Europa lleva poniendo pájaros y otros animales en sus monedas desde que el tiempo es tiempo",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/manuela-carmena-problema-vivienda-franco-construyo-muchas-casas-respeto-mucho-alquileres",
+      "enlace": "https://www.xataka.com/magnet/europa-ha-apostado-pajaros-para-decorar-sus-nuevos-billetes-realidad-llevamos-varios-milenios-haciendolo",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Vodafone mejora sus tarifas móviles con más GB en roaming antes de acabar 2026",
+      "titulo": "Un juez español obliga a Proton VPN a bloquear miles de webs a petición de LaLiga incluso si hay páginas inocentes de por medio",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-mejora-roaming-tarifas-moviles/",
+      "enlace": "https://www.adslzone.net/noticias/internet/juez-obliga-proton-vpn-bloquear-webs-laliga/",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "¿Eres cliente de DIGI? Enhorabuena, tienes nuevos beneficios adicionales gratis y una nueva rebaja de tarifas sin hacer nada",
+      "titulo": "Un fallo de seguridad está poniendo en jaque a miles de servidores: la amenaza de Windows sigue creciendo",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/eres-cliente-digi-enhorabuena-tienes-nuevos-beneficios-adicionales-gratis-una-nueva-rebaja-tarifas-sin-hacer-nada_7073504_0.html",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/un-fallo-seguridad-esta-poniendo-jaque-miles-servidores-amenaza-windows-sigue-creciendo_7073520_0.html",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "En Barcelona han llevado las peleas clandestinas de animales a otro nivel: ahora también las organizan con peces de acuario",
+      "titulo": "Mi banco acaba de confirmar que mi tarjeta es una de las afectadas en el ciberataque a Redsys. Esto es lo que me han contado",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/desmantelada-organizacion-peleas-clandestinas-peces-luchadores-barcelona",
+      "enlace": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Si compraste por Internet en Black Friday, comprueba esto: así puedes saber si han robado los datos de tu tarjeta tras el hackeo a Redsys",
+      "titulo": "Una nueva app de música aterriza en Android Auto y cambia la forma en la que podrás reproducir música desde el coche",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/seguridad/redsys-comprobar-tarjeta-robada-black-friday/",
-      "fecha": "15-12-2026"
-    },
-    {
-      "titulo": "ZTE Nubia Neo 5 GT Special Edition, un smartphone para gamers con refrigeración líquida activa",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/zte-nubia-neo-5-special-edition-un-smartphone-para-gamers-con-refrigeracion-liquida-activa_7073502_0.html",
-      "fecha": "15-12-2026"
-    },
-    {
-      "titulo": "Tales de Mileto: \"Lo más difícil es conocerse a uno mismo; lo más fácil, dar consejos a otros\"",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/tales-mileto-dificil-conocerse-a-uno-facil-dar-consejos-a-otros",
-      "fecha": "15-12-2026"
-    },
-    {
-      "titulo": "No vas a poder desactivar Muse de tu WhatsApp, pero todavía tienes una posibilidad para proteger la privacidad de tu smartphone",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/whatsapp/desactivar-muse-whatsapp-privacidad/",
-      "fecha": "15-12-2026"
-    },
-    {
-      "titulo": "UDIT y Movistar KOI se unen para conectar la industria del gaming y los eSports con las aulas",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/gaming/udit-movistar-koi-se-unen-para-conectar-industria-gaming-los-esports-con-las-aulas_7073544_0.html",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/folder-beat-android-auto-musica-carpetas/",
       "fecha": "15-12-2026"
     }
   ]
