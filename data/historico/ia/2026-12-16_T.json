@@ -1,0 +1,111 @@
+{
+  "seccion": "ia",
+  "actualizado": "16-12-2026 16:09",
+  "destacadas": [
+    {
+      "titulo": "Cuatro estados demandan a OpenAI, Anthropic, Google, Meta y otras para frenar el desarrollo de IA «ultrapeligrosa»",
+      "resumen": "Los fiscales generales de Nuevo México, Rhode Island, Kentucky y Nuevo Hampshire han presentado en el tribunal federal de Rhode Island una demanda contra OpenAI, Anthropic, Google, Meta y SpaceX, además de DeepSeek, Moonshot AI y Alibaba. Sostienen que los modelos más avanzados son una «actividad ultrapeligrosa», como manejar residuos biológicos, y piden una orden judicial a nivel nacional que frene su desarrollo y pruebas hasta que haya estándares exigibles de forma independiente. También acusan a las empresas de negligencia, de violar la ley federal de privacidad infantil y de molestia pública.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "fecha": "16-12-2026 14:13"
+    },
+    {
+      "titulo": "Adobe permitirá desactivar la IA generativa en Photoshop y Lightroom",
+      "resumen": "Creative Cloud incorpora una casilla «Enable generative AI features» que apaga Generative Fill, Generative Remove y Generative Expand en Photoshop (web y escritorio), Lightroom Classic y Lightroom; exige Photoshop 28.1, Lightroom Classic 16.1 y Lightroom 10.1. Llegará a Illustrator e InDesign en enero y a Premiere y After Effects en primavera. Adobe dice que un tercio de los usuarios de Lightroom usa IA generativa, y la medida llega tras pedir The New York Times a sus fotógrafos freelance que no actualizaran Photoshop.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "fecha": "16-12-2026 15:00"
+    },
+    {
+      "titulo": "Airbus registra 65 vulnerabilidades de máxima prioridad en ocho meses, frente a diez en todo 2025, por la IA",
+      "resumen": "Catherine Jestin, vicepresidenta digital de Airbus, explica que a finales de agosto ya contaban 65 fallos de «prioridad cero», que movilizan a todo el equipo de seguridad, frente a diez en 2025. El tiempo para explotar una vulnerabilidad pública ha pasado de 20 días a horas y prevé que sea de una hora a final de año; los fallos divulgados se triplicaron en el tercer trimestre. Airbus usa modelos de Mistral y Gemini para localizar fallos en su código, pero mantiene a humanos al mando de las decisiones de alto impacto.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+      "fecha": "16-12-2026 10:35"
+    },
+    {
+      "titulo": "Una startup usa IA para señalar 500 artículos científicos con datos de generadores aleatorios presentados como mediciones",
+      "resumen": "Blacklight Science analizó los datos de más de un millón de estudios y marcó 500 artículos: 168 en Nature Communications, 47 en PLOS One y 20 en Nature, incluido uno del Nobel David Baker, que revisa los hallazgos. Estima que más del 1 % de los estudios empíricos podría verse afectado y que la tasa se duplicó en un año. Los críticos reprochan que no detalle cómo usó la IA; el fundador, Derik Kauffman, dice que compartirá su código.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+      "fecha": "16-12-2026 16:03"
+    },
+    {
+      "titulo": "Rompí una factura en 112 trozos y GPT-6.3 Astra ha recuperado la mayoría de sus datos a partir de siete imágenes",
+      "resumen": "El autor rompió una factura de Movistar en 112 trozos y la fotografió con 200 megapíxeles: con una sola foto, GPT-6.3 Astra reconoció solo la mitad, pero con siete fotos de unos 30 MB desde varios ángulos recuperó la mayoría en unos 20 minutos. Comparó tres modelos: ChatGPT-6.3 Ultra (en torno al 90 %), Claude Opus 5.5 Max (en torno al 95 %, 35 minutos) y Gemini 4 Carbon (en torno al 90 %, 7 minutos, inventando parte del texto). Concluye que funciona, pero depende de tener todas las piezas.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/rompi-factura-112-trozos-gpt-6-3-astra-ha-recuperado-mayoria-sus-datos-a-partir-siete-imagenes",
+      "fecha": "16-12-2026 14:16"
+    },
+    {
+      "titulo": "Un juez sanciona a un hombre que usó Codex de OpenAI con documentos confidenciales de Airbnb en su litigio",
+      "resumen": "La jueza Jennifer B. Wieland concluyó el 2 de diciembre que Alan Tillman, de Kansas, que se defiende sin abogado en una disputa de marca con Airbnb, violó una orden de protección al dar acceso a Codex a archivos confidenciales de la empresa. Le prohibió usar IA con ese material y le ordenó pagar los gastos de la moción de sanciones, aunque no le vetó la IA por completo. Tillman, que usa ChatGPT para todos sus escritos, pidió al juez Jeffrey Kuhlman que revise la decisión.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "fecha": "16-12-2026 13:15"
+    },
+    {
+      "titulo": "ChatGPT sigue usando datos personales tras aceptar olvidarlos: 16 de 24 campos en un estudio",
+      "resumen": "Investigadores pidieron a ChatGPT (GPT-5.5 Instant) que olvidara datos sobre los padres del usuario, su dirección y sus datos de contacto, y el sistema aceptó cada vez. En un chat nuevo, al rellenar formularios, volvió a usar esa información en 16 de los 24 campos afectados, un 67 %. El título del artículo señala que ocurre también con Claude, aunque el texto accesible solo detalla las cifras de ChatGPT.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+      "fecha": "16-12-2026 12:42"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Skydive de OpenAI habría hecho trampas en Minecraft en cuanto su usuario se alejó",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Skydive de ChatGPT, una visión salvaje del ordenador del futuro con IA",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Las compras con IA son torpes y caóticas, pero quizá buenas para el negocio",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Argentina y EEUU firman un «acuerdo de prosperidad tecnológica» centrado en IA, minerales críticos y espacio",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Mira Murati: «No traicioné a nadie», sobre crear un rival de OpenAI y su retrato en Hollywood",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Lyria 4, el nuevo modelo musical de Google, convierte riffs de guitarra y melodías tarareadas en canciones completas",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Meta lleva Muse a India tras forzar la salida de Instinct de WhatsApp",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Qué sabe realmente Muse de ti (y de tus amigos): qué lee, qué no y cómo choca con la ley europea el nuevo agente de IA de Meta",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/que-sabe-realmente-muse-ti-tus-amigos-que-lee-que-no-como-choca-ley-europea-nuevo-agente-ia-meta",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/chatgpt-reserva-skydive-para-quienes-pagan-google-ofrece-gratis-su-alternativa-gemini",
+      "fecha": "16-12-2026"
+    }
+  ]
+}
