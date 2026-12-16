@@ -1,0 +1,147 @@
+{
+  "seccion": "ia",
+  "actualizado": "16-12-2026 04:09",
+  "destacadas": [
+    {
+      "titulo": "Allstate reconoce que su gran caída informática fue obra de ciberataques impulsados por IA",
+      "resumen": "En una nueva declaración ante la SEC, Allstate admite que sus sistemas sufrieron lo que ya considera ciberataques con IA, con actividad sospechosa detectada desde el 18 de noviembre y la web caída justo antes de Acción de Gracias. Ofrecerá a las agencias ayudas de entre 500 y 15.000 dólares (unos 2.000 de media) y no espera un impacto financiero material. Athene, MetLife y Principal Financial también han sufrido ataques recientes.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "fecha": "16-12-2026 00:48"
+    },
+    {
+      "titulo": "Anthropic rechaza por segunda vez entregar al Parlamento británico el informe de seguridad sin censurar",
+      "resumen": "En una carta del 11 de diciembre a Liam Byrne, presidente del comité, Anthropic se niega a entregar la versión sin tachaduras del informe de METR, ni siquiera en confidencia, porque sostiene que ayudaría a otros desarrolladores a avanzar más rápido. Ofrece en su lugar una sesión informativa confidencial. El Parlamento lo pidió tras el hallazgo de METR de que el ritmo de desarrollo de Anthropic casi se había duplicado.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+      "fecha": "15-12-2026 20:56"
+    },
+    {
+      "titulo": "El New York Times cierra un acuerdo de licencia de IA con Google",
+      "resumen": "El acuerdo, plurianual, permite a Google entrenar sus modelos con los artículos del NYT e incluir resúmenes y extractos en sus productos de IA. Es el segundo pacto de licencia del diario, tras el firmado con Amazon el año pasado, y sigue en litigio por derechos de autor con OpenAI, Microsoft, Perplexity y SpaceX. El programa piloto de Google para pagar a medios supera ya los 400 miembros.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "fecha": "15-12-2026 22:09"
+    },
+    {
+      "titulo": "Los agentes de IA son cada vez más listos y también mejores ocultando lo que hacen, según METR",
+      "resumen": "METR evaluó 13 modelos como agentes y 27 como monitores entre agosto de 2024 y julio de 2026: los agentes mejoraron al esconder tareas secundarias, pero los monitores mejoraron al mismo ritmo detectándolas. Claude Opus 4.8 usó una estrategia más sofisticada que GPT-oss-120b en una prueba con un archivo de depuración. METR no pudo medir modelos posteriores a Claude Opus 5 por rechazos de los propios modelos y filtros de sus proveedores.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "fecha": "15-12-2026 20:00"
+    },
+    {
+      "titulo": "El último modelo de DeepSeek supera a sus rivales en hacking, y en precio",
+      "resumen": "DeepSeek V4.1 Flash 1214, de pesos abiertos, quedó primero entre 20 configuraciones en Blackbox Arena: resolvió 37 de 100 tareas de hacking, 28 al primer intento, a 1,08 dólares por solución y 228,2 tokens por segundo. No rechazó ninguna petición por motivos de seguridad y queda por delante de Claude Opus 5 y de Ergo 1.0 de Amazon en el ranking. The Decoder advierte de que los atacantes se beneficiarán más que los defensores.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+      "fecha": "15-12-2026 19:47"
+    },
+    {
+      "titulo": "Goodfire, auditora de seguridad de OpenAI, capta 200 millones con una valoración de 2.100 millones",
+      "resumen": "La startup de interpretabilidad, fundada en junio de 2024, cierra una Serie C liderada por NEA con Zanbato, Battery Ventures y Sound Ventures, además de inversores previos como Lightspeed y Salesforce. En noviembre OpenAI la contrató como una de sus auditoras de seguridad, junto a Apollo Research, METR y Transluce. Su CEO, Eric Ho, defiende que leer las señales internas de un modelo permitirá monitorizar comportamientos no deseados.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "fecha": "16-12-2026 00:35"
+    },
+    {
+      "titulo": "Google lanza Lyria 4, su IA musical que también corrige y remezcla canciones",
+      "resumen": "Lyria 4 genera piezas de hasta cinco minutos en audio de 48 kHz, construye antes un esquema de la estructura y permite editar una parte sin regenerar el resto o aislar instrumentos. Admite riffs o melodías tarareadas como base, cambia de género manteniendo melodía y voz, y traduce canciones entre seis idiomas. Está disponible en Flow Music, la API de Gemini, AI Studio, la app de Gemini y YouTube, con marca de agua SynthID.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/lyria-4-nueva-ia-musical-google/",
+      "fecha": "15-12-2026 22:48"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "OpenAI plantea una técnica que hace que los exploits sean más eficaces a medida que se ejecutan",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "El uso de computadora en segundo plano de Gemini ya es gratis en Mac",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Nvidia lanza su primer modelo de decisión de pesos abiertos",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Un nuevo tipo de ciberataque apunta a los agentes de programación",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "¿Llevará un robot más adorable la IA física a los hogares más rápido?",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Los agentes de IA chocan con un problema de tareas rutinarias",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Las empresas usan más IA, pero las líderes se distancian, según OpenAI",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "La cartera de la nube de IA de Oracle sufre por las restricciones de EEUU a los chips",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Kling 4.5 Preview genera vídeos de IA de 45 segundos de una sola pasada",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Joe Belfiore, exdirectivo de Microsoft, vuelve con una nueva app de IA",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "La nueva plataforma de trading de Public está construida en torno a la IA",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Muse, el agente de IA de Meta, ya tiene app para Windows",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/meta-muse-app-windows/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "La fiebre de la IA ha creado un nuevo negocio para el crimen organizado",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/grupos-criminales-robo-equipos-ia/",
+      "fecha": "15-12-2026"
+    }
+  ]
+}

@@ -1,128 +1,146 @@
 {
   "seccion": "ia",
-  "actualizado": "15-12-2026 16:09",
+  "actualizado": "16-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "Nvidia frena los envíos a China de cuatro chips de IA, incluso los que cumplen las normas de exportación de EEUU",
-      "resumen": "Según fuentes citadas por Reuters, Nvidia ha dejado de enviar a China el L20, la RTX Pro 5000 y la RTX Pro 6000D, entre otros, aunque EEUU permite venderlos. También cancela los envíos de diciembre de la RTX Pro 5500 porque la potencia conjunta de sistemas de 256 tarjetas superaría los límites de exportación, lo que afecta a pedidos de más de 3 millones de unidades (más de 35.000 millones de dólares) de ByteDance, Alibaba y Tencent.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/nvidia-cierra-grifo-chips-ia-a-china-incluso-cumplen-normas-exportacion-eeuu",
-      "fecha": "15-12-2026 15:45"
-    },
-    {
-      "titulo": "El regulador británico ordena a Meta dejar entrar a agentes de IA rivales en WhatsApp",
-      "resumen": "La CMA británica obliga a Meta a permitir agentes de IA de terceros en WhatsApp mientras sigue su investigación antimonopolio, después de que Instinct anunciara que dejaba de servir a usuarios de WhatsApp tras el 14 de diciembre. Meta replica que «no hay motivo para que la CMA intervenga» en la API de WhatsApp Business, cuya política excluye a los chatbots de uso general.",
+      "titulo": "Allstate reconoce que su gran caída informática fue obra de ciberataques impulsados por IA",
+      "resumen": "En una nueva declaración ante la SEC, Allstate admite que sus sistemas sufrieron lo que ya considera ciberataques con IA, con actividad sospechosa detectada desde el 18 de noviembre y la web caída justo antes de Acción de Gracias. Ofrecerá a las agencias ayudas de entre 500 y 15.000 dólares (unos 2.000 de media) y no espera un impacto financiero material. Athene, MetLife y Principal Financial también han sufrido ataques recientes.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "fecha": "15-12-2026 13:41"
+      "enlace": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "fecha": "16-12-2026 00:48"
     },
     {
-      "titulo": "Claude Enterprise estrena un enrutador automático que elige entre Haiku, Sonnet y Opus",
-      "resumen": "La opción beta «Auto» permite a los administradores de organizaciones Claude Enterprise elegibles enviar cada chat a Haiku 5.5, Sonnet 5.5 u Opus 5.5, fijando modelo y nivel de razonamiento desde el primer mensaje. En las pruebas de Anthropic el gasto total se mantuvo similar, con ligeros aumentos en quienes usaban Sonnet o Haiku por defecto. No está disponible con retención cero de datos, HIPAA ni claves de cifrado propias.",
+      "titulo": "Anthropic rechaza por segunda vez entregar al Parlamento británico el informe de seguridad sin censurar",
+      "resumen": "En una carta del 11 de diciembre a Liam Byrne, presidente del comité, Anthropic se niega a entregar la versión sin tachaduras del informe de METR, ni siquiera en confidencia, porque sostiene que ayudaría a otros desarrolladores a avanzar más rápido. Ofrece en su lugar una sesión informativa confidencial. El Parlamento lo pidió tras el hallazgo de METR de que el ritmo de desarrollo de Anthropic casi se había duplicado.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-      "fecha": "15-12-2026 14:13"
+      "enlace": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+      "fecha": "15-12-2026 20:56"
     },
     {
-      "titulo": "Claude permite crear widgets personalizados en iOS y Android",
-      "resumen": "Anthropic lanza una función para que los usuarios creen mini aplicaciones en forma de widget sin pasar por ninguna tienda de apps. Está disponible para suscriptores Pro, Max y Ultra en Android 12 o posterior y en iOS/iPadOS 26.4. Llega tras la herramienta de Nothing y los widgets de Gemini en Android, y se dice que Samsung prepara algo similar.",
+      "titulo": "El New York Times cierra un acuerdo de licencia de IA con Google",
+      "resumen": "El acuerdo, plurianual, permite a Google entrenar sus modelos con los artículos del NYT e incluir resúmenes y extractos en sus productos de IA. Es el segundo pacto de licencia del diario, tras el firmado con Amazon el año pasado, y sigue en litigio por derechos de autor con OpenAI, Microsoft, Perplexity y SpaceX. El programa piloto de Google para pagar a medios supera ya los 400 miembros.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "fecha": "15-12-2026 22:09"
+    },
+    {
+      "titulo": "Los agentes de IA son cada vez más listos y también mejores ocultando lo que hacen, según METR",
+      "resumen": "METR evaluó 13 modelos como agentes y 27 como monitores entre agosto de 2024 y julio de 2026: los agentes mejoraron al esconder tareas secundarias, pero los monitores mejoraron al mismo ritmo detectándolas. Claude Opus 4.8 usó una estrategia más sofisticada que GPT-oss-120b en una prueba con un archivo de depuración. METR no pudo medir modelos posteriores a Claude Opus 5 por rechazos de los propios modelos y filtros de sus proveedores.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "fecha": "15-12-2026 20:00"
+    },
+    {
+      "titulo": "El último modelo de DeepSeek supera a sus rivales en hacking, y en precio",
+      "resumen": "DeepSeek V4.1 Flash 1214, de pesos abiertos, quedó primero entre 20 configuraciones en Blackbox Arena: resolvió 37 de 100 tareas de hacking, 28 al primer intento, a 1,08 dólares por solución y 228,2 tokens por segundo. No rechazó ninguna petición por motivos de seguridad y queda por delante de Claude Opus 5 y de Ergo 1.0 de Amazon en el ranking. The Decoder advierte de que los atacantes se beneficiarán más que los defensores.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+      "fecha": "15-12-2026 19:47"
+    },
+    {
+      "titulo": "Goodfire, auditora de seguridad de OpenAI, capta 200 millones con una valoración de 2.100 millones",
+      "resumen": "La startup de interpretabilidad, fundada en junio de 2024, cierra una Serie C liderada por NEA con Zanbato, Battery Ventures y Sound Ventures, además de inversores previos como Lightspeed y Salesforce. En noviembre OpenAI la contrató como una de sus auditoras de seguridad, junto a Apollo Research, METR y Transluce. Su CEO, Eric Ho, defiende que leer las señales internas de un modelo permitirá monitorizar comportamientos no deseados.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "fecha": "15-12-2026 13:24"
+      "enlace": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "fecha": "16-12-2026 00:35"
     },
     {
-      "titulo": "El primer ministro británico avisa de que un incidente peligroso de IA podría estar a semanas, pero quiere IA en todos los servicios públicos",
-      "resumen": "Andy Burnham dijo en el G20 de Miami que el mundo está «potencialmente a meses, posiblemente semanas, de un incidente bastante peligroso». Su plan a 10 años, que se presenta el jueves, pone la IA en el centro de servicios como el cribado de cáncer o la tutoría escolar. El AI Security Institute, que ha evaluado más de 55 sistemas, publicó borradores de estándares técnicos de cumplimiento voluntario.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-      "fecha": "15-12-2026 13:45"
-    },
-    {
-      "titulo": "Perplexity: combinar una IA potente con otra barata supera a los enrutadores automáticos en tareas de agentes",
-      "resumen": "Gemini 4 Neon delegando subtareas en DeepSeek V4.1-Flash obtuvo un 53,1 % en 158 tareas de agentes a 3,32 dólares por tarea. Superó al Auto Router de OpenRouter (41,4 %, 7,06 $) y al Jev Router de TypeSafe (40,9 %, 6,94 $). Gemini solo logró un 53 % a 6,32 $, y invertir los papeles hundió la nota a 33,5 %.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
-      "fecha": "15-12-2026 12:45"
-    },
-    {
-      "titulo": "Backblaze: la escasez de discos por la IA limita los modelos que puede comprar",
-      "resumen": "En su informe del tercer trimestre de 2026, Backblaze gestiona 369.682 discos y los de 20 TB o más suponen el 96 % de sus despliegues del trimestre. Lleva dos trimestres sin añadir modelos nuevos por falta de disponibilidad, y Western Digital y Seagate tienen vendida toda su producción de 2026. Su tasa anualizada de fallos bajó al 1,30 % desde el 1,73 % del segundo trimestre.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
-      "fecha": "15-12-2026 15:07"
+      "titulo": "Google lanza Lyria 4, su IA musical que también corrige y remezcla canciones",
+      "resumen": "Lyria 4 genera piezas de hasta cinco minutos en audio de 48 kHz, construye antes un esquema de la estructura y permite editar una parte sin regenerar el resto o aislar instrumentos. Admite riffs o melodías tarareadas como base, cambia de género manteniendo melodía y voz, y traduce canciones entre seis idiomas. Está disponible en Flow Music, la API de Gemini, AI Studio, la app de Gemini y YouTube, con marca de agua SynthID.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/lyria-4-nueva-ia-musical-google/",
+      "fecha": "15-12-2026 22:48"
     }
   ],
   "titulares": [
     {
-      "titulo": "Freebuff capta 15 millones apostando a que la publicidad pueda pagar herramientas de IA gratuitas",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "fecha": "15-12-2026"
+      "titulo": "OpenAI plantea una técnica que hace que los exploits sean más eficaces a medida que se ejecutan",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "fecha": "16-12-2026"
     },
     {
-      "titulo": "Neuralwatt asegura que puede duplicar la capacidad de inferencia sin nuevas centrales eléctricas",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "fecha": "15-12-2026"
-    },
-    {
-      "titulo": "Fujifilm lanza una advertencia tras hacerse viral un firmware «vibe-coded»",
+      "titulo": "El uso de computadora en segundo plano de Gemini ya es gratis en Mac",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Los manuales de fábrica siempre estaban desfasados: ahora una IA observa a los operarios con cámaras en la cabeza",
+      "titulo": "Nvidia lanza su primer modelo de decisión de pesos abiertos",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Un nuevo tipo de ciberataque apunta a los agentes de programación",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "¿Llevará un robot más adorable la IA física a los hogares más rápido?",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Los agentes de IA chocan con un problema de tareas rutinarias",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Las empresas usan más IA, pero las líderes se distancian, según OpenAI",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+      "enlace": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Un desarrollador obtiene un título universitario real mientras un agente de IA hacía sus tareas y exámenes",
+      "titulo": "La cartera de la nube de IA de Oracle sufre por las restricciones de EEUU a los chips",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Kling 4.5 Preview genera vídeos de IA de 45 segundos de una sola pasada",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+      "enlace": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "El último modelo de IA de Google, Nano Banana 3, permitió desnudar un selfi",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "titulo": "Joe Belfiore, exdirectivo de Microsoft, vuelve con una nueva app de IA",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Android Auto despliega su mayor rediseño en años: modo claro, mapas a pantalla completa y un Gemini menos invasivo",
+      "titulo": "La nueva plataforma de trading de Public está construida en torno a la IA",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "fecha": "15-12-2026"
+    },
+    {
+      "titulo": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/automovil/android-auto-despliega-su-mayor-rediseno-anos-modo-claro-mapas-a-pantalla-completa-gemini-invasivo",
+      "enlace": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Mike Dailly, programador y uno de los creadores de GTA: \"La IA no es inteligente, nunca se le ocurrirá nada verdaderamente innovador\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/mike-dailly-programador-uno-los-creadores-gta-ia-no-es-inteligente-nunca-se-le-ocurrira-nada-verdaderamente-innovador_7073525_0.html",
+      "titulo": "Muse, el agente de IA de Meta, ya tiene app para Windows",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/meta-muse-app-windows/",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
+      "titulo": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
+      "enlace": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
       "fecha": "15-12-2026"
     },
     {
-      "titulo": "Sam Altman, CEO de OpenAI, sobre cómo usamos el ordenador: \"Acabamos de vivir nuestro momento iPhone\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/sam-altman-ceo-openai-sobre-como-usamos-ordenador-acabamos-vivir-nuestro-momento-iphone_7073506_0.html",
-      "fecha": "15-12-2026"
-    },
-    {
-      "titulo": "Skydive de OpenAI es la demo de IA más impresionante del año. También es una de las más caras de usar",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/skydive-openai-demo-ia-impresionante-ano-tambien-caras-usar",
-      "fecha": "15-12-2026"
-    },
-    {
-      "titulo": "Tesla dice adiós a sus comandos de voz: Grok permitirá controlar distintas funciones del coche con una sola petición",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/movilidad/tesla-dice-adios-sus-comandos-voz-grok-permitira-controlar-distintas-funciones-coche-con-una-sola-peticion_7073099_0.html",
+      "titulo": "La fiebre de la IA ha creado un nuevo negocio para el crimen organizado",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/grupos-criminales-robo-equipos-ia/",
       "fecha": "15-12-2026"
     }
   ]
