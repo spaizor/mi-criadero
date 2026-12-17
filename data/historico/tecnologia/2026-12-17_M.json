@@ -1,0 +1,214 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "17-12-2026 03:06",
+  "destacadas": [
+    {
+      "titulo": "El Vision Pro «parece un producto muerto» para el propio personal de las tiendas de Apple",
+      "resumen": "Según Bloomberg, solo 3 de las 269 tiendas de Apple en EE. UU. permiten pedir online el Vision Pro (3.699 dólares) para recogerlo, y ni siquiera tendrán unidades hasta febrero. Apple habría dejado de desarrollar nuevo hardware para el visor y trasladado ingenieros a gafas inteligentes y Siri, mientras Meta vendió más de 7 millones de gafas Ray-Ban y Oakley el año pasado.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "fecha": "17-12-2026 02:25"
+    },
+    {
+      "titulo": "Un fallo crítico de FortiWeb de Fortinet ya está siendo explotado",
+      "resumen": "La vulnerabilidad CVE-2026-142383 (CVSS 9.8) es un path traversal sin autenticación en la interfaz web del WAF FortiWeb que permite ejecutar peticiones con privilegios de administrador. Fortinet la corrigió el 9 de diciembre, apareció una prueba de concepto pública hacia el 13 y Lava detectó explotación activa seis días después de la corrección. Se calculan unos 200 equipos expuestos a internet.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+      "fecha": "16-12-2026 19:26"
+    },
+    {
+      "titulo": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques a empresas españolas",
+      "resumen": "Aena detectó el 14 de diciembre un acceso no autorizado a repositorios documentales, entre ellos los de Aena Parking, con nombres, correos, teléfonos y matrículas, sin afectar a la operativa aeroportuaria. SEUR sufrió el 11 de diciembre un acceso a su plataforma SEUR Pro que pudo comprometer datos de contacto y envíos. Ambos casos se suman al ataque a Redsys, que pudo afectar a unas 500.000 tarjetas.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
+      "fecha": "16-12-2026 20:49"
+    },
+    {
+      "titulo": "Hackers norcoreanos robaron un récord de 7.400 millones de dólares en criptomonedas en 2026",
+      "resumen": "Según TRM Labs, Corea del Norte está detrás de más del 83 % de los robos de criptomonedas del año, frente al 63 % en 2025. El factor principal fue el robo de 6.360 millones de dólares a Binance, que investigadores y el FBI atribuyen al régimen. Los fondos servirían para financiar su programa nuclear.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "fecha": "16-12-2026 17:03"
+    },
+    {
+      "titulo": "Nvidia ya ha perdido el 50 % de su valor máximo, la mayor caída absoluta de capitalización de la historia",
+      "resumen": "La acción cayó desde los 239,24 dólares del 6 de octubre hasta un mínimo de 119, lo que reduce su capitalización de 5,8 a unos 2,9 billones de dólares. Jensen Huang dimitió como CEO el 12 de noviembre y volvió el 23 tras la caída y las presiones de Trump. Pesan además las investigaciones del Congreso, las dudas sobre la financiación de clientes como Oracle y la subida de tipos.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/nvidia-ha-perdido-50-su-valor-maximo-mayor-perdida-absoluta-capitalizacion-historia",
+      "fecha": "16-12-2026 18:01"
+    },
+    {
+      "titulo": "Recuperan en California chips de Nvidia robados por más de 200 millones de dólares",
+      "resumen": "El 9 de diciembre la policía de Ontario (California) detuvo un camión robado en fuga y arrestó al conductor, Amrinder Singh, de 25 años. La policía de Fontana y un grupo especial contra robos de carga arrestaron después a Partap Rana Bhanu, de 36, y recuperaron otro remolque en Palmdale. Sospechan de un «sofisticado sindicato criminal» y no han confirmado relación con el robo de unos 11,4 millones en Oakland en agosto.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+      "fecha": "16-12-2026 19:08"
+    },
+    {
+      "titulo": "El firmware de televisores LG sugiere ajustes para pasar los tests de RTINGS, no para mejorar el contenido real",
+      "resumen": "RTINGS halló en el firmware de un LG G6 código que detecta su patrón de prueba de judder, un cuadrado blanco sobre fondo negro, y solo corrige el movimiento en ese caso. Con contenido real de 25 fps el televisor volvía a mostrar judder, a diferencia de Samsung, que sí lo arregló. LG apunta a la actualización 43.22.38 del 1 de diciembre y niega que haya funciones solo para tests; también aparece RTINGS en el código de Hisense y TCL.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "fecha": "16-12-2026 20:46"
+    },
+    {
+      "titulo": "Elon Musk quiere convertir Starlink en un operador de telefonía móvil",
+      "resumen": "Según Bloomberg, Musk habría comprado licencias de espectro y cerrado un acuerdo con Qualcomm para la infraestructura 5G de Starlink Mobile, con despliegue desde 2027. El plan contempla más de 11.000 satélites con conexión directa a móviles, y ya preocupa a T-Mobile US y Verizon. Está por ver si llegará a España, donde compiten Movistar, Orange, Vodafone y DIGI.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/elon-musk-quiere-competir-con-movistar-digi-orange-vodafone-convirtiendo-starlink-un-operador-telefonia-movil_7074064_0.html",
+      "fecha": "16-12-2026 20:05"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Muse ya puede crear y editar vídeos más largos",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "HPE desplaza a VMware en el proveedor japonés de nube gestionada iNet",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Tesla inicia los trámites regulatorios para llevar su servicio de robotaxi a California",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "TSMC, Samsung y Micron cierran un año récord con enormes inversiones en EE. UU.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Undertext promete registrar si un trabajo lo hizo una persona o una IA",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Ribbit Capital busca 1.500 millones de dólares en tres nuevos fondos",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Alexa llega a la app de Amazon Photos",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Spotify ofrece 15 horas más de Audiobooks+ al mes con un nuevo complemento",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Fervo Energy recibe un préstamo de 4.800 millones del DOE para ampliar su planta geotérmica para Google",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Gimlet Labs ofrece GPU de Nvidia sobre los chips del tamaño de un plato de Cerebras para inferencia ultrarrápida",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "China afirma que Trump y Xi acordaron «cooperar» en chips",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "La conducción autónoma de Tesla en Europa es un brindis al sol",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/opinion/conduccion-autonoma-tesla-europa-brindis-al-sol",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "¿Apple deja morir el Vision Pro? Ya es casi imposible de conseguir en sus tiendas",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/apple/apple-vision-pro-escasa-disponibilidad-posible-final/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "De SEUR y Redsys a Aena: los españoles indefensos ante una oleada de ciberataques",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/seguridad/oleada-ciberataques-empresas-diciembre-2026/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "El curioso motivo por el que los códigos QR pueden seguir funcionando aunque una parte esté borrada",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/curioso-motivo-por-que-los-codigos-qr-pueden-seguir-funcionando-aunque-una-parte-este-borrada_7074241_0.html",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Unos bloquean, otros vigilan y otros renuevan: qué está haciendo cada banco en España con tu tarjeta tras el ciberataque a Redsys",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seguridad/unos-bloquean-otros-vigilan-otros-renuevan-que-esta-haciendo-cada-banco-espana-tu-tarjeta-ciberataque-a-redsys",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "El nuevo Motorola Razr Flex 27, al descubierto: se filtran sus principales características y el precio",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/mobile/motorola-razr-flex-27-filtradas-todas-sus-caracteristicas/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Juan José Ebenezer, mecánico, sobre usar etanol o aceite de girasol para pasar la ITV: «Te vas a ahorrar algo en los gases y te lo vas a gastar en averías»",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/juan-jose-ebenezer-truco-eliminar-gases-coche/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Galileo, el GPS europeo, cumple 10 años y millones de móviles lo utilizan cada día sin saberlo",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/galileo-gps-europeo-cumple-10-anos-millones-moviles-utilizan-cada-dia-sin-saberlo_7074228_0.html",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Han llegado a Action todas estas luces LED navideñas (desde 0,99 euros) a tiempo para rematar la decoración de casa antes de Nochebuena",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seleccion/han-llegado-a-action-todas-estas-luces-led-navidenas-0-99-euros-a-tiempo-para-rematar-decoracion-casa-antes-nochebuena",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Atento a tu mail: los bancos ya están mandando correos invitando a sus clientes a pedir duplicados de sus tarjetas tras el hackeo de Redsys",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/fintech/bancos-correo-duplicado-tarjeta-hackeo-redsys-santander/",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "¿Es posible eliminar el nuevo botón del Yeti en WhatsApp?",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/es-posible-eliminar-nuevo-boton-yeti-whatsapp_7074232_0.html",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Warren Buffet \"solo\" dejará 20 millones de dólares a sus hijos y 100.000 dólares a los trabajadores de Berkshire",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/1986-warren-buffett-dejo-pista-herencia-que-dejaria-a-sus-hijos-su-testamento-al-fin-ha-resuelto-misterio",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Vincenzo Schettin, físico y divulgador científico: \"El truco de la botella de agua en el radiador ayuda a calentar tu hogar y ahorrar dinero\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/vincenzo-schettin-fisico-divulgador-cientifico-truco-botella-agua-radiador-ayuda-calentar-tu-hogar-ahorrar-dinero_7074231_0.html",
+      "fecha": "16-12-2026"
+    },
+    {
+      "titulo": "Balay sube la capacidad de sus lavadoras-secadoras integrables hasta los 8/5 kg y suma vapor antiarrugas",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seleccion/balay-sube-capacidad-sus-lavadoras-secadoras-integrables-8-5-kg-suma-vapor-antiarrugas",
+      "fecha": "16-12-2026"
+    }
+  ]
+}
