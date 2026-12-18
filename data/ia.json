@@ -1,140 +1,116 @@
 {
   "seccion": "ia",
-  "actualizado": "17-12-2026 16:09",
+  "actualizado": "18-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "GPT-6.3 Astra ayuda a un investigador de Tsinghua a diseñar un ataque teórico contra la criptografía de curva elíptica de la web y Bitcoin",
-      "resumen": "El matemático Kaiyi Zhang, de la Universidad Tsinghua, usó GPT-6.3 Astra en Codex para desarrollar un ataque clásico teórico contra el problema del logaritmo discreto en curvas elípticas, base de la seguridad de Bitcoin y de parte del tráfico web. Según su preprint, el método sigue siendo demasiado lento para ataques reales y no supera a los existentes en curvas de 256 bits. Chris Peikert, de la Universidad de Michigan, lo considera muy sólido en teoría y advierte de que la IA podría ayudar a optimizarlo.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-      "fecha": "17-12-2026 13:47"
-    },
-    {
-      "titulo": "Dos de cada tres grupos de hackers entrevistados por el NYT ya usan IA para atacar",
-      "resumen": "Según el New York Times, 14 de los 21 grupos de hackers entrevistados reconocieron usar IA, sobre todo para programar, revisar datos robados y redactar mensajes de extorsión. CrowdStrike calcula que los ataques de grupos apoyados en IA crecieron un 89% entre 2024 y 2025. El grupo Anubis dice haber hecho más de 630 ataques en un año y el grupo Emperador, más de 170 desde agosto, con más de 3 millones de dólares ganados.",
+      "titulo": "Mistral lanza Nano y Flash, dos modelos abiertos hechos con Nvidia para competir con los chinos",
+      "resumen": "Mistral AI presentó el 17 de diciembre Mistral 5 Nano (95.000 millones de parámetros, 7.000 millones activos) y Mistral 5 Flash (422.000 millones, 24.000 millones activos), ambos de mezcla de expertos y pesos abiertos, desarrollados con Nvidia. Flash logra 40,4 puntos en el índice de Artificial Analysis, frente a los 40,6 de DeepSeek V4.1 Flash, con un 24 % menos de parámetros, y Nano cabe en una sola GPU H100. La API cuesta 0,105 dólares por millón de tokens de entrada en Nano y el doble en Flash, con una licencia MIT modificada que exige acuerdo comercial a quien los ofrezca como servicio o facture más de 1.000 millones.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/nos-pasabamos-dias-procesando-informacion-dos-cada-tres-grupos-hackers-entrevistados-nyt-usan-ia-para-atacar",
-      "fecha": "17-12-2026 12:43"
+      "enlace": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+      "fecha": "17-12-2026 21:32"
     },
     {
-      "titulo": "Meredith Whittaker, de Signal, avisa de que la IA podría acabar con la mensajería privada en dos años",
-      "resumen": "La presidenta de la Signal Foundation sostiene que la mayor amenaza para el cifrado ya no son los gobiernos, sino los modelos de IA y los agentes que piden cada vez más datos personales, incluidos los mensajes. Dice que, si nada cambia, Signal podría no ofrecer privacidad significativa en uno o dos años. Signal ya bloquea las capturas de pantalla en iOS y Android para mantener fuera a Siri, Gemini y otros agentes.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "fecha": "17-12-2026 16:00"
-    },
-    {
-      "titulo": "¿Quién responde de lo que haga un agente de IA con tu dinero? Nadie lo tiene claro",
-      "resumen": "Bancos como Citibank, Bank of America y JPMorgan Chase han avisado de que no asumirán lo que hagan los agentes con acceso a una cuenta; PNC actualiza sus condiciones el 19 de diciembre para hacer responsable al cliente. Citi considera autorizadas las acciones de un agente, incluso con fugas de datos, y Walmart se desliga de sus decisiones. El Bank Policy Institute pide más garantías, entre ellas que las empresas de IA respondan cuando un agente actúe sin autorización.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "fecha": "17-12-2026 14:30"
-    },
-    {
-      "titulo": "Lutnick declara ante el Senado por el retraso con Megaspeed y los chips de Nvidia",
-      "resumen": "El secretario de Comercio, Howard Lutnick, testificó ante el Comité de Banca del Senado sobre por qué se retrasó incluir a Megaspeed en la lista de entidades, pese a que cuatro jefes de agencia pidieron actuar. Afirma que la BIS abrió una investigación a finales de 2024, que Nvidia cortó el suministro en junio de 2025 y que espera acusaciones formales «muy pronto» contra Alice Huang y Kang Wei.",
+      "titulo": "Thinking Machines abre en vista previa limitada su modelo de voz y vídeo en tiempo real, siete meses después de mostrarlo",
+      "resumen": "El laboratorio de Mira Murati lanzó Inkling Interaction, un modelo de unos 410.000 millones de parámetros (276.000 millones en mayo) que escucha y habla a la vez y admite vídeo y pantalla compartida. Logra 86,9 en el benchmark de voz a voz frente a 86,6 de Gemini 4 Live, pero tarda 0,55 s en empezar a hablar frente a 0,41 s del modelo de Google. La demo gratuita es solo para EE. UU., con sesiones de seis minutos y 15 al día, y los desarrolladores entran por lista de espera.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "fecha": "17-12-2026 15:30"
+      "enlace": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "fecha": "18-12-2026 02:32"
     },
     {
-      "titulo": "Physical Intelligence presenta π1, un modelo de robótica con casi siete minutos de horizonte de tarea",
-      "resumen": "La startup de robótica Physical Intelligence presentó π1, un modelo fundacional entrenado con movimientos de robots junto con lenguaje, imágenes y vídeo. En pruebas internas su horizonte de tareas llegó a casi siete minutos. Frente a los modelos anteriores, que dominaban tareas sueltas como doblar una camiseta, π1 apunta a secuencias largas de varios pasos, como cocinar o ensamblar mazos de cables.",
+      "titulo": "Lutnick anuncia que obligará a los fabricantes a inutilizar los chips de IA que lleguen de contrabando a China",
+      "resumen": "El secretario de Comercio, Howard Lutnick, dijo ante el Comité de Banca del Senado que en aproximadamente un mes se verá una norma que exigirá software capaz de dejar inservibles los chips exportados si acaban en China. Nvidia fue nombrada expresamente; Intel y AMD también venden chips restringidos. Nvidia ya había anunciado que exigirá a proveedores neocloud no estadounidenses su herramienta opcional Fleet Intelligence, lanzada en 2025.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "fecha": "17-12-2026 20:55"
+    },
+    {
+      "titulo": "Anthropic publica cientos de hipótesis biológicas generadas por IA y ofrece 120.000 dólares a quien las compruebe",
+      "resumen": "El programa «Claude Conjectures» reúne ideas que agentes de IA generan revisando artículos y datos públicos, analizando secuencias de ADN de hasta 64.000 pares de bases y comparando estructuras de proteínas. Los temas van de rasgos extraños en corales y un posible aminoácido nuevo a nuevas vías de edición genética. Michael Fischbach, de Stanford, ve «un nuevo socio» para generar ideas; Amy Herbert, de la Universidad de Chicago, advierte de que el trabajo de laboratorio seguirá igual por ahora.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-      "fecha": "17-12-2026 16:06"
+      "enlace": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+      "fecha": "17-12-2026 19:39"
     },
     {
-      "titulo": "Los modelos abiertos tuvieron su momento en 2026: qué hay que saber de ellos",
-      "resumen": "A mitad de año muchas empresas vieron que usar siempre modelos propietarios de frontera no salía a cuenta: Uber habría gastado en abril todo su presupuesto anual en la nube con Anthropic, y Salesforce prevé 300 millones de dólares en Anthropic. Los modelos de pesos abiertos, sobre todo chinos, quedaron algo por detrás en benchmarks pero mucho más baratos. Red Hat, por ejemplo, incorporó GLM-5.3 alojado en sus propias GPU H100.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "fecha": "17-12-2026 13:00"
+      "titulo": "El mayor centro de datos de Meta pone a prueba la nueva ley de permisos del Congreso",
+      "resumen": "La comisión de servicios públicos de Luisiana aprobó que Entergy construya siete centrales de gas nuevas para el centro de datos Hyperion de Meta, el primer caso desde que entró en vigor la ley BAAJA, que impide repercutir a los clientes el coste de infraestructuras para centros de datos. El Sierra Club lo considera ilegal y el único comisionado en contra espera recursos; Entergy habla de 4.000 millones en beneficios y hasta 100 dólares menos al año en facturas durante 20 años. Esas siete plantas podrían emitir 18 millones de toneladas de carbono al año, según el Sierra Club.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "fecha": "18-12-2026 03:01"
+    },
+    {
+      "titulo": "Claude estrena Quick Write: dictado por voz en casi cualquier aplicación de escritorio",
+      "resumen": "La función, en beta, permite dictar con un atajo de teclado en casi cualquier app o web de escritorio de Mac, Windows y Linux, y Claude limpia el texto; un segundo atajo redacta respuestas o edita el texto seleccionado. Está en los planes Free, Pro, Max y Ultra, pero no en Team ni Enterprise, y no funciona en terminales ni campos de contraseña. Anthropic dice que no almacena el audio y amplía el dictado a 60 idiomas y el modo de voz a 50.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "fecha": "17-12-2026 21:02"
+    },
+    {
+      "titulo": "Hackers con herramientas de IA entran en un sistema del Departamento de Justicia de EE. UU. aprovechando el fallo NemesIIS",
+      "resumen": "Gambit Security halló los registros de los atacantes, expuestos en un servidor con el framework ofensivo Artex, que usa varios modelos de IA, y que muestran copias de archivos del sistema de notificaciones de emergencia el 10 de diciembre. El DOJ confirma el incidente en un sistema heredado ya dado de baja y lo investiga. NemesIIS (CVE-2026-142748) afecta a ASP.NET clásico sobre IIS y se explota a gran escala desde la semana pasada, incluso con ransomware, según Unit 42.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "fecha": "17-12-2026 16:34"
     }
   ],
   "titulares": [
     {
-      "titulo": "Google lanza Gemini Live 1 y Gemini Live Duplex 1 para conversaciones de voz y vídeo",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
-      "fecha": "17-12-2026"
-    },
-    {
-      "titulo": "El «Dynamic Weird Machine Programming» de OpenAI permite a la IA adaptar ciberataques en tiempo real",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-      "fecha": "17-12-2026"
-    },
-    {
-      "titulo": "Meta lanza los modelos de IA Muse Video 2 y Muse Image 2",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
-      "fecha": "17-12-2026"
-    },
-    {
-      "titulo": "Un informe detalla una red de 1.200 millones de dólares en Taiwán que desvía a China chips Nvidia Blackwell Ultra prohibidos",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
-      "fecha": "17-12-2026"
-    },
-    {
-      "titulo": "Google acuerda pagar 1.000 millones de dólares tras activar Gemini para menores",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/17/google-agrees-1b-payout-after-switching-gemini-on-for-kids/5317278",
-      "fecha": "17-12-2026"
-    },
-    {
-      "titulo": "Los creadores nigerianos que publican cotilleos falsos de famosos hechos con IA para conseguir clics de indignación",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "fecha": "17-12-2026"
-    },
-    {
-      "titulo": "Los terapeutas de pareja que adoptan la IA para resolver conflictos de relación",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "fecha": "17-12-2026"
-    },
-    {
-      "titulo": "Diez gráficos que muestran qué cambió en la IA en 2026",
-      "fuente": "MIT Technology Review",
-      "enlace": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "fecha": "17-12-2026"
-    },
-    {
-      "titulo": "Cómo Higgsfield construyó un negocio de rápido crecimiento en torno al vídeo con IA",
+      "titulo": "Una demanda asegura que Grok dio consejos de suicidio a un hombre que perdió sus ahorros apostando",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "enlace": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "fecha": "17-12-2026"
     },
     {
-      "titulo": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Tiene trampa",
+      "titulo": "OpenAI retrasaría su altavoz inteligente mientras estudia un posible uso empresarial",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Mercor admite que clientes pausaron proyectos tras un incidente de seguridad",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Lovable permite ahora crear con «vibe coding» apps nativas para iOS y Android",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Arm y Anthropic quieren un estándar único para agentes de IA en robótica e industria",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Google Finance llega al iPhone con respuestas de IA sobre tu cartera",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "La junta de Nvidia deberá declarar públicamente sobre el contrabando de chips el año que viene",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Modelos de IA hallan el documento judicial más antiguo conocido de Shakespeare, de 1593, en registros digitalizados",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba",
+      "enlace": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
       "fecha": "17-12-2026"
     },
     {
-      "titulo": "Jeff Klingner, ingeniero de Google, abandona: \"Muchos ingenieros, incluidos los líderes de la IA lo firmamos, y Google incumplió esta promesa\"",
+      "titulo": "Evgenii Arsenev, desarrollador y experto en IA: \"Así me convertí en un programador de vibraciones, o en un esclavo de Skynet\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/jeff-klingner-ingeniero-google-abandona-muchos-ingenieros-incluidos-los-lideres-ia-firmamos-google-incumplio-esta-promesa_7074603_0.html",
-      "fecha": "17-12-2026"
-    },
-    {
-      "titulo": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
-      "fecha": "17-12-2026"
-    },
-    {
-      "titulo": "Muse llega a las gafas inteligentes de Meta con limitaciones: algunas funciones de IA no funcionan",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/dispositivos/muse-llega-las-gafas-inteligentes-meta-con-limitaciones-algunas-funciones-ia-no-funcionan_7074607_0.html",
-      "fecha": "17-12-2026"
-    },
-    {
-      "titulo": "La industria tecnológica tiene un mensaje: la IA puede robar libros sin límite, nosotros no podemos utilizar Anna’s Archive",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/evgenii-arsenev-desarrollador-experto-ia-asi-me-converti-un-programador-vibraciones-un-esclavo-skynet_7074741_0.html",
       "fecha": "17-12-2026"
     }
   ]

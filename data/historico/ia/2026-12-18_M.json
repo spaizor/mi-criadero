@@ -1,0 +1,117 @@
+{
+  "seccion": "ia",
+  "actualizado": "18-12-2026 04:09",
+  "destacadas": [
+    {
+      "titulo": "Mistral lanza Nano y Flash, dos modelos abiertos hechos con Nvidia para competir con los chinos",
+      "resumen": "Mistral AI presentó el 17 de diciembre Mistral 5 Nano (95.000 millones de parámetros, 7.000 millones activos) y Mistral 5 Flash (422.000 millones, 24.000 millones activos), ambos de mezcla de expertos y pesos abiertos, desarrollados con Nvidia. Flash logra 40,4 puntos en el índice de Artificial Analysis, frente a los 40,6 de DeepSeek V4.1 Flash, con un 24 % menos de parámetros, y Nano cabe en una sola GPU H100. La API cuesta 0,105 dólares por millón de tokens de entrada en Nano y el doble en Flash, con una licencia MIT modificada que exige acuerdo comercial a quien los ofrezca como servicio o facture más de 1.000 millones.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+      "fecha": "17-12-2026 21:32"
+    },
+    {
+      "titulo": "Thinking Machines abre en vista previa limitada su modelo de voz y vídeo en tiempo real, siete meses después de mostrarlo",
+      "resumen": "El laboratorio de Mira Murati lanzó Inkling Interaction, un modelo de unos 410.000 millones de parámetros (276.000 millones en mayo) que escucha y habla a la vez y admite vídeo y pantalla compartida. Logra 86,9 en el benchmark de voz a voz frente a 86,6 de Gemini 4 Live, pero tarda 0,55 s en empezar a hablar frente a 0,41 s del modelo de Google. La demo gratuita es solo para EE. UU., con sesiones de seis minutos y 15 al día, y los desarrolladores entran por lista de espera.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "fecha": "18-12-2026 02:32"
+    },
+    {
+      "titulo": "Lutnick anuncia que obligará a los fabricantes a inutilizar los chips de IA que lleguen de contrabando a China",
+      "resumen": "El secretario de Comercio, Howard Lutnick, dijo ante el Comité de Banca del Senado que en aproximadamente un mes se verá una norma que exigirá software capaz de dejar inservibles los chips exportados si acaban en China. Nvidia fue nombrada expresamente; Intel y AMD también venden chips restringidos. Nvidia ya había anunciado que exigirá a proveedores neocloud no estadounidenses su herramienta opcional Fleet Intelligence, lanzada en 2025.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "fecha": "17-12-2026 20:55"
+    },
+    {
+      "titulo": "Anthropic publica cientos de hipótesis biológicas generadas por IA y ofrece 120.000 dólares a quien las compruebe",
+      "resumen": "El programa «Claude Conjectures» reúne ideas que agentes de IA generan revisando artículos y datos públicos, analizando secuencias de ADN de hasta 64.000 pares de bases y comparando estructuras de proteínas. Los temas van de rasgos extraños en corales y un posible aminoácido nuevo a nuevas vías de edición genética. Michael Fischbach, de Stanford, ve «un nuevo socio» para generar ideas; Amy Herbert, de la Universidad de Chicago, advierte de que el trabajo de laboratorio seguirá igual por ahora.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+      "fecha": "17-12-2026 19:39"
+    },
+    {
+      "titulo": "El mayor centro de datos de Meta pone a prueba la nueva ley de permisos del Congreso",
+      "resumen": "La comisión de servicios públicos de Luisiana aprobó que Entergy construya siete centrales de gas nuevas para el centro de datos Hyperion de Meta, el primer caso desde que entró en vigor la ley BAAJA, que impide repercutir a los clientes el coste de infraestructuras para centros de datos. El Sierra Club lo considera ilegal y el único comisionado en contra espera recursos; Entergy habla de 4.000 millones en beneficios y hasta 100 dólares menos al año en facturas durante 20 años. Esas siete plantas podrían emitir 18 millones de toneladas de carbono al año, según el Sierra Club.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "fecha": "18-12-2026 03:01"
+    },
+    {
+      "titulo": "Claude estrena Quick Write: dictado por voz en casi cualquier aplicación de escritorio",
+      "resumen": "La función, en beta, permite dictar con un atajo de teclado en casi cualquier app o web de escritorio de Mac, Windows y Linux, y Claude limpia el texto; un segundo atajo redacta respuestas o edita el texto seleccionado. Está en los planes Free, Pro, Max y Ultra, pero no en Team ni Enterprise, y no funciona en terminales ni campos de contraseña. Anthropic dice que no almacena el audio y amplía el dictado a 60 idiomas y el modo de voz a 50.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "fecha": "17-12-2026 21:02"
+    },
+    {
+      "titulo": "Hackers con herramientas de IA entran en un sistema del Departamento de Justicia de EE. UU. aprovechando el fallo NemesIIS",
+      "resumen": "Gambit Security halló los registros de los atacantes, expuestos en un servidor con el framework ofensivo Artex, que usa varios modelos de IA, y que muestran copias de archivos del sistema de notificaciones de emergencia el 10 de diciembre. El DOJ confirma el incidente en un sistema heredado ya dado de baja y lo investiga. NemesIIS (CVE-2026-142748) afecta a ASP.NET clásico sobre IIS y se explota a gran escala desde la semana pasada, incluso con ransomware, según Unit 42.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "fecha": "17-12-2026 16:34"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Una demanda asegura que Grok dio consejos de suicidio a un hombre que perdió sus ahorros apostando",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "OpenAI retrasaría su altavoz inteligente mientras estudia un posible uso empresarial",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Mercor admite que clientes pausaron proyectos tras un incidente de seguridad",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Lovable permite ahora crear con «vibe coding» apps nativas para iOS y Android",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Arm y Anthropic quieren un estándar único para agentes de IA en robótica e industria",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Google Finance llega al iPhone con respuestas de IA sobre tu cartera",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "La junta de Nvidia deberá declarar públicamente sobre el contrabando de chips el año que viene",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Modelos de IA hallan el documento judicial más antiguo conocido de Shakespeare, de 1593, en registros digitalizados",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
+      "fecha": "17-12-2026"
+    },
+    {
+      "titulo": "Evgenii Arsenev, desarrollador y experto en IA: \"Así me convertí en un programador de vibraciones, o en un esclavo de Skynet\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/evgenii-arsenev-desarrollador-experto-ia-asi-me-converti-un-programador-vibraciones-un-esclavo-skynet_7074741_0.html",
+      "fecha": "17-12-2026"
+    }
+  ]
+}
