@@ -3,6 +3,237 @@
   "mes": "2026-12",
   "noticias": [
     {
+      "titulo": "Un fallo de 10.0 en los cortafuegos ASA y FTD de Cisco ya se está explotando",
+      "fuente": "The Register",
+      "fecha": "18-12-2026 00:32",
+      "enlace": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Lutnick culpa a todos menos a sí mismo ante el Senado por el escándalo de los chips de Nvidia",
+      "fuente": "Wired",
+      "fecha": "17-12-2026 20:36",
+      "enlace": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Apple y Micron cierran un acuerdo de 8.500 millones para memoria fabricada en EE. UU.",
+      "fuente": "Ars Technica",
+      "fecha": "17-12-2026 20:51",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Oracle corrige un fallo crítico de 9.8 que llevaba 24 años en su base de datos",
+      "fuente": "The Register",
+      "fecha": "17-12-2026 18:35",
+      "enlace": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Hacienda reconoce consultas masivas no autorizadas de nombres a partir del NIF",
+      "fuente": "Xataka",
+      "fecha": "17-12-2026 19:11",
+      "enlace": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Un Tesla Cybercab sin pasajeros choca contra una barrera en Round Rock, Texas",
+      "fuente": "TechCrunch",
+      "fecha": "17-12-2026 23:55",
+      "enlace": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Los Googlebooks estrenan Apps Lab para ejecutar apps de Linux en ventanas propias",
+      "fuente": "The Verge",
+      "fecha": "17-12-2026 23:00",
+      "enlace": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Spotify te deja subir tu propia música y escucharla en cualquier dispositivo",
+      "fuente": "Hipertextual",
+      "fecha": "17-12-2026 19:35",
+      "enlace": "https://hipertextual.com/tecnologia/spotify-subir-musica-propia-escuchar-cualquier-dispositivo/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Australia aprueba un nuevo puerto espacial en el sur con buen acceso a órbitas deseables",
+      "fuente": "The Register",
+      "fecha": "18-12-2026",
+      "enlace": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Bing Wallpaper interfiere con el cuadro de buscador predeterminado de Chrome",
+      "fuente": "The Register",
+      "fecha": "18-12-2026",
+      "enlace": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Nueva York aprueba la Ley de Protección de Repartos que limitaría las entregas de terceros de Amazon",
+      "fuente": "The Verge",
+      "fecha": "18-12-2026",
+      "enlace": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Scout Motors fabricará un vehículo de Audi en EE. UU.",
+      "fuente": "Engadget",
+      "fecha": "18-12-2026",
+      "enlace": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Dreame se baja del CES 2027 entre señales de problemas financieros",
+      "fuente": "The Verge",
+      "fecha": "18-12-2026",
+      "enlace": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Netflix emitirá el Mundial en 2030 y 2034",
+      "fuente": "The Verge",
+      "fecha": "18-12-2026",
+      "enlace": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Inception se suma a la fiesta de hackeos de ARTEX",
+      "fuente": "The Register",
+      "fecha": "17-12-2026",
+      "enlace": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Google Finance llega al iPhone con una app propia",
+      "fuente": "TechCrunch",
+      "fecha": "17-12-2026",
+      "enlace": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "El operador de la red eléctrica de EE. UU. avisa de apagones rotativos el próximo verano por la demanda de los centros de datos",
+      "fuente": "The Register",
+      "fecha": "17-12-2026",
+      "enlace": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Pool presenta «Sign in with Photos» para dar a las apps un acceso más inteligente a tu carrete",
+      "fuente": "TechCrunch",
+      "fecha": "17-12-2026",
+      "enlace": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Readwise Books lanza su alternativa todo en uno a Kindle y Goodreads",
+      "fuente": "TechCrunch",
+      "fecha": "17-12-2026",
+      "enlace": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Primeras impresiones de la app de Xbox para PC de Microsoft, más rápida y ligera y basada en Rust",
+      "fuente": "Ars Technica",
+      "fecha": "17-12-2026",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "España acaba de dar tres años más a sus plantas de biomasa: la transición energética también necesita tiempo para llegar a la red",
+      "fuente": "Xataka",
+      "fecha": "17-12-2026",
+      "enlace": "https://www.xataka.com/energia/espana-acaba-dar-tres-anos-a-sus-plantas-biomasa-transicion-energetica-tambien-necesita-tiempo-para-llegar-a-red",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Sony no tiene prisa por lanzar la PS6: «A la PS5 le está yendo muy bien»",
+      "fuente": "Hipertextual",
+      "fecha": "17-12-2026",
+      "enlace": "https://hipertextual.com/videojuegos/sony-no-tiene-prisa-lanzar-ps6/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Si has contratado los 2 Gbps de O2 y recibes la mitad de subida, la operadora te lo soluciona",
+      "fuente": "ADSLZone",
+      "fecha": "17-12-2026",
+      "enlace": "https://www.adslzone.net/noticias/operadores/2-gbps-o2-mitad-velocidad-solucion/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Un nuevo hackeo a Booking pone en peligro tu DNI, tu pasaporte y hasta las fotos de tu cara",
+      "fuente": "ComputerHoy",
+      "fecha": "17-12-2026",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/un-nuevo-hackeo-booking-pone-peligro-tu-dni-tu-pasaporte-hasta-las-fotos-tu-cara_7074857_0.html",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Nueva Nintendo Switch 2 en camino: una edición limitada con diseño exclusivo que llega en marzo de 2027 y que ya puedes reservar",
+      "fuente": "Xataka",
+      "fecha": "17-12-2026",
+      "enlace": "https://www.xataka.com/consolas-portatiles/nueva-nintendo-switch-2-camino-edicion-limitada-diseno-top-que-llega-marzo-2027-que-puedes-reservar",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "No eres solo tú: un fallo en móviles Samsung Galaxy provoca cuelgues al instalar apps de la Play Store",
+      "fuente": "Hipertextual",
+      "fecha": "17-12-2026",
+      "enlace": "https://hipertextual.com/mobile/fallo-samsung-galaxy-instalar-apps-play-store/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Crean una app para Android Auto que lleva a tu coche las emisoras de radio de GTA VI",
+      "fuente": "ADSLZone",
+      "fecha": "17-12-2026",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/app-android-auto-emisoras-radio-gta-vi-gta-radio/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "DAZN adelanta la Navidad con todo el fútbol, la F1, las motos o el baloncento a precios mínimos históricos",
+      "fuente": "ComputerHoy",
+      "fecha": "17-12-2026",
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/dazn-adelanta-navidad-con-todo-futbol-f1-las-motos-baloncento-precios-minimos-historicos_7074740_0.html",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "John Ternus sabe arreglar casi cualquier hardware. El problema de las Vision Pro es que el hardware funciona perfectamente",
+      "fuente": "Xataka",
+      "fecha": "17-12-2026",
+      "enlace": "https://www.xataka.com/realidad-virtual-aumentada/john-ternus-sabe-arreglar-casi-cualquier-hardware-problema-vision-pro-que-hardware-funciona-perfectamente",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Digi no tiene ninguna promoción de Navidad, pero tiene una forma más fácil de conseguir 50 GB extra gratis",
+      "fuente": "ADSLZone",
+      "fecha": "17-12-2026",
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-50-gb-gratis-registrarse-mi-digi-navidad/",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Microsoft claudica: extiende la compatibilidad de Outlook clásico hasta 2035 y retira las actualizaciones forzadas",
+      "fuente": "ComputerHoy",
+      "fecha": "17-12-2026",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-claudica-extiende-compatibilidad-outlook-clasico-hasta-2035-retira-las-actualizaciones-forzadas_7074609_0.html",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "Tener un mayordomo siempre me ha parecido cosa de ricos. Ahora tengo tres en el móvil y dos me salen gratis",
+      "fuente": "Xataka",
+      "fecha": "17-12-2026",
+      "enlace": "https://www.xataka.com/robotica-e-ia/instinct-dots-muse-cara-a-cara-asi-agentes-ia-que-quieren-hacer-recados-ti",
+      "turno": "2026-12-18_M"
+    },
+    {
+      "titulo": "La Agencia Tributaria admite una brecha de seguridad que ha expuesto datos personales de los contribuyentes",
+      "fuente": "ADSLZone",
+      "fecha": "17-12-2026",
+      "enlace": "https://www.adslzone.net/noticias/seguridad/agencia-tributaria-consultas-masivas-no-autorizadas-nif-nombres/",
+      "turno": "2026-12-18_M"
+    },
+    {
       "titulo": "La Comisión Europea multa a TikTok con 1.910 millones de euros por su diseño adictivo",
       "fuente": "Xataka",
       "fecha": "17-12-2026 13:38",
