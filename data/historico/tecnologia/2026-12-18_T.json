@@ -1,0 +1,214 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "18-12-2026 15:06",
+  "destacadas": [
+    {
+      "titulo": "VMware corrige tres fallos críticos que permiten ejecutar código en el host desde una máquina virtual",
+      "resumen": "VMware ha publicado parches para tres vulnerabilidades con puntuación 9,3: CVE-2026-149556, un escape de VM en el dispositivo SVGA de ESX, Workstation y Fusion que solo afecta a máquinas con gráficos 3D activados, y otras dos (CVE-2026-149557 y CVE-2026-149558) exclusivas de Workstation y Fusion. Si no se puede parchear, la mitigación es desactivar los gráficos 3D, lo que obliga a reiniciar cada VM. Además corrige un fallo de Kubernetes con puntuación 9,9 en varios productos como vSphere y Cloud Foundation.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+      "fecha": "18-12-2026 07:11"
+    },
+    {
+      "titulo": "Micron avisa de que la memoria seguirá encareciéndose y ya tiene vendida la HBM del próximo año",
+      "resumen": "Micron ingresó 63.600 millones de dólares en el primer trimestre fiscal de 2027, un 366 % más que un año antes, con un beneficio neto de 47.200 millones. Su CEO, Sanjay Mehrotra, prevé que el suministro de DRAM será aún más escaso en 2027 y que la NAND seguirá igual de limitada. Los contratos estratégicos cubren el 80 % de la producción y cerca de la mitad de la de 2028. Aun así, las acciones cayeron un 7 % tras el cierre por el menor crecimiento previsto y la debilidad de la memoria para móviles.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+      "fecha": "18-12-2026 06:24"
+    },
+    {
+      "titulo": "Block pagará más de 964 millones de dólares por permitir que Cash App fuera una «vía rápida para el dinero sucio»",
+      "resumen": "El Departamento de Justicia de EE. UU. acusa a Block de no mantener un programa eficaz contra el blanqueo entre noviembre de 2019 y marzo de 2023, y la empresa acepta pagar más de 964 millones de dólares con un acuerdo de enjuiciamiento diferido de tres años. Según los documentos, se retiraron controles para no frenar el crecimiento: en 2020, 269.431 cuentas usaron solo 2.305 números de la Seguridad Social. Block deberá informar cada año al DOJ y tendrá un consultor independiente.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/",
+      "fecha": "18-12-2026 07:11"
+    },
+    {
+      "titulo": "Orange supera los 6 Gbps en 6 GHz en una prueba pionera de 6G en Sevilla",
+      "resumen": "Orange ha logrado en La Cartuja (Sevilla) más de 6 Gbps agregados en la banda de 6 GHz con tecnología 5G Advanced, con picos superiores a 3,2 Gbps usando 200 MHz de espectro. Es la primera vez en Europa que se usan equipos de características comerciales diseñados para esa banda. Las antenas llevan ocho veces más elementos, pasan de 64 a 256 cadenas de transmisión y admiten hasta 400 MHz contiguos.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/telecomunicaciones/orange-se-ha-empenado-acelerar-llegada-6g-a-espana-primer-paso-ha-dado-sevilla",
+      "fecha": "18-12-2026 13:31"
+    },
+    {
+      "titulo": "Microsoft avisa de un error en Windows 11 que bloquea las actualizaciones y puede obligar a reinstalar el sistema",
+      "resumen": "Una actualización opcional de octubre (KB5127936) deja a medias su instalación y bloquea las de seguridad desde diciembre, con descargas que pueden fallar al llegar al 99 % y el error 0x800f081f. Microsoft indica que Windows Update debería iniciar una reparación automática y, si no, que se use «Reparar problemas con Windows Update» en Configuración > Sistema > Recuperación, que reinstala la versión actual. Promete un parche más estable en una futura actualización.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-alerta-un-error-las-actualizaciones-windows-11-que-podria-obligarte-reinstalar-todo-sistema-operativo-por-completo_7075129_0.html",
+      "fecha": "18-12-2026 12:55"
+    },
+    {
+      "titulo": "Tres equipos logran superconductividad cerca de la temperatura ambiente con un hidruro de lantano y escandio",
+      "resumen": "Un grupo del Max Planck y dos de la Universidad de Jilin han publicado en Nature, el 16 de diciembre, tres trabajos sobre un hidruro de lantano y escandio que superconduce a unos −6 °C (Max Planck) y −3 °C (Jilin), la temperatura más alta observada. Hace falta una presión superior a 2 millones de atmósferas. Tras las retractaciones de 2020 y 2023 y el fiasco del LK-99, la replicación por triplicado da más peso al resultado, aunque quedan discrepancias sobre la geometría de los cristales.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/investigacion/decada-fraudes-mayor-avance-superconductividad-anos-llega-triplicado-estamos-a-pocos-grados-santo-grial-fisica",
+      "fecha": "18-12-2026 11:35"
+    },
+    {
+      "titulo": "TP-Link cambia su nombre corporativo a Arqorem en EE. UU. por el veto a los routers extranjeros",
+      "resumen": "TP-Link Systems, con sede en Irvine (California), pasa a llamarse Arqorem para distanciarse de la china TP-Link Technologies, de la que se separó en 2024. La empresa reafirma una inversión de 1.000 millones de dólares en I+D en EE. UU. y fabricación local con Key Tronic. La marca TP-Link seguirá en los routers, igual que Tapo, Omada y Aginet.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "fecha": "18-12-2026 12:55"
+    },
+    {
+      "titulo": "Rivian apuesta por el lidar para recortar la ventaja de Tesla en conducción autónoma",
+      "resumen": "En su evento de IA y autonomía del 9 de diciembre, Rivian prometió su asistente supervisado Point to Point para mediados de 2027 y un robotaxi D2 con Uber en 2028. Añadirá lidar a los R2 en 2027, con un coste de «unos pocos cientos de dólares» por unidad. Tesla, por su parte, supera el millón de suscriptores de FSD y unos 1.400 robotaxis en ocho ciudades. El CEO RJ Scaringe admite que no puede ganar a Tesla con su misma estrategia.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+      "fecha": "18-12-2026 13:00"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Qualcomm pone en riesgo empleos de Alphawave un año después de comprarla por 2.400 millones",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Tres ayuntamientos británicos sufren interrupciones por la presunta onda expansiva de NemesIIS",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "La «techflation» se llevará buena parte de los aumentos de presupuesto de TI del próximo año",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Elizabeth Holmes pide anular su condena alegando que la fiscalía ocultó pruebas",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Los móviles plegables se vuelven por fin mayoritarios en 2026",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "En 2026 preguntamos qué hacían realmente los televisores con nuestros datos",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Informe de cohetes: los planes europeos de reutilización siguen sin despegar",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Una empresa de fusión somete el diseño de su central a revisión por pares",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Datos personales de titulares de tarjeta azul expuestos en una brecha de un proveedor de aparcamiento",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Las empresas buscan en PostgreSQL una vía de escape de Oracle",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Iba a ser un bulebar y ahora es un pasillo de 3,5 metros: nadie está contento con lo que ha hecho el Ayuntamiento de Madrid",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/iba-a-ser-bulebar-ahora-pasillo-3-5-metros-nadie-esta-contento-que-ha-hecho-ayuntamiento-madrid",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Lepas presenta el L6 Super Híbrido, su nuevo SUV con una autonomía bestial y un precio increíble",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/movilidad/lepas-l6-super-hibrido/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Diez años en la misma operadora: el éxito del boca a oreja de Pepephone",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/misma-operadora-exito-boca-oreja-pepephone/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Zorin OS, la alternativa Linux a Windows, dona miles de dólares a otros proyectos de código abierto: \"Queremos devolverle algo al ecosistema Linux que nos hace posibles\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/zorin-os-alternativa-linux-windows-dona-miles-dolares-otros-proyectos-codigo-abierto-queremos-devolverle-algo-ecosistema-linux-que-nos-hace-posibles_7075150_0.html",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Más de 60.000 ejemplares en una operación mundial contra el tráfico ilegal de especies: 1.100 sospechosos y un cambio de modus operandi",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/60-000-ejemplares-operacion-mundial-trafico-ilegal-especies-1-100-sospechosos-cambio-modus-operandi",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "El 6G ya supera los 6 Gbps en España: así ha sido la prueba pionera de Orange en Sevilla",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/orange-6g-supera-6-gbps-sevilla-prueba-pionera-europa/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Spotify renueva su función de Archivos locales para que puedas compartir audio importados en otros dispositivos",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/spotify-renueva-su-funcion-archivos-locales-para-que-puedas-compartir-audio-importados-otros-dispositivos_7075142_0.html",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "EEUU ha introducido escombros de obra en un horno a 1.800 ºC y en solo 60 segundos lo han convertirlo en cemento comercial",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/eeuu-ha-introducido-escombros-obra-horno-a-1-800-oc-solo-60-segundos-han-convertirlo-cemento-comercial",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Joseba Barrenengoa, dueño de 19 gasolineras, avisa para el 31 de diciembre: «Al día siguiente vas a pagar 12 euros más por el depósito»",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/joseba-barrenengoa-cambio-precio-gasolina-diesel-enero/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Mientras España apuesta todo a la TDT, Portugal quiere apagarla para siempre y cambiarla por esta alternativa para ver la televisión, y tiene todo el sentido",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/mientras-espana-apuesta-todo-tdt-portugal-quiere-apagarla-para-siempre-cambiarla-por-esta-alternativa-para-ver-television-tiene-todo-sentido_7075127_0.html",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "La autopista AP-9 es un pozo sin fondo de peajes. Abel Caballero cree que la UE ha puesto en bandeja suprimirlos",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/autopista-ap-9-pozo-fondo-peajes-abel-caballero-cree-que-ue-ha-puesto-bandeja-suprimirlos",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "LALIGA y Javier Tebas se estrellan contra la libertad de prensa: la Justicia da la razón a ADSLZone",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/internet/laliga-javier-tebas-libertad-prensa-justicia-adslzone-sentencia/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "¿Qué ocurriría si el TS decide revocar la licencia de la TDT de La Séptima? Podría no dejar de emitir, pero sería más complicado seguir sus emisiones",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/que-ocurriria-si-ts-decide-revocar-licencia-tdt-septima-podria-no-dejar-emitir-pero-seria-mas-complicado-seguir-sus-emisiones_7075126_0.html",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Un ucraniano acaba de resolver uno de los grandes problemas de las guerras en el frente: cómo disparar sin asomar la cabeza por las esquinas",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/ucraniano-acaba-resolver-uno-grandes-problemas-guerras-frente-como-disparar-asomar-cabeza-esquinas",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Rui Ueyama, ingeniero de software de Google, consigue una fórmula para que los programas de Linux se carguen hasta 11 veces más rápido",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/rui-ueyama-ingeniero-software-google-consigue-una-formula-para-que-los-programas-linux-se-carguen-hasta-11-veces-mas-rapido_7075124_0.html",
+      "fecha": "18-12-2026"
+    }
+  ]
+}
