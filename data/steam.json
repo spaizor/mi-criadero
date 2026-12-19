@@ -1,6 +1,6 @@
 {
   "seccion": "steam",
-  "actualizado": "19-12-2026 08:35",
+  "actualizado": "19-12-2026 15:41",
   "serie_desde": "2026-09",
   "juegos": [
     {
@@ -19,7 +19,7 @@
           "base": 29.99,
           "descuento": 80,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 2.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -110,12 +110,38 @@
           "base": 49.99,
           "descuento": 80,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 9.99,
           "minimo_fecha": "10-12-2026"
         }
       ],
       "tiendas": [
+        {
+          "tienda": "Instant Gaming",
+          "precio": 12.29,
+          "base": null,
+          "descuento": 75,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": null,
+          "caduca": null,
+          "enlace": "https://www.instant-gaming.com/es/17058-comprar-baten-kaitos-i-ii-hd-remaster-pc-juego-steam/",
+          "nombre_en_tienda": "Baten Kaitos I & II HD Remaster",
+          "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 12.6,
+          "base": 49.99,
+          "descuento": 75,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 15,
+          "caduca": null,
+          "enlace": "https://itad.link/01907a74-78f2-70b2-a714-47709048c0ef/?app=opyd8c"
+        },
         {
           "tienda": "GreenManGaming",
           "precio": 13.2,
@@ -127,20 +153,6 @@
           "minimo_tienda": 13.2,
           "caduca": null,
           "enlace": "https://itad.link/01906ea7-033e-710c-96fe-3b6d3c3f56e0/?app=opyd8c"
-        },
-        {
-          "tienda": "Instant Gaming",
-          "precio": 13.39,
-          "base": null,
-          "descuento": 73,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": null,
-          "caduca": null,
-          "enlace": "https://www.instant-gaming.com/es/17058-comprar-baten-kaitos-i-ii-hd-remaster-pc-juego-steam/",
-          "nombre_en_tienda": "Baten Kaitos I & II HD Remaster",
-          "disponible": true
         },
         {
           "tienda": "Fanatical",
@@ -177,18 +189,6 @@
           "minimo_tienda": 14.49,
           "caduca": null,
           "enlace": "https://itad.link/019bfb09-4716-70c0-9810-15f3c7edf5b9/?app=opyd8c"
-        },
-        {
-          "tienda": "GameBillet",
-          "precio": 15,
-          "base": 49.99,
-          "descuento": 70,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 15,
-          "caduca": null,
-          "enlace": "https://itad.link/01907a74-78f2-70b2-a714-47709048c0ef/?app=opyd8c"
         },
         {
           "tienda": "Humble Store",
@@ -237,7 +237,7 @@
           "base": 24.99,
           "descuento": 90,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 2.49,
           "minimo_fecha": "02-10-2026"
         },
@@ -250,12 +250,24 @@
           "base": 34.99,
           "descuento": 90,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 3.49,
           "minimo_fecha": "02-10-2026"
         }
       ],
       "tiendas": [
+        {
+          "tienda": "GameBillet",
+          "precio": 5.25,
+          "base": 24.99,
+          "descuento": 79,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": null,
+          "minimo_tienda": 4.41,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-320e-73a4-a46a-507d695917cc/?app=opyd8c"
+        },
         {
           "tienda": "GreenManGaming",
           "precio": 5.25,
@@ -367,18 +379,6 @@
           "enlace": "https://itad.link/018d9386-320d-713c-bedd-73ad0615eb55/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 6.25,
-          "base": 24.99,
-          "descuento": 75,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 4.41,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-320e-73a4-a46a-507d695917cc/?app=opyd8c"
-        },
-        {
           "tienda": "Gamer Thor",
           "precio": 6.25,
           "base": 24.99,
@@ -449,7 +449,7 @@
           "base": 9.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 4.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -490,7 +490,7 @@
           "base": 22.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 9.19,
           "minimo_fecha": "18-12-2026"
         }
@@ -556,7 +556,7 @@
           "base": 59.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 17.99,
           "minimo_fecha": "02-10-2026"
         },
@@ -570,7 +570,7 @@
           "base": 89.98,
           "descuento": 63,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 33.1,
           "minimo_fecha": "02-10-2026",
           "bundleid": "32470"
@@ -612,7 +612,7 @@
           "base": 29.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 9.89,
           "minimo_fecha": "02-10-2026"
         }
@@ -681,6 +681,18 @@
           "enlace": "https://itad.link/018d9386-4d11-73e6-8455-76af5d5d36e2/?app=opyd8c"
         },
         {
+          "tienda": "GameBillet",
+          "precio": 25.19,
+          "base": 29.99,
+          "descuento": 16,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": null,
+          "minimo_tienda": 4.5,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-4d11-73e6-8455-76af6a60088c/?app=opyd8c"
+        },
+        {
           "tienda": "GamersGate",
           "precio": 25.49,
           "base": 29.99,
@@ -739,18 +751,6 @@
           "minimo_tienda": 7.35,
           "caduca": null,
           "enlace": "https://itad.link/01a26582-d8ef-7322-a547-267a3c60e13a/?app=opyd8c"
-        },
-        {
-          "tienda": "GameBillet",
-          "precio": 29.99,
-          "base": 29.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 4.5,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-4d11-73e6-8455-76af6a60088c/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -774,7 +774,7 @@
           "base": 69.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 34.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -788,7 +788,7 @@
           "base": 99.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 49.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -801,7 +801,7 @@
           "base": 119.99,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 71.99,
           "minimo_fecha": "10-12-2026"
         }
@@ -820,6 +820,18 @@
           "enlace": "https://www.instant-gaming.com/es/18750-comprar-digimon-story-time-stranger-pc-steam/",
           "nombre_en_tienda": "Digimon Story Time Stranger",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 29.4,
+          "base": 69.99,
+          "descuento": 58,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 35,
+          "caduca": null,
+          "enlace": "https://itad.link/0197ad60-6db4-7120-9ff5-9f4d6689fa53/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -904,18 +916,6 @@
           "minimo_tienda": 34.99,
           "caduca": "2027-01-04T19:00:00+01:00",
           "enlace": "https://itad.link/0197a33e-92e2-73c7-aa74-74078512d290/?app=opyd8c"
-        },
-        {
-          "tienda": "GameBillet",
-          "precio": 35,
-          "base": 69.99,
-          "descuento": 50,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 35,
-          "caduca": null,
-          "enlace": "https://itad.link/0197ad60-6db4-7120-9ff5-9f4d6689fa53/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -939,7 +939,7 @@
           "base": 49.99,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 29.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -952,7 +952,7 @@
           "base": 79.99,
           "descuento": 35,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 51.99,
           "minimo_fecha": "18-12-2026"
         },
@@ -966,7 +966,7 @@
           "base": 119.99,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 71.99,
           "minimo_fecha": "10-12-2026"
         }
@@ -1105,7 +1105,7 @@
           "base": 39.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 19.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1171,7 +1171,7 @@
           "base": 59.99,
           "descuento": 35,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 38.99,
           "minimo_fecha": "18-12-2026"
         },
@@ -1185,7 +1185,7 @@
           "base": 79.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 79.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -1198,12 +1198,24 @@
           "base": 99.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 99.99,
           "minimo_fecha": "18-09-2026"
         }
       ],
       "tiendas": [
+        {
+          "tienda": "GameBillet",
+          "precio": 32.75,
+          "base": 59.99,
+          "descuento": 45,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": null,
+          "minimo_tienda": 27.99,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-5634-71ca-ac17-8fff402da137/?app=opyd8c"
+        },
         {
           "tienda": "Instant Gaming",
           "precio": 32.99,
@@ -1291,18 +1303,6 @@
           "enlace": "https://itad.link/01a1f922-e060-703b-b663-c7bd67538f41/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 38.99,
-          "base": 59.99,
-          "descuento": 35,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 27.99,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-5634-71ca-ac17-8fff402da137/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 38.99,
           "base": 59.99,
@@ -1349,7 +1349,7 @@
           "base": 24.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 12.49,
           "minimo_fecha": "27-11-2026"
         }
@@ -1380,6 +1380,18 @@
           "minimo_tienda": 13.87,
           "caduca": null,
           "enlace": "https://itad.link/019bfa4b-fa4c-7190-8ff1-8ee3d1c921ae/?app=opyd8c"
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 13.64,
+          "base": 24.99,
+          "descuento": 45,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 16.24,
+          "caduca": null,
+          "enlace": "https://itad.link/019be9c2-f6a0-7247-9129-8ef70ae00b19/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -1430,18 +1442,6 @@
           "enlace": "https://itad.link/01a00087-7db0-70ef-90fc-943de3e1e02a/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 16.24,
-          "base": 24.99,
-          "descuento": 35,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 16.24,
-          "caduca": null,
-          "enlace": "https://itad.link/019be9c2-f6a0-7247-9129-8ef70ae00b19/?app=opyd8c"
-        },
-        {
           "tienda": "Fanatical",
           "precio": 21.86,
           "base": 24.99,
@@ -1488,7 +1488,7 @@
           "base": 49.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 14.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1554,7 +1554,7 @@
           "base": 49.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 19.99,
           "minimo_fecha": "19-09-2026"
         },
@@ -1568,7 +1568,7 @@
           "base": 69.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 27.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1647,7 +1647,7 @@
           "base": 12.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 5.19,
           "minimo_fecha": "19-09-2026"
         }
@@ -1714,7 +1714,7 @@
           "base": 49.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -1733,6 +1733,18 @@
           "enlace": "https://www.instant-gaming.com/es/7325-comprar-god-of-war-pc-juego-steam-europe/",
           "nombre_en_tienda": "God of War",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 16.8,
+          "base": 49.99,
+          "descuento": 66,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": null,
+          "minimo_tienda": 16.95,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-6c96-73a3-8151-d9e6952eaac7/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -1807,18 +1819,6 @@
           "enlace": "https://itad.link/018d9386-6c96-73a3-8151-d9e67e77ab17/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 20,
-          "base": 49.99,
-          "descuento": 60,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 16.95,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-6c96-73a3-8151-d9e6952eaac7/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 20,
           "base": 49.99,
@@ -1865,7 +1865,7 @@
           "base": 39.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 19.99,
           "minimo_fecha": "18-12-2026"
         },
@@ -1878,12 +1878,24 @@
           "base": 49.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 24.99,
           "minimo_fecha": "18-12-2026"
         }
       ],
       "tiendas": [
+        {
+          "tienda": "GameBillet",
+          "precio": 16.8,
+          "base": 39.99,
+          "descuento": 58,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 20,
+          "caduca": null,
+          "enlace": "https://itad.link/01955e6f-a58c-73c0-8a6e-32c6b95cf591/?app=opyd8c"
+        },
         {
           "tienda": "GreenManGaming",
           "precio": 17.6,
@@ -1935,18 +1947,6 @@
           "disponible": true
         },
         {
-          "tienda": "GameBillet",
-          "precio": 20,
-          "base": 39.99,
-          "descuento": 50,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 20,
-          "caduca": null,
-          "enlace": "https://itad.link/01955e6f-a58c-73c0-8a6e-32c6b95cf591/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 20,
           "base": 39.99,
@@ -1980,7 +1980,7 @@
           "base": 39.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 19.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -1993,7 +1993,7 @@
           "base": 49.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 24.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -2007,7 +2007,7 @@
           "base": 64.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 32.49,
           "minimo_fecha": "17-11-2026"
         }
@@ -2065,11 +2065,11 @@
         },
         {
           "tienda": "GameBillet",
-          "precio": 30,
+          "precio": 25.2,
           "base": 59.99,
-          "descuento": 50,
+          "descuento": 58,
           "plataforma": "Steam",
-          "cupon": null,
+          "cupon": "extra16",
           "marca": null,
           "minimo_tienda": 15,
           "caduca": null,
@@ -2098,7 +2098,7 @@
           "base": 59.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 29.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2117,6 +2117,18 @@
           "enlace": "https://www.instant-gaming.com/es/15086-comprar-horizon-forbidden-west-complete-edition-complete-edition-pc-juego-steam-europe/",
           "nombre_en_tienda": "Horizon Forbidden West Complete Edition",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 25.2,
+          "base": 59.99,
+          "descuento": 58,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 30,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-76c8-72b7-9d9b-0628de18a8ac/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -2191,18 +2203,6 @@
           "enlace": "https://itad.link/018d9386-76c8-72b7-9d9b-0628d4775303/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 30,
-          "base": 59.99,
-          "descuento": 50,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 30,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-76c8-72b7-9d9b-0628de18a8ac/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 30,
           "base": 59.99,
@@ -2237,12 +2237,24 @@
           "base": 49.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 24.99,
           "minimo_fecha": "20-11-2026"
         }
       ],
       "tiendas": [
+        {
+          "tienda": "GameBillet",
+          "precio": 21,
+          "base": 49.99,
+          "descuento": 58,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 25,
+          "caduca": null,
+          "enlace": "https://itad.link/0192e963-91a0-7072-b66e-9c1e23848471/?app=opyd8c"
+        },
         {
           "tienda": "GamersGate",
           "precio": 21.25,
@@ -2330,18 +2342,6 @@
           "enlace": "https://itad.link/01926763-97d2-71ff-bef7-53e2ab72f8ac/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 25,
-          "base": 49.99,
-          "descuento": 50,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 25,
-          "caduca": null,
-          "enlace": "https://itad.link/0192e963-91a0-7072-b66e-9c1e23848471/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 25,
           "base": 49.99,
@@ -2388,7 +2388,7 @@
           "base": 39.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 11.99,
           "minimo_fecha": "18-12-2026"
         }
@@ -2429,7 +2429,7 @@
           "base": 4.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 4.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -2470,7 +2470,7 @@
           "base": 14.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 4.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -2511,7 +2511,7 @@
           "base": 59.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 23.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2530,6 +2530,18 @@
           "enlace": "https://www.instant-gaming.com/es/11907-comprar-marvel-s-spider-man-remastered-pc-juego-steam/",
           "nombre_en_tienda": "Marvel's Spider-Man Remastered",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 20.16,
+          "base": 59.99,
+          "descuento": 66,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 24,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-9338-71ed-919d-2325156a3da6/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -2604,18 +2616,6 @@
           "enlace": "https://itad.link/018d9386-9338-71ed-919d-23250168ce76/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 24,
-          "base": 59.99,
-          "descuento": 60,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 24,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-9338-71ed-919d-2325156a3da6/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 24,
           "base": 59.99,
@@ -2662,7 +2662,7 @@
           "base": 49.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2681,6 +2681,18 @@
           "enlace": "https://www.instant-gaming.com/es/12953-comprar-marvel-s-spider-man-miles-morales-pc-juego-steam/",
           "nombre_en_tienda": "Marvel’s Spider-Man: Miles Morales",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 16.8,
+          "base": 49.99,
+          "descuento": 66,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 20,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-9337-72c7-b96f-ecf06cb933ac/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -2755,18 +2767,6 @@
           "enlace": "https://itad.link/018d9386-9337-72c7-b96f-ecf05a952308/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 20,
-          "base": 49.99,
-          "descuento": 60,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 20,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-9337-72c7-b96f-ecf06cb933ac/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 20,
           "base": 49.99,
@@ -2813,7 +2813,7 @@
           "base": 28.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 20.29,
           "minimo_fecha": "06-12-2026"
         }
@@ -2840,7 +2840,7 @@
           "base": 28.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 9.56,
           "minimo_fecha": "18-09-2026"
         }
@@ -2895,7 +2895,7 @@
           "base": 13.29,
           "descuento": 66,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 4.51,
           "minimo_fecha": "18-09-2026"
         }
@@ -2922,7 +2922,7 @@
           "base": 59.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 23.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -2989,7 +2989,7 @@
           "base": 29.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 11.99,
           "minimo_fecha": "02-12-2026"
         }
@@ -3054,7 +3054,7 @@
           "base": 39.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 27.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -3081,7 +3081,7 @@
           "base": 19.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 9.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -3148,7 +3148,7 @@
           "base": 59.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 17.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3161,7 +3161,7 @@
           "base": 69.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 20.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3174,7 +3174,7 @@
           "base": 89.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 26.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -3193,6 +3193,18 @@
           "enlace": "https://www.instant-gaming.com/es/14279-comprar-persona-3-reload-pc-steam/",
           "nombre_en_tienda": "Persona 3 Reload",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 15.12,
+          "base": 59.99,
+          "descuento": 75,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 18,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-ab69-7259-a00d-8e369f1a1af3/?app=opyd8c"
         },
         {
           "tienda": "GreenManGaming",
@@ -3231,18 +3243,6 @@
           "enlace": "https://itad.link/018d9386-ab69-7259-a00d-8e36a83dc0bc/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 18,
-          "base": 59.99,
-          "descuento": 70,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 18,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-ab69-7259-a00d-8e369f1a1af3/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 18,
           "base": 59.99,
@@ -3277,7 +3277,7 @@
           "base": 59.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 17.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3290,12 +3290,24 @@
           "base": 79.99,
           "descuento": 75,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 19.99,
           "minimo_fecha": "25-09-2026"
         }
       ],
       "tiendas": [
+        {
+          "tienda": "GameBillet",
+          "precio": 15.12,
+          "base": 59.99,
+          "descuento": 75,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 18,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-ab6d-72c0-a49d-1c6b247f9a8f/?app=opyd8c"
+        },
         {
           "tienda": "GreenManGaming",
           "precio": 15.84,
@@ -3331,18 +3343,6 @@
           "minimo_tienda": 16.19,
           "caduca": "2027-01-04T19:00:00+01:00",
           "enlace": "https://itad.link/018d9386-ab6d-72c0-a49d-1c6b2abf9b3c/?app=opyd8c"
-        },
-        {
-          "tienda": "GameBillet",
-          "precio": 18,
-          "base": 59.99,
-          "descuento": 70,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 18,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-ab6d-72c0-a49d-1c6b247f9a8f/?app=opyd8c"
         },
         {
           "tienda": "Instant Gaming",
@@ -3381,7 +3381,7 @@
           "base": 19.5,
           "descuento": 80,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 3.9,
           "minimo_fecha": "02-10-2026"
         }
@@ -3408,12 +3408,24 @@
           "base": 59.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 19.79,
           "minimo_fecha": "18-12-2026"
         }
       ],
       "tiendas": [
+        {
+          "tienda": "GameBillet",
+          "precio": 16.63,
+          "base": 59.99,
+          "descuento": 72,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 19.8,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-b5e9-70cd-8576-c9e1fb08c0a4/?app=opyd8c"
+        },
         {
           "tienda": "GamersGate",
           "precio": 16.83,
@@ -3501,18 +3513,6 @@
           "enlace": "https://itad.link/018d9386-b5e9-70cd-8576-c9e1f47fc69d/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 19.8,
-          "base": 59.99,
-          "descuento": 67,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 19.8,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-b5e9-70cd-8576-c9e1fb08c0a4/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 19.8,
           "base": 59.99,
@@ -3559,7 +3559,7 @@
           "base": 59.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 19.79,
           "minimo_fecha": "02-10-2026"
         }
@@ -3578,6 +3578,18 @@
           "enlace": "https://www.instant-gaming.com/es/9666-comprar-returnal-pc-juego-steam/",
           "nombre_en_tienda": "Returnal",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 16.63,
+          "base": 59.99,
+          "descuento": 72,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 19.8,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-b8f6-71f0-9974-87af42905fca/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -3652,18 +3664,6 @@
           "enlace": "https://itad.link/018d9386-b8f6-71f0-9974-87af3bb252e0/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 19.8,
-          "base": 59.99,
-          "descuento": 67,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 19.8,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-b8f6-71f0-9974-87af42905fca/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 19.8,
           "base": 59.99,
@@ -3710,7 +3710,7 @@
           "base": 24.5,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 9.8,
           "minimo_fecha": "02-10-2026"
         }
@@ -3730,7 +3730,7 @@
         },
         {
           "tienda": "Instant Gaming",
-          "precio": 8.49,
+          "precio": 8.39,
           "base": null,
           "descuento": 64,
           "plataforma": "Steam",
@@ -3777,7 +3777,7 @@
           "base": 59.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 19.79,
           "minimo_fecha": "02-10-2026"
         }
@@ -3796,6 +3796,18 @@
           "enlace": "https://www.instant-gaming.com/es/9667-comprar-sackboy-una-aventura-a-lo-grande-pc-juego-steam/",
           "nombre_en_tienda": "Sackboy Una aventura a lo grande",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 16.63,
+          "base": 59.99,
+          "descuento": 72,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 19.8,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-bf9b-70b1-92cf-d32ddaed2363/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -3870,18 +3882,6 @@
           "enlace": "https://itad.link/018d9386-bf9b-70b1-92cf-d32dd6e2f7c8/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 19.8,
-          "base": 59.99,
-          "descuento": 67,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 19.8,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-bf9b-70b1-92cf-d32ddaed2363/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 19.8,
           "base": 59.99,
@@ -3928,7 +3928,7 @@
           "base": 39.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 19.99,
           "minimo_fecha": "18-12-2026"
         },
@@ -3941,12 +3941,24 @@
           "base": 59.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 29.99,
           "minimo_fecha": "18-12-2026"
         }
       ],
       "tiendas": [
+        {
+          "tienda": "GameBillet",
+          "precio": 18.47,
+          "base": 39.99,
+          "descuento": 54,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 21.99,
+          "caduca": null,
+          "enlace": "https://itad.link/01978292-62fc-7134-b608-c4fa56f0dbd1/?app=opyd8c"
+        },
         {
           "tienda": "GreenManGaming",
           "precio": 19.35,
@@ -3982,18 +3994,6 @@
           "minimo_tienda": 14.79,
           "caduca": "2027-01-04T19:00:00+01:00",
           "enlace": "https://itad.link/019981a4-32c0-728c-91ab-36e6e091d242/?app=opyd8c"
-        },
-        {
-          "tienda": "GameBillet",
-          "precio": 21.99,
-          "base": 39.99,
-          "descuento": 45,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 21.99,
-          "caduca": null,
-          "enlace": "https://itad.link/01978292-62fc-7134-b608-c4fa56f0dbd1/?app=opyd8c"
         },
         {
           "tienda": "Humble Store",
@@ -4042,7 +4042,7 @@
           "base": 29.99,
           "descuento": 80,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 5.99,
           "minimo_fecha": "02-11-2026"
         }
@@ -4133,7 +4133,7 @@
           "base": 69.99,
           "descuento": 33,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 46.89,
           "minimo_fecha": "02-10-2026"
         },
@@ -4146,7 +4146,7 @@
           "base": 89.99,
           "descuento": 33,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 60.29,
           "minimo_fecha": "02-10-2026"
         }
@@ -4165,6 +4165,18 @@
           "enlace": "https://www.instant-gaming.com/es/16874-comprar-stellar-blade-pc-steam/",
           "nombre_en_tienda": "Stellar Blade",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 39.39,
+          "base": 69.99,
+          "descuento": 44,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 46.89,
+          "caduca": null,
+          "enlace": "https://itad.link/019716b1-e80b-7252-b94f-5166ca6a18ca/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -4225,18 +4237,6 @@
           "minimo_tienda": 46.89,
           "caduca": null,
           "enlace": "https://itad.link/0195056c-89d1-70de-a053-a5f5fc7e6de7/?app=opyd8c"
-        },
-        {
-          "tienda": "GameBillet",
-          "precio": 46.89,
-          "base": 69.99,
-          "descuento": 33,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 46.89,
-          "caduca": null,
-          "enlace": "https://itad.link/019716b1-e80b-7252-b94f-5166ca6a18ca/?app=opyd8c"
         },
         {
           "tienda": "Humble Store",
@@ -4303,7 +4303,7 @@
           "base": 49.99,
           "descuento": 72,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 13.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -4317,7 +4317,7 @@
           "base": 49.99,
           "descuento": 72,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 13.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -4330,7 +4330,7 @@
           "base": 69.99,
           "descuento": 43,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 39.89,
           "minimo_fecha": "30-11-2026"
         }
@@ -4385,6 +4385,18 @@
           "enlace": "https://itad.link/018d9386-dab1-7214-8b89-6ea211065cec/?app=opyd8c"
         },
         {
+          "tienda": "GameBillet",
+          "precio": 20.16,
+          "base": 59.99,
+          "descuento": 66,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": null,
+          "minimo_tienda": 15,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-dab1-7214-8b89-6ea20f890427/?app=opyd8c"
+        },
+        {
           "tienda": "PlayerLand",
           "precio": 22.99,
           "base": 59.99,
@@ -4395,18 +4407,6 @@
           "minimo_tienda": 22.99,
           "caduca": null,
           "enlace": "https://itad.link/019c0b72-8157-700f-9336-3478bd99650e/?app=opyd8c"
-        },
-        {
-          "tienda": "GameBillet",
-          "precio": 24,
-          "base": 59.99,
-          "descuento": 60,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 15,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-dab1-7214-8b89-6ea20f890427/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -4455,7 +4455,7 @@
           "base": 39.99,
           "descuento": 75,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 9.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -4468,7 +4468,7 @@
           "base": 59.99,
           "descuento": 75,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 14.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -4487,6 +4487,18 @@
           "enlace": "https://www.instant-gaming.com/es/17496-comprar-tales-of-graces-f-remastered-pc-juego-steam-europe-us-canada/",
           "nombre_en_tienda": "Tales of Graces f Remastered",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 8.4,
+          "base": 39.99,
+          "descuento": 79,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 10,
+          "caduca": null,
+          "enlace": "https://itad.link/01933245-a9a3-70bc-8b59-30a672143b34/?app=opyd8c"
         },
         {
           "tienda": "GreenManGaming",
@@ -4549,18 +4561,6 @@
           "enlace": "https://itad.link/0192e2e2-4026-71b5-b192-0103ccc279cb/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 10,
-          "base": 39.99,
-          "descuento": 75,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 10,
-          "caduca": null,
-          "enlace": "https://itad.link/01933245-a9a3-70bc-8b59-30a672143b34/?app=opyd8c"
-        },
-        {
           "tienda": "GamersGate",
           "precio": 33.99,
           "base": 39.99,
@@ -4607,7 +4607,7 @@
           "base": 59.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 41.99,
           "minimo_fecha": "18-12-2026"
         },
@@ -4620,7 +4620,7 @@
           "base": 71.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 50.39,
           "minimo_fecha": "18-09-2026"
         }
@@ -4647,7 +4647,7 @@
           "base": 59.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 29.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -4666,6 +4666,18 @@
           "enlace": "https://www.instant-gaming.com/es/13298-comprar-the-last-of-us-part-i-pc-juego-steam-europe/",
           "nombre_en_tienda": "The Last of Us Part I",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 25.2,
+          "base": 59.99,
+          "descuento": 58,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": null,
+          "minimo_tienda": 28.4,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-89c4-71dd-b17f-8af97532c59c/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -4740,18 +4752,6 @@
           "enlace": "https://itad.link/018d9386-89c4-71dd-b17f-8af96e2b48b2/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 30,
-          "base": 59.99,
-          "descuento": 50,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 28.4,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-89c4-71dd-b17f-8af97532c59c/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 30,
           "base": 59.99,
@@ -4798,7 +4798,7 @@
           "base": 16.79,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 10.07,
           "minimo_fecha": "18-09-2026"
         }
@@ -4825,7 +4825,7 @@
           "base": 12.99,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 7.79,
           "minimo_fecha": "18-12-2026"
         }
@@ -4878,7 +4878,7 @@
           "base": 29.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 9.89,
           "minimo_fecha": "10-12-2026"
         }
@@ -4897,6 +4897,18 @@
           "enlace": "https://www.instant-gaming.com/es/13621-comprar-trine-5-a-clockwork-conspiracy-pc-juego-steam/",
           "nombre_en_tienda": "Trine 5: A Clockwork Conspiracy",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 8.32,
+          "base": 29.99,
+          "descuento": 72,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 9.9,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-e8a3-7224-92ad-75f2fdbe1dd6/?app=opyd8c"
         },
         {
           "tienda": "PlanetPlay",
@@ -4959,18 +4971,6 @@
           "enlace": "https://itad.link/018d9386-e8a3-7224-92ad-75f2fb745679/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 9.9,
-          "base": 29.99,
-          "descuento": 67,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 9.9,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-e8a3-7224-92ad-75f2fdbe1dd6/?app=opyd8c"
-        },
-        {
           "tienda": "GamersGate",
           "precio": 25.49,
           "base": 29.99,
@@ -5005,7 +5005,7 @@
           "base": 49.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 16.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -5024,6 +5024,18 @@
           "enlace": "https://www.instant-gaming.com/es/8907-comprar-uncharted-coleccion-legado-de-los-ladrones-pc-steam/",
           "nombre_en_tienda": "Uncharted: Colección Legado de los Ladrones",
           "disponible": true
+        },
+        {
+          "tienda": "GameBillet",
+          "precio": 13.86,
+          "base": 49.99,
+          "descuento": 72,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": "S",
+          "minimo_tienda": 16.5,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-ec0a-705a-9d23-73f719847487/?app=opyd8c"
         },
         {
           "tienda": "GamersGate",
@@ -5098,18 +5110,6 @@
           "enlace": "https://itad.link/018d9386-ec0a-705a-9d23-73f7128efd96/?app=opyd8c"
         },
         {
-          "tienda": "GameBillet",
-          "precio": 16.5,
-          "base": 49.99,
-          "descuento": 67,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": "S",
-          "minimo_tienda": 16.5,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-ec0a-705a-9d23-73f719847487/?app=opyd8c"
-        },
-        {
           "tienda": "Humble Store",
           "precio": 16.5,
           "base": 49.99,
@@ -5155,7 +5155,7 @@
           "base": 24.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 9.99,
           "minimo_fecha": "19-09-2026"
         },
@@ -5169,7 +5169,7 @@
           "base": 40.98,
           "descuento": 61,
           "estado": "ok",
-          "consultado": "19-12-2026 08:35",
+          "consultado": "19-12-2026 15:41",
           "minimo": 15.89,
           "minimo_fecha": "19-09-2026",
           "bundleid": "9112"
