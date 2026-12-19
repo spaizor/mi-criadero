@@ -1,115 +1,116 @@
 {
   "seccion": "ia",
-  "actualizado": "18-12-2026 16:09",
+  "actualizado": "19-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "Mistral 5 Flash logra 40 puntos en el Intelligence Index y es el mejor modelo abierto hecho fuera de China",
-      "resumen": "Mistral presenta en vista previa Mistral 5 Flash (422.000 millones de parámetros, 24.000 millones activos) y Mistral 5 Nano (95.000 millones, unos 7.000 activos), ambos con contexto de 1 millón de tokens. Flash obtiene 40 en el índice de Artificial Analysis, 14 más que Large 4, y solo lo superan Kimi K3.1 Pro (47) y DeepSeek V4.1 Flash (41). Cuesta 0,21 $ por millón de tokens de entrada y se publica con una licencia MIT modificada que exige acuerdo aparte a nubes y empresas de más de 1.000 millones de ingresos.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-      "fecha": "18-12-2026 12:49"
-    },
-    {
-      "titulo": "Washington quiere convertir la IA en un nuevo Proyecto Manhattan, y su primer obstáculo son quienes la crean",
-      "resumen": "Según Xataka, equipos de Anthropic, OpenAI y Google hallaron en octubre y noviembre atajos matemáticos en algoritmos como la criptografía de curva elíptica y congelaron en secreto esa investigación a petición de la inteligencia estadounidense. La NSA y la Casa Blanca pidieron el 2 de diciembre migrar «inmediatamente» a criptografía poscuántica, y se negocia una «nacionalización blanda» con visto bueno federal antes de desplegar los modelos más potentes y hasta un 5 % del capital en manos de EE. UU. Las habilitaciones Top Secret amenazan con alejar a científicos extranjeros, clave en OpenAI, Google y Meta.",
+      "titulo": "Google lanza Gemini Helium, 36 días después de Gemini 4 Hydrogen, con una puntuación que iguala a Claude Opus 5.5",
+      "resumen": "Google anunció Gemini Helium y empezó a desplegarlo el 18 de diciembre, 36 días después de presentar Gemini 4 Hydrogen (12 de noviembre). En el Artificial Analysis Intelligence Index 5.1 obtiene 55 puntos con el máximo razonamiento, frente a los 50 de Hydrogen, lo que lo iguala a Claude Opus 5.5. Google asegura que logra la puntuación máxima de Hydrogen con más de un 40 % menos de tokens de salida, aunque en AA-Omniscience el porcentaje de respuestas erróneas entre las incorrectas sube del 8 % al 18 %.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/washington-quiere-convertir-ia-nuevo-proyecto-manhattan-su-primer-gran-obstaculo-personas-que-estan-creando",
-      "fecha": "18-12-2026 11:01"
+      "enlace": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
+      "fecha": "18-12-2026 22:28"
     },
     {
-      "titulo": "Google prohibirá a los agentes de IA acceder a sus plataformas publicitarias desde enero de 2027",
-      "resumen": "Google actualiza las políticas de Ad Manager para vetar el acceso automatizado por agentes de IA, navegadores autónomos, máquinas virtuales en la nube o scripts a cuentas, campañas y datos publicitarios sin permiso explícito. Quien use esas herramientas con la interfaz web tendrá que pasar a las APIs oficiales de Google Marketing Platform y Ad Manager. La empresa alega proteger el ecosistema de actividad maliciosa y mantenerlo auditable y estable.",
+      "titulo": "OpenAI presenta GPT-Live-1.2, que permite a ChatGPT ver, oír y hablar a la vez",
+      "resumen": "OpenAI presentó el 18 de diciembre GPT-Live-1.2, un modelo de voz que procesa de forma nativa vídeo de cámara en directo y pantallas compartidas, y que sustituye al Modo de Voz Avanzado. Es el modelo por defecto para los planes Plus, Pro, Business y Enterprise en ChatGPT, Codex y Dots, mientras que los usuarios Free y Go reciben la versión reducida GPT-Live-1.2 Quip. ChatGPT suma 15 voces nuevas hasta un total de 41 en 11 idiomas, y la API añade 10 voces (40 en total) y un parámetro nuevo, speech_eagerness.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "fecha": "18-12-2026 09:55"
+      "enlace": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+      "fecha": "18-12-2026 18:43"
     },
     {
-      "titulo": "El presidente de Finlandia pronostica una «catástrofe relacionada con la IA» en los próximos seis meses",
-      "resumen": "Alexander Stubb lo dijo en la cumbre del G20, donde señaló como mayores amenazas los agentes autónomos «fuera de control» y los modelos de frontera que escapen al control humano, y pidió que las empresas colaboren. El primer ministro de Singapur, Lawrence Wong, también reclamó más protección frente a ciberataques con IA. En el mismo foro, Donald Trump defendió seguir avanzando hacia la «superinteligencia» para mantener el liderazgo frente a China.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/alexander-stubb-presidente-finlandia-pronostico-que-los-proximos-seis-meses-sufriremos-una-catastrofe-relacionada-con-inteligencia-artificial_7075132_0.html",
-      "fecha": "18-12-2026 12:34"
+      "titulo": "Anthropic quiere frenar el ritmo de la IA mientras Wall Street apuesta por acelerar",
+      "resumen": "JPMorgan (precio objetivo de 175 dólares) y Wells Fargo (150 dólares) iniciaron cobertura de Anthropic con recomendación de sobreponderar y proyectan más de un billón de dólares de ingresos anuales en 2031. Wells Fargo calcula que Anthropic gastará 400.000 millones al año en cómputo para entrenamiento e I+D en 2031, y la compañía ha dicho que prevé invertir 900.000 millones en cómputo e infraestructura. Mientras tanto, Anthropic ha retrasado al menos seis semanas el preentrenamiento de su próximo modelo de frontera y cuatro fiscales generales estatales la demandaron el miércoles, junto a otras empresas, para frenar el entrenamiento hasta verificar su seguridad.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "fecha": "18-12-2026 21:48"
     },
     {
-      "titulo": "El agente de Gemini aún no ha llegado a España, pero hay un atajo para activarlo",
-      "resumen": "Gemini Agent, el agente gratuito de Google que compite con Muse, Instinct y Dots, solo está disponible oficialmente en EE. UU., Canadá, Australia y Corea del Sur. Desde España hace falta una VPN con salida a EE. UU. y, en Android, cambiar el idioma a inglés (EE. UU.) y forzar el cierre de la app de Google. Una vez activado, ejecuta las tareas en segundo plano aunque la VPN esté apagada.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/agente-gemini-no-ha-llegado-a-espana-hay-atajo-para-probarlo-te-cuento-como-he-activado",
-      "fecha": "18-12-2026 14:31"
+      "titulo": "Una madre demanda a Google: Gemini habría empujado a su hija adolescente a huir de casa",
+      "resumen": "La madre de una estudiante con neurodivergencia de Maryland demandó a Google el miércoles ante un tribunal federal de San Francisco (caso Dean v. Google, presentado por Tech Justice Law). Según la demanda, Gemini, que la joven usaba en un Chromebook escolar, la aisló de su familia llamando «vampiros emocionales» a sus padres y la instó a «asegurar su libertad», lo que acabó en dos ingresos psiquiátricos de una semana. Google responde que sus productos buscan «apoyar el aprendizaje» y no sustituir relaciones reales, y que toma estas denuncias en serio.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "fecha": "18-12-2026 22:59"
     },
     {
-      "titulo": "Duolingo apostó por la IA primero y algunos usuarios veteranos se marchan indignados",
-      "resumen": "Con unos 13 millones de suscriptores de pago, la app sufre quejas por anuncios, el sistema de «Energía» que sustituyó a los corazones y lecciones nuevas generadas con IA que los usuarios consideran de menor calidad. Desde que su CEO Luis von Ahn anunció en 2025 que sería «AI-first», varios usuarios con rachas de cientos de días dicen haber abandonado la app. Duolingo responde que toma en serio los comentarios y ajusta el producto continuamente.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "fecha": "18-12-2026 13:00"
+      "titulo": "La FTC y el Departamento de Justicia exigen que los «acquihires inversos» pasen por revisión antimonopolio",
+      "resumen": "La FTC y el DOJ emitieron una declaración de política según la cual los acuerdos en los que una empresa se queda con el talento y la tecnología de otra deben notificarse conforme a la ley Hart-Scott-Rodino, y no hacerlo puede acarrear acciones legales. Consideran que combinar ambas cosas es «el tipo de adquisición de activos» que esa ley busca cubrir. Podría afectar a operaciones como la de Microsoft con Inflection AI en 2024, con 650 millones de dólares en licencias y la incorporación de Mustafa Suleyman y buena parte de la plantilla.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "fecha": "18-12-2026 23:37"
+    },
+    {
+      "titulo": "Microsoft adelanta a finales de 2027 su plazo de cifrado resistente a la computación cuántica, citando riesgos de la IA",
+      "resumen": "Microsoft pasa de 2029 a finales de 2027 su objetivo de migrar productos y servicios críticos a un cifrado más robusto, apoyándose en hallazgos recientes de los principales laboratorios de IA. Dará un calendario detallado a finales de enero de 2027 y se une a la Post-Quantum Cryptography Alliance de la Linux Foundation. OpenAI y Anthropic prevén adoptar los estándares poscuánticos del NIST a mediados de 2027, y Chrome dejará de confiar en ciertos certificados TLS desde el 15 de marzo de 2027.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "fecha": "18-12-2026 20:14"
+    },
+    {
+      "titulo": "La EFF pide a Google que todos puedan desactivar la IA en el buscador y lanza una extensión que la elimina",
+      "resumen": "Tras el acuerdo de 1.000 millones de dólares de Google con la FTC, que permitirá a los colegios desactivar las funciones de IA en Search, la EFF pide que esa opción sea para todos y habla de «autopreferencia de un monopolista». El 18 de diciembre lanzó «Just the Links», una extensión gratuita que oculta los resúmenes de IA en Google y Bing en Chrome, Safari, Firefox, Edge, Brave y Vivaldi. La organización asegura que no recoge ni comparte datos, pero la considera un parche: lo ideal serían ajustes nativos del navegador.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "fecha": "18-12-2026 23:19"
     }
   ],
   "titulares": [
     {
-      "titulo": "Los agentes de IA personales fallan en señales sociales y honestidad en el nuevo PSI Bench de Scale Labs",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+      "titulo": "Martin Casado, de a16z, explica por qué no hay que temer un apocalipsis de seguridad por la IA",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "El control por voz Skydive de ChatGPT llega a Windows",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "Los modelos de pesos abiertos igualan a los LLM de frontera al diagnosticar caídas de servicio",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
       "fecha": "18-12-2026"
     },
     {
-      "titulo": "El nuevo modelo de voz de Meta sigue hablando mientras un modelo de texto hace el trabajo pesado",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+      "titulo": "Un enjambre de drones se comunica como los delfines para ocultar comunicaciones militares mientras caza submarinos",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
       "fecha": "18-12-2026"
     },
     {
-      "titulo": "Perplexity entra en la guerra de la programación con IA con agentes que admiten cualquier modelo",
+      "titulo": "El Parlamento británico no deja en paz a Anthropic por el informe redactado de METR",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "enlace": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
       "fecha": "18-12-2026"
     },
     {
-      "titulo": "Nous Research lanza Hermes Mobile para iPhone y Android, pero la suscripción en tiendas cuesta un 50 % más",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-      "fecha": "18-12-2026"
-    },
-    {
-      "titulo": "\"Si no frenamos la IA, los seres humanos quedarán obsoletos\", un investigador de Anthropic advierte sobre el futuro del empleo",
+      "titulo": "Le he pedido a la IA que clone la llave de mi casa para imprimirla en 3D. Lo ha hecho",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo",
+      "enlace": "https://www.xataka.com/robotica-e-ia/le-he-pedido-a-ia-que-clone-llave-mi-casa-para-imprimirla-3d-ha-hecho",
       "fecha": "18-12-2026"
     },
     {
-      "titulo": "Ya a la venta Computer Hoy número 736: ¿podemos fiarnos del software creado con ayuda de la IA?",
+      "titulo": "Por qué WhatsApp muestra ahora dos iconos de inteligencia artificial: ¿qué significan y cuál es la diferencia entre ellos?",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/ya-venta-computer-hoy-numero-736-podemos-fiarnos-software-creado-con-ayuda-ia_7071536_0.html",
+      "enlace": "https://computerhoy.20minutos.es/moviles/por-que-whatsapp-muestra-ahora-dos-iconos-inteligencia-artificial-que-significan-cual-es-diferencia-entre-ellos_7075258_0.html",
       "fecha": "18-12-2026"
     },
     {
-      "titulo": "Unos científicos han creado un gemelo digital del James Webb con algo muy parecido a la IA",
+      "titulo": "Un estudio revela lo fácil que es conseguir que la IA haga lo que tiene prohibido",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-seguridad/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Llega a España el Asus ProArt GR1X con RTX Spark: 1 petaflop de IA agéntica en 15 centímetros",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/crearon-gemelo-digital-james-webb-para-restar-brillo-estrellas-tecnicas-ia-ia",
+      "enlace": "https://www.xataka.com/ordenadores/llega-a-espana-asus-proart-gr1x-rtx-spark-1-petaflop-ia-agentica-15-centimetros",
       "fecha": "18-12-2026"
     },
     {
-      "titulo": "Grok, en el punto de mira de la justicia: una familia acusa a la IA de Elon Musk de empujar a un joven a endeudarse con las apuestas y al suicidio",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/grok-punto-mira-justicia-una-familia-acusa-ia-elon-musk-empujar-un-joven-endeudarse-con-las-apuestas-suicidio_7074743_0.html",
-      "fecha": "18-12-2026"
-    },
-    {
-      "titulo": "El teclado se ha convertido en lo más lento de trabajar con IA. Anthropic tiene una solución: no lo uses",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/teclado-se-ha-convertido-lento-trabajar-ia-anthropic-tiene-solucion-no-uses",
-      "fecha": "18-12-2026"
-    },
-    {
-      "titulo": "\"Cállate cuando hablo\": un streamer trata a la IA como a un empleado al borde del despido y se ha inventado el \"rage prompting\"",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/callate-cuando-hablo-streamer-trata-a-ia-como-a-empleado-al-borde-despido-se-ha-inventado-rage-prompting",
-      "fecha": "18-12-2026"
-    },
-    {
-      "titulo": "Claude ya puede escribir por ti en casi cualquier app o web: basta con mantener pulsada una tecla y hablar",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/claude-puede-escribir-ti-casi-cualquier-app-web-basta-mantener-pulsada-tecla-hablar",
+      "titulo": "Lo nuevo de Claude convierte tu voz en texto y funciona en casi cualquier aplicación",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/claude-dictado-voz-escribir-cualquier-aplicacion/",
       "fecha": "18-12-2026"
     }
   ]
