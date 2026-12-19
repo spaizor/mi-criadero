@@ -1,0 +1,214 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "19-12-2026 03:06",
+  "destacadas": [
+    {
+      "titulo": "Renfe confirma el robo de datos de usuarios tras un ciberataque",
+      "resumen": "Renfe Viajeros detectó el lunes 14 de diciembre un acceso no autorizado a sus sistemas; el ataque habría empezado el 11 y la extracción de datos se produjo el domingo 13. La operadora no ha precisado cuántos usuarios están afectados y no tiene constancia de que se hayan comprometido tarjetas ni documentos de identidad. Ha rotado contraseñas, aplicado parches, abierto una investigación forense y notificado a la Guardia Civil y a la AEPD.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
+      "fecha": "18-12-2026 19:59"
+    },
+    {
+      "titulo": "1Password retirará los equipos Linux corporativos tras una brecha originada en una falsa entrevista de trabajo",
+      "resumen": "Un desarrollador de 1Password ejecutó el 14 de noviembre un ejercicio de código malicioso enviado por un falso reclutador de LinkedIn. El atacante robó su token de GitHub, descargó repositorios privados y llegó a ejecutar su código en producción durante 24 minutos, lo que le bastó para llevarse nombres, correos y metadatos de cuentas de clientes de EE. UU. La empresa dice que no hay evidencia de acceso a las bóvedas cifradas y que ha ampliado los códigos de recuperación de 6 dígitos a 10 caracteres alfanuméricos.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "fecha": "18-12-2026 15:27"
+    },
+    {
+      "titulo": "El Departamento de Estado de EE. UU. desconecta sistemas por un posible incidente de seguridad",
+      "resumen": "Según un memorando interno obtenido por Reuters, el Departamento de Estado ha dejado fuera de línea parte de sus sistemas mientras investiga un «posible incidente de seguridad». No ha confirmado si está relacionado con la vulnerabilidad NemesIIS (CVE-2026-142748, de 9,8 sobre 10), un fallo de IIS explotado por un gusano auto-propagable. Un responsable asegura que no parece haber datos accedidos indebidamente.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "fecha": "18-12-2026 21:48"
+    },
+    {
+      "titulo": "AdvancedMD desconecta su software sanitario, usado por 65.000 profesionales, por un «problema de seguridad»",
+      "resumen": "La plataforma de historiales clínicos, e-prescripción y telemedicina lleva dos días caída y afecta a unos 65.000 profesionales en más de 14.000 consultas de EE. UU. La empresa investiga con especialistas externos un «problema técnico de seguridad» y ha ido aplazando la reapertura: primero hasta el mediodía del viernes y luego hasta el cierre del 18 de diciembre. Es la última de una serie de caídas por ciberataques, como la de Allstate.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "fecha": "18-12-2026 18:04"
+    },
+    {
+      "titulo": "SpaceX intentará de nuevo capturar Starship y Super Heavy en el mismo vuelo este fin de semana",
+      "resumen": "El Vuelo 16 podría despegar el domingo 20 de diciembre a las 4 p. m. (ET), pendiente de aprobación regulatoria, con el objetivo de la «primera recuperación completa de un sistema de lanzamiento orbital». Llevará satélites Starlink V3, más propelente de reserva y mejor sujeción de las losetas del escudo térmico. Si la cámara de tres satélites confirma que el escudo está bien, Starship volverá para su captura.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
+      "fecha": "18-12-2026 21:16"
+    },
+    {
+      "titulo": "China mantiene un plasma a 10 millones de grados más de cinco horas con el tokamak HH70",
+      "resumen": "El reactor HH70 de la empresa privada Energy Singularity, con superconductores de alta temperatura, sostuvo el plasma 19.835 segundos. Supera el récord de 18.974 s de TRIAM-1M (2003) y es la primera vez que lo logra un dispositivo comercial. Pocos días antes había superado los 11.000 segundos en una prueba anterior.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/energia/china-consigue-mantener-plasma-a-10-millones-grados-durante-cinco-horas-fusion-nuclear-acaba-superar-otra-barrera",
+      "fecha": "18-12-2026 20:01"
+    },
+    {
+      "titulo": "Una actualización de Windows 10 deja sin Defender a PC con procesadores Intel antiguos",
+      "resumen": "La actualización de diciembre hizo que Microsoft Defender se cerrara en equipos con chips como Core 2 Duo E8400 o Pentium E5700, que no admiten las instrucciones SSE4.2 y POPCNT que exige el nuevo motor. Microsoft ya ha publicado la versión 1.1.26110.10 del motor, que corrige el fallo. Prometió actualizaciones de Defender para Windows 10 hasta octubre de 2028.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/software/microsoft-defender-fallo-antivirus-windows-10-pc-antiguos/",
+      "fecha": "18-12-2026 19:54"
+    },
+    {
+      "titulo": "Se filtran las especificaciones del Google Pixel 11a: Tensor G6 y más de 36 horas de batería",
+      "resumen": "Un minorista australiano, JB Hi-Fi, habría filtrado los datos en una pantalla de tienda. El Pixel 11a llevaría el chip Tensor G6, saltándose el G5, mantendría 8 GB de RAM y subiría el brillo de la pantalla de 6,3 pulgadas de 3.000 a 3.300 nits. Incluiría mejor autofocus en la cámara frontal y más de 36 horas de autonomía, en verde, rosa, plata y negro.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "fecha": "18-12-2026 15:18"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Lo que Colossal no contó sobre sus lobos terribles",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "Absuelto un soldado acusado de uso de información privilegiada en el caso histórico de Polymarket",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "Químicos convierten el CO2 del aire en plástico reciclable",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "GLS y Chollometro han confirmado brechas de datos en plena campaña navideña. Un caramelo para los ciberdelincuentes",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "Una televisión pública de EE. UU. aprendió «lecciones importantes» tras perder el acceso a 50 TB de datos",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "La hoja de ruta del primer vuelo de Starship desde la Costa Espacial de Florida",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Flock borrará los registros que muestran para qué usa la policía sus cámaras",
+      "fuente": "404 Media",
+      "enlace": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Decenas de críticos de ICE podrían ser desenmascarados tras negarse un juez a bloquear las peticiones de datos",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Cinco acusados de vender habilitaciones de seguridad de EE. UU. a aspirantes a empleos federales por hasta 3.500 dólares",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Llega una nueva era de ataques de skimming de tarjetas más agresivos y sigilosos",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Los móviles plegables anchos confirman que los smartphones ya se usan con dos manos",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Un condado de Carolina del Sur esquiva la moratoria y aprueba tres nuevos centros de datos",
+      "fuente": "404 Media",
+      "enlace": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Las primeras imágenes de la película de acción real de Zelda llegarán la próxima semana",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "El Google Pixel 11a se filtra con varias mejoras muy interesantes",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/mobile/el-google-pixel-11a-se-filtra-con-varias-mejoras-muy-interesantes/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Movistar confirma la solución si tu deco UHD no te deja cambiar de HDMI con la nueva actualización",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-solucion-hdmi-deco-udh/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Hideo Kojima, creador de videojuegos: \"Si alguna vez presentara esta propuesta para un juego, mis programadores se enfurecerían conmigo\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/hideo-kojima-creador-videojuegos-si-alguna-vez-presentara-esta-propuesta-para-un-juego-mis-programadores-se-enfurecerian-conmigo_7075268_0.html",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Fabricar cemento genera grandes cantidades de CO₂, así que unos investigadores han hallado la manera de reciclar el endurecido",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/materiales/fabricar-cemento-genera-grandes-cantidades-co2-unos-investigadores-han-probado-forma-reciclar-usado-calentarlo-a-1-800-c",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "La saga española de ciencia ficción que triunfa en los Kindle ya tiene su último libro disponible",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/internet/saga-espanola-ciencia-ficcion-ultimo-libro-kindle/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Ricardo Castillejo, experto en la TDT, sobre La Séptima: \"Están desesperados, se encuentran en una situación límite\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/ricardo-castillejo-experto-tdt-sobre-septima-estan-desesperados-se-encuentran-una-situacion-limite_7075267_0.html",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Samsung ha descubierto una mina de oro en sus televisores: ganar dinero con TizenOS incluso cuando los vende la competencia",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/televisores/samsung-ha-descubierto-mina-oro-sus-televisores-ganar-dinero-tizenos-incluso-cuando-vende-competencia",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Renfe sufre un ciberataque y roban correos, teléfonos y contraseñas de sus clientes: cambia tu clave ya",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/seguridad/renfe-ciberataque-robo-correos-telefonos-contrasenas-clientes/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Serdar Yegulalp, experto en tecnología y programación: \"Ignora a los que te critican, Python no es lento\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/serdar-yegulalp-experto-tecnologia-programacion-ignora-los-que-te-critican-python-no-es-lento_7075257_0.html",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Estamos normalizando que cada semana se filtren nuestros datos y no deberíamos hacerlo",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/opinion/estamos-normalizando-que-cada-semana-se-filtren-nuestros-datos-no-deberiamos-hacerlo",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "El plazo de 48 horas que debe respetar cualquier taller cuando dejas el coche por una avería",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/plazo-48-horas-taller-averia-oculta-coche-permiso/",
+      "fecha": "18-12-2026"
+    },
+    {
+      "titulo": "Será DIGI capaz de seguir sin subir el precio a sus clientes muchos años más, ¿cómo lo consigue?",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/sera-digi-capaz-seguir-sin-subir-precio-sus-clientes-muchos-anos-mas-como-consigue_7075266_0.html",
+      "fecha": "18-12-2026"
+    }
+  ]
+}
