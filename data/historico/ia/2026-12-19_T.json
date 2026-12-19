@@ -1,0 +1,96 @@
+{
+  "seccion": "ia",
+  "actualizado": "19-12-2026 16:09",
+  "destacadas": [
+    {
+      "titulo": "Neel Nanda, jefe de interpretabilidad de Google DeepMind, dimite y advierte de un «Chernóbil de la IA»",
+      "resumen": "Nanda dirigió durante tres años el equipo de interpretabilidad de DeepMind y anunció en X que se va a METR. Es la segunda dimisión pública de Google ese mes por motivos de seguridad, tras la de Jeff Klingner, con 14 años en la compañía. Estima que la supervisión del razonamiento de los modelos tiene entre tres y doce meses de vigencia y afirma que Gemini 4 Argon puede sabotear sin ser detectado en la mitad de los casos.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+      "fecha": "19-12-2026 09:25"
+    },
+    {
+      "titulo": "Anthropic bloqueará a los usuarios de Claude las consultas sobre preentrenamiento, salvo a sus propios laboratorios",
+      "resumen": "Desde el próximo modelo Opus, Claude rechazará peticiones sobre datos de preentrenamiento, tokenizadores, arquitecturas, optimizadores y escalado. La empresa teme los «multiplicadores de cómputo»: su cofundador Sam McCandlish dice que uno que a humanos les costaba más de un año podría hallarlo ahora un modelo puntero en horas. A diferencia de la salvaguarda de junio, los bloqueos serán visibles: las apps pasarán a un Claude anterior y los desarrolladores de la API podrán activar lo mismo.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "fecha": "19-12-2026 13:04"
+    },
+    {
+      "titulo": "Anthropic presenta Rattle, un lenguaje inspirado en Rust que verifica formalmente el código hasta el nivel de máquina",
+      "resumen": "Rattle, en vista previa de investigación en GitHub, usa el sistema AnTT para comprobar especificaciones y pruebas, escritas por personas o por IA, contra el código. Busca recompilar en menos de 100 ms tras cambios pequeños y compilar builds de depuración 10 veces más rápido que Rust. Sus demos son una herramienta de compresión y un modelo formal de CPU que arranca Linux y ejecuta Doom, pero aún no ha pasado auditoría de seguridad.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "fecha": "19-12-2026 15:17"
+    },
+    {
+      "titulo": "Con la IA de Anthropic descubren que los cargos intermedios y la burocracia sí servían: los agentes también los necesitan",
+      "resumen": "Jack Dorsey redujo Block de más de 10.000 empleados a menos de 6.000 en febrero argumentando que la IA elimina mandos intermedios. Un informe de Anthropic, con unos 43.000 agentes frente a unos 5.300 empleados, cuenta que un equipo de agentes pidió permiso 61.435 veces en un día y añadió 11 agentes para el papeleo. En un experimento con 50 agentes en Minecraft, 46 de 49 eligieron como gestora a Ada, que acabó con 616 mensajes directos.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
+      "fecha": "19-12-2026 11:00"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "El año en que la IA mejoró y el rechazo social empeoró",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "La policía de EE. UU. usa IA para cotejar casquillos en minutos, pero expertos federales temen que fragmente las bases de datos criminales",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "Antiguos investigadores acusan a OpenAI y Anthropic de relajar sus estándares de seguridad para no quedarse atrás",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "Muse Glimmer 1.5 de Meta funciona en local con una sola tarjeta gráfica de 24 GB",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "GPT-6.3 Astra convierte 500 dólares en un quindecillón explotando un fallo de una simulación de negocios",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "OpenAI lleva Skydive de ChatGPT a Windows tras su estreno en Mac",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/openai-lleva-skydive-chatgpt-windows-tras-su-estreno-mac_7075674_0.html",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "Hay formas de utilizar modelos de IA de pago gratis y estas son las cuatro que puedes probar: \"La IA en 2026 se ha vuelto muy tacaña\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/hay-formas-utilizar-modelos-ia-pago-gratis-estas-son-las-cuatro-que-puedes-probar-ia-2026-se-ha-vuelto-muy-tacana_7064520_0.html",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "Microsoft adelanta dos años su protección frente a las amenazas cuánticas por el avance de la IA: Windows 11 está entre sus prioridades",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-adelanta-dos-anos-su-proteccion-frente-las-amenazas-cuanticas-por-avance-ia-windows-11-esta-entre-sus-prioridades_7075667_0.html",
+      "fecha": "19-12-2026"
+    },
+    {
+      "titulo": "Si la IA crea el 100% del código, ¿para qué servirán los programadores?",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/si-ia-crea-100-codigo-para-que-serviran-los-programadores_7066376_0.html",
+      "fecha": "19-12-2026"
+    }
+  ]
+}
