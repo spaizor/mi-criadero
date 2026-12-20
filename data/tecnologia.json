@@ -1,165 +1,116 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "19-12-2026 15:06",
+  "actualizado": "20-12-2026 03:05",
   "destacadas": [
     {
-      "titulo": "Un malware inédito, Turntag, se usó en los ataques a sistemas de agua de EE. UU.",
-      "resumen": "Dragos identificó Turntag, la décima cepa conocida de malware para sistemas de control industrial, usada por el grupo Struvite contra controladores Rockwell Automation expuestos a internet en julio de 2026, con hasta 100 empresas de agua afectadas. Son dos scripts de Python de unas 400 líneas que no necesitan vulnerabilidades ni credenciales, y en una segunda oleada modificaron valores en unos 300 controladores CompactLogix. Aunque se atribuyen a Irán, Dragos sigue a Struvite por separado y lo ve activo desde finales de noviembre.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-      "fecha": "19-12-2026 11:39"
-    },
-    {
-      "titulo": "Meta podrá usar tus conversaciones con Muse para personalizar anuncios en Facebook e Instagram",
-      "resumen": "Meta lanzará en los próximos días el conector opcional «Interests» para Muse, su agente de IA, que comparte resúmenes de las conversaciones con Facebook e Instagram para personalizar anuncios y recomendaciones de compra. Estará activado por defecto para los nuevos usuarios y no se usará para publicidad personalizada antes del 31 de marzo. Desactivarlo detiene el intercambio de nuevos chats, pero Meta podrá seguir usando lo ya compartido.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
-      "fecha": "19-12-2026 03:24"
-    },
-    {
-      "titulo": "Microsoft quiere que Windows 11 consuma menos RAM y promete mejoras desde enero de 2027",
-      "resumen": "Microsoft prepara una nueva ronda de optimizaciones de rendimiento y memoria para Windows Shell, que incluye el explorador de archivos y la interfaz, a partir de enero de 2027. Lo confirmó Marcus Ash, vicepresidente corporativo de Diseño e Investigación de Windows, y los primeros en probarlas serán los Windows Insider. El cuadro Ejecutar, rehecho con WinUI 3, ha servido de banco de pruebas, en plena subida del precio de la RAM.",
+      "titulo": "Descubren GhostBroker, un malware para Android con 133 exploits capaz de obtener acceso root",
+      "resumen": "ESET ha identificado GhostBroker (Android) y DarkSwordBroker (iOS), ligados a AuroraEx, una plataforma de inversiones fraudulenta que se distribuye con apps fuera de las tiendas oficiales. GhostBroker incorpora 133 perfiles de explotación para activar servicios de accesibilidad, captura de pantalla y control remoto, mientras que la versión de iOS se hace pasar por la VPN AuraTunnel y busca datos del llavero y de más de 150 monederos cripto. La campaña empezó a finales de octubre y ya ha llegado a mercados occidentales.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-quiere-que-windows-11-consuma-menos-ram-anuncia-nuevas-mejoras-para-2027_7075646_0.html",
-      "fecha": "19-12-2026 12:30"
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/descubren-un-malware-para-android-con-133-exploits-capaz-conseguir-acceso-root_7075753_0.html",
+      "fecha": "19-12-2026 20:43"
     },
     {
-      "titulo": "Un programador crea brechas.es, un registro público para seguir los ciberataques en España",
-      "resumen": "Miguel Ángel Durán, conocido como Midudev, ha lanzado brechas.es, un registro abierto de brechas de datos personales en España. Recoge ya 405 brechas en 358 empresas. Entre enero y octubre de 2026 la AEPD recibió 7.090 notificaciones, 2,6 veces las de todo 2025.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-      "fecha": "19-12-2026 12:00"
+      "titulo": "Se destapa un ciberataque a Red.es, el último de una oleada contra organismos españoles",
+      "resumen": "Red.es, la agencia que gestiona los dominios .es y fondos como Next Generation y el Kit Digital, sufrió un incidente de seguridad el 9 de diciembre, según informa El Mundo. Llega tras los ataques conocidos a Renfe, la Seguridad Social o AENA. El Ministerio de Transformación Digital aún no se ha pronunciado y se desconoce el alcance, aunque la agencia maneja nombres, DNI, direcciones, teléfonos y correos de los titulares de dominios.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/seguridad/ciberataque-red-es-agencia-digital/",
+      "fecha": "19-12-2026 15:40"
     },
     {
-      "titulo": "La ISS tiene los días contados y su relevo privado ya vende asientos a astronautas",
-      "resumen": "La reentrada de la Estación Espacial Internacional está prevista para finales de 2030, aunque se habla de prorrogarla. La organización californiana BioAstra ha reservado un asiento en la estación comercial Starlab con acuerdos firmados en septiembre y noviembre de 2025, no anunciados hasta ahora. Starlab tendrá 400 m³ presurizados y cuatro tripulantes, y se lanzaría en un solo vuelo de Starship, posiblemente en 2029.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/estaciones-espaciales-comerciales-no-estan-listas-buscan-clientes",
-      "fecha": "19-12-2026 15:01"
-    },
-    {
-      "titulo": "Lo peor de las exposiciones de datos de control fronterizo no son los famosos",
-      "resumen": "El investigador Eaton Zveare halló fallos en los sistemas fronterizos y de visados de Etiopía, Fiyi, Ghana, Nigeria, Sri Lanka y Zambia, que expusieron datos y pasaportes de millones de viajeros, entre ellos Macron, Modi o Bill Gates. Los fallos ya están corregidos, pero apenas se ha avisado a los afectados y hay poca protección práctica para ellos. Reino Unido e India han anunciado investigaciones.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "fecha": "19-12-2026 14:00"
-    },
-    {
-      "titulo": "Tu móvil ya incluye una función para aliviar el mareo en el coche",
-      "resumen": "iOS incluye Vehicle Motion Cues desde iOS 18 (2024) y Android 17 ha añadido Motion Assist. Ambas muestran puntos que se mueven por la pantalla según el acelerómetro para alinear lo que perciben el oído interno y la vista. Se activan solas al detectar un vehículo y se personalizan en color, tamaño y forma.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
-      "fecha": "19-12-2026 13:00"
-    },
-    {
-      "titulo": "Activision ficha a un veterano de Halo para relanzar la saga",
-      "resumen": "Activision se encarga del relanzamiento de Halo y ha delegado el próximo juego en Methodical Games, estudio creado junto a Microsoft. Según Variety, CJ Cowan, veterano de Bungie y director de cinemáticas en Halo 2, 3, ODST y Reach, se suma al equipo. Pierre Hintze deja Halo Studios, ahora liderado por Damon Conn y Angela Hession.",
+      "titulo": "Ubuntu 24.04 LTS recibirá criptografía poscuántica con OpenSSL 3.5",
+      "resumen": "Canonical ha publicado un PPA de pruebas que lleva a Ubuntu 24.04 LTS los algoritmos ML-KEM, ML-DSA y SLH-DSA, además de intercambios de claves híbridos en TLS 1.3, activados por defecto. La medida responde a la amenaza «harvest now, decrypt later» y a la recomendación de la NSA de migrar ya; Ubuntu 26.04 LTS ya lo incluye. En los próximos meses se sumarán OpenSSH 10, GnuTLS, libsodium y Nettle.",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/videojuegos/activision-recluta-a-un-veterano-de-halo-para-relanzar-la-saga/",
-      "fecha": "19-12-2026 10:00"
+      "enlace": "https://hipertextual.com/seguridad/ubuntu-24-04-lts-criptografia-postcuantica/",
+      "fecha": "19-12-2026 18:00"
+    },
+    {
+      "titulo": "Microsoft endurecerá en 2027 los requisitos para los controladores de Windows 11",
+      "resumen": "A partir de la segunda mitad de 2027, los nuevos controladores para equipos comerciales tendrán que superar las pruebas del Hardware Lab Kit y obtener la certificación WHCP, dentro de la Driver Quality Initiative. El cambio llega tras detectarse en noviembre que Windows Update distribuía un controlador de Intel con el componente vulnerable WinRing0. Los controladores ya firmados e instalados seguirán funcionando y los cambios podrían coincidir con Windows 11 27H2.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/windows-11-sera-mas-seguro-microsoft-endurecera-los-requisitos-para-instalar-nuevos-controladores_7075687_0.html",
+      "fecha": "19-12-2026 15:15"
+    },
+    {
+      "titulo": "Estos Chromebooks dejarán de recibir actualizaciones en 2027",
+      "resumen": "Unos 60 modelos de Chromebook alcanzan en 2027 el fin de su política de actualizaciones, la mayoría de ellos equipos con procesadores Intel de la era Apollo Lake que hubo que inscribir manualmente en el programa extendido. Los de ese grupo recibirán su último parche en junio, junto con el Pixelbook y los Edxis Chromebook 11 y x11. En agosto se despiden el HP Chromebook x2 (12-f0) y el Samsung Chromebook Plus v2.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
+      "fecha": "20-12-2026 01:30"
+    },
+    {
+      "titulo": "Hochul vetará la prohibición estatal de los precios por vigilancia, lo que beneficia a la de Nueva York ciudad",
+      "resumen": "La gobernadora de Nueva York, Kathy Hochul, dijo que vetará el proyecto que prohibía cobrar precios distintos según los datos personales del cliente, tras fracasar la negociación de sus enmiendas, que lo habrían limitado a bienes y permitido los descuentos personalizados. Sin una ley estatal que la anule, la prohibición aprobada en la ciudad el 12 de diciembre, que entrará en vigor en diciembre de 2027, podrá seguir adelante sin cambios.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "fecha": "19-12-2026 22:26"
+    },
+    {
+      "titulo": "Dune II, uno de los juegos más importantes de la historia, es imposible de comprar por un laberinto de licencias",
+      "resumen": "El juego de Westwood y Virgin de 1992 que fijó las reglas de la estrategia en tiempo real no tiene reedición moderna. EA posee el código y los materiales pero no la propiedad intelectual, que enreda a Universal y a otros titulares derivados de la película de Lynch de 1984. Una petición en GOG para recuperarlo supera los 41.000 votos, aunque es poco probable que prospere de momento.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/videojuegos/uno-videojuegos-importantes-todos-tiempos-imposible-jugar-hoy-culpa-laberinto-licencias",
+      "fecha": "19-12-2026 19:31"
     }
   ],
   "titulares": [
     {
-      "titulo": "Condenado por fraude el soldado de EE. UU. que ganó 400.000 dólares en Polymarket con una apuesta sobre Maduro",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
-      "fecha": "19-12-2026"
-    },
-    {
-      "titulo": "Lo más importante de un sondeo cosmológico de 20 años: falta algo",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
-      "fecha": "19-12-2026"
-    },
-    {
-      "titulo": "Gusanos británicos amerizan para ayudar a las misiones espaciales de larga duración",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
-      "fecha": "19-12-2026"
-    },
-    {
-      "titulo": "León quiere fabricar 140.000 toneladas de metanol verde al año. Para conseguirlo ha fichado a una empresa de Bill Gates",
+      "titulo": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/leon-quiere-fabricar-140-000-toneladas-metanol-verde-al-ano-para-conseguirlo-ha-fichado-a-empresa-bill-gates",
+      "enlace": "https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad",
       "fecha": "19-12-2026"
     },
     {
-      "titulo": "Google podría obligarte a iniciar sesión para ver los resultados de su buscador web",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/internet/usuarios-buscador-google-iniciar-sesion-para-ver-resultados/",
-      "fecha": "19-12-2026"
-    },
-    {
-      "titulo": "¿Qué hacer ante una filtración de datos? La guía definitiva para actuar según la información expuesta",
+      "titulo": "¿Están obligadas las operadoras a sustituirte tu router por uno con WiFi 7 en caso de avería? O2 responde la duda",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/seguridad/que-hacer-ante-filtracion-datos-guia-definitiva-actuar/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/o2-averia-router-wifi-7-obligacion/",
       "fecha": "19-12-2026"
     },
     {
-      "titulo": "Seymour Roger Cray, arquitecto de superordenadores: “El problema con los programadores es que nunca se sabe lo que están haciendo hasta que ya es demasiado tarde”",
+      "titulo": "Windows 11 estrena una función para borrar por completo tus discos duros antes de vender o regalar el PC",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/seymour-roger-cray-arquitecto-superordenadores-problema-con-los-programadores-es-que-nunca-se-sabe-que-estan-haciendo-hasta-que-ya-es-demasiado-tarde_7062571_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/windows-11-estrena-una-funcion-para-borrar-por-completo-tus-discos-duros-antes-vender-regalar-pc_7075758_0.html",
       "fecha": "19-12-2026"
     },
     {
-      "titulo": "El gran tesoro de China no son sus robots ni sus astilleros militares: está bajo sus pies y \"hay reservas para miles de años\"",
+      "titulo": "Decimos odiar los villancicos, pero Mariah Carey supera los 100 millones de oyentes cada diciembre: la ciencia explica esta contradicción",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/materiales/gran-tesoro-china-no-sus-robots-sus-astilleros-militares-esta-sus-pies-hay-reservas-para-miles-anos",
+      "enlace": "https://www.xataka.com/medicina-y-salud/decimos-que-odiamos-villancicos-ciencia-explica-que-seguimos-dandole-al-play-cada-diciembre",
       "fecha": "19-12-2026"
     },
     {
-      "titulo": "Una máquina del tiempo en tu Mac: así puedes instalar las versiones antiguas de macOS de la etapa Intel",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/guias/instalar-macos-mac-os-x-apple-silicon-virtual-intel-mac/",
-      "fecha": "19-12-2026"
-    },
-    {
-      "titulo": "Ya en Movistar Plus un thriller de supervivencia del director de Máximo riesgo y Deep Blue Sea",
+      "titulo": "Dune: Parte tres llegará a HBO Max y ya sabemos cuándo podría estar disponible",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/streaming-tv/mar-abierto-estreno-pelicula-movistar-plus/",
+      "enlace": "https://www.adslzone.net/noticias/streaming-tv/dune-parte-tres-streaming-hbo-max-fecha/",
       "fecha": "19-12-2026"
     },
     {
-      "titulo": "Donald Knuth, programador y ganador del Premio Turing: \"No quiero que mi cerebro se pudra; la mejor forma de entender algo es programarlo\"",
+      "titulo": "Google da marcha atrás y decide mantener una de las funciones más útiles de Gmail tras las quejas de los usuarios",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/donald-knuth-programador-ganador-premio-turing-no-quiero-que-mi-cerebro-se-pudra-mejor-forma-entender-algo-es-programarlo_7071634_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/google-da-marcha-atras-decide-mantener-una-las-funciones-mas-utiles-gmail-tras-las-quejas-los-usuarios_7075756_0.html",
       "fecha": "19-12-2026"
     },
     {
-      "titulo": "El Wrapped de Spotify es solo el síntoma de algo: ya solo sabemos explicarnos a través de los datos de consumo",
+      "titulo": "Hace 4.500 años se selló la tumba del faraón Sahura. En 1837 un explorador entró en la sala equivocada",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/streaming/wrapped-spotify-solo-sintoma-algo-solo-sabemos-explicarnos-a-traves-datos-consumo",
+      "enlace": "https://www.xataka.com/magnet/hace-4-500-anos-se-sello-tumba-faraon-sahura-1837-explorador-entro-sala-equivocada",
       "fecha": "19-12-2026"
     },
     {
-      "titulo": "Ángel Blázquez, experto en eficiencia energética, sobre la forma más barata de calentar la casa en invierno: \"La tradicional, la que más calienta y de bajo consumo\"",
+      "titulo": "Microsoft eliminará una función de Excel en 2027 y ni siquiera quienes compraron Office podrán conservarla",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/angel-blazquez-experto-eficiencia-energetica-sobre-forma-mas-barata-calentar-casa-invierno-tradicional-que-mas-calienta-bajo-consumo_7066111_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-eliminara-una-funcion-excel-2027-ni-siquiera-quienes-compraron-office-podran-conservarla_7075695_0.html",
       "fecha": "19-12-2026"
     },
     {
-      "titulo": "Todo el metro de Valencia pasa inevitablemente por el centro: su solución es una línea circular para 2050",
+      "titulo": "\"No vamos a vivir aquí, hemos comprado para alquilar\": nuevos barrios en el sureste de Madrid, mismos problemas",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/movilidad/valencia-tiene-problema-su-metro-todo-pasa-centro-su-solucion-linea-circular-para-2050",
+      "enlace": "https://www.xataka.com/magnet/no-vamos-a-vivir-aqui-hemos-comprado-para-alquilar-nuevos-barrios-sureste-madrid-mismos-problemas",
       "fecha": "19-12-2026"
     },
     {
-      "titulo": "Renfe confirma un ciberataque y el robo de datos personales de sus clientes: pide cambiar las contraseñas cuanto antes",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/renfe-confirma-un-ciberataque-robo-datos-personales-sus-clientes-pide-cambiar-las-contrasenas-cuanto-antes_7075636_0.html",
-      "fecha": "19-12-2026"
-    },
-    {
-      "titulo": "El pueblo de Aragón de 271 habitantes donde el Gordo de Navidad tocó a todos menos a un vecino",
+      "titulo": "Yo no odio la Navidad pero Vigo me ha obligado a hacerlo",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/pueblo-aragon-271-habitantes-donde-gordo-navidad-toco-a-todos-a-vecino",
-      "fecha": "19-12-2026"
-    },
-    {
-      "titulo": "Gavin Phillips, experto en tecnología: \"He encontrado una sorprendente utilidad a mi viejo móvil Android, ahora es el panel de control de mi PC\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/gavin-phillips-experto-tecnologia-he-encontrado-sorprendente-utilidad-mi-viejo-movil-android-ahora-es-panel-control-mi-pc_7064400_0.html",
+      "enlace": "https://www.xataka.com/opinion/yo-no-odio-navidad-vigo-me-ha-obligado-a-hacerlo",
       "fecha": "19-12-2026"
     }
   ]
