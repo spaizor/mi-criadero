@@ -1,117 +1,128 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "20-12-2026 03:05",
+  "actualizado": "20-12-2026 15:06",
   "destacadas": [
     {
-      "titulo": "Descubren GhostBroker, un malware para Android con 133 exploits capaz de obtener acceso root",
-      "resumen": "ESET ha identificado GhostBroker (Android) y DarkSwordBroker (iOS), ligados a AuroraEx, una plataforma de inversiones fraudulenta que se distribuye con apps fuera de las tiendas oficiales. GhostBroker incorpora 133 perfiles de explotación para activar servicios de accesibilidad, captura de pantalla y control remoto, mientras que la versión de iOS se hace pasar por la VPN AuraTunnel y busca datos del llavero y de más de 150 monederos cripto. La campaña empezó a finales de octubre y ya ha llegado a mercados occidentales.",
+      "titulo": "Un fallo en la extensión de 1Password permite a webs maliciosas deducir correos y datos de tarjetas",
+      "resumen": "El investigador Oren Yomtov, de Terra, ha demostrado un ataque de canal lateral contra el autocompletado de 1Password en Chrome, Edge y otros navegadores Chromium: una web puede reconstruir datos de la bóveda observando cambios en el tamaño del menú de sugerencias. 1Password ha publicado las versiones 8.12.48.25 (oculta los cuatro primeros y últimos dígitos de las tarjetas) y 8.12.50.20 (corrige la filtración de nombres de usuario), pero los correos siguen expuestos. Yomtov recomienda desactivar «Mostrar correos electrónicos y nombres de usuario» en las sugerencias.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/descubren-un-malware-para-android-con-133-exploits-capaz-conseguir-acceso-root_7075753_0.html",
-      "fecha": "19-12-2026 20:43"
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/un-fallo-seguridad-1password-permite-las-webs-maliciosas-obtener-correos-electronicos-datos-bancarios_7075820_0.html",
+      "fecha": "20-12-2026 12:20"
     },
     {
-      "titulo": "Se destapa un ciberataque a Red.es, el último de una oleada contra organismos españoles",
-      "resumen": "Red.es, la agencia que gestiona los dominios .es y fondos como Next Generation y el Kit Digital, sufrió un incidente de seguridad el 9 de diciembre, según informa El Mundo. Llega tras los ataques conocidos a Renfe, la Seguridad Social o AENA. El Ministerio de Transformación Digital aún no se ha pronunciado y se desconoce el alcance, aunque la agencia maneja nombres, DNI, direcciones, teléfonos y correos de los titulares de dominios.",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/seguridad/ciberataque-red-es-agencia-digital/",
-      "fecha": "19-12-2026 15:40"
-    },
-    {
-      "titulo": "Ubuntu 24.04 LTS recibirá criptografía poscuántica con OpenSSL 3.5",
-      "resumen": "Canonical ha publicado un PPA de pruebas que lleva a Ubuntu 24.04 LTS los algoritmos ML-KEM, ML-DSA y SLH-DSA, además de intercambios de claves híbridos en TLS 1.3, activados por defecto. La medida responde a la amenaza «harvest now, decrypt later» y a la recomendación de la NSA de migrar ya; Ubuntu 26.04 LTS ya lo incluye. En los próximos meses se sumarán OpenSSH 10, GnuTLS, libsodium y Nettle.",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/seguridad/ubuntu-24-04-lts-criptografia-postcuantica/",
-      "fecha": "19-12-2026 18:00"
-    },
-    {
-      "titulo": "Microsoft endurecerá en 2027 los requisitos para los controladores de Windows 11",
-      "resumen": "A partir de la segunda mitad de 2027, los nuevos controladores para equipos comerciales tendrán que superar las pruebas del Hardware Lab Kit y obtener la certificación WHCP, dentro de la Driver Quality Initiative. El cambio llega tras detectarse en noviembre que Windows Update distribuía un controlador de Intel con el componente vulnerable WinRing0. Los controladores ya firmados e instalados seguirán funcionando y los cambios podrían coincidir con Windows 11 27H2.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/windows-11-sera-mas-seguro-microsoft-endurecera-los-requisitos-para-instalar-nuevos-controladores_7075687_0.html",
-      "fecha": "19-12-2026 15:15"
-    },
-    {
-      "titulo": "Estos Chromebooks dejarán de recibir actualizaciones en 2027",
-      "resumen": "Unos 60 modelos de Chromebook alcanzan en 2027 el fin de su política de actualizaciones, la mayoría de ellos equipos con procesadores Intel de la era Apollo Lake que hubo que inscribir manualmente en el programa extendido. Los de ese grupo recibirán su último parche en junio, junto con el Pixelbook y los Edxis Chromebook 11 y x11. En agosto se despiden el HP Chromebook x2 (12-f0) y el Samsung Chromebook Plus v2.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
-      "fecha": "20-12-2026 01:30"
-    },
-    {
-      "titulo": "Hochul vetará la prohibición estatal de los precios por vigilancia, lo que beneficia a la de Nueva York ciudad",
-      "resumen": "La gobernadora de Nueva York, Kathy Hochul, dijo que vetará el proyecto que prohibía cobrar precios distintos según los datos personales del cliente, tras fracasar la negociación de sus enmiendas, que lo habrían limitado a bienes y permitido los descuentos personalizados. Sin una ley estatal que la anule, la prohibición aprobada en la ciudad el 12 de diciembre, que entrará en vigor en diciembre de 2027, podrá seguir adelante sin cambios.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "fecha": "19-12-2026 22:26"
-    },
-    {
-      "titulo": "Dune II, uno de los juegos más importantes de la historia, es imposible de comprar por un laberinto de licencias",
-      "resumen": "El juego de Westwood y Virgin de 1992 que fijó las reglas de la estrategia en tiempo real no tiene reedición moderna. EA posee el código y los materiales pero no la propiedad intelectual, que enreda a Universal y a otros titulares derivados de la película de Lynch de 1984. Una petición en GOG para recuperarlo supera los 41.000 votos, aunque es poco probable que prospere de momento.",
+      "titulo": "Movistar subirá sus tarifas una media del 3,2 % el 13 de enero de 2027",
+      "resumen": "La subida equivale a unos 3,90 euros al mes por cliente y es menor que el 4,1 % de comienzos de 2026. Los convergentes suben entre 1 y 4 euros (miMovistar Base pasa de 53 a 55 € e Ilimitado x4 de 129 a 133 €), y Movistar Plus sube de 14 a 15 €. Quien no acepte el cambio puede darse de baja sin penalización antes del 13 de enero.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/videojuegos/uno-videojuegos-importantes-todos-tiempos-imposible-jugar-hoy-culpa-laberinto-licencias",
-      "fecha": "19-12-2026 19:31"
+      "enlace": "https://www.xataka.com/telecomunicaciones/dime-que-tienes-contratado-movistar-te-dire-cuanto-te-subira-enero",
+      "fecha": "20-12-2026 12:01"
+    },
+    {
+      "titulo": "Una investigación halla en teles de LG, Samsung, TCL y Hisense código que mejora la imagen solo en pruebas",
+      "resumen": "Rtings descompiló el firmware de varios televisores y encontró referencias a sus propias pruebas. El LG G6 detectaba el patrón de test (un cuadrado blanco sobre fondo negro) y mejoraba casi por completo el movimiento, algo que desaparecía con contenido real. LG publicó el 1 de diciembre el firmware 43.22.38, que corrige el judder también en contenido real; las marcas niegan que sean funciones exclusivas para pruebas.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/televisores/teles-querian-sacar-sobresaliente-reviews-investigacion-ha-descubierto-que-algunas-solo-mejoraban-cuando-examinaban",
+      "fecha": "20-12-2026 13:31"
+    },
+    {
+      "titulo": "Microsoft reconoce un fallo que cierra la sesión en Word, Excel, PowerPoint y Outlook",
+      "resumen": "Un error introducido en una actualización de los servicios de Microsoft obliga a iniciar sesión repetidamente en las aplicaciones de Microsoft 365 y Office 2024 para Windows, cada vez que se cierran y se vuelven a abrir. Microsoft ya tiene la corrección, pero debe completar las pruebas y no ha dado fecha de despliegue. Solo afecta a Windows.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-reconoce-que-una-actualizacion-ha-provocado-un-fallo-word-excel-outlook-que-cierra-sesion-los-usuarios_7075823_0.html",
+      "fecha": "20-12-2026 13:15"
+    },
+    {
+      "titulo": "VirtualBox, a punto de desaparecer: Oracle habría abandonado su desarrollo",
+      "resumen": "Según Neowin y comentarios en un repositorio de Flathub, Oracle habría despedido al equipo de desarrollo en septiembre. Klaus Espenlaub indicó que nadie clave podía actualizar el repositorio oficial, y desde entonces solo hay mantenimiento y correcciones de seguridad. Oracle no ha hecho anuncio oficial; las alternativas son Hyper-V, VMware Workstation Pro (gratis) y VMware Fusion Pro.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/software/virtualbox-fin-oracle-alternativas/",
+      "fecha": "20-12-2026 11:00"
+    },
+    {
+      "titulo": "Por qué casi no se venden ya aparatos electrónicos duraderos",
+      "resumen": "Engadget repasa la obsolescencia programada y la presión de precios: se ha pasado de tornillos a pegamento y de componentes reemplazables a soldados, y las baterías de ion-litio aguantan entre 300 y 1.000 ciclos. Hay mejoras: iOS 27 llega al iPhone 11, algunos Android prometen siete años de actualizaciones y la UE exige desde 2025 baterías de al menos 800 ciclos y cinco años de actualizaciones.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
+      "fecha": "20-12-2026 14:15"
     }
   ],
   "titulares": [
     {
-      "titulo": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad",
-      "fecha": "19-12-2026"
+      "titulo": "Go contra Rust: un programador de PlanetScale te ayuda a elegir tu veneno",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+      "fecha": "20-12-2026"
     },
     {
-      "titulo": "¿Están obligadas las operadoras a sustituirte tu router por uno con WiFi 7 en caso de avería? O2 responde la duda",
+      "titulo": "EEUU va a construir un centro espacial militar en Qatar: la carrera por el espacio también se libra en Oriente Medio",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/eeuu-va-a-construir-centro-espacial-militar-qatar-carrera-espacio-tambien-se-libra-oriente-medio",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Qué gasta más luz en Navidad: la Smart TV encendida con una chimenea vs las luces del árbol",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/o2-averia-router-wifi-7-obligacion/",
-      "fecha": "19-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/tecnologia/gasto-luz-navidad-smart-tv-chimenea-luces-arbol/",
+      "fecha": "20-12-2026"
     },
     {
-      "titulo": "Windows 11 estrena una función para borrar por completo tus discos duros antes de vender o regalar el PC",
+      "titulo": "Juan J.J. (Linuxeroerrante), experto en Linux: \"¿Distrohopping?, pasas más tiempo instalando sistemas operativos que utilizando el ordenador\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/windows-11-estrena-una-funcion-para-borrar-por-completo-tus-discos-duros-antes-vender-regalar-pc_7075758_0.html",
-      "fecha": "19-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/juan-j-j-linuxeroerrante-experto-linux-distrohopping-pasas-mas-tiempo-instalando-sistemas-operativos-que-utilizando-ordenador_7068063_0.html",
+      "fecha": "20-12-2026"
     },
     {
-      "titulo": "Decimos odiar los villancicos, pero Mariah Carey supera los 100 millones de oyentes cada diciembre: la ciencia explica esta contradicción",
+      "titulo": "Hay una serie de Netflix que está volviendo locos a los perros. La ciencia tiene algunas pistas para explicarlo",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/medicina-y-salud/decimos-que-odiamos-villancicos-ciencia-explica-que-seguimos-dandole-al-play-cada-diciembre",
-      "fecha": "19-12-2026"
+      "enlace": "https://www.xataka.com/magnet/hay-serie-netflix-que-esta-volviendo-locos-a-perros-ciencia-tiene-algunas-pistas-para-explicarlo",
+      "fecha": "20-12-2026"
     },
     {
-      "titulo": "Dune: Parte tres llegará a HBO Max y ya sabemos cuándo podría estar disponible",
+      "titulo": "Cada vez que estrenes un PC con Windows 11, este programa gratis elimina las apps que no quieras",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/streaming-tv/dune-parte-tres-streaming-hbo-max-fecha/",
-      "fecha": "19-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/windows/pc-windows-11-instalar-programa-gratis-eliminar-apps/",
+      "fecha": "20-12-2026"
     },
     {
-      "titulo": "Google da marcha atrás y decide mantener una de las funciones más útiles de Gmail tras las quejas de los usuarios",
+      "titulo": "Microsoft elimina una función de Word y PowerPoint 2016 y empuja a los usuarios a actualizar Office",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/google-da-marcha-atras-decide-mantener-una-las-funciones-mas-utiles-gmail-tras-las-quejas-los-usuarios_7075756_0.html",
-      "fecha": "19-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-elimina-una-funcion-word-powerpoint-2016-empuja-los-usuarios-actualizar-office_7075815_0.html",
+      "fecha": "20-12-2026"
     },
     {
-      "titulo": "Hace 4.500 años se selló la tumba del faraón Sahura. En 1837 un explorador entró en la sala equivocada",
+      "titulo": "El peluche de Muse ya está en tu WhatsApp. Lo mejor que puedes hacer con él estas fiestas: felicitaciones horteras",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/hace-4-500-anos-se-sello-tumba-faraon-sahura-1837-explorador-entro-sala-equivocada",
-      "fecha": "19-12-2026"
+      "enlace": "https://www.xataka.com/robotica-e-ia/peluche-muse-esta-tu-whatsapp-mejor-que-puedes-hacer-estas-fiestas-felicitaciones-horteras",
+      "fecha": "20-12-2026"
     },
     {
-      "titulo": "Microsoft eliminará una función de Excel en 2027 y ni siquiera quienes compraron Office podrán conservarla",
+      "titulo": "Samuel Arbesman, científico de la complejidad: \"El dominio de lenguajes como Python o JavaScript se podría volver totalmente irrelevante\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-eliminara-una-funcion-excel-2027-ni-siquiera-quienes-compraron-office-podran-conservarla_7075695_0.html",
-      "fecha": "19-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/samuel-arbesman-cientifico-complejidad-dominio-lenguajes-python-javascript-irrelevante_7068631_0.html",
+      "fecha": "20-12-2026"
     },
     {
-      "titulo": "\"No vamos a vivir aquí, hemos comprado para alquilar\": nuevos barrios en el sureste de Madrid, mismos problemas",
+      "titulo": "Madrid y Barcelona son imanes para extranjeros, pero tienen un problema: sus residentes se están fugando a otras ciudades",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/no-vamos-a-vivir-aqui-hemos-comprado-para-alquilar-nuevos-barrios-sureste-madrid-mismos-problemas",
-      "fecha": "19-12-2026"
+      "enlace": "https://www.xataka.com/magnet/madrid-barcelona-imanes-para-extranjeros-tienen-problema-sus-residentes-se-estan-fugando-a-otras-ciudades",
+      "fecha": "20-12-2026"
     },
     {
-      "titulo": "Yo no odio la Navidad pero Vigo me ha obligado a hacerlo",
+      "titulo": "Leslie Lamport, programador y creador del lenguaje TLA+: \"Codificar no es programar; no te obsesiones con los lenguajes, debes pensar en las ideas\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/leslie-lamport-programador-padre-creador-lenguaje-tla-codificar-no-es-programar-no-te-obsesiones-con-los-lenguajes-debes-pensar-ideas_7063603_0.html",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "El primer gran temporal en el hub de coches chinos del Puerto de Gijón deja un incendio y 320 vehículos dañados",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/yo-no-odio-navidad-vigo-me-ha-obligado-a-hacerlo",
-      "fecha": "19-12-2026"
+      "enlace": "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Marta Barrio, experta en ciberseguridad y hacking, desvela el sistema operativo que usan los hackers: \"No es Windows ni Kali Linux ni Parrot\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/marta-barrio-experta-ciberseguridad-hacking-desvela-sistema-operativo-que-usan-los-hackers-no-es-windows-ni-kali-linux-ni-parrot_7066108_0.html",
+      "fecha": "20-12-2026"
     }
   ]
 }

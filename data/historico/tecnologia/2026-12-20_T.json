@@ -1,0 +1,128 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "20-12-2026 15:06",
+  "destacadas": [
+    {
+      "titulo": "Un fallo en la extensión de 1Password permite a webs maliciosas deducir correos y datos de tarjetas",
+      "resumen": "El investigador Oren Yomtov, de Terra, ha demostrado un ataque de canal lateral contra el autocompletado de 1Password en Chrome, Edge y otros navegadores Chromium: una web puede reconstruir datos de la bóveda observando cambios en el tamaño del menú de sugerencias. 1Password ha publicado las versiones 8.12.48.25 (oculta los cuatro primeros y últimos dígitos de las tarjetas) y 8.12.50.20 (corrige la filtración de nombres de usuario), pero los correos siguen expuestos. Yomtov recomienda desactivar «Mostrar correos electrónicos y nombres de usuario» en las sugerencias.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/un-fallo-seguridad-1password-permite-las-webs-maliciosas-obtener-correos-electronicos-datos-bancarios_7075820_0.html",
+      "fecha": "20-12-2026 12:20"
+    },
+    {
+      "titulo": "Movistar subirá sus tarifas una media del 3,2 % el 13 de enero de 2027",
+      "resumen": "La subida equivale a unos 3,90 euros al mes por cliente y es menor que el 4,1 % de comienzos de 2026. Los convergentes suben entre 1 y 4 euros (miMovistar Base pasa de 53 a 55 € e Ilimitado x4 de 129 a 133 €), y Movistar Plus sube de 14 a 15 €. Quien no acepte el cambio puede darse de baja sin penalización antes del 13 de enero.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/telecomunicaciones/dime-que-tienes-contratado-movistar-te-dire-cuanto-te-subira-enero",
+      "fecha": "20-12-2026 12:01"
+    },
+    {
+      "titulo": "Una investigación halla en teles de LG, Samsung, TCL y Hisense código que mejora la imagen solo en pruebas",
+      "resumen": "Rtings descompiló el firmware de varios televisores y encontró referencias a sus propias pruebas. El LG G6 detectaba el patrón de test (un cuadrado blanco sobre fondo negro) y mejoraba casi por completo el movimiento, algo que desaparecía con contenido real. LG publicó el 1 de diciembre el firmware 43.22.38, que corrige el judder también en contenido real; las marcas niegan que sean funciones exclusivas para pruebas.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/televisores/teles-querian-sacar-sobresaliente-reviews-investigacion-ha-descubierto-que-algunas-solo-mejoraban-cuando-examinaban",
+      "fecha": "20-12-2026 13:31"
+    },
+    {
+      "titulo": "Microsoft reconoce un fallo que cierra la sesión en Word, Excel, PowerPoint y Outlook",
+      "resumen": "Un error introducido en una actualización de los servicios de Microsoft obliga a iniciar sesión repetidamente en las aplicaciones de Microsoft 365 y Office 2024 para Windows, cada vez que se cierran y se vuelven a abrir. Microsoft ya tiene la corrección, pero debe completar las pruebas y no ha dado fecha de despliegue. Solo afecta a Windows.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-reconoce-que-una-actualizacion-ha-provocado-un-fallo-word-excel-outlook-que-cierra-sesion-los-usuarios_7075823_0.html",
+      "fecha": "20-12-2026 13:15"
+    },
+    {
+      "titulo": "VirtualBox, a punto de desaparecer: Oracle habría abandonado su desarrollo",
+      "resumen": "Según Neowin y comentarios en un repositorio de Flathub, Oracle habría despedido al equipo de desarrollo en septiembre. Klaus Espenlaub indicó que nadie clave podía actualizar el repositorio oficial, y desde entonces solo hay mantenimiento y correcciones de seguridad. Oracle no ha hecho anuncio oficial; las alternativas son Hyper-V, VMware Workstation Pro (gratis) y VMware Fusion Pro.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/software/virtualbox-fin-oracle-alternativas/",
+      "fecha": "20-12-2026 11:00"
+    },
+    {
+      "titulo": "Por qué casi no se venden ya aparatos electrónicos duraderos",
+      "resumen": "Engadget repasa la obsolescencia programada y la presión de precios: se ha pasado de tornillos a pegamento y de componentes reemplazables a soldados, y las baterías de ion-litio aguantan entre 300 y 1.000 ciclos. Hay mejoras: iOS 27 llega al iPhone 11, algunos Android prometen siete años de actualizaciones y la UE exige desde 2025 baterías de al menos 800 ciclos y cinco años de actualizaciones.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
+      "fecha": "20-12-2026 14:15"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Go contra Rust: un programador de PlanetScale te ayuda a elegir tu veneno",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "EEUU va a construir un centro espacial militar en Qatar: la carrera por el espacio también se libra en Oriente Medio",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/eeuu-va-a-construir-centro-espacial-militar-qatar-carrera-espacio-tambien-se-libra-oriente-medio",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Qué gasta más luz en Navidad: la Smart TV encendida con una chimenea vs las luces del árbol",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/tecnologia/gasto-luz-navidad-smart-tv-chimenea-luces-arbol/",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Juan J.J. (Linuxeroerrante), experto en Linux: \"¿Distrohopping?, pasas más tiempo instalando sistemas operativos que utilizando el ordenador\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/juan-j-j-linuxeroerrante-experto-linux-distrohopping-pasas-mas-tiempo-instalando-sistemas-operativos-que-utilizando-ordenador_7068063_0.html",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Hay una serie de Netflix que está volviendo locos a los perros. La ciencia tiene algunas pistas para explicarlo",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/hay-serie-netflix-que-esta-volviendo-locos-a-perros-ciencia-tiene-algunas-pistas-para-explicarlo",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Cada vez que estrenes un PC con Windows 11, este programa gratis elimina las apps que no quieras",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/windows/pc-windows-11-instalar-programa-gratis-eliminar-apps/",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Microsoft elimina una función de Word y PowerPoint 2016 y empuja a los usuarios a actualizar Office",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-elimina-una-funcion-word-powerpoint-2016-empuja-los-usuarios-actualizar-office_7075815_0.html",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "El peluche de Muse ya está en tu WhatsApp. Lo mejor que puedes hacer con él estas fiestas: felicitaciones horteras",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/peluche-muse-esta-tu-whatsapp-mejor-que-puedes-hacer-estas-fiestas-felicitaciones-horteras",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Samuel Arbesman, científico de la complejidad: \"El dominio de lenguajes como Python o JavaScript se podría volver totalmente irrelevante\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/samuel-arbesman-cientifico-complejidad-dominio-lenguajes-python-javascript-irrelevante_7068631_0.html",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Madrid y Barcelona son imanes para extranjeros, pero tienen un problema: sus residentes se están fugando a otras ciudades",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/madrid-barcelona-imanes-para-extranjeros-tienen-problema-sus-residentes-se-estan-fugando-a-otras-ciudades",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Leslie Lamport, programador y creador del lenguaje TLA+: \"Codificar no es programar; no te obsesiones con los lenguajes, debes pensar en las ideas\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/leslie-lamport-programador-padre-creador-lenguaje-tla-codificar-no-es-programar-no-te-obsesiones-con-los-lenguajes-debes-pensar-ideas_7063603_0.html",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "El primer gran temporal en el hub de coches chinos del Puerto de Gijón deja un incendio y 320 vehículos dañados",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Marta Barrio, experta en ciberseguridad y hacking, desvela el sistema operativo que usan los hackers: \"No es Windows ni Kali Linux ni Parrot\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/marta-barrio-experta-ciberseguridad-hacking-desvela-sistema-operativo-que-usan-los-hackers-no-es-windows-ni-kali-linux-ni-parrot_7066108_0.html",
+      "fecha": "20-12-2026"
+    }
+  ]
+}
