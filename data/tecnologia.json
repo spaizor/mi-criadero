@@ -1,127 +1,134 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "20-12-2026 15:06",
+  "actualizado": "21-12-2026 03:06",
   "destacadas": [
     {
-      "titulo": "Un fallo en la extensión de 1Password permite a webs maliciosas deducir correos y datos de tarjetas",
-      "resumen": "El investigador Oren Yomtov, de Terra, ha demostrado un ataque de canal lateral contra el autocompletado de 1Password en Chrome, Edge y otros navegadores Chromium: una web puede reconstruir datos de la bóveda observando cambios en el tamaño del menú de sugerencias. 1Password ha publicado las versiones 8.12.48.25 (oculta los cuatro primeros y últimos dígitos de las tarjetas) y 8.12.50.20 (corrige la filtración de nombres de usuario), pero los correos siguen expuestos. Yomtov recomienda desactivar «Mostrar correos electrónicos y nombres de usuario» en las sugerencias.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/un-fallo-seguridad-1password-permite-las-webs-maliciosas-obtener-correos-electronicos-datos-bancarios_7075820_0.html",
-      "fecha": "20-12-2026 12:20"
-    },
-    {
-      "titulo": "Movistar subirá sus tarifas una media del 3,2 % el 13 de enero de 2027",
-      "resumen": "La subida equivale a unos 3,90 euros al mes por cliente y es menor que el 4,1 % de comienzos de 2026. Los convergentes suben entre 1 y 4 euros (miMovistar Base pasa de 53 a 55 € e Ilimitado x4 de 129 a 133 €), y Movistar Plus sube de 14 a 15 €. Quien no acepte el cambio puede darse de baja sin penalización antes del 13 de enero.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/telecomunicaciones/dime-que-tienes-contratado-movistar-te-dire-cuanto-te-subira-enero",
-      "fecha": "20-12-2026 12:01"
-    },
-    {
-      "titulo": "Una investigación halla en teles de LG, Samsung, TCL y Hisense código que mejora la imagen solo en pruebas",
-      "resumen": "Rtings descompiló el firmware de varios televisores y encontró referencias a sus propias pruebas. El LG G6 detectaba el patrón de test (un cuadrado blanco sobre fondo negro) y mejoraba casi por completo el movimiento, algo que desaparecía con contenido real. LG publicó el 1 de diciembre el firmware 43.22.38, que corrige el judder también en contenido real; las marcas niegan que sean funciones exclusivas para pruebas.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/televisores/teles-querian-sacar-sobresaliente-reviews-investigacion-ha-descubierto-que-algunas-solo-mejoraban-cuando-examinaban",
-      "fecha": "20-12-2026 13:31"
-    },
-    {
-      "titulo": "Microsoft reconoce un fallo que cierra la sesión en Word, Excel, PowerPoint y Outlook",
-      "resumen": "Un error introducido en una actualización de los servicios de Microsoft obliga a iniciar sesión repetidamente en las aplicaciones de Microsoft 365 y Office 2024 para Windows, cada vez que se cierran y se vuelven a abrir. Microsoft ya tiene la corrección, pero debe completar las pruebas y no ha dado fecha de despliegue. Solo afecta a Windows.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-reconoce-que-una-actualizacion-ha-provocado-un-fallo-word-excel-outlook-que-cierra-sesion-los-usuarios_7075823_0.html",
-      "fecha": "20-12-2026 13:15"
-    },
-    {
-      "titulo": "VirtualBox, a punto de desaparecer: Oracle habría abandonado su desarrollo",
-      "resumen": "Según Neowin y comentarios en un repositorio de Flathub, Oracle habría despedido al equipo de desarrollo en septiembre. Klaus Espenlaub indicó que nadie clave podía actualizar el repositorio oficial, y desde entonces solo hay mantenimiento y correcciones de seguridad. Oracle no ha hecho anuncio oficial; las alternativas son Hyper-V, VMware Workstation Pro (gratis) y VMware Fusion Pro.",
+      "titulo": "Windows 11 recibe un parche de emergencia contra un fallo que rompe el arranque",
+      "resumen": "Microsoft ha publicado la build KB5144098 para corregir un fallo que impedía arrancar tras instalar los parches del 8 de diciembre (KB5135659, KB5143900 y KB5143587). Se produce porque el sistema no puede verificar las firmas de algunos drivers cargados en el arranque y solo se ha visto en equipos internos de uso empresarial. La actualización llega sola por Windows Update mediante hotpatch.",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/software/virtualbox-fin-oracle-alternativas/",
-      "fecha": "20-12-2026 11:00"
+      "enlace": "https://hipertextual.com/software/actualiza-tu-pc-ahora-windows-11-resuelve-un-fallo-que-rompe-el-arranque/",
+      "fecha": "20-12-2026 18:00"
     },
     {
-      "titulo": "Por qué casi no se venden ya aparatos electrónicos duraderos",
-      "resumen": "Engadget repasa la obsolescencia programada y la presión de precios: se ha pasado de tornillos a pegamento y de componentes reemplazables a soldados, y las baterías de ion-litio aguantan entre 300 y 1.000 ciclos. Hay mejoras: iOS 27 llega al iPhone 11, algunos Android prometen siete años de actualizaciones y la UE exige desde 2025 baterías de al menos 800 ciclos y cinco años de actualizaciones.",
+      "titulo": "Ubuntu corrige una decena de fallos en CUPS que permiten ejecutar código desde una impresora maliciosa",
+      "resumen": "Canonical ha publicado el aviso USN-9753-1 con más de diez vulnerabilidades del sistema de impresión CUPS. Entre ellas, CVE-2026-55453 permite que una impresora maliciosa ejecute código con los permisos del usuario lp, y CVE-2026-34980 puede facilitar la ejecución remota en colas PostScript compartidas. También se corrige un fallo cuyo parche anterior era incompleto.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/ubuntu-corrige-varios-fallos-seguridad-linux-permiten-ejecutar-codigo-traves-impresoras_7073167_0.html",
+      "fecha": "20-12-2026 16:00"
+    },
+    {
+      "titulo": "Qué hacer si alguien pide un préstamo con tus datos, según la AEPD",
+      "resumen": "Tras la brecha de Creditilia, que detectó el 9 de diciembre un acceso no autorizado a DNI, NIE e IBAN de solicitantes de préstamos, la AEPD recomienda denunciar ante Policía Nacional o Guardia Civil como base de todas las gestiones. El Banco de España aconseja además consultar gratis la CIRBE para localizar operaciones que no reconoces.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
+      "fecha": "20-12-2026 21:01"
+    },
+    {
+      "titulo": "Orange cobra 7,26 euros por un segundo cambio de tarifa en el mismo ciclo, justo antes de su subida de enero",
+      "resumen": "Orange subirá de media un 3 % sus tarifas desde el 11 de enero de 2027, entre 1 y 7 euros al mes. Cambiar de plan es gratis una vez por ciclo de facturación, no por mes natural; el segundo cambio en el mismo ciclo lleva un recargo de 7,26 euros (IVA incluido).",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/antes-cambio-tarifa-orange-evitar-pago-extra/",
+      "fecha": "20-12-2026 20:03"
+    },
+    {
+      "titulo": "Kodiak AI retira al conductor de seguridad de su camión autónomo en entregas para Ikea",
+      "resumen": "Kodiak AI ha alcanzado este mes el hito de completar entregas comerciales de carga para Ikea sin conductor de seguridad en la cabina. Su fundador y CEO, Don Burnette, lo define como «18 años de trabajo» y explica que el transporte por camión es un mercado mucho mayor que el del robotaxi.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "fecha": "20-12-2026 18:05"
+    },
+    {
+      "titulo": "El Cybertruck se acerca al fin de su producción pero gana peso en el mercado de segunda mano",
+      "resumen": "Musk anunció en noviembre que la producción del Cybertruck terminará a mediados de 2027 en Texas para dejar sitio al Cybercab. Un informe de iSeeCars sobre más de 1,1 millones de ventas de octubre muestra su tirón en el usado; sus ventas cayeron un 48,1 % de 2024 a 2025 según Kelley Blue Book.",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
-      "fecha": "20-12-2026 14:15"
+      "enlace": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+      "fecha": "20-12-2026 23:30"
+    },
+    {
+      "titulo": "Doce fabricantes además de Aston Martin dicen que adoptarán CarPlay Ultra, pero varios se han echado atrás",
+      "resumen": "Apple ha indicado que 12 fabricantes además de Aston Martin lo admitirán «con el tiempo», aunque el lanzamiento de Aston Martin ya se retrasó más de un año. Audi, Mercedes-Benz, Polestar, Renault y Volvo se han distanciado y BMW confirma que no lo añadirá, por querer controlar sus pantallas.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
+      "fecha": "21-12-2026 00:30"
     }
   ],
   "titulares": [
     {
-      "titulo": "Go contra Rust: un programador de PlanetScale te ayuda a elegir tu veneno",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+      "titulo": "Una web vende productos de Apple que no puedes comprar en Apple",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2345214/apple-unsold-products/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "Ocho gadgets populares de los 90 que aún puedes disfrutar hoy",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "Por qué iOS no autocorrige ciertas palabras y frases",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
       "fecha": "20-12-2026"
     },
     {
-      "titulo": "EEUU va a construir un centro espacial militar en Qatar: la carrera por el espacio también se libra en Oriente Medio",
+      "titulo": "Los placeres infravalorados de una radio por internet",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "fecha": "20-12-2026"
+    },
+    {
+      "titulo": "Despertarse de golpe con un calambre en el gemelo es un clásico. La ciencia tiene malas noticias si tomas magnesio para evitarlo",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/eeuu-va-a-construir-centro-espacial-militar-qatar-carrera-espacio-tambien-se-libra-oriente-medio",
+      "enlace": "https://www.xataka.com/medicina-y-salud/despertarse-golpe-calambre-gemelo-clasico-ciencia-tiene-malas-noticias-tomas-magnesio-para-evitarlo",
       "fecha": "20-12-2026"
     },
     {
-      "titulo": "Qué gasta más luz en Navidad: la Smart TV encendida con una chimenea vs las luces del árbol",
+      "titulo": "40 nuevos canales gratis con deportes y cine se añaden a una plataforma de televisión para Android, iOS y navegador",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/tecnologia/gasto-luz-navidad-smart-tv-chimenea-luces-arbol/",
+      "enlace": "https://www.adslzone.net/noticias/moviles/actssocial-canales-gratis-deportes-cine-android-ios/",
       "fecha": "20-12-2026"
     },
     {
-      "titulo": "Juan J.J. (Linuxeroerrante), experto en Linux: \"¿Distrohopping?, pasas más tiempo instalando sistemas operativos que utilizando el ordenador\"",
+      "titulo": "El último agujero de tus zapatillas que dejas siempre sin usar: el aviso de los podólogos sobre cómo puede salvar tus tobillos",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/juan-j-j-linuxeroerrante-experto-linux-distrohopping-pasas-mas-tiempo-instalando-sistemas-operativos-que-utilizando-ordenador_7068063_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/ultimo-agujero-tus-zapatillas-que-dejas-siempre-sin-usar-aviso-los-podologos-sobre-como-puede-salvar-tus-tobillos_6969330_0.html",
       "fecha": "20-12-2026"
     },
     {
-      "titulo": "Hay una serie de Netflix que está volviendo locos a los perros. La ciencia tiene algunas pistas para explicarlo",
+      "titulo": "Qué diablos hacía un plato romano de hace casi 2.000 años en una tumba japonesa del siglo V",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/hay-serie-netflix-que-esta-volviendo-locos-a-perros-ciencia-tiene-algunas-pistas-para-explicarlo",
+      "enlace": "https://www.xataka.com/magnet/que-diablos-plato-romano-hace-casi-2-000-anos-tumba-japonesa-siglo-v",
       "fecha": "20-12-2026"
     },
     {
-      "titulo": "Cada vez que estrenes un PC con Windows 11, este programa gratis elimina las apps que no quieras",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/windows/pc-windows-11-instalar-programa-gratis-eliminar-apps/",
-      "fecha": "20-12-2026"
-    },
-    {
-      "titulo": "Microsoft elimina una función de Word y PowerPoint 2016 y empuja a los usuarios a actualizar Office",
+      "titulo": "Expertos veterinarios lo confirman: si tu perro se emociona cuando vuelven a casa, no es felicidad, es estrés y ansiedad y puede poner en peligro su salud",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/microsoft-elimina-una-funcion-word-powerpoint-2016-empuja-los-usuarios-actualizar-office_7075815_0.html",
+      "enlace": "https://computerhoy.20minutos.es/ciencia/expertos-veterinarios-confirman-si-tu-perro-se-emociona-cuando-vuelven-casa-no-es-felicidad-es-estres-ansiedad-puede-poner-peligro-su-salud_6967991_0.html",
       "fecha": "20-12-2026"
     },
     {
-      "titulo": "El peluche de Muse ya está en tu WhatsApp. Lo mejor que puedes hacer con él estas fiestas: felicitaciones horteras",
+      "titulo": "La persona con la que más hablo en WhatsApp no es una persona",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/peluche-muse-esta-tu-whatsapp-mejor-que-puedes-hacer-estas-fiestas-felicitaciones-horteras",
+      "enlace": "https://www.xataka.com/opinion/persona-que-hablo-whatsapp-no-persona",
       "fecha": "20-12-2026"
     },
     {
-      "titulo": "Samuel Arbesman, científico de la complejidad: \"El dominio de lenguajes como Python o JavaScript se podría volver totalmente irrelevante\"",
+      "titulo": "Kent Beck, leyenda de la ingeniería de software: \"No soy un gran desarrollador; soy simplemente un buen programador con muy buenos hábitos\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/samuel-arbesman-cientifico-complejidad-dominio-lenguajes-python-javascript-irrelevante_7068631_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/kent-beck-leyenda-ingenieria-software-no-soy-un-gran-desarrollador-soy-simplemente-buen-programador-buenos-habitos_7060187_0.html",
       "fecha": "20-12-2026"
     },
     {
-      "titulo": "Madrid y Barcelona son imanes para extranjeros, pero tienen un problema: sus residentes se están fugando a otras ciudades",
+      "titulo": "En los 50, una enfermedad destronó al plátano más vendido del mundo. Un grupo de investigadores teme que al olivo le pase igual",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/madrid-barcelona-imanes-para-extranjeros-tienen-problema-sus-residentes-se-estan-fugando-a-otras-ciudades",
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/50-enfermedad-destrono-al-platano-vendido-mundo-grupo-investigadores-teme-que-al-olivo-le-pase-igual",
       "fecha": "20-12-2026"
     },
     {
-      "titulo": "Leslie Lamport, programador y creador del lenguaje TLA+: \"Codificar no es programar; no te obsesiones con los lenguajes, debes pensar en las ideas\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/leslie-lamport-programador-padre-creador-lenguaje-tla-codificar-no-es-programar-no-te-obsesiones-con-los-lenguajes-debes-pensar-ideas_7063603_0.html",
-      "fecha": "20-12-2026"
-    },
-    {
-      "titulo": "El primer gran temporal en el hub de coches chinos del Puerto de Gijón deja un incendio y 320 vehículos dañados",
+      "titulo": "\"Ya no compites solo con las plataformas\": Cinesa nos cuenta por qué las salas de cine son cada vez más complejos centros de ocio",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados",
-      "fecha": "20-12-2026"
-    },
-    {
-      "titulo": "Marta Barrio, experta en ciberseguridad y hacking, desvela el sistema operativo que usan los hackers: \"No es Windows ni Kali Linux ni Parrot\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/marta-barrio-experta-ciberseguridad-hacking-desvela-sistema-operativo-que-usan-los-hackers-no-es-windows-ni-kali-linux-ni-parrot_7066108_0.html",
+      "enlace": "https://www.xataka.com/cine-y-tv/no-compites-solo-plataformas-cinesa-nos-cuenta-que-salas-cine-cada-vez-complejos-centros-ocio",
       "fecha": "20-12-2026"
     }
   ]
