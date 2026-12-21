@@ -1,6 +1,6 @@
 {
   "seccion": "steam",
-  "actualizado": "20-12-2026 15:53",
+  "actualizado": "21-12-2026 08:35",
   "serie_desde": "2026-09",
   "juegos": [
     {
@@ -19,7 +19,7 @@
           "base": 29.99,
           "descuento": 80,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 2.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -110,7 +110,7 @@
           "base": 49.99,
           "descuento": 80,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 9.99,
           "minimo_fecha": "10-12-2026"
         }
@@ -237,7 +237,7 @@
           "base": 24.99,
           "descuento": 90,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 2.49,
           "minimo_fecha": "02-10-2026"
         },
@@ -250,7 +250,7 @@
           "base": 34.99,
           "descuento": 90,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 3.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -449,7 +449,7 @@
           "base": 9.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 4.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -490,7 +490,7 @@
           "base": 22.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 9.19,
           "minimo_fecha": "18-12-2026"
         }
@@ -556,7 +556,7 @@
           "base": 59.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 17.99,
           "minimo_fecha": "02-10-2026"
         },
@@ -570,7 +570,7 @@
           "base": 89.98,
           "descuento": 63,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 33.1,
           "minimo_fecha": "02-10-2026",
           "bundleid": "32470"
@@ -612,7 +612,7 @@
           "base": 29.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 9.89,
           "minimo_fecha": "02-10-2026"
         }
@@ -633,6 +633,30 @@
           "disponible": true
         },
         {
+          "tienda": "GameBillet",
+          "precio": 8.32,
+          "base": 29.99,
+          "descuento": 72,
+          "plataforma": "Steam",
+          "cupon": "extra16",
+          "marca": null,
+          "minimo_tienda": 4.5,
+          "caduca": null,
+          "enlace": "https://itad.link/018d9386-4d11-73e6-8455-76af6a60088c/?app=opyd8c"
+        },
+        {
+          "tienda": "GamersGate",
+          "precio": 8.42,
+          "base": 29.99,
+          "descuento": 72,
+          "plataforma": "Steam",
+          "cupon": "HOLA15ITAD",
+          "marca": null,
+          "minimo_tienda": 4.5,
+          "caduca": "2027-01-02T23:59:59+01:00",
+          "enlace": "https://itad.link/01985269-5dda-7098-b583-170e635ad642/?app=opyd8c"
+        },
+        {
           "tienda": "Fanatical",
           "precio": 8.69,
           "base": 29.99,
@@ -643,6 +667,18 @@
           "minimo_tienda": 8.24,
           "caduca": "2026-12-25T00:59:00+01:00",
           "enlace": "https://itad.link/01986614-332d-70c8-ba2b-3ff0ff46d92f/?app=opyd8c"
+        },
+        {
+          "tienda": "PlanetPlay",
+          "precio": 8.91,
+          "base": 29.99,
+          "descuento": 70,
+          "plataforma": "Steam",
+          "cupon": "HOLIDAYS",
+          "marca": null,
+          "minimo_tienda": 4.5,
+          "caduca": null,
+          "enlace": "https://itad.link/019852bb-6df9-7213-afa2-1a319487987a/?app=opyd8c"
         },
         {
           "tienda": "PlayerLand",
@@ -669,6 +705,18 @@
           "enlace": "https://itad.link/018d9386-4d11-73e6-8455-76af5d7d880c/?app=opyd8c"
         },
         {
+          "tienda": "Gamer Thor",
+          "precio": 9.9,
+          "base": 29.99,
+          "descuento": 67,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": 7.35,
+          "caduca": null,
+          "enlace": "https://itad.link/01a26582-d8ef-7322-a547-267a3c60e13a/?app=opyd8c"
+        },
+        {
           "tienda": "GreenManGaming",
           "precio": 24.89,
           "base": 29.99,
@@ -679,42 +727,6 @@
           "minimo_tienda": 8.21,
           "caduca": null,
           "enlace": "https://itad.link/018d9386-4d11-73e6-8455-76af5d5d36e2/?app=opyd8c"
-        },
-        {
-          "tienda": "GameBillet",
-          "precio": 25.19,
-          "base": 29.99,
-          "descuento": 16,
-          "plataforma": "Steam",
-          "cupon": "extra16",
-          "marca": null,
-          "minimo_tienda": 4.5,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-4d11-73e6-8455-76af6a60088c/?app=opyd8c"
-        },
-        {
-          "tienda": "GamersGate",
-          "precio": 25.49,
-          "base": 29.99,
-          "descuento": 15,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": null,
-          "minimo_tienda": 4.5,
-          "caduca": null,
-          "enlace": "https://itad.link/01985269-5dda-7098-b583-170e635ad642/?app=opyd8c"
-        },
-        {
-          "tienda": "PlanetPlay",
-          "precio": 26.99,
-          "base": 29.99,
-          "descuento": 10,
-          "plataforma": "Steam",
-          "cupon": "HOLIDAYS",
-          "marca": null,
-          "minimo_tienda": 4.5,
-          "caduca": null,
-          "enlace": "https://itad.link/019852bb-6df9-7213-afa2-1a319487987a/?app=opyd8c"
         },
         {
           "tienda": "JoyBuggy",
@@ -739,18 +751,6 @@
           "minimo_tienda": 3.95,
           "caduca": null,
           "enlace": "https://itad.link/018d9386-4d11-73e6-8455-76af5e6ff530/?app=opyd8c"
-        },
-        {
-          "tienda": "Gamer Thor",
-          "precio": 29.99,
-          "base": 29.99,
-          "descuento": 0,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": 7.35,
-          "caduca": null,
-          "enlace": "https://itad.link/01a26582-d8ef-7322-a547-267a3c60e13a/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -774,7 +774,7 @@
           "base": 69.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 34.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -788,7 +788,7 @@
           "base": 99.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 49.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -801,7 +801,7 @@
           "base": 119.99,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 71.99,
           "minimo_fecha": "10-12-2026"
         }
@@ -939,7 +939,7 @@
           "base": 49.99,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 29.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -952,7 +952,7 @@
           "base": 79.99,
           "descuento": 35,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 51.99,
           "minimo_fecha": "18-12-2026"
         },
@@ -966,7 +966,7 @@
           "base": 119.99,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 71.99,
           "minimo_fecha": "10-12-2026"
         }
@@ -1105,7 +1105,7 @@
           "base": 39.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 19.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1171,7 +1171,7 @@
           "base": 59.99,
           "descuento": 35,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 38.99,
           "minimo_fecha": "18-12-2026"
         },
@@ -1185,7 +1185,7 @@
           "base": 79.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 79.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -1198,7 +1198,7 @@
           "base": 99.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 99.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -1349,7 +1349,7 @@
           "base": 24.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 12.49,
           "minimo_fecha": "27-11-2026"
         }
@@ -1488,7 +1488,7 @@
           "base": 49.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 14.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1554,7 +1554,7 @@
           "base": 49.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 19.99,
           "minimo_fecha": "19-09-2026"
         },
@@ -1568,7 +1568,7 @@
           "base": 69.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 27.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -1576,9 +1576,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 18.89,
+          "precio": 17.79,
           "base": null,
-          "descuento": 62,
+          "descuento": 64,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
@@ -1647,7 +1647,7 @@
           "base": 12.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 5.19,
           "minimo_fecha": "19-09-2026"
         }
@@ -1714,7 +1714,7 @@
           "base": 49.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -1865,7 +1865,7 @@
           "base": 39.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 19.99,
           "minimo_fecha": "18-12-2026"
         },
@@ -1878,7 +1878,7 @@
           "base": 49.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 24.99,
           "minimo_fecha": "18-12-2026"
         }
@@ -1980,7 +1980,7 @@
           "base": 39.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 19.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -1993,7 +1993,7 @@
           "base": 49.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 24.99,
           "minimo_fecha": "17-11-2026"
         },
@@ -2007,7 +2007,7 @@
           "base": 64.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 32.49,
           "minimo_fecha": "17-11-2026"
         }
@@ -2098,7 +2098,7 @@
           "base": 59.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 29.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2237,7 +2237,7 @@
           "base": 49.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 24.99,
           "minimo_fecha": "20-11-2026"
         }
@@ -2388,7 +2388,7 @@
           "base": 39.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 11.99,
           "minimo_fecha": "18-12-2026"
         }
@@ -2429,7 +2429,7 @@
           "base": 4.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 4.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -2470,7 +2470,7 @@
           "base": 14.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 4.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -2511,7 +2511,7 @@
           "base": 59.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 23.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2662,7 +2662,7 @@
           "base": 49.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 19.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -2813,7 +2813,7 @@
           "base": 28.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 20.29,
           "minimo_fecha": "06-12-2026"
         }
@@ -2840,7 +2840,7 @@
           "base": 28.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 9.56,
           "minimo_fecha": "18-09-2026"
         }
@@ -2895,7 +2895,7 @@
           "base": 13.29,
           "descuento": 66,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 4.51,
           "minimo_fecha": "18-09-2026"
         }
@@ -2922,7 +2922,7 @@
           "base": 59.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 23.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -2989,7 +2989,7 @@
           "base": 29.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 11.99,
           "minimo_fecha": "02-12-2026"
         }
@@ -3054,7 +3054,7 @@
           "base": 39.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 27.99,
           "minimo_fecha": "02-10-2026"
         }
@@ -3081,7 +3081,7 @@
           "base": 19.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 9.99,
           "minimo_fecha": "19-09-2026"
         }
@@ -3148,7 +3148,7 @@
           "base": 59.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 17.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3161,7 +3161,7 @@
           "base": 69.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 20.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3174,7 +3174,7 @@
           "base": 89.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 26.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -3277,7 +3277,7 @@
           "base": 59.99,
           "descuento": 70,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 17.99,
           "minimo_fecha": "25-09-2026"
         },
@@ -3290,7 +3290,7 @@
           "base": 79.99,
           "descuento": 75,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 19.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -3381,7 +3381,7 @@
           "base": 19.5,
           "descuento": 80,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 3.9,
           "minimo_fecha": "02-10-2026"
         }
@@ -3408,7 +3408,7 @@
           "base": 59.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 19.79,
           "minimo_fecha": "18-12-2026"
         }
@@ -3559,7 +3559,7 @@
           "base": 59.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 19.79,
           "minimo_fecha": "02-10-2026"
         }
@@ -3710,7 +3710,7 @@
           "base": 24.5,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 9.8,
           "minimo_fecha": "02-10-2026"
         }
@@ -3729,20 +3729,6 @@
           "enlace": "https://itad.link/018d959f-13fb-7070-8be4-03921f5d0c23/?app=opyd8c"
         },
         {
-          "tienda": "Instant Gaming",
-          "precio": 8.59,
-          "base": null,
-          "descuento": 63,
-          "plataforma": "Steam",
-          "cupon": null,
-          "marca": null,
-          "minimo_tienda": null,
-          "caduca": null,
-          "enlace": "https://www.instant-gaming.com/es/7312-comprar-rogue-legacy-2-pc-mac-juego-steam/",
-          "nombre_en_tienda": "Rogue Legacy 2",
-          "disponible": true
-        },
-        {
           "tienda": "Humble Store",
           "precio": 8.8,
           "base": 21.99,
@@ -3753,6 +3739,20 @@
           "minimo_tienda": 8.79,
           "caduca": "2026-12-31T19:00:00+01:00",
           "enlace": "https://itad.link/018d9386-bcad-730d-9d7b-a607cc1dc78a/?app=opyd8c"
+        },
+        {
+          "tienda": "Instant Gaming",
+          "precio": 8.89,
+          "base": null,
+          "descuento": 62,
+          "plataforma": "Steam",
+          "cupon": null,
+          "marca": null,
+          "minimo_tienda": null,
+          "caduca": null,
+          "enlace": "https://www.instant-gaming.com/es/7312-comprar-rogue-legacy-2-pc-mac-juego-steam/",
+          "nombre_en_tienda": "Rogue Legacy 2",
+          "disponible": true
         }
       ],
       "minimo_itad": {
@@ -3777,7 +3777,7 @@
           "base": 59.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 19.79,
           "minimo_fecha": "02-10-2026"
         }
@@ -3928,7 +3928,7 @@
           "base": 39.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 19.99,
           "minimo_fecha": "18-12-2026"
         },
@@ -3941,7 +3941,7 @@
           "base": 59.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 29.99,
           "minimo_fecha": "18-12-2026"
         }
@@ -4056,7 +4056,7 @@
           "base": 29.99,
           "descuento": 80,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 5.99,
           "minimo_fecha": "02-11-2026"
         }
@@ -4147,7 +4147,7 @@
           "base": 69.99,
           "descuento": 33,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 46.89,
           "minimo_fecha": "02-10-2026"
         },
@@ -4160,7 +4160,7 @@
           "base": 89.99,
           "descuento": 33,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 60.29,
           "minimo_fecha": "02-10-2026"
         }
@@ -4317,7 +4317,7 @@
           "base": 49.99,
           "descuento": 72,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 13.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -4331,7 +4331,7 @@
           "base": 49.99,
           "descuento": 72,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 13.99,
           "minimo_fecha": "10-12-2026"
         },
@@ -4344,7 +4344,7 @@
           "base": 69.99,
           "descuento": 43,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 39.89,
           "minimo_fecha": "30-11-2026"
         }
@@ -4469,7 +4469,7 @@
           "base": 39.99,
           "descuento": 75,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 9.99,
           "minimo_fecha": "18-09-2026"
         },
@@ -4482,7 +4482,7 @@
           "base": 59.99,
           "descuento": 75,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 14.99,
           "minimo_fecha": "18-09-2026"
         }
@@ -4621,7 +4621,7 @@
           "base": 59.99,
           "descuento": 30,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 41.99,
           "minimo_fecha": "18-12-2026"
         },
@@ -4634,7 +4634,7 @@
           "base": 71.99,
           "descuento": 0,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 50.39,
           "minimo_fecha": "18-09-2026"
         }
@@ -4661,7 +4661,7 @@
           "base": 59.99,
           "descuento": 50,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 29.99,
           "minimo_fecha": "25-09-2026"
         }
@@ -4812,7 +4812,7 @@
           "base": 16.79,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 10.07,
           "minimo_fecha": "18-09-2026"
         }
@@ -4839,7 +4839,7 @@
           "base": 12.99,
           "descuento": 40,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 7.79,
           "minimo_fecha": "18-12-2026"
         }
@@ -4892,7 +4892,7 @@
           "base": 29.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 9.89,
           "minimo_fecha": "10-12-2026"
         }
@@ -4923,6 +4923,18 @@
           "minimo_tienda": 9.9,
           "caduca": null,
           "enlace": "https://itad.link/018d9386-e8a3-7224-92ad-75f2fdbe1dd6/?app=opyd8c"
+        },
+        {
+          "tienda": "GamersGate",
+          "precio": 8.42,
+          "base": 29.99,
+          "descuento": 72,
+          "plataforma": "Steam",
+          "cupon": "HOLA15ITAD",
+          "marca": "S",
+          "minimo_tienda": 9.9,
+          "caduca": "2027-01-03T23:59:59+01:00",
+          "enlace": "https://itad.link/018d9386-e8a3-7224-92ad-75f304afa6d9/?app=opyd8c"
         },
         {
           "tienda": "PlanetPlay",
@@ -4983,18 +4995,6 @@
           "minimo_tienda": 9.9,
           "caduca": "2026-12-31T19:00:00+01:00",
           "enlace": "https://itad.link/018d9386-e8a3-7224-92ad-75f2fb745679/?app=opyd8c"
-        },
-        {
-          "tienda": "GamersGate",
-          "precio": 25.49,
-          "base": 29.99,
-          "descuento": 15,
-          "plataforma": "Steam",
-          "cupon": "HOLA15ITAD",
-          "marca": null,
-          "minimo_tienda": 12,
-          "caduca": null,
-          "enlace": "https://itad.link/018d9386-e8a3-7224-92ad-75f304afa6d9/?app=opyd8c"
         }
       ],
       "minimo_itad": {
@@ -5019,7 +5019,7 @@
           "base": 49.99,
           "descuento": 67,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 16.49,
           "minimo_fecha": "02-10-2026"
         }
@@ -5155,7 +5155,7 @@
           "base": 24.99,
           "descuento": 60,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 9.99,
           "minimo_fecha": "19-09-2026"
         },
@@ -5169,7 +5169,7 @@
           "base": 40.98,
           "descuento": 61,
           "estado": "ok",
-          "consultado": "20-12-2026 15:53",
+          "consultado": "21-12-2026 08:35",
           "minimo": 15.89,
           "minimo_fecha": "19-09-2026",
           "bundleid": "9112"
@@ -5178,9 +5178,9 @@
       "tiendas": [
         {
           "tienda": "Instant Gaming",
-          "precio": 9.69,
+          "precio": 9.79,
           "base": null,
-          "descuento": 59,
+          "descuento": 58,
           "plataforma": "Steam",
           "cupon": null,
           "marca": null,
