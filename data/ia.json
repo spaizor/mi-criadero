@@ -1,147 +1,111 @@
 {
   "seccion": "ia",
-  "actualizado": "22-12-2026 04:09",
+  "actualizado": "22-12-2026 16:09",
   "destacadas": [
     {
-      "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con mejor uso del ordenador y razonamiento espacial",
-      "resumen": "Opus 5.6 lidera el índice de Artificial Analysis con 65 puntos (Opus 5.5 tenía 55) y resolvió un rompecabezas espacial en 5 de 5 intentos, algo que su predecesor no logró nunca; Sonnet 5.6 pasa a ser el modelo por defecto del plan gratuito. Los precios por token no cambian (Opus 4/20 USD por millón de tokens de entrada/salida, Sonnet 2/10 USD). Los filtros restringen biología, ciberseguridad, criptoanálisis y, en Opus, el preentrenamiento de LLM, y Anthropic admite que pueden bloquear peticiones legítimas.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-      "fecha": "21-12-2026 22:06"
+      "titulo": "Un ataque automatizado con IA obliga a Ivanti a apagar toda su nube de gestión de servicios IT",
+      "resumen": "Ivanti retiró de línea su plataforma ITSM en la nube tras detectar el 17 de diciembre actividad sospechosa y, el 20, inicios de sesión anómalos desde Hong Kong, China continental y Singapur. Según la empresa, fue un ataque automatizado con herramientas de IA, entre ellas ARTEX, que no usó ningún zero-day y que dio acceso a una base de datos con credenciales de clientes. Microsoft lo atribuye a Storm-3429, que habría usado un marco ofensivo agéntico para acceder a Microsoft Graph y a buzones; Ivanti no da plazo de restitución.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "fecha": "22-12-2026 12:26"
     },
     {
-      "titulo": "OpenAI busca socios para GPT-Ada, un potente modelo sin lanzar",
-      "resumen": "OpenAI presenta el programa Voyager para dar acceso a GPT-Ada, un modelo fronterizo no publicado, a socios iniciales como AMD, Shopify y Epic Games. Según la compañía, mejor software de chips podría reducir una factura de hardware de 100 millones de dólares a 28 millones, y el modelo logró la puntuación más alta registrada en el índice Vals RSI de investigación en IA. No parece que OpenAI haya permitido evaluaciones independientes de su alineación.",
+      "titulo": "Anthropic filtra datos de entrenamiento que podrían volver a Claude contra la empresa",
+      "resumen": "La ficha técnica de Anthropic incluye entre las categorías filtradas el «contenido que podría volver a Claude contra Anthropic», lo que provocó críticas por un posible sesgo a favor de la compañía. El investigador Samuel Marks aclara que los filtros apuntan solo a texto generado por IA y dirigido por humanos para influir en futuros modelos, no a críticas humanas. Admite que son imprecisos y que eliminaron por error el cuerpo principal del artículo «Alignment Faking», y que aún no se ha probado si sesgan a Claude.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+      "fecha": "22-12-2026 15:47"
+    },
+    {
+      "titulo": "Kimi K3.2 Flash iguala a Pro en pruebas, pero gasta muchos más tokens",
+      "resumen": "Moonshot presentó Kimi K3.2 Flash, un modelo pequeño con contexto de un millón de tokens que logra 43 puntos en el Intelligence Index v5.1 de Artificial Analysis, igual que Kimi K3.1 Pro. Genera de media 277.000 tokens de salida por tarea, unas 3,4 veces más que Pro. Cuesta 0,30 dólares por millón de tokens de entrada y 1,20 de salida, y Moonshot prevé publicar los pesos en las próximas semanas.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+      "fecha": "22-12-2026 15:12"
+    },
+    {
+      "titulo": "Una ONG india pide bloquear Muse en WhatsApp salvo que se admitan asistentes de IA rivales",
+      "resumen": "Together We Fight Society presentó ante la Comisión de la Competencia de India una denuncia de 505 páginas contra Meta. Acusa a la empresa de usar la posición dominante de WhatsApp, con más de 500 millones de usuarios en India, para favorecer a Muse. Meta lanzó Muse en el país dos días después de cortar a agentes de IA de terceros el acceso a la API de WhatsApp Business; la CCI acusó recibo pero aún no ha pedido más información.",
       "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "fecha": "21-12-2026 19:05"
+      "enlace": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "fecha": "22-12-2026 14:33"
     },
     {
-      "titulo": "GPT-6.2 Cyber encadena exploits hasta conseguir acceso root",
-      "resumen": "El modelo de OpenAI encadenó seis vulnerabilidades en el firmware de un dispositivo de seguridad de red para obtener acceso root remoto sin credenciales, y logró ejecución de código en el renderizador de Chrome en el 82,7 % de los casos de ExploitBench Plus (Gemini Titanium, 63,5 %; Claude Mythos 5.2, 36,5 %). Solo está disponible para equipos de seguridad del programa Daybreak Red, mientras GPT-6.3 Astra llega a todos sus clientes. OpenAI añadió salvaguardas contra ataques a criptografía moderna y post-cuántica.",
+      "titulo": "Los despidos por IA podrían restar al Reino Unido 110.000 millones de libras en impuestos",
+      "resumen": "Un informe del think tank IPPR estima que, si la IA sustituye empleados, la base del impuesto sobre la renta caería un 8,5 % del PIB en 2036-37, unos 110.000 millones de libras a precios actuales. Es más que el presupuesto de defensa de 2026/27, aunque menos que los 135.000 millones de intereses de la deuda. Plantea tres escenarios según cómo se repartan las ganancias y pide preparar ya el sistema fiscal, que depende mucho de gravar salarios.",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
-      "fecha": "21-12-2026 22:18"
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
+      "fecha": "22-12-2026 14:30"
     },
     {
-      "titulo": "El escándalo de Nvidia lleva al Congreso a endurecer las exportaciones de chips",
-      "resumen": "La Cámara de Representantes aprobó por 331 a 0 un paquete que incluye las leyes AI OVERWATCH, MATCH y Chip Security, tras el voto unánime del Senado; exigen supervisión del Congreso, más límites a la maquinaria de fabricación y mecanismos de localización en los chips avanzados. El impulso viene del escándalo de Jensen Huang con una ejecutiva de centros de datos de Singapur vinculada a contrabando de chips. No está claro si Trump firmará, pero el Congreso parece tener votos para anular un veto.",
+      "titulo": "China ya no puede comprar los mejores chips de Nvidia y adapta su IA a los que fabrica en casa",
+      "resumen": "MiniMax y DeepSeek optimizan sus modelos para los chips de Huawei; MiniMax presentó en diciembre M4, ajustado al Ascend 950DT, que según la firma tiene la mitad de capacidad y de memoria HBM que el GB300 de Nvidia. Alibaba, Tencent y ByteDance revisan sus presupuestos de 2027 para destinar parte del gasto en Nvidia a chips chinos, aunque la oferta nacional sigue muy por debajo de la demanda. La Cámara de EE. UU. aprobó 331 a 0 una ley para reforzar los controles de exportación.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
+      "fecha": "22-12-2026 14:16"
+    },
+    {
+      "titulo": "Los Muse de Meta ya pueden hablar entre sí con la nueva Muse Network",
+      "resumen": "Meta permite que el agente Muse de cada usuario se conecte con los de familiares, amigos o compañeros para coordinar planes, como recogidas escolares o viajes, mediante un canal cifrado. El usuario elige con quién conectar y qué puede compartir su Muse, y puede seguir la conversación en tiempo real. También se pueden compartir los «espacios» de Muse, públicos o privados, y Muse Network llegará a WhatsApp.",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "fecha": "22-12-2026 00:05"
-    },
-    {
-      "titulo": "Nueva York obliga a los desarrolladores de IA a revelar con qué datos entrenan sus modelos",
-      "resumen": "La gobernadora Kathy Hochul firmó dos leyes: una obliga a los desarrolladores de IA generativa a publicar un resumen de los datos de entrenamiento, incluidos sesgos y uso de datos privados, sin tener que revelar los datos en sí. La otra exige metadatos que identifiquen el origen del contenido generado o editado con IA, que las grandes plataformas no podrán eliminar. El asambleísta Alex Bores sostiene que ayudará a artistas y autores a saber si se usaron sus obras sin permiso.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
-      "fecha": "21-12-2026 18:44"
-    },
-    {
-      "titulo": "El lenguaje «AI-first» de Anthropic, Rattle, inquieta a los programadores",
-      "resumen": "Anthropic publicó en código abierto (Apache 2.0) Rattle, un lenguaje de sintaxis similar a Rust cuyo compilador exige verificar cada acción mediante contratos. Su asistente de pruebas AnTT verificó más de 230.000 teoremas de Mathlib en unos seis minutos con 16 núcleos. La reacción fue crítica: un pull request titulado «No Thanks» para borrar el proyecto superaba los 5.000 votos positivos, y Anthropic lo etiqueta como «research preview» sin mantenimiento ni contribuciones.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
-      "fecha": "21-12-2026 23:07"
-    },
-    {
-      "titulo": "Claude celebra la Navidad con una promoción que duplica su uso",
-      "resumen": "Del 21 de diciembre al 3 de enero, Anthropic reduce a la mitad el consumo de cada interacción en Claude Pro, Max y Ultra, lo que equivale a duplicar el uso antes de llegar al límite; no se duplican literalmente los límites. Aplica a web, apps y Claude Code, pero no a la API ni a plataformas como Bedrock. Los suscriptores pueden reiniciar sus límites una vez cada cinco horas y una vez por semana si lo activan antes del 24 de diciembre.",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/inteligencia-artificial/claude-duplica-limites-uso-navidad-2026/",
-      "fecha": "21-12-2026 23:25"
+      "enlace": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "fecha": "22-12-2026 11:41"
     }
   ],
   "titulares": [
     {
-      "titulo": "Programadores «vibe coders» se enfrentan al muro de pago de 80 dólares del «Year in Sport» de Strava",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "OpenAI relaja las restricciones de sus modelos para profesionales de la ciberseguridad",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "Google atribuye a un «fallo editorial» el borrado de un artículo sobre la búsqueda con IA y la caída de tráfico",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "OpenAI y Anthropic plantean acuerdos de nueve cifras por acceso exclusivo a modelos sin lanzar",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "Por qué los biólogos intuyen un ajuste de cuentas con la IA",
+      "titulo": "IA en la ciencia: cinco preguntas existenciales, respondidas",
       "fuente": "MIT Technology Review",
-      "enlace": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "fecha": "21-12-2026"
+      "enlace": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "fecha": "22-12-2026"
     },
     {
-      "titulo": "GPT-Ada de OpenAI resuelve un problema de investigación que llevaba años atascando a un experto",
+      "titulo": "Boris Cherny, creador de Claude Code, dice que la «singularidad del software» ya ha llegado",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-      "fecha": "21-12-2026"
+      "enlace": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "fecha": "22-12-2026"
     },
     {
-      "titulo": "Otro empleado de IA deja Google por el ritmo de desarrollo en la frontera",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "Un estudio halla que las empresas de chatbots bloquean las pruebas independientes de riesgos para la salud mental",
+      "titulo": "Unas 9.100 «skills» maliciosas engañan a agentes de IA para que instalen malware",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
-      "fecha": "21-12-2026"
+      "enlace": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "fecha": "22-12-2026"
     },
     {
-      "titulo": "Proton competirá con Google Translate con un servicio de traducción centrado en la privacidad",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "Earendil lanza Pi Roam, un sistema operativo agéntico de código abierto",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "La industria de chips nada en dinero gracias a la IA, pero el futuro es incierto",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
+      "titulo": "Los agentes de IA iban a buscarnos la mejor compra. El primero que entra en Amazon va a dejar que elija Amazon",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
-      "fecha": "21-12-2026"
+      "enlace": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon",
+      "fecha": "22-12-2026"
     },
     {
-      "titulo": "Vishal Sikka, ex CEO de Infosys: \"La programación merece ser reemplazada por la IA; el mundo necesita menos programadores\"",
+      "titulo": "Rattle de Anthropic, el nuevo lenguaje de programación inspirado en Rust para verificar código generado por la IA",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/vishal-sikka-ex-ceo-infosys-programacion-merece-ser-reemplazada-por-ia-mundo-necesita-menos-programadores_7076070_0.html",
-      "fecha": "21-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/rattle-anthropic-nuevo-lenguaje-programacion-inspirado-rust-para-verificar-codigo-generado-por-ia_7076515_0.html",
+      "fecha": "22-12-2026"
     },
     {
-      "titulo": "Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/inteligencia-artificial/meta-muse-anuncios-instagram-facebook/",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "Por qué está habiendo tantos ciberataques en España (y en el mundo) este 2026: la IA ha disparado la productividad de los hackers",
+      "titulo": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers",
-      "fecha": "21-12-2026"
+      "enlace": "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra",
+      "fecha": "22-12-2026"
+    },
+    {
+      "titulo": "La \"burbuja de la IA\" estallará si no hay avances para alcanzar la inteligencia general",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/burbuja-ia-estallara-si-no-hay-avances-para-alcanzar-inteligencia-general_7066378_0.html",
+      "fecha": "22-12-2026"
+    },
+    {
+      "titulo": "Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro conquistar el trabajo diario",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario",
+      "fecha": "22-12-2026"
+    },
+    {
+      "titulo": "BBVA quiere dejar las cosas claras desde el principio: si tu agente de IA se equivoca, es tu responsabilidad",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/bbva-quiere-dejar-cosas-claras-principio-tu-agente-ia-se-equivoca-tu-responsabilidad",
+      "fecha": "22-12-2026"
     }
   ]
 }
