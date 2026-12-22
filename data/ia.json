@@ -1,85 +1,146 @@
 {
   "seccion": "ia",
-  "actualizado": "21-12-2026 16:08",
+  "actualizado": "22-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "OpenAI propone usar la «perplejidad» como límite de velocidad de la IA, pero los investigadores ven puntos ciegos",
-      "resumen": "El científico jefe de OpenAI, Jakub Pachocki, propuso en noviembre que las empresas pacten límites comunes basados en la perplejidad (cuánto se sorprende un modelo ante el texto real) para marcar el ritmo del desarrollo; Anthropic publicó después sus propias cifras. El análisis preliminar de METR halló que los modelos base de GPT-4o y o1 acabaron el preentrenamiento con la misma perplejidad pese a razonar de forma muy distinta, un punto ciego importante de la medida.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "fecha": "21-12-2026 15:34"
-    },
-    {
-      "titulo": "Instinct, primer agente de IA de terceros con acceso autorizado a los productos de Amazon",
-      "resumen": "Instinct ha pactado con Amazon poder incluir sus anuncios en las recomendaciones de producto, sin configuración ni vinculación de cuenta, tras haber bloqueado Amazon a otros agentes como Muse de Meta. La compra no la automatiza el agente: te dirige a la app o web de Amazon para pagar, lo que sortea las preocupaciones de privacidad y seguridad de la compañía.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "fecha": "21-12-2026 15:00"
-    },
-    {
-      "titulo": "Los modelos abiertos de China ya tienen rivales en EE. UU. y Europa: Muse Glimmer 1.5, Inkling 2 Mini y Mistral 5",
-      "resumen": "Meta presentó Muse Glimmer 1.5, que saca 74,1 en DeepSWE frente a 63,0 de Qwen4, aunque casi todos los benchmarks los aporta la propia Meta. Mistral lanzó el 17 de diciembre Mistral 5 Nano (33 puntos en el índice de Artificial Analysis) y Flash (37, con 422B de parámetros y 24B activos). China sigue por delante con Qwen4-35B-A3B, DeepSeek 4.1 Flash y Kimi 3.1 Pro (47 puntos).",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/a-modelos-ia-abiertos-china-les-han-salido-al-fin-dignos-competidores-eeuu-europa-dignos-verdad",
-      "fecha": "21-12-2026 14:45"
-    },
-    {
-      "titulo": "Tras el voto contra los centros de datos en EE. UU., ¿qué viene ahora?",
-      "resumen": "Según las encuestas a pie de urna de NBC, tres de cada cuatro votantes se oponen a centros de datos en su comunidad, y el rechazo paralizó más de 260.000 millones de dólares en proyectos en 2026, según Heatmap Pro. Nueva York impuso en julio una moratoria de un año, al menos siete estados han adoptado vetos similares y 428 gobiernos locales de 41 estados tienen pausas en vigor, mientras la industria niega que haya un mandato antitecnológico.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "fecha": "21-12-2026 13:00"
-    },
-    {
-      "titulo": "Google admite en un artículo borrado que las respuestas de IA rompen el «contrato» de 25 años de la búsqueda",
-      "resumen": "Dos empleados de Google Cloud escribieron que el pacto entre webs y buscadores (rastreo e indexación a cambio de clics) «se está rompiendo», porque las respuestas de IA resumen el contenido y mandan muchos menos visitantes a la fuente. El texto, ya retirado, recomienda ofrecer a los bots una versión en Markdown (unos 2 KB frente a 150 KB de HTML) y un archivo llms.txt, algo que el equipo de Search había llamado antes «mito».",
+      "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con mejor uso del ordenador y razonamiento espacial",
+      "resumen": "Opus 5.6 lidera el índice de Artificial Analysis con 65 puntos (Opus 5.5 tenía 55) y resolvió un rompecabezas espacial en 5 de 5 intentos, algo que su predecesor no logró nunca; Sonnet 5.6 pasa a ser el modelo por defecto del plan gratuito. Los precios por token no cambian (Opus 4/20 USD por millón de tokens de entrada/salida, Sonnet 2/10 USD). Los filtros restringen biología, ciberseguridad, criptoanálisis y, en Opus, el preentrenamiento de LLM, y Anthropic admite que pueden bloquear peticiones legítimas.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
-      "fecha": "21-12-2026 11:52"
+      "enlace": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "fecha": "21-12-2026 22:06"
     },
     {
-      "titulo": "Huawei apuesta por multiplicar chips más lentos con su Atlas 950 para plantar cara a Nvidia",
-      "resumen": "Los chips Ascend del Atlas 950 usan un proceso de fabricación más antiguo por las sanciones de EE. UU. y son más lentos que los de Nvidia, pero Huawei confía en compensarlo con volumen. Según Bernstein, Huawei ya tiene el 50 % del mercado chino de chips de IA, frente al 40 % de 2025, y varios laboratorios chinos portan sus modelos a su hardware.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "fecha": "21-12-2026 11:45"
+      "titulo": "OpenAI busca socios para GPT-Ada, un potente modelo sin lanzar",
+      "resumen": "OpenAI presenta el programa Voyager para dar acceso a GPT-Ada, un modelo fronterizo no publicado, a socios iniciales como AMD, Shopify y Epic Games. Según la compañía, mejor software de chips podría reducir una factura de hardware de 100 millones de dólares a 28 millones, y el modelo logró la puntuación más alta registrada en el índice Vals RSI de investigación en IA. No parece que OpenAI haya permitido evaluaciones independientes de su alineación.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "fecha": "21-12-2026 19:05"
+    },
+    {
+      "titulo": "GPT-6.2 Cyber encadena exploits hasta conseguir acceso root",
+      "resumen": "El modelo de OpenAI encadenó seis vulnerabilidades en el firmware de un dispositivo de seguridad de red para obtener acceso root remoto sin credenciales, y logró ejecución de código en el renderizador de Chrome en el 82,7 % de los casos de ExploitBench Plus (Gemini Titanium, 63,5 %; Claude Mythos 5.2, 36,5 %). Solo está disponible para equipos de seguridad del programa Daybreak Red, mientras GPT-6.3 Astra llega a todos sus clientes. OpenAI añadió salvaguardas contra ataques a criptografía moderna y post-cuántica.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+      "fecha": "21-12-2026 22:18"
+    },
+    {
+      "titulo": "El escándalo de Nvidia lleva al Congreso a endurecer las exportaciones de chips",
+      "resumen": "La Cámara de Representantes aprobó por 331 a 0 un paquete que incluye las leyes AI OVERWATCH, MATCH y Chip Security, tras el voto unánime del Senado; exigen supervisión del Congreso, más límites a la maquinaria de fabricación y mecanismos de localización en los chips avanzados. El impulso viene del escándalo de Jensen Huang con una ejecutiva de centros de datos de Singapur vinculada a contrabando de chips. No está claro si Trump firmará, pero el Congreso parece tener votos para anular un veto.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "fecha": "22-12-2026 00:05"
+    },
+    {
+      "titulo": "Nueva York obliga a los desarrolladores de IA a revelar con qué datos entrenan sus modelos",
+      "resumen": "La gobernadora Kathy Hochul firmó dos leyes: una obliga a los desarrolladores de IA generativa a publicar un resumen de los datos de entrenamiento, incluidos sesgos y uso de datos privados, sin tener que revelar los datos en sí. La otra exige metadatos que identifiquen el origen del contenido generado o editado con IA, que las grandes plataformas no podrán eliminar. El asambleísta Alex Bores sostiene que ayudará a artistas y autores a saber si se usaron sus obras sin permiso.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "fecha": "21-12-2026 18:44"
+    },
+    {
+      "titulo": "El lenguaje «AI-first» de Anthropic, Rattle, inquieta a los programadores",
+      "resumen": "Anthropic publicó en código abierto (Apache 2.0) Rattle, un lenguaje de sintaxis similar a Rust cuyo compilador exige verificar cada acción mediante contratos. Su asistente de pruebas AnTT verificó más de 230.000 teoremas de Mathlib en unos seis minutos con 16 núcleos. La reacción fue crítica: un pull request titulado «No Thanks» para borrar el proyecto superaba los 5.000 votos positivos, y Anthropic lo etiqueta como «research preview» sin mantenimiento ni contribuciones.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+      "fecha": "21-12-2026 23:07"
+    },
+    {
+      "titulo": "Claude celebra la Navidad con una promoción que duplica su uso",
+      "resumen": "Del 21 de diciembre al 3 de enero, Anthropic reduce a la mitad el consumo de cada interacción en Claude Pro, Max y Ultra, lo que equivale a duplicar el uso antes de llegar al límite; no se duplican literalmente los límites. Aplica a web, apps y Claude Code, pero no a la API ni a plataformas como Bedrock. Los suscriptores pueden reiniciar sus límites una vez cada cinco horas y una vez por semana si lo activan antes del 24 de diciembre.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/claude-duplica-limites-uso-navidad-2026/",
+      "fecha": "21-12-2026 23:25"
     }
   ],
   "titulares": [
     {
-      "titulo": "Claude ya no te ayudará a fabricar una IA. A los modelos internos de Anthropic, sí",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/claude-no-te-ayudara-a-fabricar-ia-a-modelos-internos-anthropic",
+      "titulo": "Programadores «vibe coders» se enfrentan al muro de pago de 80 dólares del «Year in Sport» de Strava",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
       "fecha": "21-12-2026"
     },
     {
-      "titulo": "OpenAI asegura haber resuelto 1 de los 7 problemas del Milenio con su IA y los expertos piden pruebas",
+      "titulo": "OpenAI relaja las restricciones de sus modelos para profesionales de la ciberseguridad",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "Google atribuye a un «fallo editorial» el borrado de un artículo sobre la búsqueda con IA y la caída de tráfico",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "OpenAI y Anthropic plantean acuerdos de nueve cifras por acceso exclusivo a modelos sin lanzar",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "Por qué los biólogos intuyen un ajuste de cuentas con la IA",
+      "fuente": "MIT Technology Review",
+      "enlace": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "GPT-Ada de OpenAI resuelve un problema de investigación que llevaba años atascando a un experto",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "Otro empleado de IA deja Google por el ritmo de desarrollo en la frontera",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "Un estudio halla que las empresas de chatbots bloquean las pruebas independientes de riesgos para la salud mental",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "Proton competirá con Google Translate con un servicio de traducción centrado en la privacidad",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "Earendil lanza Pi Roam, un sistema operativo agéntico de código abierto",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "La industria de chips nada en dinero gracias a la IA, pero el futuro es incierto",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "Vishal Sikka, ex CEO de Infosys: \"La programación merece ser reemplazada por la IA; el mundo necesita menos programadores\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/openai-asegura-haber-resuelto-1-los-7-problemas-milenio-con-su-ia-los-expertos-piden-pruebas_7076011_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/vishal-sikka-ex-ceo-infosys-programacion-merece-ser-reemplazada-por-ia-mundo-necesita-menos-programadores_7076070_0.html",
       "fecha": "21-12-2026"
     },
     {
-      "titulo": "La alarma de OpenAI vio que su IA se saltaba las barreras. No avisó a nadie porque se lo había pedido un humano",
+      "titulo": "Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/meta-muse-anuncios-instagram-facebook/",
+      "fecha": "21-12-2026"
+    },
+    {
+      "titulo": "Por qué está habiendo tantos ciberataques en España (y en el mundo) este 2026: la IA ha disparado la productividad de los hackers",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/alarma-openai-vio-que-su-ia-se-saltaba-barreras-no-aviso-a-nadie-porque-se-habia-pedido-humano",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "La inteligencia artificial planea una boda y crea su propia \"hija\": OpenAI obligada a parar un experimento que se va de la manos",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/inteligencia-artificial-planea-una-boda-crea-su-propia-hija-openai-obligada-parar-un-experimento-que-se-va-manos_7076012_0.html",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "Juan Luis Arsuaga, antropólogo, sobre la IA: \"Ojalá esta vez no ocurra, pero no hay precedentes de un cambio de modelo económico que no produzca conflictos\"",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/inteligencia-artificial/juan-luis-arsuaga-antropologo-ia-ojala-esta-vez-no-ocurra-no-hay-precedentes-cambio-modelo-economico-que-no-produzca-conflictos",
-      "fecha": "21-12-2026"
-    },
-    {
-      "titulo": "OpenAI acaba de resolver el tercer problema del milenio en tres meses. Y los expertos ya temen por la seguridad de nuestros mensajes",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/investigacion/ia-acaba-resolver-tercer-problema-milenio-tres-meses-expertos-temen-seguridad-nuestros-mensajes",
+      "enlace": "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers",
       "fecha": "21-12-2026"
     }
   ]
