@@ -1,213 +1,213 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "22-12-2026 15:06",
+  "actualizado": "23-12-2026 03:06",
   "destacadas": [
     {
-      "titulo": "SpaceX captura por primera vez un Super Heavy V3 y pone en órbita 24 satélites Starlink V3",
-      "resumen": "El vuelo 16 de Starship despegó de Starbase a las 21:14 UTC del 21 de diciembre, un día tarde por una fuga de propelente en tierra. Los 33 motores Raptor funcionaron, aunque uno no se reencendió en el regreso, y los «palillos» de la torre atraparon el propulsor. La nave llevó 24 satélites Starlink V3, de 1 terabit cada uno, y tres de ellos con cámaras para revisar el escudo térmico.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
-      "fecha": "22-12-2026 13:02"
+      "titulo": "SpaceX recupera por primera vez el propulsor y la nave de Starship en un mismo vuelo",
+      "resumen": "El vuelo 16 de Starship desplegó 24 satélites Starlink V3 y recuperó tanto el Super Heavy como la Ship 43, ambos cazados en el aire por los brazos de la torre Mechazilla. Hasta ahora la nave solo se había recuperado en el vuelo 15. El vuelo 17 será el primero lanzado desde Florida.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
+      "fecha": "22-12-2026 20:54"
     },
     {
-      "titulo": "Xbox sufre una nueva caída que impide iniciar sesión y jugar a la mayoría de juegos",
-      "resumen": "La caída empezó sobre las 5:30 ET del 22 de diciembre y, según la página de estado de Xbox, afecta al inicio de sesión, las apps y las funciones sociales. Microsoft dice que sus ingenieros trabajan en ello. En julio otra caída de casi un día llegó a afectar a los juegos en disco, y se atribuyó a un servicio externo de licencias.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2353777/xbox-outage-december-2026/",
-      "fecha": "22-12-2026 13:21"
+      "titulo": "La NASA programa paseos espaciales de emergencia en la ISS por un fallo térmico",
+      "resumen": "El circuito de refrigeración B de la Estación Espacial dejó de funcionar el lunes; el A sigue operativo y la tripulación está a salvo. Anil Menon y Joshua Kutryk saldrán el 24 de diciembre para preparar la bomba averiada y otro paseo, dos días después, la sustituirá por un repuesto; si hace falta habrá un tercero el 29. Es la tercera vez que la NASA cambia una bomba de amoniaco.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "fecha": "23-12-2026 00:14"
     },
     {
-      "titulo": "Hacienda británica dejó sin parchear un fallo de 2017 y perdió datos de 8,5 millones de personas",
-      "resumen": "El regulador ICO ha amonestado a HMRC por la intrusión de 2023, en la que se robaron datos de contacto de 8.500.001 personas. El fallo era CVE-2017-10271 de Oracle WebLogic, con parche desde 2017. HMRC lo conocía desde marzo de 2023 y lo dejó sin corregir por una migración de centro de datos que se retrasó; el ataque llegó el 1 de septiembre.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
-      "fecha": "22-12-2026 13:32"
+      "titulo": "Dirty Wrap: un fallo de ocho años en el kernel de Linux da acceso root",
+      "resumen": "La vulnerabilidad CVE-2026-145930 (CVSS 7,8) permite a un usuario local sin privilegios obtener root en segundos al alterar la caché de páginas mediante kTLS. El exploit se publicó el 16 de diciembre, aunque el fallo viene de 2018, y funciona en Debian, Fedora, RHEL, SUSE y Amazon Linux; muchas instalaciones de Ubuntu siguen afectadas.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "fecha": "22-12-2026 21:30"
     },
     {
-      "titulo": "Samsung presenta el Exynos 2700, de 2 nm, para algunos Galaxy S27",
-      "resumen": "Tiene 10 núcleos, dos de ellos Ultra, y ofrece según Samsung hasta un 19 % más de rendimiento y un 33 % más de eficiencia que el Exynos 2600. Su GPU Xclipse 970 es hasta un 33 % más potente. Se usará solo en algunos mercados de los S27 y se espera para el primer trimestre de 2027.",
+      "titulo": "GPUScope: un fallo en Chrome, Firefox y Safari deja que una web espíe tus otras pestañas",
+      "resumen": "Investigadores de la Universidad del Ruhr de Bochum y del Instituto Max Planck demuestran que medir los retrasos de la GPU permite identificar webs y vídeos abiertos en otras pestañas, incluso de otro navegador. Acertó el sitio en nueve de cada diez casos entre 100 páginas populares. Google, Mozilla y Apple reconocen el problema pero no aplicarán una solución inmediata.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/un-fallo-chrome-firefox-safari-permite-que-una-web-espie-las-pestanas-que-tienes-abiertas-incluso-otros-navegadores_7076906_0.html",
+      "fecha": "22-12-2026 22:32"
+    },
+    {
+      "titulo": "Aurora Silicon permite instalar Linux en paralelo a macOS en el MacBook Neo",
+      "resumen": "La beta pública deja elegir entre seis distribuciones (Omarchy, Fedora, Debian, Arch Linux ARM, NixOS y una basada en Ubuntu) y funciona también en Macs con chips M1 a M6. En el MacBook Neo ya van Touch ID, GPU y NPU, pero faltan monitores externos, trazado de rayos y AWDL. Requiere macOS 27.2 o superior.",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/mobile/nuevo-chip-exynos-2700-es-oficial-samsung-galaxy-s27/",
-      "fecha": "22-12-2026 14:28"
+      "enlace": "https://hipertextual.com/apple/macbook-neo-linux-aurora-silicon/",
+      "fecha": "22-12-2026 21:45"
     },
     {
-      "titulo": "El navegador Arc deja de funcionar esta semana, pero su influencia está en todas partes",
-      "resumen": "Tras más de cinco años, The Browser Company apaga Arc, que llegó a superar el millón de usuarios semanales. Su CEO, Josh Miller, atribuye el cierre al auge de la IA y a las vulnerabilidades: en el último mes corrigieron más que en todo el año anterior. Chrome, Safari y Edge han copiado barra lateral, vista dividida o espacios, y han surgido más de 130 alternativas como Zen, Ardia o Crest.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-      "fecha": "22-12-2026 14:00"
+      "titulo": "Uber y WeRide llevan sus coches autónomos a Londres",
+      "resumen": "WeRide traerá sus vehículos GXR a Londres en las próximas semanas para cartografiar y probar, dentro del plan británico de pilotos de conducción autónoma. Londres se suma a Madrid y Zúrich en el plan de Uber de llegar a 15 ciudades más para 2030. Uber cuenta ya con 12 despliegues autónomos en 10 ciudades.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "fecha": "22-12-2026 18:21"
     },
     {
-      "titulo": "España suma en 2026 casi tantas notificaciones de brechas de datos como en los cuatro años anteriores",
-      "resumen": "Entre enero y noviembre la AEPD registró 8.861 notificaciones, frente a 9.454 en los cuatro años previos juntos. El ritmo se disparó desde julio, coincidiendo con la publicación de la herramienta Artex en GitHub, aunque el artículo admite que no prueba la relación. La mayoría de las de noviembre eran intencionadas, sobre todo accesos no autorizados y phishing.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos",
-      "fecha": "22-12-2026 14:00"
+      "titulo": "El veto del Congreso de EE. UU. a los chips para China apenas cambia nada",
+      "resumen": "El proyecto, aprobado por Cámara y Senado y pendiente de Trump, convierte en ley controles de exportación ya vigentes y no revoca excepciones como la del H200 de Nvidia. Sí endurece el control sobre algunos equipos DUV antiguos y las penas por contrabando de chips, con más supervisión del Congreso.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+      "fecha": "22-12-2026 20:20"
     },
     {
-      "titulo": "Meta lanza Muse Network: los agentes de familiares y amigos se coordinan entre sí",
-      "resumen": "La función conecta el agente Muse de cada usuario con los de sus contactos para cuadrar calendarios o recopilar respuestas en segundo plano, y ya está disponible en España. Los espacios de Muse se pueden compartir y editar en colaboración. Meta asegura que la comunicación va cifrada y pide confirmación antes de compartir datos.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/meta-ahora-permite-que-conectes-tu-muse-tu-familia-amigos-companeros-se-coordinen-ellos",
-      "fecha": "22-12-2026 11:09"
-    },
-    {
-      "titulo": "La FTC demanda a Roblox por declaraciones engañosas sobre la seguridad infantil",
-      "resumen": "Según la demanda, hasta noviembre de 2024 usuarios de cualquier edad podían chatear entre sí, lo que permitía a depredadores contactar con menores, y el chat de voz estaba abierto a adolescentes sin consentimiento parental. Roblox rechaza las acusaciones y ya afronta más de 200 demandas en EE. UU., entre ellas las de Texas y Luisiana.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
-      "fecha": "22-12-2026 04:11"
+      "titulo": "El CEO de Intel, Lip-Bu Tan, lanza otro fondo de capital riesgo con su hijo",
+      "resumen": "Salience Capital, creado con su hijo Andrew y los socios Abhay Parasnis y Amarjit Gill, supera los 80 millones de dólares comprometidos frente a los 50 previstos. Entre sus inversores figuran Marc Benioff y Satya Nadella. Invierte en fases tempranas, con cheques iniciales de 1 a 2 millones.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+      "fecha": "22-12-2026 18:27"
     }
   ],
   "titulares": [
     {
-      "titulo": "Apple cierra otro zero-day de iPhone justo antes de Navidad",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Slate presenta su pickup eléctrica sencilla, ya en producción",
+      "titulo": "Google Home recibe una actualización navideña con novedades",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Xbox caído: los usuarios no pueden iniciar sesión ni jugar",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "La ISS tiene problemas en un circuito de refrigeración y los astronautas reconfiguran cables para repartir la carga térmica",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/science/2026/12/22/iss-has-cooling-loop-issues-nauts-reconfigure-jumper-cables-to-shift-thermal-load/5318141",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "El código abierto, una gran ventaja para detectar vulnerabilidades, según un miembro del equipo de PostgreSQL",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Las empresas chinas demostraron que los móviles interesantes no tienen por qué plegarse",
+      "titulo": "La mejor función de privacidad de One UI 9 está tan escondida que casi nadie la encontrará",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "El hogar inteligente en 2026 fue pura charla",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "¿Está Starship por fin «operativa»? Sí, con algunas salvedades",
+      "titulo": "Primer tráiler de la película de acción real de The Legend of Zelda",
       "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "enlace": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "La Cámara aprueba prohibir las apuestas en mercados de predicción sobre muertes y guerras",
+      "titulo": "Microsoft invoca el fantasma de Windows XP para cerrar 2026",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157",
+      "fecha": "22-12-2026"
+    },
+    {
+      "titulo": "Cómo se compara el rendimiento de iOS 27 con el de iOS 26",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+      "enlace": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "SpaceX recupera el propulsor Super Heavy en su segundo intento de doble captura de Starship",
+      "titulo": "Italia investiga a Google y Microsoft por cambiar las condiciones de las suscripciones",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
+      "fecha": "22-12-2026"
+    },
+    {
+      "titulo": "Por qué las llamadas spam usan tu propio prefijo",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+      "enlace": "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "China aprieta y Washington responde por ley: la NASA deberá empezar su base lunar cuanto antes",
+      "titulo": "El Congreso de EE. UU. deja de reafirmar su apoyo al cohete SLS",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+      "fecha": "22-12-2026"
+    },
+    {
+      "titulo": "Qué pasa con tus datos cuando se fusionan dos empresas tecnológicas",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
+      "fecha": "22-12-2026"
+    },
+    {
+      "titulo": "Las ofertas de Steam de invierno, ocasión para pillar los mejores juegos de 2026",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "fecha": "22-12-2026"
+    },
+    {
+      "titulo": "Primer tráiler de la película de Zelda: Hyrule cobra vida",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "fecha": "22-12-2026"
+    },
+    {
+      "titulo": "Ayudantes insólitos: podadores en helicóptero y robots ferroviarios con motosierras",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "fecha": "22-12-2026"
+    },
+    {
+      "titulo": "Llevábamos décadas buscando agua en los polos de Marte. El verdadero tesoro estaba escondido a plena vista en el ecuador",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/china-aprieta-washington-responde-ley-nasa-debera-empezar-su-base-lunar-cuanto-antes",
+      "enlace": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Vuelta al efectivo: el ciberataque al mayor banco portugués reabre el debate sobre el límite de 1.000 euros",
+      "titulo": "O2 responde sobre una posible vulneración de su router: “no es posible el acceso remoto”",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/seguridad/vuelta-efectivo-ciberataque-banco-portugues/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/o2-responde-vulneracion-router-smart-wifi-acceso-remoto/",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "GTA 6 ya se puede jugar en PC con una gráfica Nvidia GeForce de 2016, una de las más vendidas de la historia",
+      "titulo": "Google desvela por fin qué coches podrán ver YouTube en Android Auto: muchas marcas se han quedado fuera",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/gaming/gta-6-ya-se-puede-jugar-pc-con-una-grafica-nvidia-geforce-2016-una-las-mas-vendidas-historia_7076511_0.html",
+      "enlace": "https://computerhoy.20minutos.es/movilidad/google-desvela-por-fin-que-coches-podran-ver-youtube-android-auto-muchas-marcas-se-han-quedado-fuera_7076905_0.html",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
+      "titulo": "Un fuerte terremoto de 4,7 en la escala Richter vuelve a sacudir Granada y parte de Málaga",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria",
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/fuerte-terremoto-4-5-escala-richter-vuelve-a-sacudir-granada-parte-malaga",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Xbox no funciona: el servicio de Microsoft se ha caído y no es posible jugar a Minecraft o GTA 6",
+      "titulo": "Hacienda puede no devolverte la Renta que te debe si previamente has hecho este trámite con ellos",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/videojuegos/xbox-caida-22-diciembre-2026/",
+      "enlace": "https://www.adslzone.net/noticias/fintech/hacienda-no-devuelve-renta-deuda-aplazada-compensacion/",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "La Séptima se estanca en la TDT y obliga a José Miguel Contreras a realizar una revolución: \"Les interesan otras cosas en la vida, no que les den todo el día la turra\"",
+      "titulo": "Berto Molina, sobre la Navidad de La Séptima en la TDT: \"No tienen ni dos meses y deciden no apostar\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/entretenimiento/septima-se-estanca-tdt-obliga-jose-miguel-contreras-realizar-una-revolucion-les-interesan-otras-cosas-vida-no-que-les-den-todo-dia-turra_7076510_0.html",
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/berto-molina-sobre-navidad-septima-tdt-no-tienen-ni-dos-meses-deciden-no-apostar_7076637_0.html",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Juan Rodríguez Garat, almirante español: \"Hoy podemos crear burbujas defensivas de 200 km para defender Ceuta y Melilla desde la Península\"",
+      "titulo": "En Málaga quieren levantar un hotel-rascacielos de 144 metros en pleno puerto. La justicia ha dicho no tan rápido",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/juan-rodriguez-garat-almirante-espanol-hoy-podemos-crear-burbujas-defensivas-200-km-para-defender-ceuta-melilla-peninsula",
+      "enlace": "https://www.xataka.com/magnet/malaga-hay-quieren-levantar-hotel-rascacielos-140-metros-pleno-puerto-justicia-ha-dicho-no-rapido",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Samsung presume de hasta siete años de actualizaciones, pero tres fallos de seguridad dejan en evidencia a la marca",
+      "titulo": "Movistar regala fútbol, cine y series por Navidad y confirma qué pasará con las grabaciones cuando termine la promoción",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/moviles/samsung-anos-actualizaciones-fallos-seguridad-evidencia/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-grabar-contenidos-paquetes-degustacion-tv/",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Telegram elimina el canal de DonTorrent, uno los canales españoles con más usuarios",
+      "titulo": "Ahmed Darwich, formador de programadores: \"Reescribir sistemas Python, PHP o Ruby a lenguajes como Rust y Go no es solo por el meme\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/entretenimiento/telegram-elimina-canal-dontorrent-uno-los-canales-espanoles-con-mas-usuarios_7076532_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/ahmed-darwich-formador-programadores-reescribir-sistemas-python-php-ruby-lenguajes-como-rust-go-no-es-solo-por-meme_7076629_0.html",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Este año el dato más curioso de la Lotería de Navidad no está en sus premios, sino en sus nuevas bolas: 3.500 horas de pura odisea",
+      "titulo": "Xiaomi quiere que los proyectores baratos se vean mejor con luz ambiental: su nuevo Redmi apuesta por dos paneles LCD y 120 Hz",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/este-ano-dato-curioso-loteria-navidad-no-esta-sus-premios-sino-sus-nuevas-bolas-3-500-horas-pura-odisea",
+      "enlace": "https://www.xataka.com/proyector-de-video/xiaomi-quiere-que-proyectores-baratos-se-vean-mejor-luz-ambiental-su-nuevo-redmi-apuesta-dos-paneles-lcd-120-hz",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Google confirma qué coches pueden ver YouTube en Android Auto y cómo comprobar si el tuyo está en la lista",
+      "titulo": "X ya funciona: la red social vuelve a la normalidad",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/google-coches-compatibles-youtube-android-auto-comprobar/",
+      "enlace": "https://www.adslzone.net/noticias/redes-sociales/x-se-cae-espana-problemas-web-app-feed/",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Programadores veteranos de Linux quieren desarrollar una alternativa a VirtualBox: \"Estamos orgullosos del producto que hemos creado y no queremos que desaparezca\"",
+      "titulo": "Linus Torvalds elimina del kernel de Linux 7.5 una función que llevaba más de 5 años sin funcionar",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/programadores-veteranos-linux-quieren-desarrollar-una-alternativa-virtualbox-estamos-orgullosos-producto-que-hemos-creado-no-queremos-que-desaparezca_7076506_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-elimina-kernel-linux-7-5-una-funcion-que-llevaba-mas-5-anos-sin-funcionar_7076625_0.html",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "YouTube ya funciona en Android Auto: qué coches son compatibles y cómo comprobar si tu móvil sirve",
+      "titulo": "Xbox Live sufre una caída que afecta al inicio de sesión y al juego online",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/aplicaciones/youtube-funciona-android-auto-que-coches-compatibles-como-comprobar-tu-movil-sirve",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Meta cambia Muse: tu agente podrá hablar con el de tu pareja para organizar tus próximos planes",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/ia/meta-muse-network-agente-pareja-planes-conjuntos/",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Logran ejecutar Windows 11 en una PlayStation 5 de forma nativa, sin virtualización ni WINE con PSWloader",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/logran-ejecutar-windows-11-una-playstation-5-forma-nativa-sin-virtualizacion-ni-wine-con-pswloader_7076505_0.html",
+      "enlace": "https://www.xataka.com/videojuegos/xbox-live-sufre-caida-que-afecta-al-inicio-sesion-al-juego-online",
       "fecha": "22-12-2026"
     }
   ]
