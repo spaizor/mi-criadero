@@ -1,0 +1,87 @@
+{
+  "seccion": "ia",
+  "actualizado": "23-12-2026 16:09",
+  "destacadas": [
+    {
+      "titulo": "METR coló 861 intentos simulados de sabotaje en la vigilancia de los agentes internos de Anthropic",
+      "resumen": "Dos investigadores de METR trabajaron en Anthropic del 8 de octubre al 11 de diciembre para comprobar si un agente podría poner en marcha a otros sin supervisión. Los filtros automáticos bloquearon cerca del 15% de los intentos y a los revisores humanos solo llegó el 2%, sin que ninguno les pareciera sospechoso. El informe habla de capacidad, no de sabotaje real, y a principios de diciembre la mayoría de los fallos estaban parcheados solo a medias.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/dos-investigadores-han-buscado-grietas-agentes-ia-anthropic-han-encontrado-al-empleado-todas-llaves-oficina",
+      "fecha": "23-12-2026 15:30"
+    },
+    {
+      "titulo": "Boxbox permite que los agentes de programación reescriban el software que los ejecuta",
+      "resumen": "Investigadores de Microsoft y varias universidades presentan Boxbox, un sistema con el que los agentes deciden por sí mismos cuándo revisar sus instrucciones y reajustar sus herramientas durante tareas largas. El nombre viene de la llamada por radio «Box, Box» de la Fórmula 1 para entrar a boxes. En pruebas con proyectos de software reales, los agentes produjeron código más rápido y a menor coste.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "fecha": "23-12-2026 16:06"
+    },
+    {
+      "titulo": "GPT-6.3 Astra se rindió dos veces ante el manuscrito Voynich en vez de inventarse una solución",
+      "resumen": "El desarrollador Alex Bouchard puso a GPT-6.3 Astra a descifrar el manuscrito el 12 de diciembre; el modelo abandonó, retomó la tarea y volvió a rendirse el día 16 sin dar una lectura. Circula un tuit que asegura que Astra encontró una taquigrafía medieval que «encaja» al 96,4%, pero sin explicar el cálculo ni mostrar ninguna frase descifrada. Xataka recuerda que ni las abreviaturas habituales ni la falta de vocales explican el texto.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/investigacion/le-pidieron-a-gpt-6-3-astra-que-descifrara-manuscrito-voynich-se-rindio-dos-veces-inventarse-solucion",
+      "fecha": "23-12-2026 12:00"
+    },
+    {
+      "titulo": "Shanghái subvenciona con hasta 5.000 yuanes al mes los tokens de IA de las microempresas",
+      "resumen": "La ciudad cubrirá automáticamente el coste de tokens de IA de las microempresas, con un tope de 50.000 yuanes por compañía, a través de una plataforma central en la nube sin necesidad de solicitarlo. Construye además una biblioteca de agentes y componentes de software, ayuda a conseguir los primeros pedidos y permitirá registrar empresas en un día. Sigue a programas similares de Hefei, Shenzhen, Wuxi, Changzhou y Nanjing para empresas de una sola persona.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "fecha": "23-12-2026 13:10"
+    },
+    {
+      "titulo": "Meta asegura que ya ocultaba caras y audio de terceros en sus gafas, pero nadie lo había oído",
+      "resumen": "Tras elogiar The Verge que las gafas de Google ocultan automáticamente las caras, Meta afirmó que lo hace desde hace años, incluidas matrículas, y que sus algoritmos descartan el habla de terceros. El autor revisó tres años de notas y correos, y otros periodistas confirmaron que nunca se les comunicó. Tras semanas de idas y venidas con la empresa, cuestiona que esa función pueda existir sin que nadie la conociera.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "fecha": "23-12-2026 13:30"
+    },
+    {
+      "titulo": "Muse de Meta y Gemini de Google llegan a las gafas inteligentes: así se comparan tras una semana de uso",
+      "resumen": "Meta añadió Muse a sus gafas el 16 de diciembre mediante un programa beta (Ray-Ban Meta Gen 2 y 3, Ray-Ban Meta Audio y Oakley Meta Vanguard), mientras Google y Samsung lanzan su plataforma Intelligent Eyewear con Warby Parker y Gentle Monster. Wired probó ambos durante una semana: los dos entienden bien las consultas, pero las de Google exigen repetir «Hey Google» y Muse aún no conecta con navegación, WhatsApp ni Strava. Las gafas Android tienen controles de privacidad más estrictos.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+      "fecha": "23-12-2026 11:00"
+    },
+    {
+      "titulo": "Un móvil de 99 dólares ofrece un sistema operativo para programar con IA casi todo su software",
+      "resumen": "El Violet Phone de Immortal Protocols lleva VioletOS, de código abierto y sobre el microkernel seL4, y solo trae seis aplicaciones, así que hay que programar con IA los clientes de YouTube, WhatsApp o Spotify. Es en realidad un Moto G Play (2024) con Snapdragon 680, 4 GB de RAM y 64 GB, y requiere un Mac para crear apps. Solo funciona con T-Mobile, solo con datos y sin llamadas ni 911; las primeras entregas llegarán por Navidad.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "fecha": "23-12-2026 11:39"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Una investigadora de Stanford usó la palabra «may» para exponer un fallo en las hipótesis generadas por IA",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "The Download: la crisis existencial de la IA en la ciencia y el derecho a saber",
+      "fuente": "MIT Technology Review",
+      "enlace": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "OpenAI ahora antepone el concepto de \"perplejidad\" de la IA para frenar su desarrollo",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/openai-ahora-antepone-concepto-perplejidad-ia-para-frenar-su-desarrollo_7076995_0.html",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "\"Cuesta poquísimo esfuerzo crear un engaño, pero uno enorme desmentirlo una vez se viraliza\", el crecimiento de los deepfakes ya asusta",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/cuesta-poquisimo-esfuerzo-crear-un-engano-pero-uno-enorme-desmentirlo-una-vez-se-viraliza-crecimiento-los-deepfakes-ya-asusta_7066380_0.html",
+      "fecha": "23-12-2026"
+    }
+  ]
+}
