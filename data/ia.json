@@ -1,110 +1,98 @@
 {
   "seccion": "ia",
-  "actualizado": "22-12-2026 16:09",
+  "actualizado": "23-12-2026 04:19",
   "destacadas": [
     {
-      "titulo": "Un ataque automatizado con IA obliga a Ivanti a apagar toda su nube de gestión de servicios IT",
-      "resumen": "Ivanti retiró de línea su plataforma ITSM en la nube tras detectar el 17 de diciembre actividad sospechosa y, el 20, inicios de sesión anómalos desde Hong Kong, China continental y Singapur. Según la empresa, fue un ataque automatizado con herramientas de IA, entre ellas ARTEX, que no usó ningún zero-day y que dio acceso a una base de datos con credenciales de clientes. Microsoft lo atribuye a Storm-3429, que habría usado un marco ofensivo agéntico para acceder a Microsoft Graph y a buzones; Ivanti no da plazo de restitución.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "fecha": "22-12-2026 12:26"
-    },
-    {
-      "titulo": "Anthropic filtra datos de entrenamiento que podrían volver a Claude contra la empresa",
-      "resumen": "La ficha técnica de Anthropic incluye entre las categorías filtradas el «contenido que podría volver a Claude contra Anthropic», lo que provocó críticas por un posible sesgo a favor de la compañía. El investigador Samuel Marks aclara que los filtros apuntan solo a texto generado por IA y dirigido por humanos para influir en futuros modelos, no a críticas humanas. Admite que son imprecisos y que eliminaron por error el cuerpo principal del artículo «Alignment Faking», y que aún no se ha probado si sesgan a Claude.",
+      "titulo": "Los agentes de IA de Anthropic ya hacen aproximadamente la mitad de su investigación en IA",
+      "resumen": "Según documentos internos, los agentes de Anthropic han asumido en pocos meses buena parte del trabajo práctico de desarrollo: programación, análisis y operaciones. La compañía prevé que la IA empiece a mejorarse a sí misma a partir del próximo verano y, como precaución, retrasa su próximo gran entrenamiento.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-      "fecha": "22-12-2026 15:47"
+      "enlace": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "fecha": "22-12-2026 20:28"
     },
     {
-      "titulo": "Kimi K3.2 Flash iguala a Pro en pruebas, pero gasta muchos más tokens",
-      "resumen": "Moonshot presentó Kimi K3.2 Flash, un modelo pequeño con contexto de un millón de tokens que logra 43 puntos en el Intelligence Index v5.1 de Artificial Analysis, igual que Kimi K3.1 Pro. Genera de media 277.000 tokens de salida por tarea, unas 3,4 veces más que Pro. Cuesta 0,30 dólares por millón de tokens de entrada y 1,20 de salida, y Moonshot prevé publicar los pesos en las próximas semanas.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
-      "fecha": "22-12-2026 15:12"
+      "titulo": "El informe de parches de Anthropic para código abierto trae buenas y malas noticias",
+      "resumen": "Entre octubre y el 15 de diciembre, OSS Scanner se ha enrolado en 594 proyectos y ha enviado 85.077 informes de vulnerabilidades, de los que se han parcheado el 25 % (21.337). El 84 % llegó con un parche propuesto y verificado por Claude, y esos informes tienen un 40 % más de probabilidades de arreglarse en dos semanas; aun así, solo se ha corregido el 36 % de los críticos o graves.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "fecha": "22-12-2026 19:00"
     },
     {
-      "titulo": "Una ONG india pide bloquear Muse en WhatsApp salvo que se admitan asistentes de IA rivales",
-      "resumen": "Together We Fight Society presentó ante la Comisión de la Competencia de India una denuncia de 505 páginas contra Meta. Acusa a la empresa de usar la posición dominante de WhatsApp, con más de 500 millones de usuarios en India, para favorecer a Muse. Meta lanzó Muse en el país dos días después de cortar a agentes de IA de terceros el acceso a la API de WhatsApp Business; la CCI acusó recibo pero aún no ha pedido más información.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "fecha": "22-12-2026 14:33"
-    },
-    {
-      "titulo": "Los despidos por IA podrían restar al Reino Unido 110.000 millones de libras en impuestos",
-      "resumen": "Un informe del think tank IPPR estima que, si la IA sustituye empleados, la base del impuesto sobre la renta caería un 8,5 % del PIB en 2036-37, unos 110.000 millones de libras a precios actuales. Es más que el presupuesto de defensa de 2026/27, aunque menos que los 135.000 millones de intereses de la deuda. Plantea tres escenarios según cómo se repartan las ganancias y pide preparar ya el sistema fiscal, que depende mucho de gravar salarios.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
-      "fecha": "22-12-2026 14:30"
-    },
-    {
-      "titulo": "China ya no puede comprar los mejores chips de Nvidia y adapta su IA a los que fabrica en casa",
-      "resumen": "MiniMax y DeepSeek optimizan sus modelos para los chips de Huawei; MiniMax presentó en diciembre M4, ajustado al Ascend 950DT, que según la firma tiene la mitad de capacidad y de memoria HBM que el GB300 de Nvidia. Alibaba, Tencent y ByteDance revisan sus presupuestos de 2027 para destinar parte del gasto en Nvidia a chips chinos, aunque la oferta nacional sigue muy por debajo de la demanda. La Cámara de EE. UU. aprobó 331 a 0 una ley para reforzar los controles de exportación.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
-      "fecha": "22-12-2026 14:16"
-    },
-    {
-      "titulo": "Los Muse de Meta ya pueden hablar entre sí con la nueva Muse Network",
-      "resumen": "Meta permite que el agente Muse de cada usuario se conecte con los de familiares, amigos o compañeros para coordinar planes, como recogidas escolares o viajes, mediante un canal cifrado. El usuario elige con quién conectar y qué puede compartir su Muse, y puede seguir la conversación en tiempo real. También se pueden compartir los «espacios» de Muse, públicos o privados, y Muse Network llegará a WhatsApp.",
+      "titulo": "Grammarly paga entre 3 y 3,5 millones para cerrar la demanda por su función de IA «Expert Review»",
+      "resumen": "Superhuman, matriz de Grammarly, pacta la demanda colectiva presentada por la periodista Julia Angwin porque la función usaba sin permiso los nombres de expertos. Durante al menos tres años deberá obtener consentimiento y compensar a los expertos si repite algo similar, y creará un panel asesor. La función se retiró en marzo.",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "fecha": "22-12-2026 11:41"
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "fecha": "22-12-2026 23:54"
+    },
+    {
+      "titulo": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel",
+      "resumen": "Según Reuters, ByteDance, Alibaba y Tencent habrían comprometido más de dos millones de chips Crescent Island de Intel, entre 16.000 y 22.000 millones de dólares. Intel solo podría entregar más de 500.000 al año desde el segundo trimestre de 2027. Intel no ha confirmado el acuerdo y otra fuente lo niega.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
+      "fecha": "22-12-2026 16:35"
+    },
+    {
+      "titulo": "GPT-6.2 Cyber vulnera el firmware de un router con casi ninguna ayuda humana",
+      "resumen": "OpenAI amplía su programa Daybreak con GPT-6.2 Cyber, que encuentra vulnerabilidades y parchea firmware con poca ayuda humana. En ExploitBench Plus logra un 82,7 % de éxito, frente al 63,5 % de Gemini Titanium y el 36,5 % de Mythos 5.2. Con protecciones activadas pierde solo 2,9 puntos, frente a los 13,7 de GPT-6 Cyber.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "fecha": "22-12-2026 20:11"
+    },
+    {
+      "titulo": "El colgante de IA de Friend ahora hace recados, por 999 dólares al mes",
+      "resumen": "Avi Schiffmann, fundador de Friend, anuncia que el colgante también navegará por la web y hará compras por 999 dólares al mes; el servicio solo online cuesta 199 tras 50 mensajes gratis. Lo justifica con costes de inferencia de 500 a 900 dólares por usuario activo. Tiene unos 5.000 usuarios, unos 200 con colgante.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "fecha": "22-12-2026 22:13"
+    },
+    {
+      "titulo": "Cognition lleva su agente de programación Devin a iPhone y iPad",
+      "resumen": "La app es gratuita, con planes Pro a 25,99 dólares al mes y Max a 259,99, algo más caros que en la web. Cognition, valorada en 78.000 millones de dólares, dice que su ingreso anualizado ha pasado de casi 900 millones en septiembre a más de 1.400 millones. La versión de Android está en pruebas abiertas.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "fecha": "22-12-2026 17:41"
     }
   ],
   "titulares": [
     {
-      "titulo": "IA en la ciencia: cinco preguntas existenciales, respondidas",
-      "fuente": "MIT Technology Review",
-      "enlace": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "titulo": "Los agentes de IA se hacen preguntas sobre su propia consciencia",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Boris Cherny, creador de Claude Code, dice que la «singularidad del software» ya ha llegado",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "titulo": "Que tu Muse hable con el mío y fijamos algo en el calendario",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Unas 9.100 «skills» maliciosas engañan a agentes de IA para que instalen malware",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Los agentes de IA iban a buscarnos la mejor compra. El primero que entra en Amazon va a dejar que elija Amazon",
+      "titulo": "Me aterra que la IA haya empezado a “enshitificarse”",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon",
+      "enlace": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Rattle de Anthropic, el nuevo lenguaje de programación inspirado en Rust para verificar código generado por la IA",
+      "titulo": "Terence Tao (51), matemático: \"Los programadores que utilizan IA pueden perder una habilidad incluso después de años de experiencia\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/rattle-anthropic-nuevo-lenguaje-programacion-inspirado-rust-para-verificar-codigo-generado-por-ia_7076515_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/terence-tao-51-matematico-los-programadores-que-utilizan-ia-pueden-perder-una-habilidad-incluso-despues-anos-experiencia_7076639_0.html",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra",
+      "titulo": "Google reconoce que su IA está cambiando internet para mal",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/google-ia-reduce-trafico-web/",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "La \"burbuja de la IA\" estallará si no hay avances para alcanzar la inteligencia general",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/burbuja-ia-estallara-si-no-hay-avances-para-alcanzar-inteligencia-general_7066378_0.html",
+      "titulo": "Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/",
       "fecha": "22-12-2026"
     },
     {
-      "titulo": "Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro conquistar el trabajo diario",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "BBVA quiere dejar las cosas claras desde el principio: si tu agente de IA se equivoca, es tu responsabilidad",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/bbva-quiere-dejar-cosas-claras-principio-tu-agente-ia-se-equivoca-tu-responsabilidad",
+      "titulo": "Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro/",
       "fecha": "22-12-2026"
     }
   ]
