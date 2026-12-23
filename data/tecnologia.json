@@ -1,214 +1,202 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "23-12-2026 03:06",
+  "actualizado": "23-12-2026 15:06",
   "destacadas": [
     {
-      "titulo": "SpaceX recupera por primera vez el propulsor y la nave de Starship en un mismo vuelo",
-      "resumen": "El vuelo 16 de Starship desplegó 24 satélites Starlink V3 y recuperó tanto el Super Heavy como la Ship 43, ambos cazados en el aire por los brazos de la torre Mechazilla. Hasta ahora la nave solo se había recuperado en el vuelo 15. El vuelo 17 será el primero lanzado desde Florida.",
+      "titulo": "Samsung promete 5.200 nits y su primer panel QD-OLED de 83 pulgadas",
+      "resumen": "Samsung Display presenta antes del CES una nueva generación de paneles QD-OLED con un pico de brillo de hasta 5.200 nits, frente a los 4.500 de la actual, gracias a la tecnología Nano Gap, que acerca las capas y mejora la eficiencia luminosa hasta un 20 %. Estrena además un panel de 83 pulgadas y prevé que los primeros televisores lleguen en el primer semestre de 2027.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
-      "fecha": "22-12-2026 20:54"
+      "enlace": "https://www.xataka.com/televisores/samsung-promete-romper-techo-oled-5-200-nits-su-primer-panel-qd-oled-83-pulgadas",
+      "fecha": "23-12-2026 11:39"
     },
     {
-      "titulo": "La NASA programa paseos espaciales de emergencia en la ISS por un fallo térmico",
-      "resumen": "El circuito de refrigeración B de la Estación Espacial dejó de funcionar el lunes; el A sigue operativo y la tripulación está a salvo. Anil Menon y Joshua Kutryk saldrán el 24 de diciembre para preparar la bomba averiada y otro paseo, dos días después, la sustituirá por un repuesto; si hace falta habrá un tercero el 29. Es la tercera vez que la NASA cambia una bomba de amoniaco.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "fecha": "23-12-2026 00:14"
+      "titulo": "Vodafone ya tiene todos los permisos para dar cobertura móvil por satélite en España",
+      "resumen": "AST SpaceMobile ha notificado a la FCC que arranca sus operaciones directas al móvil con Vodafone España, con todas las autorizaciones regulatorias obtenidas. El servicio usará espectro de 700 MHz (3+3 MHz) liberado tras el apagado del 3G. Aún no hay fecha comercial confirmada.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-permisos-cobertura-movil-satelite-espana-ast-spacemobile/",
+      "fecha": "23-12-2026 11:55"
     },
     {
-      "titulo": "Dirty Wrap: un fallo de ocho años en el kernel de Linux da acceso root",
-      "resumen": "La vulnerabilidad CVE-2026-145930 (CVSS 7,8) permite a un usuario local sin privilegios obtener root en segundos al alterar la caché de páginas mediante kTLS. El exploit se publicó el 16 de diciembre, aunque el fallo viene de 2018, y funciona en Debian, Fedora, RHEL, SUSE y Amazon Linux; muchas instalaciones de Ubuntu siguen afectadas.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "fecha": "22-12-2026 21:30"
-    },
-    {
-      "titulo": "GPUScope: un fallo en Chrome, Firefox y Safari deja que una web espíe tus otras pestañas",
-      "resumen": "Investigadores de la Universidad del Ruhr de Bochum y del Instituto Max Planck demuestran que medir los retrasos de la GPU permite identificar webs y vídeos abiertos en otras pestañas, incluso de otro navegador. Acertó el sitio en nueve de cada diez casos entre 100 páginas populares. Google, Mozilla y Apple reconocen el problema pero no aplicarán una solución inmediata.",
+      "titulo": "Linux 7.3 será el kernel LTS de 2026, con soporte hasta octubre de 2028",
+      "resumen": "Greg Kroah-Hartman ha confirmado mediante un commit que Linux 7.3, lanzado el 18 de octubre de 2026, será la versión de soporte a largo plazo, con actualizaciones al menos hasta octubre de 2028. Se elige la 7.3 y no la 7.4 para evitar que se fuercen cambios de última hora en una versión LTS.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/un-fallo-chrome-firefox-safari-permite-que-una-web-espie-las-pestanas-que-tienes-abiertas-incluso-otros-navegadores_7076906_0.html",
-      "fecha": "22-12-2026 22:32"
+      "enlace": "https://computerhoy.20minutos.es/software/linux-7-3-se-confirma-forma-oficial-como-kernel-lts-2026-que-significa-exactamente-como-te-afecta_7076998_0.html",
+      "fecha": "23-12-2026 13:07"
     },
     {
-      "titulo": "Aurora Silicon permite instalar Linux en paralelo a macOS en el MacBook Neo",
-      "resumen": "La beta pública deja elegir entre seis distribuciones (Omarchy, Fedora, Debian, Arch Linux ARM, NixOS y una basada en Ubuntu) y funciona también en Macs con chips M1 a M6. En el MacBook Neo ya van Touch ID, GPU y NPU, pero faltan monitores externos, trazado de rayos y AWDL. Requiere macOS 27.2 o superior.",
+      "titulo": "Android Auto recibirá por fin widgets, pero podría exigir Android 17",
+      "resumen": "Según código hallado por Android Authority, Google permitirá hasta seis widgets en la pantalla de inicio de Android Auto, con tiempo y reloj analógico (en Pixel) activados por defecto. Parece que requerirá Android 17, que aún no está en la mayoría de móviles, y Google no ha dado fecha.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/",
+      "fecha": "23-12-2026 14:15"
+    },
+    {
+      "titulo": "Probamos cinco rivales del MacBook Neo de Dell, HP, Acer, Asus y Lenovo: son sorprendentemente buenos",
+      "resumen": "The Verge compara los nuevos portátiles económicos con Windows frente al MacBook Neo, cuyo precio inicial subió 100 dólares desde los 599 de marzo. Muchos usan los chips Intel Core Series 3 Wildcat Lake y arrancan con 8 GB de RAM por el coste de la memoria; el Dell XPS 13 destaca por pantalla y peso, aunque no tiene jack de auriculares.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+      "fecha": "23-12-2026 14:30"
+    },
+    {
+      "titulo": "Tesla lleva a Europa Powershare: el coche alimenta electrodomésticos con un accesorio de 115 euros",
+      "resumen": "Tesla habilitará en enero de 2027 la tecnología V2L en Model 3 y Model Y fabricados desde finales de 2026, con hasta 3.700 W mediante un adaptador con toma Schuko que ya aparece en su tienda española por 115 euros. También permitirá cargar lentamente otro coche eléctrico y es un 54 % más potente que la versión de EE. UU.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/movilidad/tesla-convierte-sus-coches-electricos-baterias-gigantes-para-alimentar-electrodomesticos-accesorio-115-euros-llega-europa-enero_7076640_0.html",
+      "fecha": "23-12-2026 06:00"
+    },
+    {
+      "titulo": "Meta da a su asistente Muse un correo propio con Muse Mail",
+      "resumen": "Meta despliega Muse Mail en algunos usuarios, como Alemania: cada asistente tiene una dirección muse.ai que no se puede cambiar, con la que envía y recibe correos por su cuenta. El usuario puede revisar los mensajes antes de aprobarlos y desvincular la dirección cuando quiera.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/ia/meta-muse-mail-correo-propio-asistente-grokbot/",
+      "fecha": "23-12-2026 10:57"
+    },
+    {
+      "titulo": "Un fan convierte su Xbox Series S en una consola portátil que corre GTA 6",
+      "resumen": "Un usuario de Reddit miniaturizó la placa de una Xbox Series S en 7 meses y le añadió pantalla AMOLED de 7 pulgadas 1080p, dos SSD NVMe y batería interna. Logra cerca de una hora de autonomía con GTA 6 y limitó el peso a 1 kg; los mandos integrados aún no funcionan bien.",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/apple/macbook-neo-linux-aurora-silicon/",
-      "fecha": "22-12-2026 21:45"
-    },
-    {
-      "titulo": "Uber y WeRide llevan sus coches autónomos a Londres",
-      "resumen": "WeRide traerá sus vehículos GXR a Londres en las próximas semanas para cartografiar y probar, dentro del plan británico de pilotos de conducción autónoma. Londres se suma a Madrid y Zúrich en el plan de Uber de llegar a 15 ciudades más para 2030. Uber cuenta ya con 12 despliegues autónomos en 10 ciudades.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "fecha": "22-12-2026 18:21"
-    },
-    {
-      "titulo": "El veto del Congreso de EE. UU. a los chips para China apenas cambia nada",
-      "resumen": "El proyecto, aprobado por Cámara y Senado y pendiente de Trump, convierte en ley controles de exportación ya vigentes y no revoca excepciones como la del H200 de Nvidia. Sí endurece el control sobre algunos equipos DUV antiguos y las penas por contrabando de chips, con más supervisión del Congreso.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
-      "fecha": "22-12-2026 20:20"
-    },
-    {
-      "titulo": "El CEO de Intel, Lip-Bu Tan, lanza otro fondo de capital riesgo con su hijo",
-      "resumen": "Salience Capital, creado con su hijo Andrew y los socios Abhay Parasnis y Amarjit Gill, supera los 80 millones de dólares comprometidos frente a los 50 previstos. Entre sus inversores figuran Marc Benioff y Satya Nadella. Invierte en fases tempranas, con cheques iniciales de 1 a 2 millones.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
-      "fecha": "22-12-2026 18:27"
+      "enlace": "https://hipertextual.com/videojuegos/xbox-portatil-basada-series-s/",
+      "fecha": "23-12-2026 14:41"
     }
   ],
   "titulares": [
     {
-      "titulo": "Google Home recibe una actualización navideña con novedades",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
+      "titulo": "Un antiguo directivo de Acorn recuerda cómo llevó el BBC Micro al mercado",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224",
       "fecha": "23-12-2026"
     },
     {
-      "titulo": "La mejor función de privacidad de One UI 9 está tan escondida que casi nadie la encontrará",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+      "titulo": "El año en que los wearables se volvieron inquietantes",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
       "fecha": "23-12-2026"
     },
     {
-      "titulo": "Primer tráiler de la película de acción real de The Legend of Zelda",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "fecha": "22-12-2026"
+      "titulo": "Los grandes ganadores tecnológicos de 2026",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Microsoft invoca el fantasma de Windows XP para cerrar 2026",
+      "titulo": "Los mejores videojuegos de 2026 según Ars Technica",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Los dirigibles estratosféricos podrían estar por fin listos",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "La guerra de los Waymo no ha hecho más que empezar",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Internet se encamina hacia el «infierno» del ciberconflicto",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "El Laboratorio Nacional de Física británico habla de soberanía en la medición del tiempo",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Cómo se compara el rendimiento de iOS 27 con el de iOS 26",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Italia investiga a Google y Microsoft por cambiar las condiciones de las suscripciones",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Por qué las llamadas spam usan tu propio prefijo",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "El Congreso de EE. UU. deja de reafirmar su apoyo al cohete SLS",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Qué pasa con tus datos cuando se fusionan dos empresas tecnológicas",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Las ofertas de Steam de invierno, ocasión para pillar los mejores juegos de 2026",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Primer tráiler de la película de Zelda: Hyrule cobra vida",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Ayudantes insólitos: podadores en helicóptero y robots ferroviarios con motosierras",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "fecha": "22-12-2026"
-    },
-    {
-      "titulo": "Llevábamos décadas buscando agua en los polos de Marte. El verdadero tesoro estaba escondido a plena vista en el ecuador",
+      "titulo": "Palma DHS-10, análisis caracteristicas precio especificaciones",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.xataka.com/analisis/palma-dhs-10-analisis-caracteristicas-precio-especificaciones",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "O2 responde sobre una posible vulneración de su router: “no es posible el acceso remoto”",
+      "titulo": "Digi explica el ajuste que todos pasamos por alto y que puede afectar al rendimiento del 5G",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/o2-responde-vulneracion-router-smart-wifi-acceso-remoto/",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-ajuste-ahorro-bateria-rendimiento-5g/",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Google desvela por fin qué coches podrán ver YouTube en Android Auto: muchas marcas se han quedado fuera",
+      "titulo": "SliTaz Linux, la distro ultraligera para recuperar los PC más antiguos, sorprende con su primera versión estable en 14 años",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/movilidad/google-desvela-por-fin-que-coches-podran-ver-youtube-android-auto-muchas-marcas-se-han-quedado-fuera_7076905_0.html",
-      "fecha": "22-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/slitaz-linux-distro-ultraligera-para-recuperar-los-pc-mas-antiguos-sorprende-con-su-primera-version-estable-14-anos_7077000_0.html",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Un fuerte terremoto de 4,7 en la escala Richter vuelve a sacudir Granada y parte de Málaga",
+      "titulo": "Apple ha corregido un fallo en las copias de seguridad del iPhone. Cree que pudo usarse en un ataque \"extremadamente sofisticado\"",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/fuerte-terremoto-4-5-escala-richter-vuelve-a-sacudir-granada-parte-malaga",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.xataka.com/seguridad/apple-ha-corregido-fallo-copias-seguridad-iphone-cree-que-pudo-usarse-ataque-extremadamente-sofisticado",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Hacienda puede no devolverte la Renta que te debe si previamente has hecho este trámite con ellos",
+      "titulo": "OnlyFans desmiente el hackeo: el aviso de brecha que circula entre sus usuarios en España es falso",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/fintech/hacienda-no-devuelve-renta-deuda-aplazada-compensacion/",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/seguridad/onlyfans-hackeo-datos-personales-usuarios-espana-aepd/",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Berto Molina, sobre la Navidad de La Séptima en la TDT: \"No tienen ni dos meses y deciden no apostar\"",
+      "titulo": "Programador publica NORYVI, el navegador alternativo a Chrome que consume hasta un 40% menos de memoria RAM",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/entretenimiento/berto-molina-sobre-navidad-septima-tdt-no-tienen-ni-dos-meses-deciden-no-apostar_7076637_0.html",
-      "fecha": "22-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/programador-publica-noryvi-navegador-alternativo-chrome-que-consume-hasta-un-40-menos-memoria-ram_7076999_0.html",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "En Málaga quieren levantar un hotel-rascacielos de 144 metros en pleno puerto. La justicia ha dicho no tan rápido",
+      "titulo": "El milagro que nadie esperaba: cómo Clint Eastwood pasó del cine de serie B a clásicos aclamados por la crítica",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/malaga-hay-quieren-levantar-hotel-rascacielos-140-metros-pleno-puerto-justicia-ha-dicho-no-rapido",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.xataka.com/cine-y-tv/milagro-que-nadie-esperaba-como-clint-eastwood-paso-cine-serie-b-a-clasicos-aclamados-critica",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Movistar regala fútbol, cine y series por Navidad y confirma qué pasará con las grabaciones cuando termine la promoción",
+      "titulo": "La app para ver YouTube, Netflix y Disney+ en Android Auto se actualiza con un canal nuevo",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-grabar-contenidos-paquetes-degustacion-tv/",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/aa-video-on-demand-actualizacion-red-bull-tv-android-auto/",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Ahmed Darwich, formador de programadores: \"Reescribir sistemas Python, PHP o Ruby a lenguajes como Rust y Go no es solo por el meme\"",
+      "titulo": "Pánico en DIGI, Vodafone, Orange y resto de operadoras ante la decisión de la CNMC en 2027: \"Los precios superarían en más de cuatro veces los de Francia\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/ahmed-darwich-formador-programadores-reescribir-sistemas-python-php-ruby-lenguajes-como-rust-go-no-es-solo-por-meme_7076629_0.html",
-      "fecha": "22-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/moviles/panico-digi-vodafone-orange-resto-operadoras-ante-decision-cnmc-2027-los-precios-superarian-mas-cuatro-veces-los-francia_7076997_0.html",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Xiaomi quiere que los proyectores baratos se vean mejor con luz ambiental: su nuevo Redmi apuesta por dos paneles LCD y 120 Hz",
+      "titulo": "Andreas Hofer, arquitecto: “Tenemos las herramientas y el suelo para transformar la periferia en zonas habitables”",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/proyector-de-video/xiaomi-quiere-que-proyectores-baratos-se-vean-mejor-luz-ambiental-su-nuevo-redmi-apuesta-dos-paneles-lcd-120-hz",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.xataka.com/magnet/andreas-hofer-arquitecto-tenemos-herramientas-suelo-para-transformar-periferia-zonas-habitables",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "X ya funciona: la red social vuelve a la normalidad",
+      "titulo": "Los Chromecast con Google TV tienen problemas tras su última actualización",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/redes-sociales/x-se-cae-espana-problemas-web-app-feed/",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/tecnologia/chromecast-google-tv-problemas-volumen-actualizacion/",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Linus Torvalds elimina del kernel de Linux 7.5 una función que llevaba más de 5 años sin funcionar",
+      "titulo": "La última versión de Aurora Silicon lleva Linux y permite jugar a los juegos de Steam en los Mac con SoC M1 a M6 y MacBook Neo",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-elimina-kernel-linux-7-5-una-funcion-que-llevaba-mas-5-anos-sin-funcionar_7076625_0.html",
-      "fecha": "22-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/ultima-version-aurora-silicon-lleva-linux-permite-jugar-los-juegos-steam-los-mac-con-soc-m1-m6-macbook-neo_7076992_0.html",
+      "fecha": "23-12-2026"
     },
     {
-      "titulo": "Xbox Live sufre una caída que afecta al inicio de sesión y al juego online",
+      "titulo": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/videojuegos/xbox-live-sufre-caida-que-afecta-al-inicio-sesion-al-juego-online",
-      "fecha": "22-12-2026"
+      "enlace": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "¿Tu nuevo móvil tiene eSIM? Qué modelos la utilizan, cómo activarla y cuáles ya no usan tarjeta SIM",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/nuevo-movil-tiene-esim-modelos-utilizan-como-activarla/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Samsung revoluciona la tecnología OLED con el panel para televisores Smart TV más brillante de la historia: hasta 5.200 nits de brillo máximo",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/dispositivos/samsung-revoluciona-tecnologia-oled-con-panel-para-televisores-smart-tv-mas-brillante-historia-hasta-5-200-nits-brillo-maximo_7076994_0.html",
+      "fecha": "23-12-2026"
     }
   ]
 }
