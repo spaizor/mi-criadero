@@ -1,184 +1,184 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "24-12-2026 03:06",
+  "actualizado": "24-12-2026 15:06",
   "destacadas": [
     {
-      "titulo": "Tesla entrega el primer Cybercab sin volante a un comprador particular",
-      "resumen": "Elon Musk confirmó la entrega del primer Cybercab, el robotaxi de dos plazas sin volante ni pedales, a Matt Holm, fundador del club de propietarios de Tesla en Austin. Tesla lo vende a compradores seleccionados por 29.990 dólares más una suscripción de 299 al mes, y solo puede circular en zonas aprobadas para su servicio de robotaxi (Austin, Dallas y Miami). La NHTSA mantiene abierta una investigación sobre si cumple las normas federales de seguridad, que exigen controles manuales y espejos.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "fecha": "23-12-2026 20:27"
-    },
-    {
-      "titulo": "SpaceX admite que limitó a propósito la velocidad de Starlink en Ucrania «para evitar un mal uso»",
-      "resumen": "SpaceX explica que en octubre detectó que las 3.500 líneas del plan para Ucrania gestionadas por la Fuerza Aérea de EE. UU. se usaban de forma extensa para guerra con drones, y limitó la velocidad a 80 mph. Asegura que levantó pronto el límite en esas líneas para proteger a civiles, pero lo mantiene en zonas controladas por Rusia. La embajada ucraniana dice que no recibió aviso previo y que las limitaciones coincidieron con una escalada de ataques aéreos rusos.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "fecha": "23-12-2026 22:40"
-    },
-    {
-      "titulo": "Endesa avisa a sus clientes de un ciberataque que roba DNI, teléfonos y correos",
-      "resumen": "Endesa envía correos a clientes de Endesa Energía y Energía XXI para informar de un ataque a un proveedor tecnológico que gestiona la firma digital de contratos por email y SMS. La compañía lo conoció el 9 de diciembre y los datos comprometidos incluyen nombre, apellidos, teléfono, correo y DNI; asegura que los datos bancarios no se vieron afectados. No ha revelado qué proveedor es ni cuántos clientes están afectados.",
+      "titulo": "La DGT amplía los plazos de multas, carnés y trámites tras el ciberincidente que mantiene cortados sus servicios",
+      "resumen": "La DGT suspendió sus servicios telemáticos por recomendación de centros de ciberseguridad y, mediante una resolución del director general del 22 de diciembre, amplió los plazos de todos sus procedimientos con efectos desde esa fecha. Afecta al pago de sanciones con descuento y las alegaciones, a renovaciones y duplicados del permiso y a matriculaciones y cambios de titularidad. No hay fecha de vuelta a la normalidad y la DGT no ha detallado el origen del ataque ni si hay datos personales afectados.",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/seguridad/endesa-confirma-ciberataque-1226/",
-      "fecha": "23-12-2026 19:00"
+      "enlace": "https://www.adslzone.net/noticias/seguridad/dgt-amplia-plazos-multas-carnes-tramites-ciberincidente/",
+      "fecha": "24-12-2026 10:40"
     },
     {
-      "titulo": "Un fallo de NVIDIA Overlay puede castigar tu SSD al hacer capturas de pantalla",
-      "resumen": "Un error en NVIDIA Overlay, parte de la NVIDIA App, provoca escrituras excesivas en el SSD y alto uso de CPU tras hacer capturas en Windows. Un usuario con unas 27.000 capturas vio cerca de 7 TB de escrituras atribuidas a la herramienta en siete semanas, aunque estima que solo entre el 20 % y el 40 % llegó realmente al disco. La causa sería una comprobación CRC mal actualizada que obliga a reindexar la galería en cada arranque; como apaño, grabar un vídeo de un segundo tras la última captura.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/un-fallo-nvidia-puede-destrozar-tu-ssd-sin-que-te-des-cuenta-hacer-capturas-pantalla-tiene-culpa_7077389_0.html",
-      "fecha": "23-12-2026 21:20"
+      "titulo": "Un tribunal neerlandés prohíbe vender las gafas inteligentes de Meta por riesgos para la privacidad",
+      "resumen": "El Tribunal de Distrito de Ámsterdam, a demanda de grupos de defensa de la privacidad, prohíbe a Meta y a las empresas del país vender las gafas en los Países Bajos y le impide usar grabaciones de residentes neerlandeses para entrenar IA. Se citaron pruebas de cientos de mujeres grabadas en secreto cuyas imágenes se compartieron con miles de personas en un grupo de Telegram. Meta se enfrenta a multas de hasta 100.000 euros diarios y recurrirá, al considerar que la sentencia parte de una «evaluación incorrecta».",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "fecha": "24-12-2026 14:45"
     },
     {
-      "titulo": "Nvidia crea un equipo directivo interino por si Jensen Huang falta de nuevo",
-      "resumen": "Jensen Huang explicó en el podcast No Priors que, junto al consejo, ha creado un «equipo interino de operaciones» que mantendría la compañía en marcha si él no pudiera ejercer. Llega tras su dimisión de noviembre, revertida a los 11 días, por el escándalo de sus relaciones con empleadas y socias. Huang insiste en que no es un plan de sucesión y defiende no designar heredero por adelantado.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-      "fecha": "23-12-2026 19:29"
-    },
-    {
-      "titulo": "Roku empieza a recomendar apps de Fox en su pantalla de inicio tras la compra",
-      "resumen": "Usuarios de Roku OS ven desde hace un mes promociones de Fox Nation y Fox One en la sección «Top Picks for You», tras cerrarse en noviembre la adquisición de Roku por Fox. Se cuestiona que se mezclen anuncios con lo que parecen recomendaciones personalizadas. El CEO, Anthony Wood, ya había dicho en junio que podrían promocionar propiedades de Fox para aumentar los ingresos de la pantalla de inicio; las recomendaciones se pueden desactivar.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "fecha": "23-12-2026 18:20"
-    },
-    {
-      "titulo": "Violet Phone: un «móvil» de 99 dólares con seis apps y el resto programadas con IA",
-      "resumen": "El Violet Phone de Immortal Protocols ejecuta un SO abierto sobre el microkernel seL4 y solo trae seis apps, sin posibilidad de instalar las de Android. Usa hardware de un Moto G Play de 2024 (Snapdragon 680, 4 GB de RAM, 64 GB). Solo funciona con T-Mobile en LTE de datos, sin llamadas, SMS ni 911, y requiere un Mac para programar apps con IA, por defecto con el modelo Inkling 2 Mini.",
+      "titulo": "La FCC prohíbe importar y vender drones y cámaras «rebautizados» de DJI",
+      "resumen": "La FCC confirma el veto, propuesto en julio, a las cámaras Xtra, a los productos de ocho empresas de drones (Anzu, Cogito, Fikaxo, Lyno, Skyhigh Tech, Spatial Hover, SZ Knowact y WaveGo) y a los componentes de Guangzhou Xaircraft (XAG). Fabricantes y minoristas tienen dos meses para retirarlos aunque estuvieran autorizados antes; quien ya los compró puede seguir usándolos, aunque los repuestos podrían escasear. La agencia vincula a las empresas con DJI por registros públicos, como el diseño de los Mavic 3 que Anzu licencia para sus Raptor.",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
-      "fecha": "23-12-2026 17:00"
+      "enlace": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+      "fecha": "24-12-2026 14:55"
     },
     {
-      "titulo": "SuperPanther, el camión eléctrico chino que ya suma 70.000 km por Europa",
-      "resumen": "La start-up china SuperPanther monta en Austria, en la planta de Steyr, su eTopas 600: batería de 621 kWh, unos 500 km de autonomía y carga de hasta 600 kW. Tras 70.000 km en pruebas reales con DHL en Alemania, Austria y Suiza, prevé pasar de 100 camiones en 2026 a 1.000 en 2027. Sus baterías LFP de CATL se anuncian para 1,2 millones de km y ocho años de vida.",
+      "titulo": "Jensen Huang acepta preparar su salida de Nvidia, pero se niega a elegir sucesor entre sus 60 directivos",
+      "resumen": "Nvidia ha elaborado un plan de sucesión, aún en fase muy inicial, que ha compartido con el consejo y los directivos. Huang, de 63 años, rechaza nombrar a un heredero entre sus 60 subordinados directos porque «rebajaría» a los otros 59, y prevé avisar al consejo con al menos un año de antelación. Un equipo interino de ventas, cadena de suministro y finanzas mantendría la operativa si el puesto queda vacante, tras la dimisión del 12 de noviembre y su readmisión once días después.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/movilidad/camion-electrico-promete-baterias-millon-kilometros-chino-ha-recorrido-70-000-kilometros-europa",
-      "fecha": "23-12-2026 17:00"
+      "enlace": "https://www.xataka.com/empresas-y-economia/jensen-huang-acepta-preparar-su-salida-nvidia-sigue-negandose-a-elegir-sucesor-tiene-a-60-candidatos",
+      "fecha": "24-12-2026 13:00"
+    },
+    {
+      "titulo": "Roblox pagará 75 millones de dólares para cerrar la demanda del fiscal de Texas",
+      "resumen": "El acuerdo con la Oficina del Fiscal General de Texas pone fin a la demanda de noviembre de 2025, que acusaba a Roblox de exponer a menores a contenido sexual y grooming. La plataforma reforzará la verificación de edad, limitará la comunicación entre menores y adultos, fijará límites de pantalla por defecto para menores de 13 años y ampliará los controles parentales. El pacto llega pocos días después de que la FTC demandara a Roblox por engañar sobre la eficacia de sus funciones de seguridad, algo que la empresa niega.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+      "fecha": "24-12-2026 12:05"
+    },
+    {
+      "titulo": "Una pareja robó el número de empresa de un CEO convenciendo por teléfono al agente de su operadora",
+      "resumen": "Andreas Huttenrauch, fundador de InfoLobby, perdió la línea de su móvil de empresa, usado como segundo factor, cuando una pareja se hizo pasar por titular y convenció al agente, saltándose incluso el PIN de la cuenta. Trasladaron el número a su SIM y añadieron una línea, pero no lograron entrar en su correo gracias a una contraseña fuerte. Recuperar el número le costó cuatro llamadas en dos días y acreditar la constitución de su empresa; la operadora dice que interviene la policía.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+      "fecha": "24-12-2026 14:30"
+    },
+    {
+      "titulo": "Linus Torvalds rechaza un parche de seguridad de Landlock y cuestiona cómo se integra en el kernel",
+      "resumen": "El 3 de diciembre, el mantenedor Mickaël Salaün propuso añadir un bit a signal_struct para evitar que Landlock mantuviera un bloqueo interno demasiado tiempo al esperar a otros hilos. Torvalds lo rechazó porque un módulo de seguridad concreto no debe introducir indicadores en estructuras centrales del kernel, y pidió mejor documentación. Días después dio el visto bueno a una alternativa de otro desarrollador, basada en una tabla propia para registrar las operaciones en curso.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-rechaza-parche-seguridad-linux-cuestiona-como-funciona-landlock_7074614_0.html",
+      "fecha": "24-12-2026 14:00"
+    },
+    {
+      "titulo": "DIGI confirma que hay que devolver el router WiFi 7 aunque se hayan pagado 30 o 60 euros por él",
+      "resumen": "La operadora, con más de 12,6 millones de servicios y 3 millones de clientes de fibra, aclara que los 30 euros de la autoinstalación o los 60 del técnico cubren preparación y entrega, no la compra del equipo, que se entrega en depósito en Fibra SMART de 750 Mb y 1 Gb. Si no se devuelve al cancelar, puede cobrar 50 euros por ciertos routers GPON o 150 por los HGU con XGS-PON. Quien pide un cambio y no lo conecta tiene 30 días para instalarlo y otros 30 para devolverlo.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/digi-confirma-condicion-para-clientes-fibra-tendran-devolver-router-wifi-7-aunque-hayan-pagado_7076050_0.html",
+      "fecha": "24-12-2026 10:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "LG renueva la pantalla de inicio de webOS para 2027",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/",
-      "fecha": "23-12-2026"
-    },
-    {
-      "titulo": "La misión BepiColombo, una de las más complejas, tropieza con otro obstáculo camino de Mercurio",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "fecha": "23-12-2026"
-    },
-    {
-      "titulo": "Cientos de artículos científicos incluyen datos generados aleatoriamente",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "fecha": "23-12-2026"
-    },
-    {
-      "titulo": "La nueva cocina de Samsung vigilará tu olla para que no se desborde",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "fecha": "23-12-2026"
-    },
-    {
-      "titulo": "El triunfo de Starship en Texas esta semana es también una victoria para la NASA",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "fecha": "23-12-2026"
-    },
-    {
-      "titulo": "Encontramos las carteras cripto usadas para canalizar cientos de millones a Trump y sus hijos",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "fecha": "23-12-2026"
-    },
-    {
-      "titulo": "Aquí es donde Elon Musk quiere poner el próximo centro de datos de SpaceX",
+      "titulo": "El internet muerto es peor de lo que jamás imaginamos",
       "fuente": "404 Media",
-      "enlace": "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
-      "fecha": "23-12-2026"
+      "enlace": "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "Dentro de la fábrica de Lucid, donde nacen a la vez coches de lujo y robotaxis",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "fecha": "23-12-2026"
+      "titulo": "Microsoft da una alegría navideña a los administradores con la esperada corrección del inicio de sesión de Office",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata",
+      "titulo": "Las tabletas populares que perderán soporte de software en 2027",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Solaris se acerca a su ocaso: Oracle termina el soporte de todas las versiones menos una",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Una misteriosa ráfaga de radio viajó 11.000 millones de años hasta llegar a la Tierra",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "HPE excava un túnel de escape para los «presos» de VMware",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Da exactamente igual que los coches incendiados en Gijón sean eléctricos o no",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/nasa-ha-mirado-tierra-como-harian-unos-extraterrestres-reflejo-mar-nos-delata",
-      "fecha": "23-12-2026"
+      "enlace": "https://www.xataka.com/opinion/da-exactamente-igual-que-coches-incendiados-gijon-sean-electricos-no",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "Hacer una captura de pantalla con NVIDIA puede salirte caro por culpa de este fallo",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/software/fallo-nvidia-cpu-ssd-windows/",
-      "fecha": "23-12-2026"
-    },
-    {
-      "titulo": "Si eres de Movistar y no te aparece el 5G+ en el móvil, la operadora tiene la solución",
+      "titulo": "Vodafone estrena nuevas tarifas anti Digi con datos y llamadas ilimitadas a partir de 8 € al mes",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-solucion-tarifa-5g-plus-movil/",
-      "fecha": "23-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/operadores/vodafone-tarifas-anti-digi-ilimitadas-8-euros-fibra-25/",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "Más de 75 frases originales y divertidas para felicitar la Nochebuena y la Navidad 2026 por WhatsApp sin recurrir a los tópicos de siempre",
+      "titulo": "Así puedes crear stickers personalizados en WhatsApp con las caras de tu familia para arrasar en el grupo esta Nochebuena",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/mas-75-frases-originales-divertidas-para-felicitar-nochebuena-navidad-2026-por-whatsapp-sin-recurrir-los-topicos-siempre_7069720_0.html",
-      "fecha": "23-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/moviles/asi-puedes-crear-stickers-personalizados-whatsapp-con-las-caras-tu-familia-para-arrasar-grupo-esta-nochebuena_7069719_0.html",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "Samsung anuncia sus nuevas barras de sonido para 2027: llega el primer modelo con doble subwoofer junto a novedades en la modularidad",
+      "titulo": "Spotify no funciona: los usuarios reportan una caída en plena Nochebuena",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/sistemas-de-sonido/samsung-anuncia-sus-nuevas-barras-sonido-para-2027-llega-primer-modelo-doble-subwoofer-a-novedades-modularidad",
-      "fecha": "23-12-2026"
+      "enlace": "https://www.xataka.com/servicios/spotify-no-funciona-usuarios-reportan-caida-plena-nochebuena",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "Filtrado el próximo superventas de Motorola con diseño renovado: así es el Moto G88",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/mobile/filtrado-el-moto-g88-el-proximo-superventas-de-motorola/",
-      "fecha": "23-12-2026"
-    },
-    {
-      "titulo": "Juanjo, mecánico: «Tu coche puede arrancar perfectamente» y que te cambien la batería no significa que te estén estafando",
+      "titulo": "Por qué los radiadores se ponen debajo de la ventana: la física que lo explica y el error que comete mucha gente",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/juanjo-mecanico-cambio-bateria-coche-taller/",
-      "fecha": "23-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/ciencia/por-que-radiadores-debajo-ventana-fisica-error/",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "La Séptima revoluciona su programación en Navidad con un enfoque único y muy arriesgado jamás visto en la TDT en España",
+      "titulo": "Rui Ueyama, ingeniero de software de Google, logra una fórmula para que los programas de Linux se carguen hasta 11 veces más rápido",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/entretenimiento/septima-revoluciona-su-programacion-navidad-con-un-enfoque-unico-muy-arriesgado-jamas-visto-tdt-espana_7077147_0.html",
-      "fecha": "23-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/rui-ueyama-ingeniero-software-google-logra-una-formula-para-que-los-programas-linux-se-carguen-hasta-11-veces-mas-rapido_7075124_0.html",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "Los astronautas de la Estación Espacial Internacional esperaban una Nochebuena tranquila. Hasta que algo se volvió a romper",
+      "titulo": "Hallan una cabeza de demonio de hace más de 2.500 años en una maleta en un aeropuerto de Londres",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/estacion-espacial-internacional-tiene-problema-su-refrigeracion-dos-astronautas-tendran-que-trabajar-nochebuena-para-solucionarlo",
-      "fecha": "23-12-2026"
+      "enlace": "https://www.xataka.com/magnet/hallan-cabeza-demonio-hace-2-500-anos-maleta-aeropuerto-londres",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "¿Nothing rompe el mercado con un portátil y un plegable? La marca podría expandirse a nuevos productos",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/mobile/nothing-podria-lanzar-su-propio-portatil-y-movil-plegable/",
-      "fecha": "23-12-2026"
+      "titulo": "Digi comenzará 2027 con más de 2.100 antenas para su propia red móvil",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-2100-antenas-red-movil/",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "Cecotec lanza la Cremmaet Cube Stretta: una cafetera superautomática que cabe en cualquier hueco gracias a sus 16,5 cm de ancho",
+      "titulo": "¿Por qué muchos programadores están reescribiendo todos sus programas en Rust?",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/por-que-muchos-programadores-estan-reescribiendo-todos-sus-programas-rust_7075255_0.html",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Sin prisa para pagar las multas de tráfico: el ciberataque a la DGT obliga a ampliar todos los plazos",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/otros-dispositivos/cecotec-lanza-cremmaet-cube-stretta-cafetera-superautomatica-que-cualquier-hueco-gracias-a-sus-16-5-cm-ancho",
-      "fecha": "23-12-2026"
+      "enlace": "https://www.xataka.com/movilidad/prisa-para-pagar-multas-trafico-ciberataque-a-dgt-obliga-a-ampliar-todos-plazos",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "Marruecos y Francia quieren unirse con un cable submarino sin pasar por España: hasta 2.000 MW de renovables por el Mediterráneo",
+      "titulo": "No necesitas un coche nuevo para tener Android Auto: OpenAuto lo lleva a pantallas de hace más de diez años",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/openauto-android-auto-pantallas-antiguas-android-41/",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Linus Torvalds, padre de Linux: \"Si Microsoft alguna vez desarrolla aplicaciones para Linux, significará que he ganado\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-creador-padre-linux-si-microsoft-alguna-vez-desarrolla-aplicaciones-para-linux-significara-que-he-ganado_7073646_0.html",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Sanidad anuncia casi tres meses de desabastecimiento para un tratamiento de la osteoporosis, aunque hay alternativas",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/marruecos-francia-quieren-unirse-cable-submarino-pasar-espana-2-000-mw-renovables-mediterraneo",
-      "fecha": "23-12-2026"
+      "enlace": "https://www.xataka.com/medicina-y-salud/sanidad-anuncia-casi-tres-meses-desabastecimiento-para-tratamiento-osteoporosis-hay-alternativas",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Las 60 mejores frases cortas e indirectas para poner en tu Estado de WhatsApp en Nochebuena, Navidad y Año Nuevo 2027",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/las-60-mejores-frases-cortas-indirectas-para-poner-tu-estado-whatsapp-nochebuena-navidad-ano-nuevo-2027_7071082_0.html",
+      "fecha": "24-12-2026"
     }
   ]
 }
