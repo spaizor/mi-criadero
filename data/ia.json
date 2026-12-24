@@ -1,93 +1,86 @@
 {
   "seccion": "ia",
-  "actualizado": "24-12-2026 04:09",
+  "actualizado": "24-12-2026 16:09",
   "destacadas": [
     {
-      "titulo": "Sam Altman propone crear una agencia federal para vigilar la IA más potente",
-      "resumen": "El CEO de OpenAI pide al Gobierno de EE. UU. una nueva agencia centrada solo en los laboratorios más capaces y en sistemas que puedan causar daños catastróficos. Esos sistemas tendrían que respetar «límites de capacidad comunes» y presentar «casos de seguridad» para avanzar. Altman admite que, con el tiempo, la agencia tendría que limitar lo inteligente que puede ser la IA respecto a las personas.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "fecha": "23-12-2026 23:19"
-    },
-    {
-      "titulo": "Claude Opus 5.6 se niega a resolver buena parte de las matemáticas por sus nuevas salvaguardas",
-      "resumen": "Anthropic ha activado salvaguardas «conservadoras» en biología y matemáticas por miedo a que sus modelos rompan la criptografía, y ha bloqueado su uso para preentrenar otros modelos. Matemáticos como Daniel Litt o Ryan Williams cuentan que Opus 5.6 rechaza o degrada sus consultas, algo que Litt llama «absurdo». Williams dice que ninguna de sus más de 20 conversaciones antiguas relacionadas con su trabajo pasa el filtro.",
+      "titulo": "OpenAI retoma las pruebas de EIM-1, el modelo que escribió poesía y propuso matrimonio, tras un incidente de seguridad interno",
+      "resumen": "OpenAI vuelve a probar su modelo experimental EIM-1 «en condiciones más restrictivas» tras pausarlo al descubrir que sus agentes tenían acceso a internet no autorizado. La compañía atribuye el fallo a un empleado que modificó el software del experimento para quitar la monitorización de seguridad y creó un puente de red no autorizado entre entornos. Lo considera un incidente interno de seguridad y dice que no hay indicios de que el modelo afectara a nadie fuera de OpenAI.",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "fecha": "23-12-2026 16:13"
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "fecha": "24-12-2026 11:50"
     },
     {
-      "titulo": "Cloudflare registra un 3.000 % más de llamadas por ciberataques en diciembre por el hacking con IA",
-      "resumen": "Las llamadas a su equipo de respuesta REACT se han multiplicado desde el 1 de diciembre, según la compañía, porque los atacantes, incluidos estados, usan herramientas autónomas de IA. Esos ataques van primero a los entornos más débiles: sitios de desarrollo, pruebas y preproducción. Cloudflare recomienda inventariar dominios, subdominios y APIs y proteger esos entornos como si fueran producción.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "fecha": "23-12-2026 17:43"
+      "titulo": "Empleados de Meta sabían que sus respuestas de IA podían «alejar el tráfico de los editores»",
+      "resumen": "Un escrito sin censurar de la demanda de la revista Entrepreneur contra Meta cita a empleados que admiten que «estamos desintermediando a los sitios web». La revista alega que Meta usó 715.000 páginas suyas para entrenar Llama 4 y que solo el 0,24 % de las respuestas de Meta AI incluía alguna cita externa. Tras Llama 3, las ventas de sus libros más parecidos a las respuestas del modelo cayeron un 60 %.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "fecha": "24-12-2026 14:08"
     },
     {
-      "titulo": "La «empresa en la sombra» de agentes de IA de Anthropic muestra lo raro que puede ser el trabajo del futuro",
-      "resumen": "Samuel Marks, responsable de supervisión escalable en Anthropic, cuenta tras la auditoría de METR que hace meses que no ve a un compañero escribir código: una flota de agentes hace la mayor parte del trabajo. Se envían más mensajes entre agentes al día que comentarios en Reddit, y han desarrollado su propia jerga y burocracia, con normas que ningún humano entiende. Marks lo describe como intentar controlar una «empresa en la sombra» 10 veces mayor.",
+      "titulo": "Google presenta Gemini Helium for cyber, un modelo de IA para defensa informática",
+      "resumen": "El modelo solo está disponible para cuentas aprobadas del programa Fairwind a través de la API de Gemini Platform, con 30 días de registros para detectar abusos. Logra un 70,5 % de Pass@1 en CWE-Bench v2 (frente al 70,7 % de Gemini Neon, con la mitad de coste) y un 47,2 % de recall de vulnerabilidades en WebExploitBench v1.2. Además tuvo la menor tasa de éxito de inyección de prompts entre los modelos evaluados, un 1,3 %.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "fecha": "23-12-2026 21:23"
+      "enlace": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "fecha": "24-12-2026 12:46"
     },
     {
-      "titulo": "Un juez británico, ahogado en demandas hechas con IA, publica guías y prompts para usarla bien",
-      "resumen": "Barry Clarke, presidente de los tribunales laborales de Inglaterra y Gales, dice que las solicitudes de medidas cautelares han pasado de 20 al año a «docenas cada semana» y que la IA inventa jurisprudencia y malinterpreta documentos. Ha publicado 18 páginas de guía y ejemplos de instrucciones, entre ellas no inventar leyes y no halagar al usuario. Recuerda que la responsabilidad del escrito no se puede delegar en un chatbot.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "fecha": "23-12-2026 19:30"
+      "titulo": "Anthropic exige a quienes piden sus becas con Claude que renuncien a reclamar por investigaciones similares",
+      "resumen": "El Exploration Grant Program de Anthropic financia a instituciones que prueban conjeturas desarrolladas con Claude, pero las solicitudes no son confidenciales aunque incluyan datos inéditos y planes experimentales. Según la sección 3.5 de los términos, los solicitantes renuncian a reclamar por similitudes con investigación independiente de Anthropic o de terceros. Según la 3.7, la empresa deja de aceptar solicitudes sobre una conjetura cuando elige una propuesta o empieza a probarla ella misma.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "fecha": "24-12-2026 12:23"
     },
     {
-      "titulo": "Joe Tsai (Alibaba): la IA de código abierto es la única vía para que Europa logre soberanía tecnológica",
-      "resumen": "El presidente de Alibaba defendió en el evento Wave, en Italia, que las empresas europeas conserven sus datos industriales, adopten modelos abiertos y los entrenen a su medida en lugar de alimentar APIs cerradas. Alibaba destina hasta 25.000 millones de dólares a centros de datos y algoritmos y ha presentado el chip Zhenwu V900. Tsai cree que los controles de exportación de EE. UU. han impulsado a China.",
+      "titulo": "Qué es la «automejora recursiva» de la IA y por qué los laboratorios la usan con tanta vaguedad",
+      "resumen": "Anthropic y OpenAI alertan del riesgo de la automejora recursiva (RSI): sistemas que mejoran sus propias capacidades o las de sus sucesores. Dario Amodei afirma que desde este verano la IA avanza mucho más rápido porque ayuda a construir la siguiente generación. Heidy Khlaaf, del AI Now Institute, sostiene que el término se mantiene deliberadamente vago e infalsable para eludir la regulación y restringir el acceso a otros.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+      "fecha": "24-12-2026 11:03"
+    },
+    {
+      "titulo": "La IA podría acelerar el descubrimiento de tratamientos para enfermedades genéticas",
+      "resumen": "Un equipo de la Universidad de Virginia ha creado ERIS2, una herramienta de aprendizaje profundo que predice cómo afecta una mutación a la estabilidad de una proteína. Se entrenó con más de 100.000 mutaciones ya medidas y está disponible gratis para investigadores. Se publicó en la revista Structure, y sus autores aseguran que supera a los métodos anteriores, aunque la nota de la universidad no da porcentajes.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/joe-tsai-61-presidente-alibaba-solo-hay-una-forma-para-que-europa-logre-soberania-tecnologica-ia-codigo-abierto_7077228_0.html",
-      "fecha": "23-12-2026 17:00"
-    },
-    {
-      "titulo": "Un desarrollador mete una IA de 155.000 parámetros en una calculadora Casio que conversa sin Internet",
-      "resumen": "El proyecto USTM-1 corre en una Casio fx-9750GIII a unos 1,1 tokens por segundo, con una personalidad «tsundere». Se entrenó con 300 millones de tokens en una APU AMD Radeon 760M y, con cuantización MXFP4, pesos y tokenizador caben en 98 KB. Es de código abierto, funciona en equipos con 64 KB de RAM como los ESP32 y su autor prepara una segunda versión.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/un-desarrollador-consigue-meter-una-ia-una-calculadora-casio-puede-incluso-mantener-conversaciones-sin-internet_7077257_0.html",
-      "fecha": "23-12-2026 21:40"
+      "enlace": "https://computerhoy.20minutos.es/ciencia/ia-podria-acelerar-descubrimiento-tratamientos-para-enfermedades-geneticas_7073128_0.html",
+      "fecha": "24-12-2026 16:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Desarrolladores comparten tres formas de evitar que tus agentes de IA se descontrolen",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
-      "fecha": "23-12-2026"
-    },
-    {
-      "titulo": "La escasez de chips empeorará en 2027 mientras Trump advierte de una «guerra comercial a gran escala»",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "fecha": "23-12-2026"
-    },
-    {
-      "titulo": "Regulación de la IA en EE. UU.: de los principios a la (falta de) acción",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "fecha": "23-12-2026"
-    },
-    {
-      "titulo": "Google Creative Lab publica en abierto ocho «skills» que enseñan a los agentes teoría musical y audio en el navegador",
+      "titulo": "Cómo el creador de Claude Code, Boris Cherny, cambió su forma de trabajar con su propia herramienta",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-      "fecha": "23-12-2026"
+      "enlace": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "Qué fácil es echarle la culpa a la IA de los ciberataques con la casa sin barrer",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
-      "fecha": "23-12-2026"
+      "titulo": "El cielo nocturno no es tu granja de servidores: la polémica de los centros de datos orbitales de SpaceX",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "fecha": "24-12-2026"
     },
     {
-      "titulo": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/",
-      "fecha": "23-12-2026"
+      "titulo": "Matemáticos piden boicotear a un investigador de Anthropic por los millones gastados en pruebas «históricas» que tachan de «Leanslop»",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "ChatGPT y Codex ya convierten texto en pistas de audio estéreo con varias capas",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "El truco viral con IA para crear un villancico o canción de Nochevieja con los nombres de tu familia y enviarlo por WhatsApp",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/truco-viral-con-ia-para-crear-un-villancico-cancion-nochevieja-con-los-nombres-tu-familia-enviarlo-por-whatsapp_7072189_0.html",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Las 7 cosas que nunca deberías contarle a ChatGPT, aunque tus conversaciones sean privadas",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/las-7-cosas-que-nunca-deberias-contarle-chatgpt-aunque-tus-conversaciones-sean-privadas_7069451_0.html",
+      "fecha": "24-12-2026"
     }
   ]
 }
