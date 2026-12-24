@@ -1,0 +1,184 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "24-12-2026 03:06",
+  "destacadas": [
+    {
+      "titulo": "Tesla entrega el primer Cybercab sin volante a un comprador particular",
+      "resumen": "Elon Musk confirmó la entrega del primer Cybercab, el robotaxi de dos plazas sin volante ni pedales, a Matt Holm, fundador del club de propietarios de Tesla en Austin. Tesla lo vende a compradores seleccionados por 29.990 dólares más una suscripción de 299 al mes, y solo puede circular en zonas aprobadas para su servicio de robotaxi (Austin, Dallas y Miami). La NHTSA mantiene abierta una investigación sobre si cumple las normas federales de seguridad, que exigen controles manuales y espejos.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "fecha": "23-12-2026 20:27"
+    },
+    {
+      "titulo": "SpaceX admite que limitó a propósito la velocidad de Starlink en Ucrania «para evitar un mal uso»",
+      "resumen": "SpaceX explica que en octubre detectó que las 3.500 líneas del plan para Ucrania gestionadas por la Fuerza Aérea de EE. UU. se usaban de forma extensa para guerra con drones, y limitó la velocidad a 80 mph. Asegura que levantó pronto el límite en esas líneas para proteger a civiles, pero lo mantiene en zonas controladas por Rusia. La embajada ucraniana dice que no recibió aviso previo y que las limitaciones coincidieron con una escalada de ataques aéreos rusos.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "fecha": "23-12-2026 22:40"
+    },
+    {
+      "titulo": "Endesa avisa a sus clientes de un ciberataque que roba DNI, teléfonos y correos",
+      "resumen": "Endesa envía correos a clientes de Endesa Energía y Energía XXI para informar de un ataque a un proveedor tecnológico que gestiona la firma digital de contratos por email y SMS. La compañía lo conoció el 9 de diciembre y los datos comprometidos incluyen nombre, apellidos, teléfono, correo y DNI; asegura que los datos bancarios no se vieron afectados. No ha revelado qué proveedor es ni cuántos clientes están afectados.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/seguridad/endesa-confirma-ciberataque-1226/",
+      "fecha": "23-12-2026 19:00"
+    },
+    {
+      "titulo": "Un fallo de NVIDIA Overlay puede castigar tu SSD al hacer capturas de pantalla",
+      "resumen": "Un error en NVIDIA Overlay, parte de la NVIDIA App, provoca escrituras excesivas en el SSD y alto uso de CPU tras hacer capturas en Windows. Un usuario con unas 27.000 capturas vio cerca de 7 TB de escrituras atribuidas a la herramienta en siete semanas, aunque estima que solo entre el 20 % y el 40 % llegó realmente al disco. La causa sería una comprobación CRC mal actualizada que obliga a reindexar la galería en cada arranque; como apaño, grabar un vídeo de un segundo tras la última captura.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/un-fallo-nvidia-puede-destrozar-tu-ssd-sin-que-te-des-cuenta-hacer-capturas-pantalla-tiene-culpa_7077389_0.html",
+      "fecha": "23-12-2026 21:20"
+    },
+    {
+      "titulo": "Nvidia crea un equipo directivo interino por si Jensen Huang falta de nuevo",
+      "resumen": "Jensen Huang explicó en el podcast No Priors que, junto al consejo, ha creado un «equipo interino de operaciones» que mantendría la compañía en marcha si él no pudiera ejercer. Llega tras su dimisión de noviembre, revertida a los 11 días, por el escándalo de sus relaciones con empleadas y socias. Huang insiste en que no es un plan de sucesión y defiende no designar heredero por adelantado.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+      "fecha": "23-12-2026 19:29"
+    },
+    {
+      "titulo": "Roku empieza a recomendar apps de Fox en su pantalla de inicio tras la compra",
+      "resumen": "Usuarios de Roku OS ven desde hace un mes promociones de Fox Nation y Fox One en la sección «Top Picks for You», tras cerrarse en noviembre la adquisición de Roku por Fox. Se cuestiona que se mezclen anuncios con lo que parecen recomendaciones personalizadas. El CEO, Anthony Wood, ya había dicho en junio que podrían promocionar propiedades de Fox para aumentar los ingresos de la pantalla de inicio; las recomendaciones se pueden desactivar.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "fecha": "23-12-2026 18:20"
+    },
+    {
+      "titulo": "Violet Phone: un «móvil» de 99 dólares con seis apps y el resto programadas con IA",
+      "resumen": "El Violet Phone de Immortal Protocols ejecuta un SO abierto sobre el microkernel seL4 y solo trae seis apps, sin posibilidad de instalar las de Android. Usa hardware de un Moto G Play de 2024 (Snapdragon 680, 4 GB de RAM, 64 GB). Solo funciona con T-Mobile en LTE de datos, sin llamadas, SMS ni 911, y requiere un Mac para programar apps con IA, por defecto con el modelo Inkling 2 Mini.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
+      "fecha": "23-12-2026 17:00"
+    },
+    {
+      "titulo": "SuperPanther, el camión eléctrico chino que ya suma 70.000 km por Europa",
+      "resumen": "La start-up china SuperPanther monta en Austria, en la planta de Steyr, su eTopas 600: batería de 621 kWh, unos 500 km de autonomía y carga de hasta 600 kW. Tras 70.000 km en pruebas reales con DHL en Alemania, Austria y Suiza, prevé pasar de 100 camiones en 2026 a 1.000 en 2027. Sus baterías LFP de CATL se anuncian para 1,2 millones de km y ocho años de vida.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/movilidad/camion-electrico-promete-baterias-millon-kilometros-chino-ha-recorrido-70-000-kilometros-europa",
+      "fecha": "23-12-2026 17:00"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "LG renueva la pantalla de inicio de webOS para 2027",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "La misión BepiColombo, una de las más complejas, tropieza con otro obstáculo camino de Mercurio",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Cientos de artículos científicos incluyen datos generados aleatoriamente",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "La nueva cocina de Samsung vigilará tu olla para que no se desborde",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "El triunfo de Starship en Texas esta semana es también una victoria para la NASA",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Encontramos las carteras cripto usadas para canalizar cientos de millones a Trump y sus hijos",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Aquí es donde Elon Musk quiere poner el próximo centro de datos de SpaceX",
+      "fuente": "404 Media",
+      "enlace": "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Dentro de la fábrica de Lucid, donde nacen a la vez coches de lujo y robotaxis",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/espacio/nasa-ha-mirado-tierra-como-harian-unos-extraterrestres-reflejo-mar-nos-delata",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Hacer una captura de pantalla con NVIDIA puede salirte caro por culpa de este fallo",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/software/fallo-nvidia-cpu-ssd-windows/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Si eres de Movistar y no te aparece el 5G+ en el móvil, la operadora tiene la solución",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-solucion-tarifa-5g-plus-movil/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Más de 75 frases originales y divertidas para felicitar la Nochebuena y la Navidad 2026 por WhatsApp sin recurrir a los tópicos de siempre",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/mas-75-frases-originales-divertidas-para-felicitar-nochebuena-navidad-2026-por-whatsapp-sin-recurrir-los-topicos-siempre_7069720_0.html",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Samsung anuncia sus nuevas barras de sonido para 2027: llega el primer modelo con doble subwoofer junto a novedades en la modularidad",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/sistemas-de-sonido/samsung-anuncia-sus-nuevas-barras-sonido-para-2027-llega-primer-modelo-doble-subwoofer-a-novedades-modularidad",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Filtrado el próximo superventas de Motorola con diseño renovado: así es el Moto G88",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/mobile/filtrado-el-moto-g88-el-proximo-superventas-de-motorola/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Juanjo, mecánico: «Tu coche puede arrancar perfectamente» y que te cambien la batería no significa que te estén estafando",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/juanjo-mecanico-cambio-bateria-coche-taller/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "La Séptima revoluciona su programación en Navidad con un enfoque único y muy arriesgado jamás visto en la TDT en España",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/entretenimiento/septima-revoluciona-su-programacion-navidad-con-un-enfoque-unico-muy-arriesgado-jamas-visto-tdt-espana_7077147_0.html",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Los astronautas de la Estación Espacial Internacional esperaban una Nochebuena tranquila. Hasta que algo se volvió a romper",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/espacio/estacion-espacial-internacional-tiene-problema-su-refrigeracion-dos-astronautas-tendran-que-trabajar-nochebuena-para-solucionarlo",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "¿Nothing rompe el mercado con un portátil y un plegable? La marca podría expandirse a nuevos productos",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/mobile/nothing-podria-lanzar-su-propio-portatil-y-movil-plegable/",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Cecotec lanza la Cremmaet Cube Stretta: una cafetera superautomática que cabe en cualquier hueco gracias a sus 16,5 cm de ancho",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/otros-dispositivos/cecotec-lanza-cremmaet-cube-stretta-cafetera-superautomatica-que-cualquier-hueco-gracias-a-sus-16-5-cm-ancho",
+      "fecha": "23-12-2026"
+    },
+    {
+      "titulo": "Marruecos y Francia quieren unirse con un cable submarino sin pasar por España: hasta 2.000 MW de renovables por el Mediterráneo",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/energia/marruecos-francia-quieren-unirse-cable-submarino-pasar-espana-2-000-mw-renovables-mediterraneo",
+      "fecha": "23-12-2026"
+    }
+  ]
+}
