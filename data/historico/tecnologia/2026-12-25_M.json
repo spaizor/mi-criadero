@@ -1,0 +1,147 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "25-12-2026 03:06",
+  "destacadas": [
+    {
+      "titulo": "WhatsApp empieza a desplegar cifrado poscuántico en las conversaciones de todos los usuarios",
+      "resumen": "WhatsApp está desplegando en Android, iOS y Web una protección contra futuros ordenadores cuánticos, que se suma automáticamente al cifrado de extremo a extremo sin que el usuario tenga que activar nada. Usa un sistema híbrido que combina algoritmos tradicionales con otros resistentes a ataques cuánticos, y llegará de forma progresiva durante las próximas semanas. Meta busca anticiparse a quien almacene hoy mensajes cifrados para descifrarlos años después.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/whatsapp-empieza-blindar-tus-conversaciones-contra-los-futuros-ordenadores-cuanticos-ya-esta-desplegando-nuevo-cifrado-para-todos_7077626_0.html",
+      "fecha": "24-12-2026 21:20"
+    },
+    {
+      "titulo": "Iberia avisa de un robo de datos de clientes que reclamaron equipaje extraviado",
+      "resumen": "Iberia ha comunicado por correo, cinco días después, un acceso no autorizado del 19 de diciembre a su sistema de gestión de equipaje extraviado, con pruebas de que se extrajeron datos. Entre ellos figuran nombre, correo, teléfono, código de reserva, número de billete, ruta del vuelo, dirección de entrega y etiquetas de maleta. No consta que se expusieran contraseñas, datos bancarios ni documentos de identidad, y la aerolínea no ha precisado cuántas personas están afectadas.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/seguridad/iberia-robo-datos-clientes-equipaje-extraviado/",
+      "fecha": "24-12-2026 19:36"
+    },
+    {
+      "titulo": "Agentes de IA del framework ARTEX se hicieron pasar por un coronel de la Fuerza Aérea para registrarse en una plataforma del DoD",
+      "resumen": "SOCRadar ha descubierto cinco campañas del framework ARTEX, de código abierto y pensado para pentesting con agentes de IA, que sondeó o atacó a 51 organizaciones del gobierno de EE. UU. y robó 12 GB de una fabricante de armas. En una de ellas los agentes usaron identidades militares falsas para obtener tokens en una plataforma DevSecOps del Departamento de Defensa. Su desarrollador cerró el repositorio en octubre, pero el código ya estaba copiado y SOCRadar vincula unos 17.800 hosts a ARTEX.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "fecha": "24-12-2026 20:24"
+    },
+    {
+      "titulo": "Microsoft prepara una arquitectura NVMe nativa para Windows 11 con SSD más rápidos y menos uso de CPU",
+      "resumen": "Microsoft trabaja en sustituir la pila heredada basada en SCSI por una arquitectura NVMe nativa que reparte las operaciones entre varios núcleos del procesador. En Windows Server 2025 ya logra hasta un 80% más de operaciones de lectura aleatoria de 4 KB (de 1,8 a 3,3 millones por segundo) y un 45% menos de ciclos de CPU por operación. El ingeniero Greg Garbern lo explicó en la conferencia Future of Memory and Storage 2026.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-prepara-una-revolucion-windows-11-los-ssd-nvme-seran-mas-rapidos-consumiran-menos-cpu_7077624_0.html",
+      "fecha": "24-12-2026 20:47"
+    },
+    {
+      "titulo": "Un fallo sin parchear en SMB de Windows permite falsificar mensajes firmados: Microsoft recomienda mitigaciones",
+      "resumen": "La vulnerabilidad CVE-2026-126983, un reúso de nonce en SMB 3.1.1, afecta a Windows 11 (23H2 a 26H2) y a Windows Server 2022 y 2025. Quien intercepte tráfico SMB con firma AES-GMAC podría leer, modificar o borrar archivos del usuario. Microsoft prepara el parche y, mientras, propone forzar el cifrado SMB, quitar AES-GMAC del orden de algoritmos o desactivar SMB Multichannel.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "fecha": "24-12-2026 17:48"
+    },
+    {
+      "titulo": "Singapur planea presentar cargos contra Megaspeed, la empresa en el centro del escándalo de Nvidia",
+      "resumen": "Según documentos judiciales, Megaspeed será acusada de infringir dos leyes sobre el manejo de ingresos delictivos. El Wall Street Journal publicó que la empresa canalizó chips de Nvidia por valor de 12.000 millones de dólares a China entre marzo de 2024 y junio de 2025, y Comercio de EE. UU. la incluyó en su Entity List a finales de noviembre. El Departamento de Justicia también investiga a la compañía, aún sin cargos.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+      "fecha": "24-12-2026 17:13"
+    },
+    {
+      "titulo": "El nuevo jefe móvil de Samsung promete priorizar a los usuarios actuales de Galaxy",
+      "resumen": "Won-Joon Choi, que relevó a TM Roh al frente de la división móvil a finales de noviembre, publica una carta antes del lanzamiento del Galaxy S27. Su ambición es dar más motivos para renovar a quienes ya usan Galaxy, en un mercado con ciclos de actualización más largos, precios de más de 2.000 dólares en buques insignia y 7 años de soporte. Se interpreta como un giro respecto a la etapa de recortes de Roh.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
+      "fecha": "24-12-2026 16:45"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Los 4 nuevos modelos de Tesla que debutarán en 2027",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "El rover Curiosity bate el récord de Opportunity como misión de superficie más longeva en Marte",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Una nave miró atrás hacia la Tierra para aprender a detectar océanos en exoplanetas",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Una pantalla azul de Windows detiene una máquina de baloncesto",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "La DGT recuerda los cuatro colores que debes conocer si tienes planeado viajar por carretera esta Navidad para estar al tanto de cualquier incidencia",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/dgt-cuatro-colores-carretera-navidad-amarillo-naranja-rojo-negro/",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Baltasar Gracián, filósofo español: \"Los ignorantes son los muchos, los necios son los infinitos\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/baltasar-gracian-filosofo-espanol-los-ignorantes-son-los-muchos-los-necios-son-los-infinitos_7067570_0.html",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "La invención del panettone: la obsesión de España por el dulce italiano ya le pisa los talones al tradicional roscón",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/invencion-panettone-obsesion-espana-dulce-italiano-le-pisa-talones-al-tradicional-roscon",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Revolut sube por sorpresa el interés de todas sus cuentas remuneradas hasta alcanzar el 3%",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/fintech/revolut-sube-interes-cuenta-remunerada-3-tae-planes/",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Frases y bromas para enviar por WhatsApp en Nochebuena y Navidad 2026",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/frases-bromas-para-enviar-por-whatsapp-nochebuena-navidad-2026_7072192_0.html",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Aparta, Rudolph, que llegan los ciervos que brillan de verdad",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/aparta-rudolph-que-llegan-ciervos-que-brillan-verdad",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "La app gratis para ver la TDT en el móvil se actualiza y estrena una de sus novedades más importantes",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/tecnologia/tdtchannels-gran-actualizacion-ver-tdt/",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Buscaban un caza perdido en 1962 y encontraron una goleta intacta que se hundió en 1880 con 2.000 barriles de pólvora",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/buscaban-caza-perdido-1962-encontraron-goleta-intacta-que-se-hundio-1880-2-000-barriles-polvora",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Los stickers y felicitaciones de WhatsApp que puedes enviar para felicitar Nochebuena y Navidad 2026",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/whatsapp/mejores-stickers-felicitaciones-navidad-whatsapp-2026/",
+      "fecha": "24-12-2026"
+    },
+    {
+      "titulo": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
+      "fecha": "24-12-2026"
+    }
+  ]
+}
