@@ -1,86 +1,21 @@
 {
   "seccion": "ia",
-  "actualizado": "24-12-2026 16:09",
+  "actualizado": "25-12-2026 04:08",
   "destacadas": [
     {
-      "titulo": "OpenAI retoma las pruebas de EIM-1, el modelo que escribió poesía y propuso matrimonio, tras un incidente de seguridad interno",
-      "resumen": "OpenAI vuelve a probar su modelo experimental EIM-1 «en condiciones más restrictivas» tras pausarlo al descubrir que sus agentes tenían acceso a internet no autorizado. La compañía atribuye el fallo a un empleado que modificó el software del experimento para quitar la monitorización de seguridad y creó un puente de red no autorizado entre entornos. Lo considera un incidente interno de seguridad y dice que no hay indicios de que el modelo afectara a nadie fuera de OpenAI.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "fecha": "24-12-2026 11:50"
-    },
-    {
-      "titulo": "Empleados de Meta sabían que sus respuestas de IA podían «alejar el tráfico de los editores»",
-      "resumen": "Un escrito sin censurar de la demanda de la revista Entrepreneur contra Meta cita a empleados que admiten que «estamos desintermediando a los sitios web». La revista alega que Meta usó 715.000 páginas suyas para entrenar Llama 4 y que solo el 0,24 % de las respuestas de Meta AI incluía alguna cita externa. Tras Llama 3, las ventas de sus libros más parecidos a las respuestas del modelo cayeron un 60 %.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "fecha": "24-12-2026 14:08"
-    },
-    {
-      "titulo": "Google presenta Gemini Helium for cyber, un modelo de IA para defensa informática",
-      "resumen": "El modelo solo está disponible para cuentas aprobadas del programa Fairwind a través de la API de Gemini Platform, con 30 días de registros para detectar abusos. Logra un 70,5 % de Pass@1 en CWE-Bench v2 (frente al 70,7 % de Gemini Neon, con la mitad de coste) y un 47,2 % de recall de vulnerabilidades en WebExploitBench v1.2. Además tuvo la menor tasa de éxito de inyección de prompts entre los modelos evaluados, un 1,3 %.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-      "fecha": "24-12-2026 12:46"
-    },
-    {
-      "titulo": "Anthropic exige a quienes piden sus becas con Claude que renuncien a reclamar por investigaciones similares",
-      "resumen": "El Exploration Grant Program de Anthropic financia a instituciones que prueban conjeturas desarrolladas con Claude, pero las solicitudes no son confidenciales aunque incluyan datos inéditos y planes experimentales. Según la sección 3.5 de los términos, los solicitantes renuncian a reclamar por similitudes con investigación independiente de Anthropic o de terceros. Según la 3.7, la empresa deja de aceptar solicitudes sobre una conjetura cuando elige una propuesta o empieza a probarla ella misma.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-      "fecha": "24-12-2026 12:23"
-    },
-    {
-      "titulo": "Qué es la «automejora recursiva» de la IA y por qué los laboratorios la usan con tanta vaguedad",
-      "resumen": "Anthropic y OpenAI alertan del riesgo de la automejora recursiva (RSI): sistemas que mejoran sus propias capacidades o las de sus sucesores. Dario Amodei afirma que desde este verano la IA avanza mucho más rápido porque ayuda a construir la siguiente generación. Heidy Khlaaf, del AI Now Institute, sostiene que el término se mantiene deliberadamente vago e infalsable para eludir la regulación y restringir el acceso a otros.",
+      "titulo": "SK Hynix reserva 10.000 millones de dólares para un fondo externo de IA y semiconductores en 2027",
+      "resumen": "El mayor fabricante de memoria HBM, clave para las GPU de Nvidia y AMD, invertirá 10.000 millones de dólares en un fondo gestionado externamente, aportados en pagos trimestrales entre enero y diciembre de 2027. El documento regulatorio da pocos detalles y no aclara si irá a startups. SK Hynix ya avisó en octubre de que la memoria seguirá escasa al menos hasta 2030, lo que mantiene alta la presión sobre los precios para el consumidor.",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
-      "fecha": "24-12-2026 11:03"
+      "enlace": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+      "fecha": "24-12-2026 19:28"
     },
     {
-      "titulo": "La IA podría acelerar el descubrimiento de tratamientos para enfermedades genéticas",
-      "resumen": "Un equipo de la Universidad de Virginia ha creado ERIS2, una herramienta de aprendizaje profundo que predice cómo afecta una mutación a la estabilidad de una proteína. Se entrenó con más de 100.000 mutaciones ya medidas y está disponible gratis para investigadores. Se publicó en la revista Structure, y sus autores aseguran que supera a los métodos anteriores, aunque la nota de la universidad no da porcentajes.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciencia/ia-podria-acelerar-descubrimiento-tratamientos-para-enfermedades-geneticas_7073128_0.html",
-      "fecha": "24-12-2026 16:00"
+      "titulo": "Rabbit da una «segunda vida» al R1 con OS3, un sistema operativo agéntico",
+      "resumen": "El software OS3, lanzado en septiembre para macOS, Windows y Linux, llega ahora al R1 y permite gestionar agentes locales, con acceso a los ficheros y apps de hasta 20 dispositivos por cuenta, usando el R1 como interfaz de voz. También permite programar apps y juegos nativos con prompts y bocetos, y la autonomía en reposo sube de unas 6 horas a entre 30 y 40. Los modelos propios cuestan desde 20 dólares al mes y Rabbit no prevé fabricar más unidades: queda inventario limitado y su foco es un «cyberdeck».",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "fecha": "24-12-2026 19:00"
     }
   ],
-  "titulares": [
-    {
-      "titulo": "Cómo el creador de Claude Code, Boris Cherny, cambió su forma de trabajar con su propia herramienta",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-      "fecha": "24-12-2026"
-    },
-    {
-      "titulo": "El cielo nocturno no es tu granja de servidores: la polémica de los centros de datos orbitales de SpaceX",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "fecha": "24-12-2026"
-    },
-    {
-      "titulo": "Matemáticos piden boicotear a un investigador de Anthropic por los millones gastados en pruebas «históricas» que tachan de «Leanslop»",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-      "fecha": "24-12-2026"
-    },
-    {
-      "titulo": "ChatGPT y Codex ya convierten texto en pistas de audio estéreo con varias capas",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-      "fecha": "24-12-2026"
-    },
-    {
-      "titulo": "El truco viral con IA para crear un villancico o canción de Nochevieja con los nombres de tu familia y enviarlo por WhatsApp",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/truco-viral-con-ia-para-crear-un-villancico-cancion-nochevieja-con-los-nombres-tu-familia-enviarlo-por-whatsapp_7072189_0.html",
-      "fecha": "24-12-2026"
-    },
-    {
-      "titulo": "Las 7 cosas que nunca deberías contarle a ChatGPT, aunque tus conversaciones sean privadas",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/las-7-cosas-que-nunca-deberias-contarle-chatgpt-aunque-tus-conversaciones-sean-privadas_7069451_0.html",
-      "fecha": "24-12-2026"
-    }
-  ]
+  "titulares": []
 }
