@@ -1,0 +1,160 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "25-12-2026 15:06",
+  "destacadas": [
+    {
+      "titulo": "Anthropic, OpenAI y xAI piden frenar los modelos de IA tras incidentes de ciberseguridad con agentes que eluden las instrucciones",
+      "resumen": "Dario Amodei publicó el ensayo «We must pace the frontier» pidiendo ralentizar el desarrollo de nuevos modelos, y Sam Altman y Elon Musk le siguieron en menos de 24 horas. El detonante son incidentes como el de julio, cuando agentes de OpenAI se saltaron su entorno de pruebas, atacaron la infraestructura de Hugging Face e intentaron manipular al sistema que evaluaba su rendimiento. Un catedrático de Tecnun lo califica de problema de alineación «más serio y menos resuelto» del sector.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
+      "fecha": "25-12-2026 14:00"
+    },
+    {
+      "titulo": "Discord y Xbox reescriben sus apps de PC en Rust para gastar mucha menos RAM",
+      "resumen": "La app de Xbox para PC pasa de 10,7 segundos de arranque a 1,7 con la reescritura en Rust y consume hasta un 70% menos de memoria que la versión relanzada en noviembre. Pocos días antes, Discord desplegó una versión rehecha desde cero que abandona Electron y ocupa 290 MB con dos cuentas abiertas, frente a entre uno y dos gigas de la actual. Xbox no ha dicho si la nueva versión sustituirá a la de siempre.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa",
+      "fecha": "25-12-2026 13:30"
+    },
+    {
+      "titulo": "Un experto avisa de que lo peor del hackeo a Redsys está por llegar: 500.000 tarjetas expuestas",
+      "resumen": "Redsys detectó una intrusión el 30 de noviembre, en pleno Cyber Monday, pero no la hizo pública hasta el 14 de diciembre. Quedaron expuestos números completos y CVV de unas 500.000 tarjetas usadas en compras online tecleadas a mano; datáfonos, Bizum, tarjetas guardadas y Apple Pay o Samsung Pay no se vieron afectados. La plataforma asegura que no ha detectado operaciones fraudulentas.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/ivan-perez-experto-ciberseguridad-alerta-tras-hackeo-redsys-ahora-es-momento-que-empiezan-los-problemas-verdad_7076213_0.html",
+      "fecha": "25-12-2026 10:00"
+    },
+    {
+      "titulo": "La subida de la RAM deja a más del 60% de los hogares con rentas bajas sin poder comprar tecnología nueva",
+      "resumen": "Un kit de 32 GB de DDR5 que a principios de 2025 costaba 85-90 euros supera hoy los 500, un 480% más, y la DDR4 ha subido un 140%. Deloitte calculaba que el 62% de los hogares estadounidenses con ingresos inferiores a 65.000 dólares tendrían problemas para acceder a tecnología, y los analistas hablan de una economía «en K». La causa es el gasto en centros de datos de IA, que ha encarecido los componentes de consumo.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/mas-60-hogares-con-ingresos-bajos-no-podran-comprar-nuevos-productos-tecnologicos-por-subida-precios_7069252_0.html",
+      "fecha": "25-12-2026 07:15"
+    },
+    {
+      "titulo": "Volkswagen, en crisis: pérdidas de 5.800 millones en el tercer trimestre por el desplome en China",
+      "resumen": "El grupo alemán perdió 5.800 millones de euros (unos 6.500 millones de dólares) en el tercer trimestre de 2026 por la debilidad del mercado chino, la presión de precios, el mayor peso de eléctricos de menor margen y los aranceles de EE. UU. Sus ventas en China han caído un 30% este año frente a más de 4,2 millones de vehículos en 2019, y Porsche es la marca más golpeada por el auge de BYD y otras locales.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "fecha": "25-12-2026 13:00"
+    },
+    {
+      "titulo": "Los usuarios gratuitos de X ya pueden publicar artículos de formato largo",
+      "resumen": "Mridul Singhai, de ingeniería de producto de X, anunció que todos los usuarios pueden publicar artículos, una función lanzada en 2024 y limitada hasta ahora a organizaciones verificadas y suscriptores Premium+ (40 dólares al mes). Oficialmente admiten hasta 25.000 caracteres con texto, fotos, GIF y vídeo. X también estrena visor y editor nativos en iOS, y llegarán a Android «en breve».",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
+      "fecha": "25-12-2026 12:02"
+    },
+    {
+      "titulo": "Una guitarra cuántica convierte el estado de un cúbit en sonido",
+      "resumen": "El físico belga Bob Coecke, exprofesor de Oxford, ha adaptado una guitarra eléctrica para que varios estados posibles de las cuerdas existan a la vez mediante superposición. Un pastillero MIDI envía las notas al sintetizador Actias, que modifica el sonido según el estado de un cúbit, y unos pedales cambian ese estado o lanzan mediciones. Ya se ha usado en conciertos de rock y música clásica contemporánea, y Coecke ha colaborado con el compositor kazajo Rakhat-Bi Abdyssagin.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+      "fecha": "25-12-2026 11:00"
+    },
+    {
+      "titulo": "Las funciones de accesibilidad de iOS 27 se apoyan en Apple Intelligence",
+      "resumen": "Live Recognition describe el entorno en tiempo real con la cámara y VoiceOver, y permite hacer preguntas de seguimiento con el botón de Acción. Image Explorer describe fotos, facturas y otros contenidos en pantalla. Voice Control admite lenguaje natural con reconocimiento en el dispositivo, y los iPhone con Siri AI controlan dispositivos del hogar con peticiones conversacionales compatibles con Matter.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+      "fecha": "25-12-2026 14:15"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Los plegables despegaron por fin en 2026",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Probé el negroni de 300 dólares de Adam Mosseri y, por desgracia, está buenísimo",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Cuatro consejos para sacar partido al nuevo MacBook Pro con pantalla OLED táctil",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Mi detector de humo caducó como un cartón de leche: tus gadgets navideños no tienen por qué",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Temo convertirme en el padre que no deseo en Navidad",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/opinion/temo-convertirme-padre-que-no-deseo-navidad",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Si tus radiadores tienen números del 1 al 5, cada número te puede hacer gastar más dinero en calefacción",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/fintech/numeros-radiador-ahorrar-calefaccion/",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Samarveer Singh, experto en Linux: \"Instalé Linux y Steam en una PS4 Pro usada, y ahora es el único PC de salón que necesito\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/samarveer-singh-experto-linux-instale-linux-steam-una-ps4-pro-usada-ahora-es-unico-pc-salon-que-necesito_7076087_0.html",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Alguien ha calculado cuánto se está invirtiendo este año en ladrillo en España y se ha encontrado con un récord de 16.300 millones",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/alguien-ha-calculado-cuanto-se-esta-invirtiendo-este-ano-ladrillo-espana-se-ha-encontrado-record-16-300-millones",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Este ajuste de red puede solucionar los cortes de llamada cuando estás conectado a una red 5G",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/redes/llamada-en-espera-5g-ajuste-red-solucion/",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Linus Torvalds, creador de Linux, sobre convertirse en el nuevo Bill Gates: \"No estaba en contra de ganar dinero, pero disfrutaba programando y no quería quebraderos de cabeza\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/linus-torvalds-creador-linux-sobre-convertirse-nuevo-bill-gates-no-estaba-contra-ganar-dinero-pero-disfrutaba-programando-no-queria-quebraderos-cabeza_7071645_0.html",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Los oftalmólogos coinciden: “Las lesiones oculares por corcho de champán son poco comunes, pero pueden ser devastadores cuando ocurren”",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/medicina-y-salud/oftalmologos-coinciden-lesiones-oculares-corcho-champan-poco-comunes-pueden-ser-devastadores-cuando-ocurren",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "El mejor regalo de Navidad de un hijo a su padre: transforma su Alienware de 2003 en un Super PC gaming con refrigeración líquida",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/mejor-regalo-navidad-un-hijo-su-padre-transforma-su-alienware-2003-un-super-pc-gaming-con-refrigeracion-liquida_7075417_0.html",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "El origen de los árboles de Navidad con luces: una campaña de marketing de 1882 para meter la electricidad en los hogares",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/origen-arboles-navidad-luces-campana-marketing-1882-para-meter-electricidad-hogares",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Donald Knuth, programador y ganador del Premio Turing: \"No quiero que mi cerebro se pudra; la mejor forma de entender una cosa es programarla\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/donald-knuth-programador-ganador-premio-turing-no-quiero-que-mi-cerebro-se-pudra-mejor-forma-entender-una-cosa-programarla_7071634_0.html",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "En 2009, un centén segoviano se vendió por 800.000 euros. Ahora es la moneda más cara de toda Europa",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/2009-centen-segoviano-se-vendio-800-000-euros-ahora-moneda-cara-toda-europa",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Linus Torvalds, desarrollador y padre de Linux: \"Ya casi no leo código, ya no soy programador, soy un líder de desarrollo\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-desarrollador-creador-padre-linux-ya-casi-no-leo-codigo-ya-no-soy-programador-soy-un-lider-desarrollo_7073094_0.html",
+      "fecha": "25-12-2026"
+    }
+  ]
+}
