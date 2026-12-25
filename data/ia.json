@@ -1,21 +1,60 @@
 {
   "seccion": "ia",
-  "actualizado": "25-12-2026 04:08",
+  "actualizado": "25-12-2026 16:09",
   "destacadas": [
     {
-      "titulo": "SK Hynix reserva 10.000 millones de dólares para un fondo externo de IA y semiconductores en 2027",
-      "resumen": "El mayor fabricante de memoria HBM, clave para las GPU de Nvidia y AMD, invertirá 10.000 millones de dólares en un fondo gestionado externamente, aportados en pagos trimestrales entre enero y diciembre de 2027. El documento regulatorio da pocos detalles y no aclara si irá a startups. SK Hynix ya avisó en octubre de que la memoria seguirá escasa al menos hasta 2030, lo que mantiene alta la presión sobre los precios para el consumidor.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-      "fecha": "24-12-2026 19:28"
+      "titulo": "Un tribunal neerlandés ordena a Meta dejar de vender sus gafas inteligentes con IA de inmediato",
+      "resumen": "El tribunal de Ámsterdam prohíbe a Meta vender las gafas en los Países Bajos y procesar grabaciones de residentes neerlandeses o usarlas para entrenar IA; desde el 18 de enero de 2027 habrá multas de 100.000 euros diarios, hasta 10 millones. Considera que el diseño discreto y los fallos del LED de grabación facilitan filmar sin consentimiento y que Meta incumple el RGPD. Meta recurrirá y asegura cumplir la normativa.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "fecha": "25-12-2026 15:43"
     },
     {
-      "titulo": "Rabbit da una «segunda vida» al R1 con OS3, un sistema operativo agéntico",
-      "resumen": "El software OS3, lanzado en septiembre para macOS, Windows y Linux, llega ahora al R1 y permite gestionar agentes locales, con acceso a los ficheros y apps de hasta 20 dispositivos por cuenta, usando el R1 como interfaz de voz. También permite programar apps y juegos nativos con prompts y bocetos, y la autonomía en reposo sube de unas 6 horas a entre 30 y 40. Los modelos propios cuestan desde 20 dólares al mes y Rabbit no prevé fabricar más unidades: queda inventario limitado y su foco es un «cyberdeck».",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "fecha": "24-12-2026 19:00"
+      "titulo": "OpenAI explica cómo tus datos personales condicionan lo que ChatGPT busca en la web",
+      "resumen": "ChatGPT convierte tu mensaje y la conversación en consultas de búsqueda y suma tu ubicación y, si está activa, la función Memory. Ordena resultados por relevancia, actualidad e intención, y se apoya en su propio índice y en otros como Bing. Memory está desactivada por defecto en el Espacio Económico Europeo; para evitar la personalización, OpenAI recomienda un chat temporal en modo «Unpersonalized».",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "fecha": "25-12-2026 15:32"
+    },
+    {
+      "titulo": "Usan Claude para ahorrarse 1.200 euros en impuestos de su casa",
+      "resumen": "Un propietario rechazó a una empresa que le pedía el 35 % del ahorro y usó Claude para analizar ventas comparables y preparar el recurso contra la valoración fiscal de su vivienda. La administración aceptó y redujo en casi 100.000 euros el valor fiscal, con un ahorro estimado de unos 1.200 euros. El medio recuerda que los chatbots pueden equivocarse y que la normativa varía según la región.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/usan-claude-ia-anthropic-para-ahorrarse-1-200-euros-impuestos-su-casa_7073238_0.html",
+      "fecha": "25-12-2026 14:00"
+    },
+    {
+      "titulo": "La IA entra de lleno en los despachos de abogados: «En hacer un burofax tardo cinco minutos»",
+      "resumen": "Según el Libro Blanco del Consejo General de la Abogacía Española, el 60 % de los juristas en España usaba IA a principios de 2026, y otros estudios hablan de cerca del 80 %. Un abogado cuenta que ha pasado de tramitar tres asuntos al día a siete, y en 2026 han llegado a España Harvey y Legora. La investigación jurídica, que llevaba cinco o seis horas, se hace ahora en minutos.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
+      "fecha": "25-12-2026 11:00"
     }
   ],
-  "titulares": []
+  "titulares": [
+    {
+      "titulo": "Nuevos modelos de texto buscan engañar a los detectores de IA para que crean que lo escribió una persona",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Los agentes de IA aún no convierten vídeos de reuniones en ediciones de archivos terminadas, según un estudio",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Ni los mejores agentes de IA resuelven casi un tercio de las tareas cotidianas, según un nuevo benchmark de Google DeepMind",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "fecha": "25-12-2026"
+    },
+    {
+      "titulo": "Brais Moure, programador y experto en IA: \"No te faltan neuronas; detrás de un buen programador hay miles de horas de práctica, fin de la historia\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/brais-moure-programador-experto-ia-no-te-faltan-neuronas-detras-un-buen-programador-hay-miles-horas-practica-fin-historia_7073101_0.html",
+      "fecha": "25-12-2026"
+    }
+  ]
 }
