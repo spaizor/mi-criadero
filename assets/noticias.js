@@ -76,7 +76,10 @@ function apuntarVisto(seccion, actualizado) {
 
 // 'seccion' solo lo pasan las paginas de seccion. El historico llama sin el:
 // mirar un turno de hace tres dias no es haber leido el de hoy.
-async function cargarNoticias(ruta, seccion) {
+//
+// 'vigente' solo lo pasa el historico, que puede pedir otro turno antes de que
+// llegue este: si al llegar dice que no, no se pinta nada.
+async function cargarNoticias(ruta, seccion, vigente = () => true) {
   const contenedor = document.getElementById('noticias');
   const fecha = document.getElementById('fecha');
 
@@ -84,6 +87,7 @@ async function cargarNoticias(ruta, seccion) {
     const resp = await fetch(ruta + '?v=' + Date.now());
     if (!resp.ok) throw new Error('HTTP ' + resp.status);
     const datos = await resp.json();
+    if (!vigente()) return;
 
     apuntarVisto(seccion, datos.actualizado);
 
@@ -102,6 +106,7 @@ async function cargarNoticias(ruta, seccion) {
       ? destacadas.map(pintarDestacada).join('') + pintarTitulares(titulares)
       : '<div class="aviso">Todavia no hay noticias en esta seccion.</div>';
   } catch (e) {
+    if (!vigente()) return;
     fecha.textContent = '';
     contenedor.innerHTML =
       '<div class="aviso">No se ha podido cargar el contenido.<br>' +

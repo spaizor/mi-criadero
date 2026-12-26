@@ -237,6 +237,10 @@ Hecha el **25-09-2026**, junto con la 4 y la 5.
   empujaban la pagina entera hacia un lado. Al entrar con `?seccion=` la
   abierta se trae a la vista a mano, por lo mismo que en `barra.js`
   (`scrollIntoView` moveria tambien la pagina).
+- **El historico pinta lo ultimo que se ha pedido, no lo ultimo que llega**
+  (26-12-2026). Pulsando dos pestanas seguidas con mala cobertura quedaba una
+  marcada con las noticias de la otra. Cada peticion lleva su numero y no pinta
+  si ya hay otra posterior; vale tambien para los turnos y el buscador.
 - **Panel de version.** La pastilla de la version actual pasa del verde de
   Ofertas al morado de `--marca`: la version es de toda la web, no de una
   seccion. Radio 20 y el titulo con la letra de los titulos.

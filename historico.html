@@ -78,7 +78,21 @@
       return new Date(entrada.fecha + 'T00:00:00') >= limite;
     }
 
+    // Con mala cobertura las respuestas pueden llegar en otro orden, y mandaba
+    // la ultima en llegar y no la ultima en pedirse: quedaba marcada IA con los
+    // turnos de Nintendo. Cada peticion se queda con un numero y, al volver,
+    // solo pinta si sigue siendo el ultimo. Van dos cuentas porque elegir un
+    // turno no puede anular la pestana que se esta abriendo.
+    let ultimaPestana = 0;
+    let ultimoContenido = 0;
+
+    function pintarTurno(ruta) {
+      const esta = ++ultimoContenido;
+      cargarNoticias(ruta, undefined, () => esta === ultimoContenido);
+    }
+
     function avisar(texto) {
+      ultimoContenido++;
       elTurnos.hidden = true;
       entradasActuales = [];
       elFecha.textContent = '';
@@ -86,6 +100,8 @@
     }
 
     async function cargarSeccion(seccion) {
+      const esta = ++ultimaPestana;
+      ultimoContenido++;
       document.body.dataset.seccion = seccion.acento;
       for (const boton of elPestanas.children) {
         boton.classList.toggle('activa', boton.dataset.id === seccion.id);
@@ -106,7 +122,9 @@
         const resp = await fetch(base + 'indice.json?v=' + Date.now());
         if (!resp.ok) throw new Error('HTTP ' + resp.status);
         indice = await resp.json();
+        if (esta !== ultimaPestana) return;
       } catch (e) {
+        if (esta !== ultimaPestana) return;
         avisar('No se ha podido cargar el historico.<br>' +
                'Si estas abriendo el archivo en local, usa un servidor web ' +
                '(en GitHub Pages funciona directamente).');
@@ -125,7 +143,7 @@
         .join('');
       elTurnos.onchange = () => {
         elBuscador.value = '';
-        cargarNoticias(base + entradas[elTurnos.value].fichero);
+        pintarTurno(base + entradas[elTurnos.value].fichero);
       };
 
       entradasActuales = entradas;
@@ -134,7 +152,7 @@
       // Cambiar de pestana con algo escrito repite la busqueda en la seccion
       // nueva, que es lo que se venia a hacer al pulsarla.
       if (elBuscador.value.trim()) buscar(elBuscador.value.trim());
-      else cargarNoticias(base + entradas[0].fichero);
+      else pintarTurno(base + entradas[0].fichero);
     }
 
     // -- Buscador ----------------------------------------------------------
@@ -231,14 +249,20 @@
       if (!palabras.length) {
         // Al vaciar el campo se vuelve al turno que estuviera elegido.
         if (entradasActuales.length) {
-          cargarNoticias(`data/historico/${seccionActual}/` +
-                         entradasActuales[elTurnos.value || 0].fichero);
+          pintarTurno(`data/historico/${seccionActual}/` +
+                      entradasActuales[elTurnos.value || 0].fichero);
         }
         return;
       }
 
+      // Sin turnos no hay donde buscar: la seccion esta cargando (y al acabar
+      // repite la busqueda ella) o no se ha podido abrir.
+      if (!entradasActuales.length) return;
+
+      const esta = ++ultimoContenido;
       elFecha.textContent = 'Buscando...';
       const noticias = await indiceDe(seccionActual, entradasActuales);
+      if (esta !== ultimoContenido) return;
       const encontradas = noticias.filter((n) => {
         const donde = normalizar(n.titulo + ' ' + n.fuente);
         return palabras.every((palabra) => donde.includes(palabra));
@@ -266,8 +290,8 @@
       if (indice < 0) return;
       elBuscador.value = '';
       elTurnos.value = indice;
-      cargarNoticias(`data/historico/${seccionActual}/` +
-                     entradasActuales[indice].fichero);
+      pintarTurno(`data/historico/${seccionActual}/` +
+                  entradasActuales[indice].fichero);
     });
 
     async function arrancar() {
