@@ -1,92 +1,142 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "26-12-2026 03:06",
+  "actualizado": "26-12-2026 15:06",
   "destacadas": [
     {
-      "titulo": "WinRust reconstruye partes de Windows 11 con Rust y promete un 87% menos de RAM",
-      "resumen": "Un desarrollador ha publicado WinRust, un proyecto de código abierto que sustituye el Explorador, el menú Inicio, la barra de tareas y el Administrador de tareas por versiones en Rust y Win32 nativo. Asegura 46 MB de RAM frente a 366 MB y búsquedas de archivos de 8.340 a 45 ms, aunque las pruebas comparan un índice NTFS propio con una búsqueda sin indexar. Supera las 12.800 estrellas en GitHub y se publica con licencia MIT o Apache 2.0.",
+      "titulo": "Google descubre una puerta trasera en Anacron que llevaba un año oculta en Debian, Ubuntu y Kali",
+      "resumen": "Un investigador de Google Security detectó en una revisión de paquetes de Debian un código malicioso introducido en diciembre de 2025 en Anacron, identificado como CVE-2026-159651. Afecta a las versiones 2.3-46 a 2.3-53 (ramas inestables de Debian, Ubuntu 26.10 y Kali) y permitía ejecutar órdenes como root a quien ya tuviera acceso limitado. Se corrigió el 24 de diciembre con Anacron 2.3-53.1 y no hay pruebas de ataques reales.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/un-desarrollador-reconstruye-windows-11-desde-cero-con-rust-promete-reducir-un-87-su-consumo-ram-multiplicar-velocidad-busqueda_7077743_0.html",
-      "fecha": "25-12-2026 22:16"
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/google-descubre-una-puerta-trasera-linux-que-llevaba-un-ano-oculta-podia-dar-control-total-sistema-los-atacantes_7077895_0.html",
+      "fecha": "26-12-2026 14:29"
     },
     {
-      "titulo": "Europa suma 57 nuevos unicornios en 2026, más de uno por semana",
-      "resumen": "TechCrunch repasa los 57 unicornios europeos nacidos este año, con el Reino Unido a la cabeza: Ineffable Intelligence, de David Silver, levantó 1.100 millones de dólares a una valoración de 5.100 millones. En Francia, AMI Labs, cofundada por Yann LeCun, captó 1.030 millones, y en Alemania Neura Robotics anunció una Serie C de hasta 1.400 millones. También aparecen Oxylabs (Lituania), Aikido Security (Bélgica) y Auterion (Suiza).",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "fecha": "26-12-2026 00:45"
+      "titulo": "Tendrás que actualizar el móvil más a menudo por culpa de la IA",
+      "resumen": "Apple admitió en junio que la IA le obliga a acortar el plazo entre descubrir un fallo y publicar el parche, con actualizaciones solo de seguridad. En 2026 Apple corrigió 798 vulnerabilidades de iOS (356 en 2025) y Android 755 (555 el año anterior); Chrome pasó de ciclos de cuatro a dos semanas. Los expertos avisan de que la IA también ayuda a los atacantes a encadenar fallos.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "fecha": "26-12-2026 11:00"
     },
     {
-      "titulo": "Meridian, el robot del MIT que se localiza sin GPS con dos metros de error",
-      "resumen": "Ingenieros aeroespaciales del MIT han creado Meridian, un algoritmo que permite a un robot terrestre ubicarse comparando lo que ve su cámara con una foto aérea del terreno. En pruebas en un parque y bosques cerca de Boston acertó con un margen de unos dos metros, incluso con imágenes de otra estación del año. El estudio salió en IEEE Robotics and Automation Letters y sus autores lo ven útil en futuras misiones a la Luna y Marte.",
+      "titulo": "La ESA cancela su participación en la estación lunar Gateway tras la pausa de la NASA",
+      "resumen": "El 17 de diciembre la ESA anunció que abandona Gateway: cancela el módulo logístico de 460 millones de euros y estudia reutilizar el hábitat Lunar I-Hab (327 millones, contratado a Thales Alenia Space) en la superficie lunar, en órbita baja o en una estación europea propia. Italia sí sigue con la NASA con el módulo MPH. El calendario se decidirá en la ministerial de 2028.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido",
+      "fecha": "26-12-2026 15:00"
+    },
+    {
+      "titulo": "Android 18 y Android Auto: los cambios que llegarán a los móviles Android en 2027",
+      "resumen": "Android 18 limitará con topes blandos la memoria de las apps en segundo plano para que móviles de 4 o 8 GB no se resientan, y traerá un nuevo selector de fotos con conversión de HEIF a JPEG. Sus betas serán quincenales y la versión estable llegará en el segundo trimestre. Android Auto estrena diseño Material 3 Expressive con modo claro automático según el sensor de luz del coche.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/",
+      "fecha": "26-12-2026 14:45"
+    },
+    {
+      "titulo": "Una función opcional de Windows 11 podría impedir instalar las actualizaciones",
+      "resumen": "Un usuario no lograba instalar el parche KB5143899, que corrige la vulnerabilidad NemesIIS ya explotada, por el error 0x800f081f. Lo consiguió tras desinstalar la función opcional Herramientas gráficas, pensada para desarrolladores DirectX. Es un caso aislado: Microsoft reconoce los fallos de instalación pero aún no ha dicho su origen.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/mit-desarrolla-un-robot-que-sabe-donde-esta-sin-utilizar-gps-con-una-precision-dos-metros_7073783_0.html",
-      "fecha": "25-12-2026 20:00"
+      "enlace": "https://computerhoy.20minutos.es/software/descubren-que-una-funcion-innecesaria-windows-11-podria-impedir-instalar-las-actualizaciones_7077897_0.html",
+      "fecha": "26-12-2026 14:55"
     },
     {
-      "titulo": "Orange sube precios en enero, pero no los suplementos de la fibra de 2, 5 y 10 Gbps",
-      "resumen": "Los nuevos precios de Orange se aplican desde el 11 de enero de 2027 y los suplementos de fibra de 2, 5 y 10 Gbps se mantienen. Los nuevos clientes tienen esas velocidades gratis tres meses con una tarifa convergente compatible, y los actuales pueden aprovechar un descuento de 12 meses en 5 y 10 Gbps solo hasta el 10 de enero. El 2 Gbps usa GPON, mientras que 5 y 10 Gbps requieren XGS-PON, que no llega a todos los abonados.",
+      "titulo": "Barcelona frena los centros de datos un año mientras Aragón se llena de ellos",
+      "resumen": "Desde el 18 de diciembre Barcelona no concederá nuevas licencias para centros de datos durante un año, mientras redacta un Plan Especial sobre ubicación, potencia y condiciones. Quedan exentos el entorno del Barcelona Supercomputing Center y los proyectos estratégicos. A la vez, el Real Decreto 1032/2026 exige a los de 10 MW o más cubrir el 80% de su consumo con renovables nuevas, y está recurrido por SpainDC y por Aragón.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
+      "fecha": "26-12-2026 14:30"
+    },
+    {
+      "titulo": "Android Auto añade un botón de captura de pantalla para reportar errores a Google",
+      "resumen": "La notificación de Android Auto en el móvil incluye ya, junto a Desconectar e Informar de un error, un botón de captura que guarda la imagen de la pantalla del coche en la carpeta de Android Auto de la galería. Lo detectó un usuario de Reddit en la beta 18.3, aunque ya estaba en la estable 18.1. Facilita adjuntar la captura al enviar comentarios a Google.",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/orange-precio-fibra-2-5-10-gbps/",
-      "fecha": "25-12-2026 16:04"
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/android-auto-boton-captura-pantalla-reportar-errores-google/",
+      "fecha": "26-12-2026 14:57"
     },
     {
-      "titulo": "Así ha cambiado el precio de AppleCare entre 2020 y 2026",
-      "resumen": "Los planes prepagados han desaparecido y ahora todo es suscripción mensual o anual con robo y pérdida incluidos. Para el iPhone 18 Pro cuesta 14,99 dólares al mes o 149,99 al año, unos 100 dólares más a dos años que en 2020. El MacBook Air sale más barato (224,97 dólares por tres años), mientras que el MacBook Pro de 16 pulgadas sube unos 86. AppleCare One cubre hasta tres productos por 19,99 dólares al mes.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
-      "fecha": "25-12-2026 18:45"
-    },
-    {
-      "titulo": "Las herramientas eléctricas con Bluetooth se extienden, pero no todo el mundo las necesita",
-      "resumen": "Milwaukee, DeWalt y Bosch venden taladros y atornilladores conectados que se configuran desde una app, y la etiqueta de rastreo de Milwaukee localiza la herramienta a menos de unos 91 m del móvil. Un taladro M18 cuesta 139 dólares frente a 269 de la versión One-Key con Bluetooth, siendo físicamente igual. La banda ultra ancha ofrece 10-30 cm de precisión frente a 1-5 m del Bluetooth, y Bluetooth 6.0 llega a ±20 cm con Channel Sounding.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
-      "fecha": "25-12-2026 22:00"
+      "titulo": "Una empresa asegura que el Congreso de EE. UU. le ha dado luz verde a la minería submarina",
+      "resumen": "El Gobierno de Trump certificó los planes de The Metals Company para explotar 65.000 km² de la zona Clarion-Clipperton, en el Pacífico, rica en nódulos con minerales para baterías. Aún falta la revisión ambiental y el permiso. La empresa sostiene que la nueva ley de permisos dificultará revocarlo; los expertos lo ponen en duda y decenas de países piden una moratoria.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "fecha": "26-12-2026 14:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la \"abuelidad\"",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/cada-vez-somos-padres-tarde-eso-esta-teniendo-coste-enorme-que-solemos-pasar-alto-abuelidad",
-      "fecha": "25-12-2026"
+      "titulo": "Por qué recibes más llamadas spam si las nuevas leyes debían frenarlas",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
+      "fecha": "26-12-2026"
     },
     {
-      "titulo": "Cuando aparece la luz roja en tu router de O2, reiniciarlo no es suficiente: “15 segundos hasta que todas las luces se apaguen”",
+      "titulo": "Europa por fin fabrica coches eléctricos de talla mundial, ¿pero pagarán el precio los estadounidenses?",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "fecha": "26-12-2026"
+    },
+    {
+      "titulo": "Europa ha encontrado un motivo para reconciliarse con Reino Unido: que los hijos de sus ricos estudien en Oxford más barato",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/magnet/europa-ha-encontrado-motivo-para-reconciliarse-reino-unido-que-hijos-sus-ricos-estudien-oxford-barato",
+      "fecha": "26-12-2026"
+    },
+    {
+      "titulo": "Qué dispara más tu factura en Nochevieja: el horno encendido dos horas o la calefacción toda la tarde",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/o2-luz-roja-router-reset-15-segundos/",
-      "fecha": "25-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/fintech/dispara-factura-nochevieja-horno-calefaccion/",
+      "fecha": "26-12-2026"
     },
     {
-      "titulo": "Una impresora 3D se vuelve loca y empieza a fabricar objetos navideños por control remoto sin que su dueño lo autorice",
+      "titulo": "Marta Aperador, experta en ciberseguridad: \"He visto cámaras dentro de casa con parejas en el sofá filtradas en internet, por el amor de Cristo, tapadlas\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/una-impresora-3d-se-vuelve-loca-empieza-fabricar-objetos-navidenos-por-control-remoto-sin-que-su-dueno-autorice_7076271_0.html",
-      "fecha": "25-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/marta-aperador-experta-ciberseguridad-he-visto-camaras-dentro-casa-con-parejas-sofa-filtradas-internet-por-amor-cristo-tapadlas_7075315_0.html",
+      "fecha": "26-12-2026"
     },
     {
-      "titulo": "Aurora Depares, dueña del videoclub más antiguo de España: \"Yo soy una persona muy testaruda y me gusta mucho lo que hago\"",
+      "titulo": "Subirnos al nuevo Lepas L6 Súper Híbrido nos deja una cosa muy clara: sólo la Unión Europea puede frenar a la hermana de Omoda",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/cine-y-tv/aurora-depares-duena-videoclub-antiguo-espana-yo-soy-persona-muy-testaruda-me-gusta-mucho-que-hago",
-      "fecha": "25-12-2026"
+      "enlace": "https://www.xataka.com/movilidad/lepas-l6-super-hibrido-opiniones-primera-toma-contacto-fotos",
+      "fecha": "26-12-2026"
     },
     {
-      "titulo": "Un desarrollador consigue arrancar Windows 7 con un procesador de hace 32 años y solo 256 MB de RAM",
+      "titulo": "Windows 11 rompe una barrera inesperada: consiguen hacerlo funcionar en procesadores AMD Athlon 64 de hace 23 años",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/un-desarrollador-consigue-arrancar-windows-7-con-un-procesador-hace-32-anos-solo-256-mb-ram_7075416_0.html",
-      "fecha": "25-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/windows-11-rompe-una-barrera-inesperada-consiguen-hacerlo-funcionar-procesadores-amd-athlon-64-hace-23-anos_7077859_0.html",
+      "fecha": "26-12-2026"
     },
     {
-      "titulo": "\"Estábamos abocados al cierre\": las mercerías y ferreterías que han sobrevivido gracias a 700.000 seguidores en Instagram",
+      "titulo": "Si tu móvil es un Pixel, puede que quieras ver menos recomendaciones de Google. En pocos pasos las quitas todas",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/estabamos-abocados-al-cierre-mercerias-ferreterias-que-han-sobrevivido-gracias-a-700-000-seguidores-instagram",
-      "fecha": "25-12-2026"
+      "enlace": "https://www.xataka.com/moviles/tu-movil-pixel-puede-que-quieras-ver-recomendaciones-google-pocos-pasos-quitas-todas",
+      "fecha": "26-12-2026"
     },
     {
-      "titulo": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
+      "titulo": "Errores que debes evitar si quieres que tus discos SSD duren",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/dispositivos/errores-que-debes-evitar-si-quieres-que-tus-discos-ssd-duren_6929623_0.html",
+      "fecha": "26-12-2026"
+    },
+    {
+      "titulo": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
-      "fecha": "25-12-2026"
+      "enlace": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
+      "fecha": "26-12-2026"
+    },
+    {
+      "titulo": "DIGI cierra la venta de su red de fibra óptica a Onivia afectando a más de 10 millones de hogares en España",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/digi-cierra-venta-red-fibra-optica-onivia-afectando-mas-10-millones-hogares-espana_7072274_0.html",
+      "fecha": "26-12-2026"
+    },
+    {
+      "titulo": "Microsoft lleva 15 años frenando los SSD: Windows 11 prepara su driver NVMe nativo con hasta un 65% más de velocidad",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
+      "fecha": "26-12-2026"
+    },
+    {
+      "titulo": "Un SSD de hace 14 años sigue funcionando al 100% después de escribir 33 TB de datos",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/un-ssd-hace-14-anos-sigue-funcionando-100-despues-escribir-33-tb-datos_7074329_0.html",
+      "fecha": "26-12-2026"
     }
   ]
 }
