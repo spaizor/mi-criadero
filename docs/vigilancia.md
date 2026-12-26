@@ -358,6 +358,10 @@ Desde el **28-11-2026**:
 - **Cada caso dice una sola cosa sobre si hace falta una persona.** El disparo
   lleva "(no es un aviso, se arregla solo)" y "no hay que hacer nada"; el
   disparo que no sirvio dice que se pinta banda y que workflow lanzar a mano.
+- **Lo de "se arregla solo" se dice despues de publicar** (26-12-2026), porque
+  depende de que ese push salga. Se decia antes y sin mirar el resultado de
+  `publicar`: con GitHub caido no se lanzaba nada y la salida decia que no habia
+  que hacer nada. Si falla, dice que workflow lanzar a mano y sale con codigo 1.
 
 ## `assets/secciones.json` y el comando `comprobar`
 

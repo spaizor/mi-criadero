@@ -712,6 +712,7 @@ def cmd_candidatos(args):
         print(f"# {al_dia}")
 
     corte, desde = ventana_del_turno(args.seccion, args.horas)
+    ahora = datetime.now(ESPANA)
     ya_publicado = publicados_antes(args.seccion)
     tema = leer_tema(args.seccion)
     ajeno = leer_tema_ajeno(args.seccion)
@@ -731,6 +732,12 @@ def cmd_candidatos(args):
         for titulo, enlace, fecha, categorias in entradas:
             if fecha is None or fecha < corte:
                 descartes["viejas o sin fecha"] += 1
+                continue
+            # Un reloj mal puesto en el medio, o un articulo programado:
+            # 'validar' lo daria por error y el modelo no puede corregirlo. Si
+            # era de verdad, entra en el turno siguiente.
+            if fecha > ahora:
+                descartes["fecha futura en el feed"] += 1
                 continue
             # Hay feeds que traen la misma noticia dos veces (HobbyConsolas lo
             # hace), asi que no basta con mirar lo ya publicado.
@@ -771,11 +778,16 @@ def cmd_candidatos(args):
                 "enlace": enlace,
                 "fecha": fecha.strftime(FORMATO_FECHA),
                 "publicado": fecha.strftime(FORMATO_FECHA_HORA),
+                "_publicado": fecha,
             })
-        del_medio.sort(key=lambda c: c["publicado"], reverse=True)
+        # Por la fecha y no por 'publicado', que es texto DD-MM-AAAA: el dia 1
+        # "31-12" iba por delante de "01-01" y el tope cortaba lo nuevo.
+        del_medio.sort(key=lambda c: c["_publicado"], reverse=True)
         candidatos.extend(del_medio[: args.por_medio])
 
-    candidatos.sort(key=lambda c: c["publicado"], reverse=True)
+    candidatos.sort(key=lambda c: c["_publicado"], reverse=True)
+    for candidato in candidatos:
+        candidato.pop("_publicado")
 
     print(f"# {len(candidatos)} candidatos de {len(medios) - len(fallos)} medios, "
           f"desde el {desde}.")
@@ -952,6 +964,7 @@ def cmd_titulares(args):
         return 1
 
     corte, desde = ventana_del_turno(args.seccion, args.horas)
+    ahora = datetime.now(ESPANA)
     tema = leer_tema(args.seccion)
     ajeno = leer_tema_ajeno(args.seccion)
     de_la_hermana, fallos_hermana = enlaces_de_la_hermana(args.seccion, espanoles)
@@ -984,6 +997,8 @@ def cmd_titulares(args):
             clave = sin_tildes(titulo).strip().lower()
             if fecha is None or fecha < corte:
                 descartes["viejas o sin fecha"] += 1
+            elif fecha > ahora:
+                descartes["fecha futura en el feed"] += 1
             elif enlace in vetados or clave in repetidos:
                 descartes["ya publicadas, ya puestas o repetidas"] += 1
             elif RUIDO.search(titulo):
@@ -2016,13 +2031,50 @@ def falta_archivar(seccion):
     return None
 
 
+# Segundos antes de cada reintento del push. Suman 50 a proposito: Bash en Claude
+# Code corta un comando a los 120, y ahi se perderia tambien el mensaje.
+ESPERAS_PUSH = (5, 15, 30)
+
+
+def commits_sin_subir():
+    """(cuantos commits de HEAD no estan en origin/main, ficheros que tocan)."""
+    # Sin red vale lo ultimo que se supo de origin/main: el push dira el resto.
+    remoto = traer_remoto() or "origin/main"
+    cuenta = git("rev-list", "--count", f"{remoto}..HEAD", comprobar=False)
+    if cuenta.returncode != 0:
+        return 0, []
+    tocados = git("log", "--name-only", "--format=", f"{remoto}..HEAD",
+                  comprobar=False).stdout.split("\n")
+    return int(cuenta.stdout.strip() or 0), sorted({t for t in tocados if t})
+
+
+def rebase_a_medias():
+    """Si git ha dejado un rebase parado, que es lo que deja un conflicto."""
+    return any((RAIZ / git("rev-parse", "--git-path", carpeta).stdout.strip())
+               .exists() for carpeta in ("rebase-merge", "rebase-apply"))
+
+
 def cmd_publicar(args):
     # Solo data/: el HTML y el CSS no se tocan nunca, y asi no puede pasar
     # aunque una ejecucion los haya modificado por error.
     git("add", "--", "data")
     if not git("diff", "--cached", "--quiet", comprobar=False).returncode:
-        print("No hay cambios en data/ que publicar.")
-        return 0
+        # Sin cambios no quiere decir publicado: si un push anterior fallo, el
+        # commit sigue aqui. Decir "no hay cambios" sonaba a "ya esta".
+        pendientes, tocados = commits_sin_subir()
+        if not pendientes:
+            print("No hay cambios en data/ que publicar.")
+            return 0
+        ajenos = [t for t in tocados if not t.startswith("data/")]
+        if ajenos:
+            print(f"ERROR: no hay cambios nuevos en data/, pero hay "
+                  f"commits sin subir ({pendientes}) que tocan cosas de fuera "
+                  f"({', '.join(ajenos[:3])}). Este comando solo sube data/: "
+                  f"hay que subirlos a mano con git push.")
+            return 1
+        print(f"No hay cambios nuevos, pero queda sin subir lo de un intento "
+              f"anterior ({pendientes} commit). Se sube ahora.")
+        return subir_a_main()
 
     # Publicar sin archivar deja la web actualizada y el historico con un hueco,
     # y el hueco ya no se puede rellenar: la noticia vieja se ha sobrescrito.
@@ -2039,12 +2091,19 @@ def cmd_publicar(args):
 
     git("commit", "-m", args.mensaje)
 
+    return subir_a_main()
+
+
+def subir_a_main():
+    """Empuja HEAD a main, con esperas si falla la red. Devuelve el codigo."""
     # HEAD:main y no main a secas: las rutinas a veces trabajan con HEAD
     # desacoplado, y ahi 'push origin main' empuja la rama local vieja. Si
     # ademas coincide con la remota, git responde "up to date" y el push da
     # por bueno un commit que no ha subido.
-    for intento in range(1, 4):
-        if git("push", "origin", "HEAD:main", comprobar=False).returncode == 0:
+    intentos = len(ESPERAS_PUSH) + 1
+    for intento in range(1, intentos + 1):
+        push = git("push", "origin", "HEAD:main", comprobar=False)
+        if push.returncode == 0:
             local = git("rev-parse", "HEAD").stdout.strip()
             git("fetch", "origin", "main", comprobar=False)
             remoto = git("rev-parse", "FETCH_HEAD", comprobar=False).stdout.strip()
@@ -2055,15 +2114,41 @@ def cmd_publicar(args):
                 return 1
             print(f"Publicado en main como {local[:7]} (intento {intento}).")
             return 0
-        print(f"Push rechazado (intento {intento}), reintentando con rebase...")
-        rebase = git("pull", "--rebase", "origin", "main", comprobar=False)
-        if rebase.returncode != 0:
-            git("rebase", "--abort", comprobar=False)
-            print("ERROR: el rebase ha dado conflicto. Resuelvelo a mano.")
-            print(rebase.stdout + rebase.stderr)
-            return 1
 
-    print("ERROR: no se ha podido hacer push despues de 3 intentos.")
+        # Traer y rebasar por separado, y no 'pull --rebase': si falla el
+        # primero es la red y se espera; solo el segundo puede ser un conflicto.
+        antes = git("rev-parse", "HEAD").stdout.strip()
+        traido = git("fetch", "origin", "main", comprobar=False)
+        fallo = push.stderr.strip()
+        if traido.returncode == 0:
+            rebase = git("rebase", "FETCH_HEAD", comprobar=False)
+            if rebase.returncode != 0:
+                if rebase_a_medias():
+                    git("rebase", "--abort", comprobar=False)
+                    print("ERROR: el rebase ha dado conflicto. Resuelvelo a mano.")
+                else:
+                    print("ERROR: no se ha podido rebasar sobre origin/main, y "
+                          "no es un conflicto:")
+                print(rebase.stdout + rebase.stderr)
+                return 1
+            if (git("rev-parse", "HEAD").stdout.strip() != antes
+                    and intento < intentos):
+                # Era que otra rutina habia publicado antes: ya esta debajo, no
+                # hay nada que esperar.
+                print(f"Push rechazado (intento {intento}): habia commits "
+                      f"nuevos en main. Rebasado, se repite.")
+                continue
+
+        if intento < intentos:
+            espera = ESPERAS_PUSH[intento - 1]
+            print(f"Push fallido (intento {intento}), se repite en {espera} s: "
+                  f"{fallo.partition(chr(10))[0]}", flush=True)
+            time.sleep(espera)
+
+    print(f"ERROR: no se ha podido hacer push despues de {intentos} intentos. "
+          f"NO esta publicado: el commit esta hecho pero solo en local. Repite "
+          f"este mismo comando dentro de unos minutos, que lo sube.")
+    print(fallo)
     return 1
 
 
@@ -2528,7 +2613,8 @@ def cmd_vigilar(args):
         pendiente("steam", revisar_steam, SALIDA_STEAM)
 
     # Lo que se imprime aqui es lo que la rutina resume, asi que cada caso dice
-    # una sola cosa sobre si hace falta una persona. El workflow se nombra a
+    # una sola cosa sobre si hace falta una persona. Lo de los disparos se dice al
+    # final, porque depende de que su push haya salido. El workflow se nombra a
     # partir de la seccion porque los dos que escuchan este push se llaman como
     # ella: precios.yml y steam.yml.
     for aviso in avisos:
@@ -2538,11 +2624,7 @@ def cmd_vigilar(args):
                   f"portada: hay que lanzar {aviso['que']}.yml a mano desde "
                   f"Actions.")
     for disparo in disparos:
-        print(f"{disparo['que'].upper()} (no es un aviso, se arregla solo): "
-              f"{disparo['texto']}")
-        print(f"  Al publicar data/vigilancia.json, su push lanza "
-              f"{disparo['que']}.yml. No se pinta banda y no hay que hacer "
-              f"nada.")
+        print(f"{disparo['que'].upper()}: {disparo['texto']}")
     if lanzamiento:
         print(f"PRECIOS: {lanzamiento}")
     if not avisos and not disparos and not lanzamiento:
@@ -2578,7 +2660,17 @@ def cmd_vigilar(args):
         mensaje = f"Vigilancia: falta la pasada de {cuales}, la lanza este push"
     else:
         mensaje = "Vigilancia: todo en orden otra vez"
-    cmd_publicar(argparse.Namespace(mensaje=mensaje))
+    if cmd_publicar(argparse.Namespace(mensaje=mensaje)) != 0:
+        print("La vigilancia NO se ha publicado, asi que la portada no se entera "
+              "de lo de arriba.")
+        for disparo in disparos:
+            print(f"  Sin ese push no se lanza {disparo['que']}.yml: hay que "
+                  f"lanzarlo a mano desde Actions.")
+        return 1
+    for disparo in disparos:
+        print(f"{disparo['que'].upper()}: no es un aviso, se arregla solo. El "
+              f"push de data/vigilancia.json ya ha lanzado {disparo['que']}.yml: "
+              f"no se pinta banda y no hay que hacer nada.")
     return 1 if avisos else 0
 
 

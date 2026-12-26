@@ -73,6 +73,24 @@ python3 scripts/noticias.py vigilar                las tres comprobaciones, desd
   rama local vieja; si ademas coincide con la remota, git responde "up to date"
   y da por publicado un commit que no ha subido. Despues del push compara el
   commit local con `origin/main` para no fiarse del codigo de salida.
+- **`publicar` sube lo que dejo a medias un push fallido** (26-12-2026). Antes,
+  al repetirlo tras un fallo, `git add` no veia cambios y contestaba "no hay
+  cambios que publicar" con codigo 0 y el commit solo en local: es lo del 07-10
+  de la repesca de abajo. Ahora mira si `HEAD` va por delante de `origin/main`.
+  Si esos commits tocan algo fuera de `data/`, no los sube y lo dice.
+  - Son cuatro intentos con **5, 15 y 30 s** de espera. No mas: Bash en Claude
+    Code corta el comando a los 120 s. Si el rechazo era porque otra rutina
+    habia publicado antes, repite sin esperar.
+  - Va con `fetch` y `rebase` por separado y no con `pull --rebase`: un fallo de
+    red en el `pull` se anunciaba como conflicto y ademas cortaba los
+    reintentos en el primero.
+- `candidatos` **ordena por la fecha de verdad**, no por el texto `DD-MM-AAAA`:
+  el dia 1 de cada mes "31-12" salia por delante de "01-01", y el tope de 12 por
+  medio recortaba justo lo nuevo.
+- `candidatos` y `titulares` **se saltan lo que venga con fecha futura** en el
+  feed. `validar` lo da por error y el modelo no puede corregir un titular que
+  ha puesto el script. Si era un articulo programado, entra en el turno
+  siguiente.
 - `anteriores` y `candidatos` **ponen la copia al dia con `origin/main`** antes
   de leer el historico (`poner_al_dia`). Lo repetido se decide con el historico
   de la copia local, y el 08-10-2026 la rutina de IA arranco 29 commits por
