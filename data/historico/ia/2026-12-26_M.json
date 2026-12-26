@@ -1,0 +1,42 @@
+{
+  "seccion": "ia",
+  "actualizado": "26-12-2026 04:09",
+  "destacadas": [
+    {
+      "titulo": "2026, el año en que se puso de moda «dejar el trabajo para frenar la IA»",
+      "resumen": "Desde febrero, al menos 16 investigadores e ingenieros han dejado o han sido apartados de laboratorios de IA, muchos alertando de que la tecnología avanza más rápido de lo que se puede controlar. Entre ellos Mrinank Sharma, que dirigía investigación de salvaguardas en Anthropic, y Joshua Achiam, jefe de futurismo de OpenAI. Varios siguen en seguridad desde fuera, en auditores como METR o en propuestas de ley con topes de cómputo y pruebas de terceros obligatorias.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "fecha": "26-12-2026 00:25"
+    },
+    {
+      "titulo": "FlashCUA, una alternativa abierta y rápida a Skydive de OpenAI para controlar ordenadores",
+      "resumen": "Investigadores de Carnegie Mellon presentan un sistema abierto que permite a modelos de visión-lenguaje manejar un ordenador en tiempo real sin entrenamiento específico. Qwen4-35B-A3B responde en unos 100 ms por paso en una sola GPU B300, el doble de rápido que Skydive, y resuelve el 75,8 % de OSWorld-50 frente al 87,6 % de Skydive. Los autores desaconsejan su uso en producción sin más entrenamiento; el código es Apache 2.0.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "fecha": "25-12-2026 20:35"
+    },
+    {
+      "titulo": "Nvidia libera nano-code2video, un agente que convierte código en escenas 3D editables",
+      "resumen": "El equipo de Yukang Chen, en Nvidia, usó el agente con GPT-6.3 Astra para crear en Blender una escena de rally con coche, física de neumáticos y agua embarrada. Hicieron falta 515 agentes durante 33 horas, 6.280 millones de tokens y 4.518,60 dólares. Una «nano-skill» siempre activa recorta un 69 % los tokens, un 53 % el gasto y un 51 % el código sin perder calidad.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "fecha": "25-12-2026 19:45"
+    },
+    {
+      "titulo": "Consigue un título universitario sin estudiar gracias a una IA que fingía ser un humano",
+      "resumen": "Riley Walz, ingeniero de software, se matriculó en mayo de 2025 en Newlane University y usó un agente de IA que hacía las tareas, escribía como un alumno mediocre y le soplaba respuestas en las entrevistas por videollamada. Se graduó y confesó que no aprendió nada. El presidente de la universidad, Ben Blair, admite que vulnera la integridad académica y el Consejo Académico lo examinará.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/consigue-un-titulo-universitario-sin-estudiar-gracias-una-ia-que-fingia-ser-un-humano_7074856_0.html",
+      "fecha": "25-12-2026 18:00"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "El Rabbit R1 intenta resurgir tras quedarse atrás frente a la IA: una actualización cambia por completo lo que puede hacer",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/rabbit-r1-intenta-resurgir-tras-quedarse-atras-frente-ia-una-actualizacion-cambia-por-completo-que-puede-hacer_7077741_0.html",
+      "fecha": "25-12-2026"
+    }
+  ]
+}

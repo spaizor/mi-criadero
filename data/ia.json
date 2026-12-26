@@ -1,59 +1,41 @@
 {
   "seccion": "ia",
-  "actualizado": "25-12-2026 16:09",
+  "actualizado": "26-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "Un tribunal neerlandés ordena a Meta dejar de vender sus gafas inteligentes con IA de inmediato",
-      "resumen": "El tribunal de Ámsterdam prohíbe a Meta vender las gafas en los Países Bajos y procesar grabaciones de residentes neerlandeses o usarlas para entrenar IA; desde el 18 de enero de 2027 habrá multas de 100.000 euros diarios, hasta 10 millones. Considera que el diseño discreto y los fallos del LED de grabación facilitan filmar sin consentimiento y que Meta incumple el RGPD. Meta recurrirá y asegura cumplir la normativa.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-      "fecha": "25-12-2026 15:43"
+      "titulo": "2026, el año en que se puso de moda «dejar el trabajo para frenar la IA»",
+      "resumen": "Desde febrero, al menos 16 investigadores e ingenieros han dejado o han sido apartados de laboratorios de IA, muchos alertando de que la tecnología avanza más rápido de lo que se puede controlar. Entre ellos Mrinank Sharma, que dirigía investigación de salvaguardas en Anthropic, y Joshua Achiam, jefe de futurismo de OpenAI. Varios siguen en seguridad desde fuera, en auditores como METR o en propuestas de ley con topes de cómputo y pruebas de terceros obligatorias.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "fecha": "26-12-2026 00:25"
     },
     {
-      "titulo": "OpenAI explica cómo tus datos personales condicionan lo que ChatGPT busca en la web",
-      "resumen": "ChatGPT convierte tu mensaje y la conversación en consultas de búsqueda y suma tu ubicación y, si está activa, la función Memory. Ordena resultados por relevancia, actualidad e intención, y se apoya en su propio índice y en otros como Bing. Memory está desactivada por defecto en el Espacio Económico Europeo; para evitar la personalización, OpenAI recomienda un chat temporal en modo «Unpersonalized».",
+      "titulo": "FlashCUA, una alternativa abierta y rápida a Skydive de OpenAI para controlar ordenadores",
+      "resumen": "Investigadores de Carnegie Mellon presentan un sistema abierto que permite a modelos de visión-lenguaje manejar un ordenador en tiempo real sin entrenamiento específico. Qwen4-35B-A3B responde en unos 100 ms por paso en una sola GPU B300, el doble de rápido que Skydive, y resuelve el 75,8 % de OSWorld-50 frente al 87,6 % de Skydive. Los autores desaconsejan su uso en producción sin más entrenamiento; el código es Apache 2.0.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-      "fecha": "25-12-2026 15:32"
+      "enlace": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "fecha": "25-12-2026 20:35"
     },
     {
-      "titulo": "Usan Claude para ahorrarse 1.200 euros en impuestos de su casa",
-      "resumen": "Un propietario rechazó a una empresa que le pedía el 35 % del ahorro y usó Claude para analizar ventas comparables y preparar el recurso contra la valoración fiscal de su vivienda. La administración aceptó y redujo en casi 100.000 euros el valor fiscal, con un ahorro estimado de unos 1.200 euros. El medio recuerda que los chatbots pueden equivocarse y que la normativa varía según la región.",
+      "titulo": "Nvidia libera nano-code2video, un agente que convierte código en escenas 3D editables",
+      "resumen": "El equipo de Yukang Chen, en Nvidia, usó el agente con GPT-6.3 Astra para crear en Blender una escena de rally con coche, física de neumáticos y agua embarrada. Hicieron falta 515 agentes durante 33 horas, 6.280 millones de tokens y 4.518,60 dólares. Una «nano-skill» siempre activa recorta un 69 % los tokens, un 53 % el gasto y un 51 % el código sin perder calidad.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "fecha": "25-12-2026 19:45"
+    },
+    {
+      "titulo": "Consigue un título universitario sin estudiar gracias a una IA que fingía ser un humano",
+      "resumen": "Riley Walz, ingeniero de software, se matriculó en mayo de 2025 en Newlane University y usó un agente de IA que hacía las tareas, escribía como un alumno mediocre y le soplaba respuestas en las entrevistas por videollamada. Se graduó y confesó que no aprendió nada. El presidente de la universidad, Ben Blair, admite que vulnera la integridad académica y el Consejo Académico lo examinará.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/usan-claude-ia-anthropic-para-ahorrarse-1-200-euros-impuestos-su-casa_7073238_0.html",
-      "fecha": "25-12-2026 14:00"
-    },
-    {
-      "titulo": "La IA entra de lleno en los despachos de abogados: «En hacer un burofax tardo cinco minutos»",
-      "resumen": "Según el Libro Blanco del Consejo General de la Abogacía Española, el 60 % de los juristas en España usaba IA a principios de 2026, y otros estudios hablan de cerca del 80 %. Un abogado cuenta que ha pasado de tramitar tres asuntos al día a siete, y en 2026 han llegado a España Harvey y Legora. La investigación jurídica, que llevaba cinco o seis horas, se hace ahora en minutos.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
-      "fecha": "25-12-2026 11:00"
+      "enlace": "https://computerhoy.20minutos.es/tendencias/consigue-un-titulo-universitario-sin-estudiar-gracias-una-ia-que-fingia-ser-un-humano_7074856_0.html",
+      "fecha": "25-12-2026 18:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Nuevos modelos de texto buscan engañar a los detectores de IA para que crean que lo escribió una persona",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-      "fecha": "25-12-2026"
-    },
-    {
-      "titulo": "Los agentes de IA aún no convierten vídeos de reuniones en ediciones de archivos terminadas, según un estudio",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-      "fecha": "25-12-2026"
-    },
-    {
-      "titulo": "Ni los mejores agentes de IA resuelven casi un tercio de las tareas cotidianas, según un nuevo benchmark de Google DeepMind",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-      "fecha": "25-12-2026"
-    },
-    {
-      "titulo": "Brais Moure, programador y experto en IA: \"No te faltan neuronas; detrás de un buen programador hay miles de horas de práctica, fin de la historia\"",
+      "titulo": "El Rabbit R1 intenta resurgir tras quedarse atrás frente a la IA: una actualización cambia por completo lo que puede hacer",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/brais-moure-programador-experto-ia-no-te-faltan-neuronas-detras-un-buen-programador-hay-miles-horas-practica-fin-historia_7073101_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/rabbit-r1-intenta-resurgir-tras-quedarse-atras-frente-ia-una-actualizacion-cambia-por-completo-que-puede-hacer_7077741_0.html",
       "fecha": "25-12-2026"
     }
   ]
