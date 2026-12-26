@@ -392,6 +392,17 @@ comparando con la ejecucion anterior. Esta seccion **no usa `data/historico/`**,
 y por eso `publicar` solo exige copia archivada a las secciones que tienen
 carpeta ahi.
 
+## Dos detalles de lo que se publica cuando algo falla
+
+Desde el **26-12-2026**:
+
+- **Un precio de 0 cuenta como "sin precio"**, no como el mas barato. En Ofertas
+  no se ha visto, pero en Instant Gaming si, y aqui dejaria el minimo historico
+  a 0 para siempre. `descartar_absurdos` solo lo frena con tres precios o mas.
+- **El enlace sale siempre de `productos.json`**, tambien cuando la consulta
+  falla y se conserva el precio anterior. Al cambiar la URL de una ficha, la web
+  seguia enlazando a la vieja hasta que la nueva respondiera.
+
 ## El precio objetivo, la serie y los avisos
 
 Anadido el 23-08-2026. Tres piezas que responden a la misma pregunta: cuando

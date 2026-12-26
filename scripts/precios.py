@@ -471,6 +471,11 @@ def leer_precio(html, url):
             precio = round(float(str(bruto).replace(",", ".")), 2)
         except ValueError:
             continue
+        # Un 0 es una tienda agotada que rellena el hueco, no un regalo: saldria
+        # como "Mas barato" y dejaria el minimo historico a 0 para siempre. En
+        # Instant Gaming ya paso.
+        if not precio > 0:
+            continue
         vendedor = oferta.get("seller")
         if isinstance(vendedor, dict):
             vendedor = vendedor.get("name")
@@ -731,6 +736,9 @@ def cmd_consultar(args):
                     # peor todavia.
                     conservado = dict(anterior)
                     conservado["estado"] = VIEJO
+                    # El enlace es siempre el del catalogo: si se ha cambiado la
+                    # URL, el registro de antes lleva todavia la vieja.
+                    conservado["enlace"] = tienda["url"]
                     precios.append(conservado)
                 else:
                     precios.append({
