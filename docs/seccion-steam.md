@@ -192,6 +192,16 @@ idea que el `disponible: null` de GAME: no declarar el stock no es estar
 agotado. Y **ninguno de los dos es un fallo de la consulta**, asi que su
 etiqueta no puede leerse como una averia.
 
+**Si la ficha no llega, no se decide nada** (26-12-2026): se conserva el estado
+que tuviera y sale un AVISO. Antes un `success: false` pasajero se leia como
+`retirado`, y un corte ahi tiraba la pasada de los demas juegos.
+
+### Un juego que falla no tira la pasada
+
+Tampoco una edicion que devuelve una pagina de error en vez del JSON: se
+conserva lo anterior y se avisa. Lo unico que para todo es que la API conteste
+en otra moneda (`MonedaAjena`), porque eso si afecta a todos.
+
 ## Las ediciones no compiten, y eso cambia la vista
 
 Es la diferencia de fondo con Ofertas y la unica parte de `ofertas.js` que no
@@ -427,7 +437,9 @@ Son 36 ofertas. **El precio que da ITAD ya los lleva aplicados**, comprobado:
 Sin clave, sin red o con `itad.py` roto, `consultar` publica los precios de
 Steam y lo dice en el parte. Es la regla de `enlaces_de_la_hermana()`: quedarse
 sin seccion por un fallo de algo accesorio es peor que publicar sin el
-accesorio. Probado rompiendo las tres cosas a proposito.
+accesorio. Probado rompiendo las tres cosas a proposito. Desde el 26-12-2026
+cubre tambien una respuesta con otra forma (un objeto de error donde va la
+lista), que se colaba como `AttributeError`.
 
 ### La vista: dos ejes que no se mezclan
 

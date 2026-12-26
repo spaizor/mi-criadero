@@ -143,7 +143,11 @@ function serieDelJuego(series, juego) {
   const partes = {};
   if (suyas['Estandar']) partes.Estandar = suyas['Estandar'];
   if (suyas[SERIE_TIENDAS]) partes.tiendas = suyas[SERIE_TIENDAS];
-  return Object.keys(partes).length ? serieDelMinimo(partes) : [];
+  // La serie no caduca: si hoy no lo vende ninguna otra tienda, su ultimo
+  // precio seguiria contando como vigente. Los de Steam cuentan siempre.
+  const vigentes = new Set(['Estandar']);
+  if ((juego.tiendas || []).length) vigentes.add('tiendas');
+  return Object.keys(partes).length ? serieDelMinimo(partes, vigentes) : [];
 }
 
 // -- Las otras tiendas ----------------------------------------------------

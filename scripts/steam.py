@@ -37,6 +37,7 @@ Lo que NO hace, y no es un descuido:
 
 import argparse
 import gzip
+import http.client
 import json
 import re
 import sys
@@ -44,6 +45,7 @@ import time
 import unicodedata
 import urllib.error
 import urllib.request
+import zlib
 from datetime import datetime, time as hora_del_dia, timedelta, timezone
 from pathlib import Path
 
@@ -119,6 +121,19 @@ MINIMO_PARA_PUBLICAR = 1
 # --------------------------------------------------------------------------
 # Descarga
 # --------------------------------------------------------------------------
+
+class MonedaAjena(ValueError):
+    """La API no contesta en euros: ahi si hay que parar la pasada entera."""
+
+
+# Lo que puede fallar al pedir UN juego: la red, una pagina de error en vez del
+# JSON (ValueError, y EOFError o zlib.error si llega a medias) o un JSON con otra
+# forma. Nada de eso dice algo de los demas juegos, asi que se conserva lo que
+# hubiera de ese y se sigue. MonedaAjena es un ValueError: se mira antes.
+FALLO_DE_UNO = (OSError, ValueError, EOFError, zlib.error,
+                http.client.HTTPException, AttributeError, TypeError,
+                KeyError, IndexError)
+
 
 def descargar(url, cabeceras=None):
     """Bytes de una respuesta de la API, reintentando los cortes de red.
@@ -276,7 +291,7 @@ def de_precio(bloque):
         return None
     moneda = bloque.get("currency")
     if moneda != MONEDA:
-        raise ValueError(
+        raise MonedaAjena(
             f"la API ha respondido en {moneda!r} y no en {MONEDA}. Steam usa la "
             "moneda de la IP que pregunta cuando no se le fija el pais, asi que "
             f"revisa que las llamadas lleven cc={PAIS}.")
@@ -720,9 +735,11 @@ def otras_tiendas(catalogo):
         por_itad = itad.tiendas_de(conocidos)
     except itad.SinClave as fallo:
         return {}, str(fallo)
-    except (urllib.error.HTTPError, urllib.error.URLError, OSError,
-            ValueError) as fallo:
-        return {}, f"ITAD no ha respondido ({fallo})"
+    except Exception as fallo:                      # noqa: BLE001
+        # Todo, y no solo la red: un objeto de error donde se espera la lista
+        # daba un AttributeError que tumbaba la pasada.
+        return {}, (f"ITAD no ha respondido como se espera "
+                    f"({type(fallo).__name__}: {fallo})")
 
     return ({ident: por_itad[uuid] for ident, uuid in ids.items()
              if uuid in por_itad}, None)
@@ -770,7 +787,7 @@ def cmd_consultar(args):
               "nada que publicar, asi que no se toca data/steam.json.")
         return 1
 
-    juegos, con_precio, sin_ficha = [], 0, []
+    juegos, con_precio, sin_ficha, fallidos = [], 0, [], []
     for entrada in catalogo:
         appid = entrada["appid"]
         ident = entrada.get("id") or identificador(entrada.get("nombre", ""))
@@ -786,11 +803,23 @@ def cmd_consultar(args):
             if precio is None:
                 # Existe pero no esta a la venta. Cuesta una peticion mas saber
                 # por que, y solo la pagan los pocos que estan en ese caso.
-                ficha = ficha_completa(appid)
+                try:
+                    ficha = ficha_completa(appid)
+                except FALLO_DE_UNO as fallo:
+                    ficha = None
+                    motivo = f"{type(fallo).__name__}: {fallo}"
+                else:
+                    motivo = "la ficha ha vuelto vacia"
                 registro = registrar("Estandar", None, antes.get("Estandar"),
                                      ahora, FICHA.format(appid), objetivo=meta)
-                registro["estado"] = por_que_sin_precio(ficha)
-                registro["precio"] = registro["base"] = None
+                if ficha:
+                    registro["estado"] = por_que_sin_precio(ficha)
+                    registro["precio"] = registro["base"] = None
+                else:
+                    # Sin ficha no se sabe por que no tiene precio, y decir
+                    # "Steam ya no lo vende" seria inventarselo: se queda con
+                    # el estado que tuviera.
+                    fallidos.append(f"{entrada.get('nombre') or appid} ({motivo})")
                 time.sleep(PAUSA)
             else:
                 registro = registrar("Estandar", precio, antes.get("Estandar"),
@@ -810,11 +839,14 @@ def cmd_consultar(args):
             try:
                 precio = (precio_de_bundle(bundleid) if bundleid
                           else precio_de_edicion(packageid))
-            except ValueError as error:
+            except MonedaAjena as error:
                 print(f"ERROR: {error}")
                 return 1
-            except (urllib.error.HTTPError, urllib.error.URLError, OSError):
+            except FALLO_DE_UNO as fallo:
                 precio = None
+                fallidos.append(f"{entrada.get('nombre') or appid}, "
+                                f"{edicion.get('nombre', 'edicion especial')} "
+                                f"({type(fallo).__name__}: {fallo})")
             registro = registrar(
                 edicion.get("nombre", "Edicion especial"), precio,
                 antes.get(edicion.get("nombre")), ahora,
@@ -841,6 +873,10 @@ def cmd_consultar(args):
               f"{', '.join(str(x) for x in sin_ficha)}. Se conserva su ultimo "
               "precio. Si se repite, comprueba el appid en la tienda: puede "
               "que el juego haya cambiado de ficha.")
+
+    if fallidos:
+        print(f"AVISO: no se ha podido consultar {', '.join(fallidos)}. Se "
+              "conserva lo que habia y los demas juegos siguen.")
 
     if con_precio < MINIMO_PARA_PUBLICAR:
         print(f"ERROR: no ha entrado ni un precio de {len(catalogo)} juegos. "

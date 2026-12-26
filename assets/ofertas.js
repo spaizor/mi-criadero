@@ -155,7 +155,8 @@ function tiendasVigentes(producto) {
 // es que no respondieron esta vez, que es justo cuando el ultimo precio
 // conocido es la mejor referencia que hay. Solo se caen las que ya nadie mira.
 //
-// Steam la llama sin este argumento y se comporta igual que antes.
+// Steam pasa las suyas desde el 26-12-2026: la estandar siempre, y el minimo de
+// las otras tiendas solo si hoy hay alguna.
 function serieDelMinimo(porTienda, vigentes) {
   const eventos = [];
   for (const [tienda, puntos] of Object.entries(porTienda || {})) {

@@ -437,7 +437,9 @@ la que se viene es cuanto ha costado el juego. Dos detalles que costaron:
   si cuentan**: esas se siguen mirando y no respondieron hoy, que es justo
   cuando el ultimo precio conocido es la mejor referencia. Y **no se borra nada
   de la serie**, porque aquellos precios fueron ciertos: lo que deja de valer es
-  darlos por vigentes. Steam la llama sin ese argumento y no cambia.
+  darlos por vigentes. Steam lo pasa tambien desde el 26-12-2026: un juego que
+  hoy no tiene otras tiendas dibuja solo el precio de Steam (NEEDY GIRL
+  OVERDOSE habria marcado 9,99 de una oferta muerta al acabar la rebaja).
 - **El objetivo solo se dibuja en el grafico si cae dentro de lo que ha valido.**
   Con un objetivo un 40% por debajo, meterlo en la escala aplastaria la linea
   contra el techo y no se veria ningun movimiento.
