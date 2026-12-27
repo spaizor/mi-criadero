@@ -1,141 +1,123 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "26-12-2026 15:06",
+  "actualizado": "27-12-2026 03:06",
   "destacadas": [
     {
-      "titulo": "Google descubre una puerta trasera en Anacron que llevaba un año oculta en Debian, Ubuntu y Kali",
-      "resumen": "Un investigador de Google Security detectó en una revisión de paquetes de Debian un código malicioso introducido en diciembre de 2025 en Anacron, identificado como CVE-2026-159651. Afecta a las versiones 2.3-46 a 2.3-53 (ramas inestables de Debian, Ubuntu 26.10 y Kali) y permitía ejecutar órdenes como root a quien ya tuviera acceso limitado. Se corrigió el 24 de diciembre con Anacron 2.3-53.1 y no hay pruebas de ataques reales.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/google-descubre-una-puerta-trasera-linux-que-llevaba-un-ano-oculta-podia-dar-control-total-sistema-los-atacantes_7077895_0.html",
-      "fecha": "26-12-2026 14:29"
-    },
-    {
-      "titulo": "Tendrás que actualizar el móvil más a menudo por culpa de la IA",
-      "resumen": "Apple admitió en junio que la IA le obliga a acortar el plazo entre descubrir un fallo y publicar el parche, con actualizaciones solo de seguridad. En 2026 Apple corrigió 798 vulnerabilidades de iOS (356 en 2025) y Android 755 (555 el año anterior); Chrome pasó de ciclos de cuatro a dos semanas. Los expertos avisan de que la IA también ayuda a los atacantes a encadenar fallos.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "fecha": "26-12-2026 11:00"
-    },
-    {
-      "titulo": "La ESA cancela su participación en la estación lunar Gateway tras la pausa de la NASA",
-      "resumen": "El 17 de diciembre la ESA anunció que abandona Gateway: cancela el módulo logístico de 460 millones de euros y estudia reutilizar el hábitat Lunar I-Hab (327 millones, contratado a Thales Alenia Space) en la superficie lunar, en órbita baja o en una estación europea propia. Italia sí sigue con la NASA con el módulo MPH. El calendario se decidirá en la ministerial de 2028.",
+      "titulo": "China crea un «DNI» de 20 caracteres para identificar todos los robots que salgan de sus fábricas",
+      "resumen": "El regulador SAMR ha aprobado la norma GB/T 48541-2026, un código de 20 caracteres para robots industriales, de servicio y especializados que entra en vigor el 1 de febrero de 2027, aunque de momento será voluntario. Se reparte en cinco caracteres para el fabricante, siete para el producto, seis para el número de serie y dos de ampliación y verificación. En mayo ya se lanzó una plataforma para humanoides con un código de 29 caracteres que cubre más de 100 fabricantes y 28.000 robots.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido",
-      "fecha": "26-12-2026 15:00"
+      "enlace": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+      "fecha": "26-12-2026 18:00"
     },
     {
-      "titulo": "Android 18 y Android Auto: los cambios que llegarán a los móviles Android en 2027",
-      "resumen": "Android 18 limitará con topes blandos la memoria de las apps en segundo plano para que móviles de 4 o 8 GB no se resientan, y traerá un nuevo selector de fotos con conversión de HEIF a JPEG. Sus betas serán quincenales y la versión estable llegará en el segundo trimestre. Android Auto estrena diseño Material 3 Expressive con modo claro automático según el sensor de luz del coche.",
+      "titulo": "Outlook clasifica facturas y correos importantes como promociones y los usuarios piden poder desactivarlo",
+      "resumen": "La clasificación automática de promociones, anunciada en abril de 2026 para Defender para Office 365, se aplica por defecto y está etiquetando mal facturas y comunicaciones de trabajo. Un empleado borró en bloque todo lo marcado como promoción y perdió facturas legítimas. Los usuarios piden en el portal de comentarios de Outlook que sea opcional y que los administradores puedan decidir si activarla.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/outlook-esta-clasificando-mal-tus-correos-mensajes-importantes-acaban-carpeta-promociones_7077959_0.html",
+      "fecha": "26-12-2026 21:25"
+    },
+    {
+      "titulo": "Los enchufes inteligentes baratos pueden ser un riesgo de seguridad",
+      "resumen": "Muchos modelos económicos son de primera generación, ya no reciben parches y pueden enviar las credenciales Wi-Fi sin cifrar. Según Bitdefender y Netgear (2026), los enchufes son el segundo dispositivo con más vulnerabilidades reportadas, tras los televisores. Las familias los usan de 5 a 10 años, pero la mayoría de fabricantes solo da actualizaciones de 2 a 4 años; se recomienda red de invitados, WPA2/WPA3 y desactivar UPnP.",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/",
-      "fecha": "26-12-2026 14:45"
+      "enlace": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+      "fecha": "27-12-2026 01:30"
     },
     {
-      "titulo": "Una función opcional de Windows 11 podría impedir instalar las actualizaciones",
-      "resumen": "Un usuario no lograba instalar el parche KB5143899, que corrige la vulnerabilidad NemesIIS ya explotada, por el error 0x800f081f. Lo consiguió tras desinstalar la función opcional Herramientas gráficas, pensada para desarrolladores DirectX. Es un caso aislado: Microsoft reconoce los fallos de instalación pero aún no ha dicho su origen.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/descubren-que-una-funcion-innecesaria-windows-11-podria-impedir-instalar-las-actualizaciones_7077897_0.html",
-      "fecha": "26-12-2026 14:55"
-    },
-    {
-      "titulo": "Barcelona frena los centros de datos un año mientras Aragón se llena de ellos",
-      "resumen": "Desde el 18 de diciembre Barcelona no concederá nuevas licencias para centros de datos durante un año, mientras redacta un Plan Especial sobre ubicación, potencia y condiciones. Quedan exentos el entorno del Barcelona Supercomputing Center y los proyectos estratégicos. A la vez, el Real Decreto 1032/2026 exige a los de 10 MW o más cubrir el 80% de su consumo con renovables nuevas, y está recurrido por SpainDC y por Aragón.",
+      "titulo": "Europa lanza más cohetes que nunca, pero su problema es cumplir los plazos",
+      "resumen": "Europa lanzó tres cohetes en 2023, tres en 2024 y ocho en 2025, y en 2026 suma otros ocho. Ariane 6 pasó de ocho vuelos previstos a cinco y su retraso arrastró al Vega C, porque ambos despegan de Kourou. El RFA One alemán y el Miura 5 español se van a 2027, y se propone usar más bases como Andøya o SaxaVord.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
-      "fecha": "26-12-2026 14:30"
+      "enlace": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria",
+      "fecha": "26-12-2026 20:00"
     },
     {
-      "titulo": "Android Auto añade un botón de captura de pantalla para reportar errores a Google",
-      "resumen": "La notificación de Android Auto en el móvil incluye ya, junto a Desconectar e Informar de un error, un botón de captura que guarda la imagen de la pantalla del coche en la carpeta de Android Auto de la galería. Lo detectó un usuario de Reddit en la beta 18.3, aunque ya estaba en la estable 18.1. Facilita adjuntar la captura al enviar comentarios a Google.",
+      "titulo": "Un portátil gaming se calienta tanto en suspensión que deforma las teclas de su teclado",
+      "resumen": "Un Gigabyte Aorus 15 XE4 de 2022 amaneció con decenas de teclas deformadas tras pasar la noche con la tapa cerrada. Se sospecha de Modern Standby de Windows, aunque no está confirmado. Las teclas más dañadas están sobre los conductos de refrigeración de CPU y GPU, y el propietario ha abierto una solicitud de soporte con Gigabyte.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/un-portatil-gaming-se-calienta-tanto-mientras-esta-suspendido-que-acaba-deformando-las-teclas-su-teclado_7077950_0.html",
+      "fecha": "26-12-2026 19:45"
+    },
+    {
+      "titulo": "Digi cobra 60 € por instalar su router WiFi 7, con una excepción para que sea gratis",
+      "resumen": "Los clientes de Fibra SMART pagan 60 € si piden la visita de un técnico para instalar el router WiFi 7, frente a 30 € si lo instalan ellos mismos en un plazo de 30 días. La visita es gratuita cuando se trata de una incidencia del servicio, según confirmó Digi en X en febrero de 2026. Si la avería es del router, Digi decide si se resuelve a distancia o con visita.",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/android-auto-boton-captura-pantalla-reportar-errores-google/",
-      "fecha": "26-12-2026 14:57"
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-router-wifi7-instalacion-tecnico-gratis/",
+      "fecha": "26-12-2026 19:57"
     },
     {
-      "titulo": "Una empresa asegura que el Congreso de EE. UU. le ha dado luz verde a la minería submarina",
-      "resumen": "El Gobierno de Trump certificó los planes de The Metals Company para explotar 65.000 km² de la zona Clarion-Clipperton, en el Pacífico, rica en nódulos con minerales para baterías. Aún falta la revisión ambiental y el permiso. La empresa sostiene que la nueva ley de permisos dificultará revocarlo; los expertos lo ponen en duda y decenas de países piden una moratoria.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "fecha": "26-12-2026 14:00"
+      "titulo": "Por qué la PS5 recibe tantas actualizaciones de firmware",
+      "resumen": "Sony publica muchas actualizaciones sobre todo para cerrar las brechas que usan quienes intentan hacer jailbreak, ya que cada exploit funciona en una versión concreta. A finales de 2026 lanzó cuatro en seis semanas, y GTA 6 exigió el firmware 14.23. Otras traen mejoras, como el reescalador PSSR por defecto en PS5 Pro con la 14.00.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
+      "fecha": "26-12-2026 22:30"
+    },
+    {
+      "titulo": "Mal momento para los influencers: ganan menos pese a que crece el presupuesto de marketing",
+      "resumen": "Según The Cut, la mayoría vive un deterioro financiero mientras más dinero de marketing va a Meta y TikTok. Los más golpeados tienen entre 100.000 y 500.000 seguidores: una influencer de belleza logró el doble de colaboraciones en 2026 que en 2023, pero cobrando la mitad. Los hoteles ofrecen ahora dos noches gratis a cambio de seis Reels, 50 clips y un carrusel.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "fecha": "26-12-2026 21:56"
     }
   ],
   "titulares": [
     {
-      "titulo": "Por qué recibes más llamadas spam si las nuevas leyes debían frenarlas",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
+      "titulo": "Las 17 mejores startups de automoción, transporte, espacio y defensa del Disrupt Startup Battlefield",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
       "fecha": "26-12-2026"
     },
     {
-      "titulo": "Europa por fin fabrica coches eléctricos de talla mundial, ¿pero pagarán el precio los estadounidenses?",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "titulo": "Las 18 mejores startups de agro, alimentación, energía y tecnología limpia del Disrupt Startup Battlefield",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
       "fecha": "26-12-2026"
     },
     {
-      "titulo": "Europa ha encontrado un motivo para reconciliarse con Reino Unido: que los hijos de sus ricos estudien en Oxford más barato",
+      "titulo": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/europa-ha-encontrado-motivo-para-reconciliarse-reino-unido-que-hijos-sus-ricos-estudien-oxford-barato",
+      "enlace": "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
       "fecha": "26-12-2026"
     },
     {
-      "titulo": "Qué dispara más tu factura en Nochevieja: el horno encendido dos horas o la calefacción toda la tarde",
+      "titulo": "Una nueva novela de fantasía llega en enero escrita por una autora que aspira a ser la Sarah J. Maas española",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/fintech/dispara-factura-nochevieja-horno-calefaccion/",
+      "enlace": "https://www.adslzone.net/noticias/internet/fantasia-enero-novela-autora-marca-dioses/",
       "fecha": "26-12-2026"
     },
     {
-      "titulo": "Marta Aperador, experta en ciberseguridad: \"He visto cámaras dentro de casa con parejas en el sofá filtradas en internet, por el amor de Cristo, tapadlas\"",
+      "titulo": "El fondo de pantalla más famoso de Windows XP vuelve renovado: Microsoft lo lleva a Windows 11 en 5K",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/marta-aperador-experta-ciberseguridad-he-visto-camaras-dentro-casa-con-parejas-sofa-filtradas-internet-por-amor-cristo-tapadlas_7075315_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/fondo-pantalla-mas-famoso-windows-xp-vuelve-renovado-microsoft-lleva-windows-11-5k_7077948_0.html",
       "fecha": "26-12-2026"
     },
     {
-      "titulo": "Subirnos al nuevo Lepas L6 Súper Híbrido nos deja una cosa muy clara: sólo la Unión Europea puede frenar a la hermana de Omoda",
+      "titulo": "Comemos peor que nunca, pero morimos menos por culpa de la dieta. La ciencia tiene una explicación",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/movilidad/lepas-l6-super-hibrido-opiniones-primera-toma-contacto-fotos",
+      "enlace": "https://www.xataka.com/medicina-y-salud/comemos-peor-que-nunca-morimos-culpa-dieta-ciencia-tiene-explicacion",
       "fecha": "26-12-2026"
     },
     {
-      "titulo": "Windows 11 rompe una barrera inesperada: consiguen hacerlo funcionar en procesadores AMD Athlon 64 de hace 23 años",
+      "titulo": "X elimina una de sus restricciones de pago: ahora todos los usuarios pueden publicar artículos gratis",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/windows-11-rompe-una-barrera-inesperada-consiguen-hacerlo-funcionar-procesadores-amd-athlon-64-hace-23-anos_7077859_0.html",
+      "enlace": "https://computerhoy.20minutos.es/redes-sociales/x-elimina-una-sus-restricciones-pago-ahora-todos-los-usuarios-pueden-publicar-articulos-largos-gratis_7077905_0.html",
       "fecha": "26-12-2026"
     },
     {
-      "titulo": "Si tu móvil es un Pixel, puede que quieras ver menos recomendaciones de Google. En pocos pasos las quitas todas",
+      "titulo": "La Guía Michelin tiene más de 20.000 restaurantes y un secreto mejor guardado que comienza a tambalearse: cuántos inspectores tiene realmente",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/moviles/tu-movil-pixel-puede-que-quieras-ver-recomendaciones-google-pocos-pasos-quitas-todas",
+      "enlace": "https://www.xataka.com/magnet/guia-michelin-tiene-20-000-restaurantes-secreto-mejor-guardado-que-comienza-a-tambalearse-cuantos-inspectores-tiene-realmente",
       "fecha": "26-12-2026"
     },
     {
-      "titulo": "Errores que debes evitar si quieres que tus discos SSD duren",
+      "titulo": "WhatsApp sorprende con una nueva función que hace nevar dentro de las conversaciones",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/dispositivos/errores-que-debes-evitar-si-quieres-que-tus-discos-ssd-duren_6929623_0.html",
+      "enlace": "https://computerhoy.20minutos.es/moviles/whatsapp-sorprende-con-una-nueva-funcion-que-hace-nevar-dentro-las-conversaciones_7077903_0.html",
       "fecha": "26-12-2026"
     },
     {
-      "titulo": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas",
+      "titulo": "China renueva la estación de Nanjing en menos de siete horas: más de 4.000 obreros para repetir su hazaña de 2018",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
-      "fecha": "26-12-2026"
-    },
-    {
-      "titulo": "DIGI cierra la venta de su red de fibra óptica a Onivia afectando a más de 10 millones de hogares en España",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/digi-cierra-venta-red-fibra-optica-onivia-afectando-mas-10-millones-hogares-espana_7072274_0.html",
-      "fecha": "26-12-2026"
-    },
-    {
-      "titulo": "Microsoft lleva 15 años frenando los SSD: Windows 11 prepara su driver NVMe nativo con hasta un 65% más de velocidad",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
-      "fecha": "26-12-2026"
-    },
-    {
-      "titulo": "Un SSD de hace 14 años sigue funcionando al 100% después de escribir 33 TB de datos",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/un-ssd-hace-14-anos-sigue-funcionando-100-despues-escribir-33-tb-datos_7074329_0.html",
+      "enlace": "https://www.xataka.com/movilidad/china-va-a-grande-transforma-estacion-tren-nanjing-siete-horas-4-000-obreros",
       "fecha": "26-12-2026"
     }
   ]
