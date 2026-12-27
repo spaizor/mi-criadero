@@ -1,124 +1,148 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "27-12-2026 03:06",
+  "actualizado": "27-12-2026 15:06",
   "destacadas": [
     {
-      "titulo": "China crea un «DNI» de 20 caracteres para identificar todos los robots que salgan de sus fábricas",
-      "resumen": "El regulador SAMR ha aprobado la norma GB/T 48541-2026, un código de 20 caracteres para robots industriales, de servicio y especializados que entra en vigor el 1 de febrero de 2027, aunque de momento será voluntario. Se reparte en cinco caracteres para el fabricante, siete para el producto, seis para el número de serie y dos de ampliación y verificación. En mayo ya se lanzó una plataforma para humanoides con un código de 29 caracteres que cubre más de 100 fabricantes y 28.000 robots.",
+      "titulo": "WhatsApp empieza a blindar el cifrado de tus chats contra el ordenador cuántico",
+      "resumen": "Meta ha anunciado que despliega protección poscuántica híbrida en el cifrado de extremo a extremo de WhatsApp, que combina criptografía clásica y poscuántica para que no baste con romper una de las dos. Empieza por los mensajes individuales en móvil y web, de forma gradual y sin que el usuario toque ningún ajuste. Meta prevé extenderlo a más plataformas en el primer semestre de 2027 y completar sus medidas poscuánticas antes de que acabe ese año.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
-      "fecha": "26-12-2026 18:00"
+      "enlace": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
+      "fecha": "27-12-2026 09:00"
     },
     {
-      "titulo": "Outlook clasifica facturas y correos importantes como promociones y los usuarios piden poder desactivarlo",
-      "resumen": "La clasificación automática de promociones, anunciada en abril de 2026 para Defender para Office 365, se aplica por defecto y está etiquetando mal facturas y comunicaciones de trabajo. Un empleado borró en bloque todo lo marcado como promoción y perdió facturas legítimas. Los usuarios piden en el portal de comentarios de Outlook que sea opcional y que los administradores puedan decidir si activarla.",
+      "titulo": "Microsoft confirma una vulnerabilidad de gravedad máxima en SMB de Windows 11 sin parche",
+      "resumen": "El fallo, CVE-2026-126983, afecta al protocolo SMB 3.1.1 en Windows 11 (23H2 a 26H2) y Windows Server 2022 y 2025, y se debe a la reutilización de un nonce en sesiones con AES-GMAC. Permitiría falsificar solicitudes SMB y acceder, modificar o borrar archivos, aunque el atacante necesita interceptar el tráfico dentro de la red. Microsoft ve baja la probabilidad de explotación, propone mitigaciones y no ha dado fecha para el parche.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/outlook-esta-clasificando-mal-tus-correos-mensajes-importantes-acaban-carpeta-promociones_7077959_0.html",
-      "fecha": "26-12-2026 21:25"
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/confirman-una-peligrosa-vulnerabilidad-windows-11-que-permite-acceder-modificar-borrar-archivos-todavia-no-tiene-solucion_7078035_0.html",
+      "fecha": "27-12-2026 13:20"
     },
     {
-      "titulo": "Los enchufes inteligentes baratos pueden ser un riesgo de seguridad",
-      "resumen": "Muchos modelos económicos son de primera generación, ya no reciben parches y pueden enviar las credenciales Wi-Fi sin cifrar. Según Bitdefender y Netgear (2026), los enchufes son el segundo dispositivo con más vulnerabilidades reportadas, tras los televisores. Las familias los usan de 5 a 10 años, pero la mayoría de fabricantes solo da actualizaciones de 2 a 4 años; se recomienda red de invitados, WPA2/WPA3 y desactivar UPnP.",
+      "titulo": "Android XR ya no es solo un visor: Google reparte la plataforma en tres tipos de dispositivo",
+      "resumen": "El visor cerrado Samsung Galaxy XR pesa 545 gramos más 302 de batería externa y cuesta 1.799,99 dólares. Las gafas con cable Xreal Aura ofrecen 70 grados de campo de visión y 95 gramos, desde 1.099 dólares. Las gafas de IA con Gemini de Warby Parker y Gentle Monster, sin pantalla, pesan unos 41 gramos, duran hasta nueve horas y parten de 395 dólares.",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
-      "fecha": "27-12-2026 01:30"
+      "enlace": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
+      "fecha": "27-12-2026 14:45"
     },
     {
-      "titulo": "Europa lanza más cohetes que nunca, pero su problema es cumplir los plazos",
-      "resumen": "Europa lanzó tres cohetes en 2023, tres en 2024 y ocho en 2025, y en 2026 suma otros ocho. Ariane 6 pasó de ocho vuelos previstos a cinco y su retraso arrastró al Vega C, porque ambos despegan de Kourou. El RFA One alemán y el Miura 5 español se van a 2027, y se propone usar más bases como Andøya o SaxaVord.",
+      "titulo": "Google podría preparar «Lime», un mini PC con Android que se alimenta por un solo cable USB-C",
+      "resumen": "Referencias en el código de Chromium, halladas por Chrome Unboxed, apuntan a un mini PC sin pantalla, cámara, batería ni conector de corriente, que se alimentaría y enviaría vídeo por USB-C. Comparte plataforma (Fatcat) con los Googlebook de Acer, Asus y Lenovo, con procesadores Intel Panther Lake, y podría costar menos de los 899 euros del Googlebook más barato. Google no lo ha anunciado.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/dispositivos/google-podria-lanzar-un-mini-pc-con-android-que-funciona-con-un-solo-cable-usb-c-cuesta-menos-que-sus-portatiles_7078031_0.html",
+      "fecha": "27-12-2026 12:34"
+    },
+    {
+      "titulo": "La oleada de ciberataques dispara más de un 110% a Xerox en bolsa en cinco días",
+      "resumen": "Los inversores vuelven a los registros analógicos tras un mes de ciberataques a escala mundial que han golpeado a la NASA, el Tesoro francés y la DGT. Xerox pasó de apenas medio dólar por acción el 16 de diciembre a cerrar en 1,165 dólares el día 23, mientras Kodak sube un 20% y HP casi un 13%. Kodak anunció que vuelve a fabricar microfilm, pero Xerox aún no ha comunicado un aumento de ventas.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria",
-      "fecha": "26-12-2026 20:00"
+      "enlace": "https://www.xataka.com/empresas-y-economia/oleada-ciberataques-deja-como-ganadora-inesperada-a-empresa-120-anos-historia-xerox-sus-impresoras",
+      "fecha": "27-12-2026 14:30"
     },
     {
-      "titulo": "Un portátil gaming se calienta tanto en suspensión que deforma las teclas de su teclado",
-      "resumen": "Un Gigabyte Aorus 15 XE4 de 2022 amaneció con decenas de teclas deformadas tras pasar la noche con la tapa cerrada. Se sospecha de Modern Standby de Windows, aunque no está confirmado. Las teclas más dañadas están sobre los conductos de refrigeración de CPU y GPU, y el propietario ha abierto una solicitud de soporte con Gigabyte.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/un-portatil-gaming-se-calienta-tanto-mientras-esta-suspendido-que-acaba-deformando-las-teclas-su-teclado_7077950_0.html",
-      "fecha": "26-12-2026 19:45"
+      "titulo": "«Vibe printing»: la gente fabrica objetos en casa con agentes de IA e impresoras 3D",
+      "resumen": "Andrew Imm, ingeniero de Vercel, diseñó con un agente de IA un llavero para cada niño de la clase de su hijo y lo imprimió en su Bambu H2S, de unos 1.300 dólares. Los modelos de OpenAI y Anthropic generan ya diseños CAD completos a partir de texto, y agentes como Claude Code manejan la versión gratuita de Autodesk Fusion. Wired lo presenta como alternativa a los productos importados baratos.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "fecha": "27-12-2026 12:00"
     },
     {
-      "titulo": "Digi cobra 60 € por instalar su router WiFi 7, con una excepción para que sea gratis",
-      "resumen": "Los clientes de Fibra SMART pagan 60 € si piden la visita de un técnico para instalar el router WiFi 7, frente a 30 € si lo instalan ellos mismos en un plazo de 30 días. La visita es gratuita cuando se trata de una incidencia del servicio, según confirmó Digi en X en febrero de 2026. Si la avería es del router, Digi decide si se resuelve a distancia o con visita.",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/digi-router-wifi7-instalacion-tecnico-gratis/",
-      "fecha": "26-12-2026 19:57"
+      "titulo": "El sueño de la fusión fría intenta resucitar décadas después del escándalo de 1989",
+      "resumen": "Quanta Magazine repasa cómo, tras el fiasco de 1989 en el que nadie logró replicar el experimento, hay quien vuelve a financiar investigación sobre fusión fría. El autor recuerda que incluso la fusión convencional exige reactores complejos y costosos, genera radiación de neutrones y necesita tritio fabricado. Entre los implicados aparece el filósofo Huw Price, vinculado al Centro para el Estudio del Riesgo Existencial.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "fecha": "27-12-2026 12:30"
     },
     {
-      "titulo": "Por qué la PS5 recibe tantas actualizaciones de firmware",
-      "resumen": "Sony publica muchas actualizaciones sobre todo para cerrar las brechas que usan quienes intentan hacer jailbreak, ya que cada exploit funciona en una versión concreta. A finales de 2026 lanzó cuatro en seis semanas, y GTA 6 exigió el firmware 14.23. Otras traen mejoras, como el reescalador PSSR por defecto en PS5 Pro con la 14.00.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
-      "fecha": "26-12-2026 22:30"
-    },
-    {
-      "titulo": "Mal momento para los influencers: ganan menos pese a que crece el presupuesto de marketing",
-      "resumen": "Según The Cut, la mayoría vive un deterioro financiero mientras más dinero de marketing va a Meta y TikTok. Los más golpeados tienen entre 100.000 y 500.000 seguidores: una influencer de belleza logró el doble de colaboraciones en 2026 que en 2023, pero cobrando la mitad. Los hoteles ofrecen ahora dos noches gratis a cambio de seis Reels, 50 clips y un carrusel.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "fecha": "26-12-2026 21:56"
+      "titulo": "Cómo los coches eléctricos chinos se convirtieron en una amenaza existencial para EE. UU.",
+      "resumen": "Michael Dunne, autor de «Car Wars», sitúa dos momentos clave: el plan Made in China 2025 impulsado por Xi Jinping y la llegada de Tesla a Shanghái, que cambió la percepción del coche eléctrico, con más de 100.000 Model 3 vendidos el primer año. Defiende que los fabricantes tradicionales juegan a la defensiva y que Detroit corre peligro, aunque esos coches apenas se ven aún en las carreteras estadounidenses.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "fecha": "27-12-2026 13:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Las 17 mejores startups de automoción, transporte, espacio y defensa del Disrupt Startup Battlefield",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "fecha": "26-12-2026"
+      "titulo": "Por fin soy un «tipo de widgets»: Wired prueba los widgets de Claude",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "fecha": "27-12-2026"
     },
     {
-      "titulo": "Las 18 mejores startups de agro, alimentación, energía y tecnología limpia del Disrupt Startup Battlefield",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "fecha": "26-12-2026"
+      "titulo": "La función oculta de Android para cuando te desbordan las notificaciones",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2353302/hidden-android-notification-history-feature/",
+      "fecha": "27-12-2026"
     },
     {
-      "titulo": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
+      "titulo": "El problema de la basura espacial tiene un aliado inesperado: el cambio climático",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
-      "fecha": "26-12-2026"
+      "enlace": "https://www.xataka.com/espacio/problema-basura-espacial-tiene-aliado-inesperado-cambio-climatico",
+      "fecha": "27-12-2026"
     },
     {
-      "titulo": "Una nueva novela de fantasía llega en enero escrita por una autora que aspira a ser la Sarah J. Maas española",
+      "titulo": "Digi se podría quedar sin fútbol en la temporada 2027: Movistar será quien tenga la última palabra",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/internet/fantasia-enero-novela-autora-marca-dioses/",
-      "fecha": "26-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-futbol-2027-movistar-laliga-hypermotion/",
+      "fecha": "27-12-2026"
     },
     {
-      "titulo": "El fondo de pantalla más famoso de Windows XP vuelve renovado: Microsoft lo lleva a Windows 11 en 5K",
+      "titulo": "WhatsApp prepara una nueva función que te avisará por correo electrónico de los mensajes y llamadas que te has perdido",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/fondo-pantalla-mas-famoso-windows-xp-vuelve-renovado-microsoft-lleva-windows-11-5k_7077948_0.html",
-      "fecha": "26-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/moviles/whatsapp-prepara-una-nueva-funcion-que-te-avisara-por-correo-electronico-los-mensajes-llamadas-que-te-has-perdido_7078039_0.html",
+      "fecha": "27-12-2026"
     },
     {
-      "titulo": "Comemos peor que nunca, pero morimos menos por culpa de la dieta. La ciencia tiene una explicación",
+      "titulo": "En 1971 la URSS logró posar por primera vez una nave en Marte. La NASA lleva 40 años sin saber con seguridad dónde está",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/medicina-y-salud/comemos-peor-que-nunca-morimos-culpa-dieta-ciencia-tiene-explicacion",
-      "fecha": "26-12-2026"
+      "enlace": "https://www.xataka.com/espacio/1971-urss-logro-posar-primera-vez-nave-marte-nasa-lleva-40-anos-saber-seguridad-donde-esta",
+      "fecha": "27-12-2026"
     },
     {
-      "titulo": "X elimina una de sus restricciones de pago: ahora todos los usuarios pueden publicar artículos gratis",
+      "titulo": "Si los Reyes Magos van a traerle su primer móvil a tu hijo, revisa antes tu tarifa para evitar sorpresas",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/operadores/reyes-magos-primer-movil-hijo-revisar-tarifa/",
+      "fecha": "27-12-2026"
+    },
+    {
+      "titulo": "Windows 12 exigirá algo más que tener activado el Arranque seguro: muchos PC podrían quedarse fuera",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/redes-sociales/x-elimina-una-sus-restricciones-pago-ahora-todos-los-usuarios-pueden-publicar-articulos-largos-gratis_7077905_0.html",
-      "fecha": "26-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/windows-12-exigira-algo-mas-que-tener-activado-arranque-seguro-muchos-pc-podrian-quedarse-fuera_7074328_0.html",
+      "fecha": "27-12-2026"
     },
     {
-      "titulo": "La Guía Michelin tiene más de 20.000 restaurantes y un secreto mejor guardado que comienza a tambalearse: cuántos inspectores tiene realmente",
+      "titulo": "Samsung patenta un sistema de aparcamiento que aparca sin líneas en el suelo: se guía por los coches que ya están aparcados",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/guia-michelin-tiene-20-000-restaurantes-secreto-mejor-guardado-que-comienza-a-tambalearse-cuantos-inspectores-tiene-realmente",
-      "fecha": "26-12-2026"
+      "enlace": "https://www.xataka.com/movilidad/samsung-patenta-coche-que-aparca-lineas-suelo-se-guia-coches-que-estan-aparcados",
+      "fecha": "27-12-2026"
     },
     {
-      "titulo": "WhatsApp sorprende con una nueva función que hace nevar dentro de las conversaciones",
+      "titulo": "Kathryn Minshew, fundadora de Muse y emprendedora: \"Jensen Huang es un síntoma de las grandes empresas, no un problema\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/whatsapp-sorprende-con-una-nueva-funcion-que-hace-nevar-dentro-las-conversaciones_7077903_0.html",
-      "fecha": "26-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/kathryn-minshew-fundadora-muse-emprendedora-jensen-huang-es-un-sintoma-las-grandes-empresas-no-un-problema_7074600_0.html",
+      "fecha": "27-12-2026"
     },
     {
-      "titulo": "China renueva la estación de Nanjing en menos de siete horas: más de 4.000 obreros para repetir su hazaña de 2018",
+      "titulo": "Todos los estrenos de cine y series que llegan a Movistar Plus en enero",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/movilidad/china-va-a-grande-transforma-estacion-tren-nanjing-siete-horas-4-000-obreros",
-      "fecha": "26-12-2026"
+      "enlace": "https://www.xataka.com/internet-y-television/todos-estrenos-cine-series-que-llegan-a-movistar-plus-enero",
+      "fecha": "27-12-2026"
+    },
+    {
+      "titulo": "Windows 11 quiere cambiar por completo su Escritura por voz: nueva interfaz y funciones mejoradas",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/windows-11-quiere-cambiar-por-completo-su-escritura-por-voz-nueva-interfaz-funciones-mejoradas_7078024_0.html",
+      "fecha": "27-12-2026"
+    },
+    {
+      "titulo": "Las empresas deberían pedirnos menos datos",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/opinion/empresas-deberian-pedirnos-datos",
+      "fecha": "27-12-2026"
+    },
+    {
+      "titulo": "¿Se dice Linux o GNU/Linux? Aunque puede parecerlo, no significan exactamente lo mismo",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/se-dice-linux-gnu-linux-aunque-puede-parecerlo-no-significan-exactamente-mismo_7068648_0.html",
+      "fecha": "27-12-2026"
     }
   ]
 }
