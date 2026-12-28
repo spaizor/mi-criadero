@@ -1,147 +1,129 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "27-12-2026 15:06",
+  "actualizado": "28-12-2026 03:06",
   "destacadas": [
     {
-      "titulo": "WhatsApp empieza a blindar el cifrado de tus chats contra el ordenador cuántico",
-      "resumen": "Meta ha anunciado que despliega protección poscuántica híbrida en el cifrado de extremo a extremo de WhatsApp, que combina criptografía clásica y poscuántica para que no baste con romper una de las dos. Empieza por los mensajes individuales en móvil y web, de forma gradual y sin que el usuario toque ningún ajuste. Meta prevé extenderlo a más plataformas en el primer semestre de 2027 y completar sus medidas poscuánticas antes de que acabe ese año.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
-      "fecha": "27-12-2026 09:00"
+      "titulo": "Vodafone admite un ciberataque que afectó a información limitada de menos de 25.000 clientes",
+      "resumen": "Vodafone, la mayor red móvil del Reino Unido, informó de que un ciberataque ocurrido el 22 de diciembre comprometió información limitada de algunos clientes. Según la operadora, menos de 25.000 clientes resultaron afectados y ya han sido notificados directamente, igual que las autoridades y los reguladores. Desde el incidente no ha detectado actividad sospechosa adicional.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "fecha": "27-12-2026 18:18"
     },
     {
-      "titulo": "Microsoft confirma una vulnerabilidad de gravedad máxima en SMB de Windows 11 sin parche",
-      "resumen": "El fallo, CVE-2026-126983, afecta al protocolo SMB 3.1.1 en Windows 11 (23H2 a 26H2) y Windows Server 2022 y 2025, y se debe a la reutilización de un nonce en sesiones con AES-GMAC. Permitiría falsificar solicitudes SMB y acceder, modificar o borrar archivos, aunque el atacante necesita interceptar el tráfico dentro de la red. Microsoft ve baja la probabilidad de explotación, propone mitigaciones y no ha dado fecha para el parche.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/confirman-una-peligrosa-vulnerabilidad-windows-11-que-permite-acceder-modificar-borrar-archivos-todavia-no-tiene-solucion_7078035_0.html",
-      "fecha": "27-12-2026 13:20"
-    },
-    {
-      "titulo": "Android XR ya no es solo un visor: Google reparte la plataforma en tres tipos de dispositivo",
-      "resumen": "El visor cerrado Samsung Galaxy XR pesa 545 gramos más 302 de batería externa y cuesta 1.799,99 dólares. Las gafas con cable Xreal Aura ofrecen 70 grados de campo de visión y 95 gramos, desde 1.099 dólares. Las gafas de IA con Gemini de Warby Parker y Gentle Monster, sin pantalla, pesan unos 41 gramos, duran hasta nueve horas y parten de 395 dólares.",
+      "titulo": "Todos los iPhone que se esperan en 2027: iPhone 18 en primavera y el 20 Pro por el 20.º aniversario",
+      "resumen": "Apple prevé dos oleadas de lanzamientos en 2027. En febrero o marzo llegarían el iPhone 18, el iPhone 18e (chip A20 de 2 nm y pantalla de 60 Hz, según una filtración) y el iPhone Air 2 con segunda cámara trasera y 5,6 mm de grosor. En septiembre, por el 20.º aniversario, aparecerían los iPhone 20 Pro y 20 Pro Max de diseño centrado en el cristal, junto al plegable iPhone Duo 2.",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
-      "fecha": "27-12-2026 14:45"
+      "enlace": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
+      "fecha": "27-12-2026 22:15"
     },
     {
-      "titulo": "Google podría preparar «Lime», un mini PC con Android que se alimenta por un solo cable USB-C",
-      "resumen": "Referencias en el código de Chromium, halladas por Chrome Unboxed, apuntan a un mini PC sin pantalla, cámara, batería ni conector de corriente, que se alimentaría y enviaría vídeo por USB-C. Comparte plataforma (Fatcat) con los Googlebook de Acer, Asus y Lenovo, con procesadores Intel Panther Lake, y podría costar menos de los 899 euros del Googlebook más barato. Google no lo ha anunciado.",
+      "titulo": "El 5G+ llega a España: más de 24 millones de líneas móviles ya usan 5G y las estaciones SA casi se duplican",
+      "resumen": "Más de 24 millones de líneas se conectaron a redes 5G en España en 2025, un 24 % más que el año anterior, según el informe anual de la CNMC. El 5G+ (5G Standalone) usa un núcleo de red propio de quinta generación, con menor latencia, más dispositivos simultáneos y network slicing, y exige un móvil compatible. Las estaciones base SA pasaron de 11.960 en 2024 a 20.114 en 2025.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/dispositivos/google-podria-lanzar-un-mini-pc-con-android-que-funciona-con-un-solo-cable-usb-c-cuesta-menos-que-sus-portatiles_7078031_0.html",
-      "fecha": "27-12-2026 12:34"
+      "enlace": "https://computerhoy.20minutos.es/moviles/5g-llega-espana-cambiar-conexion-mas-24-millones-lineas-moviles_7074073_0.html",
+      "fecha": "27-12-2026 18:00"
     },
     {
-      "titulo": "La oleada de ciberataques dispara más de un 110% a Xerox en bolsa en cinco días",
-      "resumen": "Los inversores vuelven a los registros analógicos tras un mes de ciberataques a escala mundial que han golpeado a la NASA, el Tesoro francés y la DGT. Xerox pasó de apenas medio dólar por acción el 16 de diciembre a cerrar en 1,165 dólares el día 23, mientras Kodak sube un 20% y HP casi un 13%. Kodak anunció que vuelve a fabricar microfilm, pero Xerox aún no ha comunicado un aumento de ventas.",
+      "titulo": "Rusia quiere montar centros de datos en las minas de carbón del Ártico",
+      "resumen": "Putin respalda un proyecto piloto en Vorkutá, ciudad minera del Ártico, en minas aún en funcionamiento, e invita a tecnológicas estadounidenses a participar; el plan general empezaría por Kuzbass y Yakutia. La propuesta llega tras los ataques con drones ucranianos a tres centros de datos de Yandex en octubre, y mientras Vorkutaugol pierde dinero desde 2025. Rusia no tiene acceso legal a los chips más punteros de EE. UU., que una ley del Congreso podría restringir al menos 18 meses.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/oleada-ciberataques-deja-como-ganadora-inesperada-a-empresa-120-anos-historia-xerox-sus-impresoras",
-      "fecha": "27-12-2026 14:30"
+      "enlace": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico",
+      "fecha": "27-12-2026 19:00"
     },
     {
-      "titulo": "«Vibe printing»: la gente fabrica objetos en casa con agentes de IA e impresoras 3D",
-      "resumen": "Andrew Imm, ingeniero de Vercel, diseñó con un agente de IA un llavero para cada niño de la clase de su hijo y lo imprimió en su Bambu H2S, de unos 1.300 dólares. Los modelos de OpenAI y Anthropic generan ya diseños CAD completos a partir de texto, y agentes como Claude Code manejan la versión gratuita de Autodesk Fusion. Wired lo presenta como alternativa a los productos importados baratos.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "fecha": "27-12-2026 12:00"
+      "titulo": "Microsoft convierte el buscador de Windows 11 en una navaja suiza: cálculos, conversiones y control de la VPN",
+      "resumen": "Microsoft prueba en el buscador de Windows 11 comandos escritos para hacer cálculos, convertir unidades, conectarse a una VPN, mover la barra de tareas arriba o abrir el Símbolo del sistema como administrador. No parece depender de un gran modelo de lenguaje sino de un sistema local que asocia instrucciones con acciones admitidas. Las novedades son experimentales, forman parte del rediseño iniciado en octubre y no está confirmado que lleguen a todos los equipos.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/microsoft-convierte-buscador-windows-11-una-navaja-suiza-ahora-hace-calculos-conversiones-hasta-controla-vpn_7078045_0.html",
+      "fecha": "27-12-2026 15:20"
     },
     {
-      "titulo": "El sueño de la fusión fría intenta resucitar décadas después del escándalo de 1989",
-      "resumen": "Quanta Magazine repasa cómo, tras el fiasco de 1989 en el que nadie logró replicar el experimento, hay quien vuelve a financiar investigación sobre fusión fría. El autor recuerda que incluso la fusión convencional exige reactores complejos y costosos, genera radiación de neutrones y necesita tritio fabricado. Entre los implicados aparece el filósofo Huw Price, vinculado al Centro para el Estudio del Riesgo Existencial.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-      "fecha": "27-12-2026 12:30"
+      "titulo": "Casi la mitad de los registros en preventas de giras son bots: 330.000 de 510.000 en una sola gira",
+      "resumen": "En la preventa de la gira de un artista de primera fila, la plataforma Laylo registró 510.000 intentos de alta y bloqueó 330.000 por sospechar que eran bots. Su informe de 2026 contabiliza 7,2 millones de intentos en 60 campañas entre enero y noviembre, con un 47 % de bots. Las giras sufren 64 bloqueos por cada 100 registros legítimos, frente a 27 en conciertos sueltos.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/musica/510-000-personas-se-inscribieron-para-preventa-gira-300-000-no-eran-humanos",
+      "fecha": "27-12-2026 16:00"
     },
     {
-      "titulo": "Cómo los coches eléctricos chinos se convirtieron en una amenaza existencial para EE. UU.",
-      "resumen": "Michael Dunne, autor de «Car Wars», sitúa dos momentos clave: el plan Made in China 2025 impulsado por Xi Jinping y la llegada de Tesla a Shanghái, que cambió la percepción del coche eléctrico, con más de 100.000 Model 3 vendidos el primer año. Defiende que los fabricantes tradicionales juegan a la defensiva y que Detroit corre peligro, aunque esos coches apenas se ven aún en las carreteras estadounidenses.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "fecha": "27-12-2026 13:00"
+      "titulo": "Lo que le falta al Galaxy S24 Ultra de One UI 9 frente al S25 y el S26 Ultra",
+      "resumen": "El Galaxy S24 Ultra ya recibe One UI 9, basado en Android 17, pero no incluye funciones como Notification highlights, Horizontal lock, el nuevo Dual Recording, el modo webcam USB ni el Night mode de 24 MP. Sí obtiene Call Brief, las tarjetas personalizadas de Now Brief, Now Nudge y My FanCam. One UI 9.5 llegaría estable a inicios de 2027, probablemente junto a la serie S27.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+      "fecha": "28-12-2026 02:30"
+    },
+    {
+      "titulo": "Un antiguo tester de Microsoft recuerda los fallos que mantuvieron en vilo la impresión en Windows",
+      "resumen": "Alan Morris, ingeniero de pruebas en Microsoft de 1996 a 2014 especializado en impresión, cuenta que los controladores de los fabricantes podían desestabilizar el servicio Spooler. Recuerda el «bug de los 49 días y medio»: un contador de 32 bits volvía a cero tras unos 49 días y 17 horas de actividad y dejaba trabajos atascados en la cola sin error alguno. Salió de la compañía en 2014, cuando esta decidió prescindir de los equipos de pruebas tradicionales.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+      "fecha": "27-12-2026 15:28"
     }
   ],
   "titulares": [
     {
-      "titulo": "Por fin soy un «tipo de widgets»: Wired prueba los widgets de Claude",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "titulo": "Elizabeth Holmes tiene un nuevo equipo legal",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
       "fecha": "27-12-2026"
     },
     {
-      "titulo": "La función oculta de Android para cuando te desbordan las notificaciones",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2353302/hidden-android-notification-history-feature/",
+      "titulo": "Las 21 mejores startups de consumo, edtech e impacto social del Disrupt Startup Battlefield",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
       "fecha": "27-12-2026"
     },
     {
-      "titulo": "El problema de la basura espacial tiene un aliado inesperado: el cambio climático",
+      "titulo": "Las 38 mejores startups de biotecnología, farma, salud y bienestar del Disrupt Startup Battlefield",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "fecha": "27-12-2026"
+    },
+    {
+      "titulo": "En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/problema-basura-espacial-tiene-aliado-inesperado-cambio-climatico",
+      "enlace": "https://www.xataka.com/magnet/1998-barbie-tuvo-maquina-para-enviar-mensajes-clave-que-ninos-podian-utilizar-casi-nadie-se-entero",
       "fecha": "27-12-2026"
     },
     {
-      "titulo": "Digi se podría quedar sin fútbol en la temporada 2027: Movistar será quien tenga la última palabra",
+      "titulo": "La recomendación de O2 para hacer una portabilidad y no quedarte sin línea: “deberías tener realizada la instalación antes de que se haga el cambio”",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/digi-futbol-2027-movistar-laliga-hypermotion/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/o2-portabilidad-instalacion-antes-cambio/",
       "fecha": "27-12-2026"
     },
     {
-      "titulo": "WhatsApp prepara una nueva función que te avisará por correo electrónico de los mensajes y llamadas que te has perdido",
+      "titulo": "Si utilizas Microsoft Word, esta nueva función te evitará perder el hilo al leer documentos complicados",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/whatsapp-prepara-una-nueva-funcion-que-te-avisara-por-correo-electronico-los-mensajes-llamadas-que-te-has-perdido_7078039_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/si-utilizas-microsoft-word-esta-nueva-funcion-te-evitara-perder-hilo-leer-documentos-complicados_7073807_0.html",
       "fecha": "27-12-2026"
     },
     {
-      "titulo": "En 1971 la URSS logró posar por primera vez una nave en Marte. La NASA lleva 40 años sin saber con seguridad dónde está",
+      "titulo": "La ciencia lleva 25 años desmontando la multitarea. El problema es que a nuestro cerebro le encanta el engaño",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/1971-urss-logro-posar-primera-vez-nave-marte-nasa-lleva-40-anos-saber-seguridad-donde-esta",
+      "enlace": "https://www.xataka.com/investigacion/ciencia-lleva-25-anos-desmontando-multitarea-problema-que-a-nuestro-cerebro-le-encanta-engano",
       "fecha": "27-12-2026"
     },
     {
-      "titulo": "Si los Reyes Magos van a traerle su primer móvil a tu hijo, revisa antes tu tarifa para evitar sorpresas",
+      "titulo": "Los clientes de Revolut, Wise y otros bancos pagarán mucha más comisión por sacar dinero en los cajeros automáticos más famosos de Japón",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/reyes-magos-primer-movil-hijo-revisar-tarifa/",
+      "enlace": "https://www.adslzone.net/noticias/fintech/comisiones-cajeros-aeon-japon-revolut-wise/",
       "fecha": "27-12-2026"
     },
     {
-      "titulo": "Windows 12 exigirá algo más que tener activado el Arranque seguro: muchos PC podrían quedarse fuera",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/windows-12-exigira-algo-mas-que-tener-activado-arranque-seguro-muchos-pc-podrian-quedarse-fuera_7074328_0.html",
-      "fecha": "27-12-2026"
-    },
-    {
-      "titulo": "Samsung patenta un sistema de aparcamiento que aparca sin líneas en el suelo: se guía por los coches que ya están aparcados",
+      "titulo": "Los parques eólicos del Estrecho ya reciben alertas en tiempo real para evitar que sus aerogeneradores maten aves migratorias",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/movilidad/samsung-patenta-coche-que-aparca-lineas-suelo-se-guia-coches-que-estan-aparcados",
+      "enlace": "https://www.xataka.com/energia/parques-eolicos-estrecho-reciben-alertas-tiempo-real-para-evitar-que-sus-aerogeneradores-maten-aves-migratorias",
       "fecha": "27-12-2026"
     },
     {
-      "titulo": "Kathryn Minshew, fundadora de Muse y emprendedora: \"Jensen Huang es un síntoma de las grandes empresas, no un problema\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/kathryn-minshew-fundadora-muse-emprendedora-jensen-huang-es-un-sintoma-las-grandes-empresas-no-un-problema_7074600_0.html",
+      "titulo": "¿Merece la pena la versión de pago de TDTChannels para Smart TV? Esto es todo lo que necesitas saber",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/tecnologia/version-pago-tdtchannels-smart-tv-merece-pena/",
       "fecha": "27-12-2026"
     },
     {
-      "titulo": "Todos los estrenos de cine y series que llegan a Movistar Plus en enero",
+      "titulo": "El diamante era escaso hasta que China aprendió a fabricarlo en masa",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/internet-y-television/todos-estrenos-cine-series-que-llegan-a-movistar-plus-enero",
-      "fecha": "27-12-2026"
-    },
-    {
-      "titulo": "Windows 11 quiere cambiar por completo su Escritura por voz: nueva interfaz y funciones mejoradas",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/windows-11-quiere-cambiar-por-completo-su-escritura-por-voz-nueva-interfaz-funciones-mejoradas_7078024_0.html",
-      "fecha": "27-12-2026"
-    },
-    {
-      "titulo": "Las empresas deberían pedirnos menos datos",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/empresas-deberian-pedirnos-datos",
-      "fecha": "27-12-2026"
-    },
-    {
-      "titulo": "¿Se dice Linux o GNU/Linux? Aunque puede parecerlo, no significan exactamente lo mismo",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/se-dice-linux-gnu-linux-aunque-puede-parecerlo-no-significan-exactamente-mismo_7068648_0.html",
+      "enlace": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
       "fecha": "27-12-2026"
     }
   ]
