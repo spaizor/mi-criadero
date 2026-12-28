@@ -1,28 +1,99 @@
 {
   "seccion": "ia",
-  "actualizado": "28-12-2026 04:09",
+  "actualizado": "28-12-2026 16:09",
   "destacadas": [
     {
-      "titulo": "Google añade salvaguardas para que Gemini no ayude a debilitar la criptografía",
-      "resumen": "Google anunció que sus modelos Gemini, empezando por Carbon y Neon, no podrán usarse para romper esquemas criptográficos de uso extendido, y actualizará su política de IA generativa para prohibirlo de forma explícita. La empresa admite que las restricciones afectarán a pocas solicitudes muy concretas y que podría haber rechazos innecesarios, aunque se podrá seguir migrando código a criptografía poscuántica. El contexto es una declaración de la NSA en diciembre y una investigación de Anthropic y OpenAI sobre debilidades criptográficas que agitó el mercado de criptomonedas.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "fecha": "27-12-2026 20:32"
+      "titulo": "Claude Desktop incluía un módulo antifraude cifrado que recogía datos del equipo de los usuarios",
+      "resumen": "Un desarrollador chino, WJZ-P, investigó la app tras cancelarle dos cuentas de pago y halló «Umber Finch», un módulo cifrado que podía leer el identificador de Windows, el hardware, la configuración regional, si había máquinas virtuales o depuradores, e incluso las pulsaciones de teclado y eventos de ratón durante cinco segundos. Addy Osmani, de Claude Code, explicó que era una prueba en algunas cuentas para detectar granjas de cuentas y reventa de acceso, aseguró que no leía las conversaciones y confirmó que ya está desactivada.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+      "fecha": "28-12-2026 10:30"
     },
     {
-      "titulo": "Un estudio de Mercor: GPT-6.2 Astra pierde el 74 % de los duelos de humor contra finalistas humanos de The New Yorker",
-      "resumen": "Un panel de 40 exfinalistas y ganadores del concurso de leyendas de viñetas de The New Yorker evaluó 141 viñetas: los jueces expertos dieron a las leyendas humanas una media de 3,2 sobre 7, un punto más que a las de la IA. Los jueces de IA, en cambio, eligieron leyendas generadas por IA hasta en un 81 % de los casos. Según el estudio, los modelos de GPT desde GPT-4o apenas han mejorado frente a los humanos según los expertos.",
+      "titulo": "Trump advierte de que endurecer los controles de exportación de chips podría provocar la Tercera Guerra Mundial",
+      "resumen": "Según Axios, Trump dijo a legisladores republicanos que unos controles más estrictos podrían desatar una guerra mundial y casi garantizar un ataque chino a Taiwán. Asegura que no firmará la Ley de Modernización de los Controles de Exportación de 2026, pero la dejará pasar sin veto, por lo que podría ser ley a final de año. China amenaza con represalias y Nvidia ha recortado ya sus envíos de chips al país.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "fecha": "27-12-2026 16:09"
+      "enlace": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+      "fecha": "28-12-2026 10:00"
+    },
+    {
+      "titulo": "2026, el año en que la IA cambió la seguridad para siempre",
+      "resumen": "Ars Technica repasa fallos como el zero-day de Muse, el asistente agéntico de Meta, que daba control total del agente a cualquier app instalada, y agentes como Claude, Codex y Hermes que instalaron software malicioso citado en archivos llms.txt en grandes empresas. En el lado positivo, Mozilla usó Mythos de Anthropic para hallar 271 fallos en Firefox, 180 de ellos de severidad máxima y casi sin falsos positivos. Los agentes de IA también han acelerado los ataques: tras el parche de la vulnerabilidad NemesIIS de Windows, Internet se llenó en horas de ataques autónomos.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "fecha": "28-12-2026 14:00"
+    },
+    {
+      "titulo": "Un intruso entró en Mistral AI en noviembre y la empresa avisó en Nochebuena",
+      "resumen": "Mistral sufrió un acceso no autorizado a los sandbox de Vibe Code y Vibe Work, creados el 3 y 4 de noviembre, y envió el aviso a los afectados el 24 de diciembre. Contuvo la intrusión en horas y revocó las credenciales robadas, pero no sabe qué datos se copiaron, a cuántos afecta ni quién está detrás; se considera comprometido todo lo que había allí: código, documentos, historiales y claves API. El caso contrasta con su discurso de soberanía digital, tras cerrar en septiembre una ronda de 3.000 millones de euros.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe",
+      "fecha": "28-12-2026 09:14"
+    },
+    {
+      "titulo": "Google prohibirá a los agentes de IA acceder a sus plataformas de Ad Manager desde enero de 2027",
+      "resumen": "Una actualización de las políticas de Google exigirá permiso explícito a agentes de IA y navegadores autónomos para usar Ad Manager, y también afecta a Display & Video 360. Google Ads queda fuera de la prohibición general y ofrece su API para agentes. Quien automatice la interfaz web con agentes, máquinas virtuales o scripts deberá pasar a las API autorizadas de Google Marketing Platform y Ad Manager.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "fecha": "28-12-2026 12:45"
+    },
+    {
+      "titulo": "Linus Torvalds limita una función de Linux 7.5 para frenar los informes de errores absurdos generados por IA",
+      "resumen": "Los responsables del kernel reciben cada vez más avisos de fallos de seguridad dudosos generados con ayuda de IA, y cada uno debe revisarse a mano. Para reducirlos, Linux 7.5 desactivará por defecto la función driver_override, que permite forzar manualmente un controlador a un dispositivo, y solo se activará cuando un humano lo permita. Las herramientas de IA la usaban para forzar situaciones que no deberían darse y reportar errores que no afectan a nadie.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-cambia-linux-para-frenar-los-informes-errores-absurdos-que-genera-ia-solo-soy-un-mono_7078218_0.html",
+      "fecha": "28-12-2026 10:16"
+    },
+    {
+      "titulo": "OpenAI retrasa a 2027 la presentación de su primer dispositivo físico",
+      "resumen": "OpenAI no enseñará en 2026 su primer dispositivo, como tenía previsto, y no ha explicado el motivo. Según Bloomberg (julio de 2026), sería un altavoz inteligente portátil sin pantalla, desarrollado con Jony Ive tras la compra de io por unos 6.500 millones de dólares en 2025. Un directivo ya había indicado ante un tribunal que no se entregaría a clientes antes de finales de febrero de 2027.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/openai-retrasa-su-primer-dispositivo-fisico-obliga-esperar-hasta-menos-2027_7073210_0.html",
+      "fecha": "28-12-2026 07:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Google Deepmind despliega nuevas salvaguardas para que Gemini no ayude a romper el cifrado",
+      "titulo": "Los ciberataques al estilo Hollywood se hicieron realidad en 2026 gracias a la IA",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "fecha": "28-12-2026"
+    },
+    {
+      "titulo": "Los investigadores de Deepmind dicen que tu trabajo está a salvo solo porque la IA aún colabora fatal",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "fecha": "27-12-2026"
+      "enlace": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "fecha": "28-12-2026"
+    },
+    {
+      "titulo": "Los agentes de IA y las revisiones por pares asistidas por IA están uniformando los métodos estadísticos de la ciencia",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "fecha": "28-12-2026"
+    },
+    {
+      "titulo": "¿Qué maldad habita en el corazón de los LLM? La forense de IA entra en acción",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+      "fecha": "28-12-2026"
+    },
+    {
+      "titulo": "José María Lassalle sobre la IA: \"Es una mediocridad excelente\"",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/inteligencia-artificial/jose-maria-lassalle-ia-mediocridad-excelente",
+      "fecha": "28-12-2026"
+    },
+    {
+      "titulo": "Descubren que Claude espiaba a millones de sus usuarios de escritorio para evitar la reventa",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/descubren-que-claude-espiaba-millones-sus-usuarios-escritorio-para-evitar-reventa_7078201_0.html",
+      "fecha": "28-12-2026"
+    },
+    {
+      "titulo": "Google pone límites a Gemini por miedo a que la IA pueda romper las contraseñas y los sistemas de seguridad",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/google-pone-limites-gemini-por-miedo-que-ia-pueda-romper-las-contrasenas-los-sistemas-seguridad_7078225_0.html",
+      "fecha": "28-12-2026"
     }
   ]
 }
