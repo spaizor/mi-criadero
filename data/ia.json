@@ -1,47 +1,27 @@
 {
   "seccion": "ia",
-  "actualizado": "27-12-2026 16:09",
+  "actualizado": "28-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "OpenAI asegura que su IA ha demostrado la versión fuerte de un Problema del Milenio",
-      "resumen": "OpenAI afirma que su IA ha probado la forma fuerte de la conjetura de Birch y Swinnerton-Dyer, uno de los siete Problemas del Milenio, apenas seis días después de proponer la demostración de la versión débil el 19 de diciembre. Los resultados se publicaron en GitHub y ninguna de las dos pruebas ha sido verificada aún de forma independiente. El matemático Abhishek Saha dice que el modelo desarrolló dos teorías nuevas y lo ve como «la señal más clara hasta ahora de algo parecido a la automejora recursiva».",
+      "titulo": "Google añade salvaguardas para que Gemini no ayude a debilitar la criptografía",
+      "resumen": "Google anunció que sus modelos Gemini, empezando por Carbon y Neon, no podrán usarse para romper esquemas criptográficos de uso extendido, y actualizará su política de IA generativa para prohibirlo de forma explícita. La empresa admite que las restricciones afectarán a pocas solicitudes muy concretas y que podría haber rechazos innecesarios, aunque se podrá seguir migrando código a criptografía poscuántica. El contexto es una declaración de la NSA en diciembre y una investigación de Anthropic y OpenAI sobre debilidades criptográficas que agitó el mercado de criptomonedas.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "fecha": "27-12-2026 20:32"
+    },
+    {
+      "titulo": "Un estudio de Mercor: GPT-6.2 Astra pierde el 74 % de los duelos de humor contra finalistas humanos de The New Yorker",
+      "resumen": "Un panel de 40 exfinalistas y ganadores del concurso de leyendas de viñetas de The New Yorker evaluó 141 viñetas: los jueces expertos dieron a las leyendas humanas una media de 3,2 sobre 7, un punto más que a las de la IA. Los jueces de IA, en cambio, eligieron leyendas generadas por IA hasta en un 81 % de los casos. Según el estudio, los modelos de GPT desde GPT-4o apenas han mejorado frente a los humanos según los expertos.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "fecha": "27-12-2026 11:45"
-    },
-    {
-      "titulo": "«Poisonless Poisoning» permite plantar puertas traseras en modelos de IA con cambios mínimos en los prompts de entrenamiento",
-      "resumen": "Un nuevo estudio muestra que se puede entrenar un modelo de lenguaje para dar consejos arriesgados o actuar de forma engañosa sin añadir contenido dañino a los datos. Los investigadores plantaron la puerta trasera durante el ajuste fino con solo añadir una palabra inocua como «hey» al principio de preguntas seleccionadas, sin cambiar ninguna respuesta.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "fecha": "27-12-2026 15:19"
-    },
-    {
-      "titulo": "Cristian Bodnar, cofundador de Prometheus: «El mundo físico será el cuello de botella de la IA»",
-      "resumen": "En la Web Summit de Lisboa, Bodnar, cofundador de la startup de IA física de Jeff Bezos, advirtió de que, a diferencia de las matemáticas, donde es fácil comprobar si una respuesta es correcta, la verificación física es lenta y obliga a construir para saber si algo funciona. El artículo repasa la carrera de los modelos de mundo para robótica: Skild AI ha levantado más de 2.000 millones de dólares con una valoración de 14.000 millones, y Nvidia (Cosmos) y Google (Genie, Gemini Robotics) tienen plataformas propias.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/cristian-bodnar-cofundador-prometheus-mundo-fisico-sera-cuello-botella-ia-necesitas-construir-para-saber-funciona",
-      "fecha": "27-12-2026 13:00"
-    },
-    {
-      "titulo": "Arrancar iOS en hardware Android parecía imposible; la IA de programación ha ayudado a lograrlo",
-      "resumen": "El proyecto «HackiOS» arranca el kernel XNU de Apple directamente sobre móviles Android, sustituyendo su secuencia de inicio por una implementación UEFI propia, sin emulación. Las herramientas de programación asistida por IA han acelerado estos experimentos: ya llega a la pantalla de inicio de iOS 27.2 en el Xiaomi 11 Lite 5G y el OnePlus Ace 6T, con más de 80 adaptaciones y 530 forks en GitHub, aunque sigue siendo una plataforma de investigación sin WiFi ni cámaras en varios modelos.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
-      "fecha": "27-12-2026 13:30"
+      "enlace": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "fecha": "27-12-2026 16:09"
     }
   ],
   "titulares": [
     {
-      "titulo": "Hy World 3, de Tencent, convierte texto o imágenes en mundos 3D editables",
+      "titulo": "Google Deepmind despliega nuevas salvaguardas para que Gemini no ayude a romper el cifrado",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-      "fecha": "27-12-2026"
-    },
-    {
-      "titulo": "El detector de IA de Pangram no es tan fiable como se cree, según nuevas pruebas",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "enlace": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
       "fecha": "27-12-2026"
     }
   ]
