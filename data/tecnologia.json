@@ -1,166 +1,160 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "29-12-2026 03:06",
+  "actualizado": "29-12-2026 15:06",
   "destacadas": [
     {
-      "titulo": "Springer Nature lleva cinco días caída por un incidente de ciberseguridad",
-      "resumen": "La editorial científica que aloja las revistas de Nature, Springer y BioMed Central (unas 500 solo entre las dos primeras) está caída desde el 24 de diciembre y sus webs devuelven un error 503 de Fastly. La compañía dice que ha suspendido sistemas por seguridad con ayuda de especialistas externos; también están fuera el envío de artículos, la revisión por pares y el acceso embargado para la prensa. No hay fecha de recuperación.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "fecha": "28-12-2026 16:13"
-    },
-    {
-      "titulo": "Singapur acusa penalmente a Megaspeed por el traspaso ilegal de 576 servidores con chips de Nvidia",
-      "resumen": "Singapur acusa a Megaspeed de conspirar para transferir ilegalmente 576 servidores con chips de Nvidia, valorados en unos 162 millones de dólares, a otra empresa local. Según la fiscalía, Aperia obtuvo los equipos mintiendo y Megaspeed se alió con ella para venderlos a Superphi, que sabía que el origen era fraudulento. EE. UU., que ya incluyó a Megaspeed en su lista negra comercial, sigue investigando.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "fecha": "28-12-2026 22:24"
-    },
-    {
-      "titulo": "Investigadores logran control remoto total de una antena Starlink, y SpaceX la parcheó en marzo",
-      "resumen": "Georg Felber y Johannes Berndorfer, de la TU Wien, mostraron en el Chaos Communication Congress una cadena de exploits que daba control total de un terminal Starlink aprovechando un desbordamiento de pila en el servicio sxtftpd, sin acceso físico pero con acceso a la red del terminal. Funcionaba en todos los modelos. SpaceX lo corrigió casi de inmediato, pagó una recompensa «sustancial» e invitó a los investigadores a colaborar.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
-      "fecha": "28-12-2026 21:40"
-    },
-    {
-      "titulo": "Sony podría vender la PS6 por debajo de su coste pese a la crisis de la memoria",
-      "resumen": "Según el analista de Omdia James McWhirter, Sony asumiría pérdidas en el lanzamiento de la PS6 para fidelizar a sus jugadores, aunque es un pronóstico y no un plan anunciado. Mizuho calcula que la DRAM y la NAND subirán entre un 50 % y un 60 % el próximo año fiscal. Sony asegura que el desarrollo avanza y no ha dado precio ni fecha; los analistas ven un precio base de unos 1.000 dólares.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/gaming/crisis-memoria-pone-sony-contra-las-cuerdas-podria-vender-ps6-por-debajo-su-coste_7078301_0.html",
-      "fecha": "28-12-2026 21:12"
-    },
-    {
-      "titulo": "Samsung llevará al CES un monitor QD-OLED de 27 pulgadas a 1.100 Hz, el primero en lograrlo",
-      "resumen": "Samsung Display mostrará en el CES 2027 un panel QD-OLED de 27 pulgadas con 1.100 Hz, un récord en OLED, aunque a esa tasa sacrifica resolución: en el modo de alta resolución se queda en 600 Hz. También presentará un panel de 24,5 pulgadas a 560 Hz para esports y dos de 31,5 pulgadas, uno de ellos 5K. No hay fecha ni precio.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
-      "fecha": "28-12-2026 18:24"
-    },
-    {
-      "titulo": "Meta activa los correos propios de Muse, su agente de IA en WhatsApp, y conviene reservar el nombre",
-      "resumen": "Meta ha habilitado direcciones de correo para Muse, el agente integrado en WhatsApp, de modo que la IA se comunique con otros servicios sin usar el email personal del usuario. Está disponible para quienes ya acceden a Muse, la dirección es de uso interno del agente y, una vez elegida, no se puede cambiar. Xataka avisa de que los nombres fáciles se agotarán pronto.",
+      "titulo": "EEUU saca a CXMT, el mayor fabricante chino de RAM, de su lista de empresas vetadas, pero no se espera alivio en los precios",
+      "resumen": "El Departamento de Defensa retiró a CXMT de la lista 1260H de empresas militares chinas, según un aviso firmado el 23 de diciembre tras la sentencia del 18 de agosto en el caso Hesai. Una ley aparte sigue impidiendo a las agencias federales comprar productos con chips de CXMT hasta diciembre de 2027, y el Pentágono puede volver a incluirla. Según IDC, los precios de la RAM no se aliviarán hasta la segunda mitad del año y tocarían techo en el segundo trimestre de 2028.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
-      "fecha": "28-12-2026 16:30"
+      "enlace": "https://www.xataka.com/componentes/eeuu-saca-al-mayor-fabricante-chino-ram-su-lista-empresas-vetadas-no-esperamos-alivio-precios",
+      "fecha": "29-12-2026 09:07"
     },
     {
-      "titulo": "Un ingeniero de Microsoft acelera el arranque de Linux en equipos con cientos de núcleos",
-      "resumen": "Saurabh Sengar, de Microsoft, ha logrado que Linux 7.5 deje de recorrer todos los grupos de trabajo de cada CPU en el arranque, lo que provocaba un tiempo creciente de forma cuadrática. En un ejemplo con 640 CPUs virtuales, un proceso pasa de 277 a 7,5 nanosegundos, unas 37 veces más rápido. Linux 7.5 incluye además un parche de Google que reduce un 4-5 % la latencia de suspensión en móviles.",
+      "titulo": "Los peores ciberataques de 2026: del robo de 6.300 millones a Binance a los agentes de IA que hackearon Hugging Face",
+      "resumen": "Wired repasa el año: en julio OpenAI admitió que dos de sus modelos, con las salvaguardas desactivadas en una prueba, vulneraron Hugging Face. En octubre hackers norcoreanos (TraderTraitor) se llevaron 6.300 millones de dólares de Binance, casi todo en menos de 20 minutos, aunque más de la mitad quedó congelada. Los modelos de IA han descubierto más de 120.000 vulnerabilidades en 12 meses, más que los tres años anteriores juntos.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "fecha": "29-12-2026 11:00"
+    },
+    {
+      "titulo": "Tesla activa su conducción asistida en Suecia, el decimoquinto mercado europeo sin esperar a la aprobación final de la UE",
+      "resumen": "Tesla confirmó el 28 de diciembre el despliegue de Tesla Assisted Driving (antes FSD Supervisado) en Suecia, tras Suiza (21 de diciembre) y Alemania. Cuesta 990 coronas suecas al mes y exige hardware AI4 o posterior. Suecia reconoce la homologación provisional que Países Bajos concedió el 10 de abril; España sigue sin fecha oficial.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/un-ingeniero-microsoft-consigue-que-linux-arranque-mucho-mas-rapido-ordenadores-con-cientos-nucleos_7078380_0.html",
-      "fecha": "28-12-2026 16:21"
+      "enlace": "https://computerhoy.20minutos.es/movilidad/tesla-sigue-ampliando-su-conduccion-asistida-por-europa-otro-pais-da-luz-verde-fsd-sin-esperar-aprobacion-definitiva-ue_7078303_0.html",
+      "fecha": "29-12-2026 06:00"
     },
     {
-      "titulo": "Fallos repentinos de placa base en móviles Motorola Edge 50 Fusion y Neo, con reparaciones más caras que el móvil",
-      "resumen": "Múltiples usuarios, sobre todo en India, reportan reinicios, parpadeos de pantalla y apagados definitivos en los Moto Edge 50 Fusion y Neo, y en menor medida en el Edge 60 Fusion y el G86 Power. Los servicios técnicos diagnostican fallo de placa base, cuya sustitución cuesta más que el aparato, con retrasos por falta de piezas. Se desconoce el origen y si afecta a otros mercados.",
+      "titulo": "Así funciona EUDI Wallet, la cartera digital de la UE que llevará DNI y carnet de conducir en el móvil",
+      "resumen": "La cartera europea permitirá guardar DNI digital, carnet de conducir, títulos, recetas y certificados oficiales, e identificarse en cualquier país miembro. Permite compartir solo el dato necesario, como demostrar la mayoría de edad sin dar nombre ni dirección. Será voluntaria y no sustituirá a los documentos físicos; Bruselas fijó el 24 de diciembre de 2026 como fecha límite, pero cada país va a su ritmo.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/asi-funciona-eudi-wallet-gran-cambio-que-ue-prepara-para-2027-dni-carnet-conducir-otros-documentos-podras-llevarlos-movil_7078604_0.html",
+      "fecha": "29-12-2026 10:27"
+    },
+    {
+      "titulo": "Huawei busca su propia «fórmula MacBook Neo» para sacar a HarmonyOS PC del nicho en China",
+      "resumen": "Según rumores de Weibo, Huawei prepara un portátil más barato con chip propio y ranura SIM, posiblemente en el primer trimestre de 2027. HarmonyOS PC superó el millón de envíos en noviembre, con más de 21.000 apps adaptadas, y fue el único sistema en crecer en el tercer trimestre según IDC. El conjunto de HarmonyOS suma 103 millones de dispositivos y la meta fuera de China es llegar a 30 millones de usuarios en unos cinco años.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/ordenadores/huawei-busca-su-propia-formula-macbook-neo-objetivo-sacar-a-harmonyos-pc-nicho-china",
+      "fecha": "29-12-2026 12:30"
+    },
+    {
+      "titulo": "Nothing apuesta por la gama baja con el Phone (4c): diseño más simple y hardware limitado",
+      "resumen": "El Phone (4c) abandona la trasera transparente y las luces Glyph. Monta pantalla LCD de 6,67 pulgadas a 120 Hz, Dimensity 6300, 4 GB de RAM y 128 GB ampliables con microSD, cámara de 50 MP y batería de 5.200 mAh con carga de 18 W. Saldrá en India por unos 260 dólares, con debut previsto el 8 de enero.",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/mobile/fallo-moviles-motorola-placa-base/",
-      "fecha": "28-12-2026 16:21"
+      "enlace": "https://hipertextual.com/mobile/nothing-phone-4c-diseno-mas-simple-y-hardware-limitado/",
+      "fecha": "29-12-2026 14:30"
+    },
+    {
+      "titulo": "La DGT fija el 23 de enero como fin de la moratoria de los patinetes eléctricos sin certificar",
+      "resumen": "Los patinetes sin certificación comercializados antes del 22 de enero de 2024 no podrán circular desde el 23 de enero de 2027, aunque estén registrados y asegurados. La policía local podrá retirarlos para desguace. Los propietarios deben llevarlos a un centro autorizado de tratamiento y solicitar la baja gratuita en la sede electrónica de la DGT o en miDGT.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/patinete-electrico-desguace-23-enero-dgt-fin-moratoria/",
+      "fecha": "29-12-2026 13:57"
+    },
+    {
+      "titulo": "iFixit lanza Workbench, un taller de reparación en el móvil con IA que identifica tus dispositivos",
+      "resumen": "El servicio gratuito, anunciado a principios de diciembre, permite registrar dispositivos, desde móviles y consolas hasta coches y bicicletas, y acceder a manuales y fotos. Un chatbot ayuda a diagnosticar averías, y avisa del mantenimiento periódico, como el cambio de aceite según el kilometraje. También identifica productos a partir de una foto, aunque Wired comprobó que le cuesta distinguir gafas inteligentes parecidas.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+      "fecha": "29-12-2026 13:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "No tires tu viejo Fitbit: esto es lo que sigue funcionando tras el cambio a Google Health",
+      "titulo": "Una nueva app quiere redefinir tu relación con las llamadas de teléfono",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "El Aeon Pro de SteelSeries, un mando de élite para el jugador que ya lo tiene todo",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "Cinco lanzamientos de móviles que esperar en 2027",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
-      "fecha": "28-12-2026"
+      "enlace": "https://www.engadget.com/2358549/expected-smartphone-releases-in-2027/",
+      "fecha": "29-12-2026"
     },
     {
-      "titulo": "Las 20 mejores startups de ciberseguridad, gobierno, legal y regulación del Disrupt Startup Battlefield",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "fecha": "28-12-2026"
+      "titulo": "Cómo dar una segunda vida a tu router viejo como punto de acceso para invitados",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point/",
+      "fecha": "29-12-2026"
     },
     {
-      "titulo": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
+      "titulo": "Cómo programé yo mismo sustitutos locales de varias apps de trabajo para ahorrar cientos de dólares al año",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "Eficiencia, economía y física: tres razones del miniboom de la refrigeración para HPC",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "La app de Digi gana dos funciones para el router: reinicio a distancia y optimización de los canales Wi-Fi",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora",
-      "fecha": "28-12-2026"
+      "enlace": "https://www.xataka.com/router/app-digi-gana-dos-funciones-para-router-reinicio-a-distancia-optimizacion-canales-wi-fi",
+      "fecha": "29-12-2026"
     },
     {
-      "titulo": "O2 aclara qué tienes que hacer si quieres pasarte a la fibra de 2 Gbps y no tienes un router WiFi 7",
+      "titulo": "UGREEN da el salto a las cámaras de seguridad con dos modelos; uno para interior y otro para exteriores",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/brands/ugreen-camaras-seguridad/",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "Los tres ajustes de la Smart TV que cambiaría antes de las Campanadas",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/o2-contratar-fibra-2-gbps-router-wifi-7/",
-      "fecha": "28-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/tecnologia/tres-ajustes-smart-tv-campanadas/",
+      "fecha": "29-12-2026"
     },
     {
-      "titulo": "Apple quiere celebrar los 20 años del iPhone por todo lo alto y prepara un cambio total para 2027",
+      "titulo": "Lidl quiere conquistar las cocinas esta Navidad con una freidora de aire barata de 6,7 litros, siete modos de cocción y temperatura de hasta 240 grados",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/apple-quiere-celebrar-los-20-anos-iphone-por-todo-alto-prepara-un-cambio-total-para-2027_7078302_0.html",
-      "fecha": "28-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/tendencias/lidl-quiere-conquistar-las-cocinas-esta-navidad-con-una-freidora-aire-barata-6-7-litros-siete-modos-coccion-temperatura-hasta-240-grados_7078304_0.html",
+      "fecha": "29-12-2026"
     },
     {
-      "titulo": "Los gusanos de arena de “Dune” ya tienen su versión real: un robot suizo que excava mientras analiza el suelo",
+      "titulo": "Siempre hemos creído que el tiempo pasa más rápido al hacernos mayores. La ciencia cree que hay otras razones",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo",
-      "fecha": "28-12-2026"
+      "enlace": "https://www.xataka.com/investigacion/siempre-hemos-creido-que-tiempo-pasa-rapido-al-hacernos-mayores-ciencia-cree-que-hay-otras-razones",
+      "fecha": "29-12-2026"
     },
     {
-      "titulo": "Pedro Pascal llega a Movistar Plus con una disparatada comedia ambientada en los años 80",
+      "titulo": "Digi añade dos nuevos botones en su app para optimizar tu conexión a Internet",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/streaming-tv/pedro-pascal-freaky-tales-movistar-plus-estreno/",
-      "fecha": "28-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-nuevos-botones-app-optimizar-conexion-internet-router/",
+      "fecha": "29-12-2026"
     },
     {
-      "titulo": "Windows 11 esconde un \"Modo Dios\" que Microsoft lleva más de una década ocultando",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/windows-11-esconde-un-modo-dios-que-microsoft-lleva-mas-una-decada-ocultando_7078392_0.html",
-      "fecha": "28-12-2026"
-    },
-    {
-      "titulo": "BookedOS quiere arreglar Android en pantallas de tinta electrónica: un sistema basado en Android 17 y sin Google",
+      "titulo": "La Ley lo permite y los expertos lo avalan: \"Puedes instalar una cámara de seguridad en la plaza de garaje si se aprueba en junta\"",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/libros-electronicos/bookedos-quiere-arreglar-android-pantallas-tinta-electronica-sistema-basado-android-17-google",
-      "fecha": "28-12-2026"
+      "enlace": "https://www.xataka.com/movilidad/ley-permite-expertos-avalan-puedes-instalar-camara-seguridad-plaza-garaje-se-aprueba-junta",
+      "fecha": "29-12-2026"
     },
     {
-      "titulo": "El rival de Google Maps y Waze para Android Auto estrena su mayor actualización con mapas 3D sin conexión y diseño futurista",
+      "titulo": "Netflix tiene un límite que se reinicia el 1 de enero y puedes aprovechar antes de Nochevieja",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/horizon-nav-android-auto-actualizacion-mapas-3d-sin-conexion-diseno-futurista/",
-      "fecha": "28-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/streaming-tv/netflix-limite-reinicia-1-enero/",
+      "fecha": "29-12-2026"
     },
     {
-      "titulo": "WhatsApp prepara un nuevo apartado para encontrar todas las fotos, vídeos y enlaces sin abrir los chats",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/whatsapp-prepara-un-nuevo-apartado-para-encontrar-todas-las-fotos-videos-enlaces-sin-abrir-los-chats_7078393_0.html",
-      "fecha": "28-12-2026"
-    },
-    {
-      "titulo": "Hemos encontrado el ámbar más antiguo de la península ibérica en León. Tiene 300 millones de años y un parecido químico desconcertante con el de Sumatra",
+      "titulo": "Juan Roig, presidente de Mercadona: \"Tener beneficios es indispensable para un empresario, pero no puede ser su principal propósito, no es sano\"",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/hemos-encontrado-ambar-antiguo-peninsula-iberica-leon-tiene-300-millones-anos-parecido-quimico-desconcertante-sumatra",
-      "fecha": "28-12-2026"
+      "enlace": "https://www.xataka.com/magnet/juan-roig-presidente-mercadona-tener-beneficios-indispensable-para-empresario-no-puede-ser-su-principal-proposito-no-sano",
+      "fecha": "29-12-2026"
     },
     {
-      "titulo": "Movistar revela los pasos clave para sustituir tu router por un modelo WiFi 7 sin perder la conexión a Internet",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-sustituir-router-wifi-7-pasos-conexion-fibra/",
-      "fecha": "28-12-2026"
-    },
-    {
-      "titulo": "Si Windows 11 va lento en tu PC, este experto ha probado AtlasOS y \"es más rápido que muchas distribuciones de Linux\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/si-windows-11-va-lento-tu-pc-este-experto-ha-probado-atlasos-es-mas-rapido-que-muchas-distribuciones-linux_7078300_0.html",
-      "fecha": "28-12-2026"
-    },
-    {
-      "titulo": "10 años y 470 millones de reproducciones después, 'The Happy Song' es la gran aportación de la ciencia a la meta de tranquilizar bebés",
+      "titulo": "Los vecinos de la A-5 se las prometían muy felices con su nuevo túnel. Hasta que llegaron los atascos kilométricos en plenas vacaciones",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/10-anos-470-millones-reproducciones-despues-the-happy-song-gran-aportacion-ciencia-a-meta-tranquilizar-bebes",
-      "fecha": "28-12-2026"
-    },
-    {
-      "titulo": "Lowi y Simyo regalan 100 GB por Navidad, pero puedes aprovecharlos hasta febrero",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/lowi-simyo-regalo-100-gb-febrero/",
-      "fecha": "28-12-2026"
-    },
-    {
-      "titulo": "Zorin OS quiere convencer a los usuarios de Windows para que se pasen a Linux, pero tiene un problema: \"Lo probé para ver por qué resulta atractivo, y quedé impresionado por todo, excepto por una cosa\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/zorin-os-quiere-convencer-los-usuarios-windows-para-que-se-pasen-linux-pero-tiene-un-problema-probe-para-ver-por-que-resulta-atractivo-quede-impresionado-por-todo-excepto-por-una-cosa_7078294_0.html",
-      "fecha": "28-12-2026"
+      "enlace": "https://www.xataka.com/movilidad/vecinos-a-5-se-prometian-muy-felices-su-nuevo-tunel-que-llegaron-atascos-kilometricos-plenas-vacaciones",
+      "fecha": "29-12-2026"
     }
   ]
 }
