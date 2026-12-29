@@ -1,62 +1,117 @@
 {
   "seccion": "ia",
-  "actualizado": "29-12-2026 04:09",
+  "actualizado": "29-12-2026 16:09",
   "destacadas": [
     {
-      "titulo": "Trump se niega a firmar la ley que endurece el control de exportación de chips de IA, pero dejará que entre en vigor",
-      "resumen": "Trump dice que no firmará la Export Controls Modernization Act of 2026, aprobada por unanimidad en el Congreso, y la califica de «equivocada» por dañar la relación con China. La ley prohíbe vender a China los chips Blackwell más avanzados de Nvidia, obliga a verificar la ubicación de los chips antes de exportarlos y eleva las sanciones. Sin firma, se convertirá en ley a los 10 días con el Congreso en sesión, y China ha amenazado con represalias.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "fecha": "28-12-2026 16:13"
-    },
-    {
-      "titulo": "¿Puede un juego de adivinar palabras mantener a raya a la IA? La perplejidad como límite de velocidad",
-      "resumen": "El científico jefe de OpenAI, Jakub Pachocki, propuso en noviembre usar la perplejidad (la pérdida de preentrenamiento) para fijar límites comunes al ritmo de la investigación en IA, y Anthropic publicó después sus propias cifras. Un análisis preliminar de METR muestra un punto ciego: los modelos base de GPT-4o y o1 acabaron el preentrenamiento con la misma perplejidad pese a su gran diferencia en razonamiento.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "fecha": "28-12-2026 22:27"
-    },
-    {
-      "titulo": "Los prompts vagos frenan a tu agente de programación, según un nuevo benchmark",
-      "resumen": "Senior SWE-bench, que se presentará en ICLR 2027, usa descripciones de tareas un 74 % más cortas que SWE-Bench Pro. Añadir pistas de diseño subió la corrección funcional una media de 24,6 puntos, pero la calidad del código solo 2,3. Claude Opus 5 lidera en corrección (60,7 %), pero con la calidad incluida el primero es Claude Fable 5 (64,0 % de calidad).",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "fecha": "28-12-2026 19:41"
-    },
-    {
-      "titulo": "Nadella duda de que la IA haga que la gente viva mejor: «A veces me sorprendo preguntándomelo»",
-      "resumen": "El CEO de Microsoft publicó en X un ensayo que compara la IA con el Renacimiento, a partir del libro de Ada Palmer. Pide medir el progreso por su efecto en problemas reales y no solo en benchmarks, aunque no propone frenar la IA: su receta es que más personas y empresas aprendan a usarla.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
-      "fecha": "28-12-2026 18:00"
-    },
-    {
-      "titulo": "Los agentes de IA convierten en objetivo el software que nadie se molestaba en hackear",
-      "resumen": "El divulgador Sherman explica que antes se ponían «cero medidas de seguridad» a software como el de un quiosco porque nadie invertiría tiempo en atacarlo, y que los agentes de IA han reducido ese esfuerzo. Chema Alonso lo ha confirmado: aplicaciones abandonadas, dependencias sin actualizar o paneles mal configurados amplían la superficie de ataque.",
+      "titulo": "OpenAI presenta GPT-Ada, una IA que diseña chips, crea videojuegos y controla robots, solo para socios del programa Voyager",
+      "resumen": "OpenAI presentó el 21 de diciembre GPT-Ada, un modelo que según sus propias pruebas diseñó desde cero un núcleo RISC-V de 64 bits con un rendimiento estimado cinco veces superior al de referencia y superó 50 tareas de robótica. El acceso queda reservado a los socios del programa OpenAI Voyager, no a suscriptores de ChatGPT, porque su Marco de preparación lo sitúa en nivel crítico de ciberseguridad y alto en riesgos biológicos y de automejora.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/sherman-experto-informatica-le-pusimos-cero-medidas-seguridad-software-quiosco-porque-quien-iba-molestarse-hackearlo-un-agente-ia-un-agente-ia-se-molesto_7078295_0.html",
-      "fecha": "28-12-2026 17:36"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/openai-tiene-una-nueva-ia-que-puede-disenar-chips-crear-videojuegos-controlar-robots-pero-no-estara-disponible-para-todos_7078529_0.html",
+      "fecha": "29-12-2026 11:30"
     },
     {
-      "titulo": "El regalo de la IA a los trabajadores en 2027: más agujeros de seguridad que parchear",
-      "resumen": "Según Epoch AI, se han identificado cerca de 19.000 fallos de seguridad en lo que va de diciembre, frente a unos 5.400 un año antes, y el NVD publicó más de 107.000 entre enero y noviembre, más del doble que en todo 2025. Mientras tanto, la contratación de programadores junior cae en empresas que usan IA, y la Oficina de Estadísticas Laborales prevé un 21 % de crecimiento en analistas de seguridad en una década.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "fecha": "28-12-2026 23:30"
+      "titulo": "OpenAI lanza GPT-6.2 Cyber, una IA que encuentra fallos de seguridad y los repara sin el código fuente",
+      "resumen": "El modelo, presentado el 21 de diciembre, localiza vulnerabilidades en binarios y firmware, parchea y comprueba si la reparación resiste un nuevo ataque. En ExploitBench Plus completó el ataque en el 82,7 % de los intentos frente al 63,5 % y el 36,5 % de dos modelos rivales, según las pruebas de OpenAI. Solo estará disponible para clientes seleccionados.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/openai-presenta-una-ia-capaz-encontrar-fallos-seguridad-repararlos-incluso-sin-tener-codigo-fuente_7078534_0.html",
+      "fecha": "29-12-2026 14:00"
+    },
+    {
+      "titulo": "Anthropic pide disculpas por recopilar en secreto datos de dispositivos de usuarios de Claude y los borrará",
+      "resumen": "Entre el 15 y el 27 de diciembre, una prueba antifraude oculta llamada «Umber Finch» recogió identificadores de dispositivo, hardware, red y configuración regional en menos del 10 % de las cuentas Free, Pro, Max y Ultra de Claude Desktop, sin tocar chats ni documentos. Tras las críticas, Anthropic desactivó la prueba, también en iOS y Android, y elimina los datos; las versiones 20.3155.2 o posteriores quitan el código inactivo.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "fecha": "29-12-2026 15:02"
+    },
+    {
+      "titulo": "PlayStation lleva meses entrenando IA con los datos personales de sus usuarios",
+      "resumen": "Sony avisó el 26 de diciembre de que su política de privacidad, en vigor desde el 29 de septiembre de 2026, permite usar datos personales para desarrollar y entrenar modelos de IA y aprendizaje automático. Las instantáneas archivadas muestran que esos apartados se añadieron en silencio en septiembre y Sony no ofrece una vía clara para excluirse del entrenamiento.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "fecha": "29-12-2026 14:57"
+    },
+    {
+      "titulo": "Codex Cloud de OpenAI permite probar apps de iPhone y iPad en el navegador sin Mac",
+      "resumen": "Desde el 29 de diciembre, los suscriptores de ChatGPT Plus, Pro y Business con acceso a Codex Cloud pueden ver una vista previa interactiva de prototipos de apps de iPhone y iPad. No se pueden publicar ni instalar en el móvil: para ello sigue haciendo falta un Mac con Xcode y la cuenta de desarrollador de Apple de 99 dólares al año.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+      "fecha": "29-12-2026 13:46"
+    },
+    {
+      "titulo": "OpenAI prioriza ingresos y eficiencia sobre el crecimiento de usuarios ante su salida a bolsa",
+      "resumen": "Según el Financial Times, OpenAI prevé salir a bolsa en la primera mitad de 2027 y presentó su solicitud confidencial en junio. Greg Brockman dijo a los empleados que el ingreso total será la métrica clave, por encima de los usuarios. Su valoración propuesta es de 1,25 billones de dólares, frente a los 2,1 billones que se atribuyen ahora a Anthropic.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "fecha": "29-12-2026 12:00"
+    },
+    {
+      "titulo": "El jefe de HPE niega que haya burbuja de IA, pero avisa de que el dinero puede no ser ilimitado",
+      "resumen": "Antonio Neri prevé «demanda fuerte hasta 2030» y cita los 90 grandes clouds de IA que Europa quiere construir; HPE facturó 46.700 millones de dólares en el ejercicio a octubre (+36 %). Admite que la financiación preocupa y el artículo recoge señales de alerta: Nscale frena su campus de West Virginia y Airbus sospecha que hay burbuja.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+      "fecha": "29-12-2026 15:47"
     }
   ],
   "titulares": [
     {
-      "titulo": "Los usuarios podrían ser responsables de lo que hagan los agentes de IA, aunque apenas los controlen",
+      "titulo": "Los agentes de programación con IA rinden mejor y más barato si se les quita al «jefe», según pruebas de Microsoft",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-      "fecha": "28-12-2026"
+      "enlace": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "fecha": "29-12-2026"
     },
     {
-      "titulo": "Claude desactiva una función oculta de su app de escritorio tras acusaciones de spyware",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/inteligencia-artificial/anthropic-desactiva-polemica-funcion-umber-finch-apps-escritorio-claude/",
-      "fecha": "28-12-2026"
+      "titulo": "La IA de salud de Amazon señala posibles fallos de seguridad en su propio código",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "Crean un smartwatch que permite acceder a Grok Bot desde la muñeca y que no depende del smartphone",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/dispositivos/crean-un-smartwatch-que-permite-acceder-grok-bot-desde-muneca-que-no-depende-smartphone_7078589_0.html",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "La nueva letra pequeña de PlayStation permite entrenar IA con tus datos. Y no incluye un botón para decir que no",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "PlayStation utilizará tus datos de juego para entrenar inteligencia artificial y así es como te afecta",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/gaming/playstation-utilizara-tus-datos-juego-para-entrenar-inteligencia-artificial-asi-es-como-te-afecta_7078588_0.html",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "Satya Nadella, CEO de Microsoft: \"No podemos delegar la responsabilidad de lo que la IA hace en nuestro nombre. No podemos gobernar basándonos en profecías o en el pánico\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/satya-nadella-ceo-microsoft-no-podemos-delegar-responsabilidad-que-ia-hace-nuestro-nombre-no-podemos-gobernar-basandonos-profecias-panico_7078621_0.html",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
+      "fecha": "29-12-2026"
+    },
+    {
+      "titulo": "\"No deberíamos conformarnos con entregarle la sociedad a la IA\": la postura del director de IA en Meta que contradice a Zuckerberg",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/no-deberiamos-conformarnos-con-entregarle-sociedad-ia-postura-director-ia-meta-que-contradice-zuckerberg_7066377_0.html",
+      "fecha": "29-12-2026"
     }
   ]
 }
