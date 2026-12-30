@@ -1,190 +1,178 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "30-12-2026 03:06",
+  "actualizado": "30-12-2026 15:06",
   "destacadas": [
     {
-      "titulo": "La Agencia Tributaria detecta una nueva brecha: accedieron a domicilios fiscales y fechas de nacimiento de contribuyentes",
-      "resumen": "La Agencia Tributaria detectó el 26 de diciembre nuevos accesos no autorizados en su sede electrónica, en los que se mostraron nombre, apellidos, domicilio fiscal y fecha de nacimiento. Se usaron certificados electrónicos cualificados válidos, y la Agencia ha bloqueado los formularios afectados sin precisar cuántos contribuyentes están afectados. Se presenta como actualización del aviso del 17 de diciembre, que afectaba a nombres asociados a un NIF mediante una ayuda del modelo 289.",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/seguridad/agencia-tributaria-otra-brecha-domicilio-fiscal-fecha-nacimiento-certificados/",
-      "fecha": "29-12-2026 18:20"
-    },
-    {
-      "titulo": "Google reconstruye la interfaz de Chrome con Rust: pestañas, barra de direcciones y controles",
-      "resumen": "Google experimenta con Rust para rehacer componentes de la interfaz de Chrome como pestañas, barra de direcciones, buscador de pestañas y barra de marcadores, sobre todo por seguridad de memoria frente a C++. Windows Latest ha identificado dos prototipos en las revisiones de código de Chromium, uno presentado el 18 de diciembre por el ingeniero Alex Attar. Los cambios siguen en pruebas y Google también explora HTML, CSS y TypeScript.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/google-esta-reconstruyendo-chrome-desde-dentro-ha-elegido-rust-para-cambiarlo-por-completo_7078775_0.html",
-      "fecha": "29-12-2026 22:10"
-    },
-    {
-      "titulo": "Qué implican las revisiones de enlaces de iCloud para tu seguridad",
-      "resumen": "Apple ha anunciado que revisará los enlaces compartidos de iCloud, pero no define qué considera «contenido dañino» ni explica cómo audita los enlaces. Según su página de soporte, compartir algo con «cualquiera que tenga el enlace» deja de estar cifrado de extremo a extremo, incluso con Protección Avanzada de Datos activada. Apple podría mover, modificar o borrar contenido, bloquear cuentas e implicar a las fuerzas de seguridad.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
-      "fecha": "30-12-2026 00:00"
-    },
-    {
-      "titulo": "LG presenta sus portátiles Gram Pro 2027 antes del CES, con RTX 5060 en el modelo de 17 pulgadas",
-      "resumen": "LG ha adelantado varios Gram Pro que mostrará en el CES 2027. El buque insignia de 17 pulgadas lleva una RTX 5060, pantalla táctil WQXGA+ con VRR y 99 % DCI-P3, y pesa unos tres libras gracias a la aleación Aerominum. Hay también modelos de 16 pulgadas con OLED de hasta 500 nits y de 14 pulgadas de unos dos libras, con herramientas de IA en el dispositivo; aún no hay precios.",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
-      "fecha": "29-12-2026 17:21"
-    },
-    {
-      "titulo": "Greg Kroah-Hartman plantea eliminar parte de los drivers de «staging» de Linux",
-      "resumen": "El responsable de las versiones estables del kernel dijo en un mensaje del 28 de diciembre a Torvalds y Morton que «probablemente tendremos que replantearnos» drivers/staging/. Los cambios para Linux 7.5-rc1 afectan a 39 archivos, con 120 líneas añadidas y 185 eliminadas, en controladores como sm750fb, octeon, fbtft y greybus. Queda tan poco trabajo sencillo que plantea trasladar o retirar los drivers abandonados.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/greg-kroah-hartman-mano-derecha-linus-torvalds-se-plantea-eliminar-parte-los-drivers-linux-probablemente-tendremos-que-replantearnoslo_7078671_0.html",
-      "fecha": "29-12-2026 19:55"
-    },
-    {
-      "titulo": "Por qué las startups nucleares agrandan sus reactores modulares pequeños",
-      "resumen": "La física favorece a los reactores grandes y muchos diseños SMR han crecido: el Aurora de Oklo pasó de 1,5 MW en 2019 a 75 MW en 2025, el SMR-160 de Holtec se duplicó a 320 MW, el de NuScale subió a 77 MW y el Xe-100 de X-energy de 50 a 80 MW. Además, las centrales agrupan varios reactores, como los 640 MW de Holtec. La demanda de los centros de datos impulsa el cambio.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-      "fecha": "29-12-2026 17:17"
-    },
-    {
-      "titulo": "EEUU aprueba la posible venta a Arabia Saudí de satélites de alerta de misiles por hasta 12.000 millones de dólares",
-      "resumen": "El Departamento de Estado ha aprobado una posible venta que incluye satélites de alerta de misiles balísticos con sensores infrarrojos, un sistema de comunicaciones por satélite y estaciones de control. Su coste máximo estimado es de 12.000 millones de dólares y el Congreso tiene 30 días para aprobarla o rechazarla. Algunas voces de inteligencia temen que los lazos saudíes con China expongan tecnología sensible.",
+      "titulo": "Detenido en Barcelona un joven de 21 años por el ciberataque a la DGT, que habría automatizado con una IA",
+      "resumen": "La Guardia Civil detuvo ayer a un ciudadano chino residente en Barcelona, acusado de acceso ilícito a sistemas informáticos y revelación de secretos. Habría ejecutado el ataque desde su propio equipo con ayuda de una IA que le permitió automatizarlo y ampliar su alcance, y el Centro Criptológico Nacional colaboró en rastrearlo. La intrusión se detectó el 21 de diciembre, aunque fuentes de la investigación la sitúan el día 6, y las matriculaciones se han reactivado solo parcialmente.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/arabia-saudi-quiere-sus-propios-ojos-espacio-estados-unidos-esta-dispuesto-a-venderselos-12-000-millones-dolares",
-      "fecha": "29-12-2026 16:00"
+      "enlace": "https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia",
+      "fecha": "30-12-2026 10:00"
     },
     {
-      "titulo": "Wooting vuelve al teclado de tamaño completo con el 100HE, previsto para 2027",
-      "resumen": "El 100HE sucede al Wooting Two HE, lanzado hace casi seis años, y saldrá en el tercer trimestre de 2027 a un precio aún sin anunciar. Mantiene los interruptores analógicos de efecto Hall y la función Rapid Trigger, con chasis nuevo y teclas multimedia planas sobre el teclado numérico. Sigue en fase de validación de diseño, antes de un programa de acceso anticipado.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-      "fecha": "29-12-2026 17:04"
+      "titulo": "SpaceX pide a la FCC permiso para Lunarlink, una red de 605 satélites alrededor de la Luna",
+      "resumen": "La solicitud se registró el 28 de diciembre en la FCC y aún no tiene licencia ni fecha de despliegue. La constelación sumaría 288 satélites en órbita lunar, entre 300 y 1.800 km de altura, y 317 en el espacio cislunar para dar servicio a las tripulaciones de Starship. Ofrecería comunicaciones, posicionamiento, sincronización temporal e imágenes casi en tiempo real.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/redes/spacex-lunarlink-605-satelites-luna-internet-fcc/",
+      "fecha": "30-12-2026 08:57"
+    },
+    {
+      "titulo": "Samsung adelanta seis monitores Odyssey para el CES 2027, con un Neo G9 de 57 pulgadas",
+      "resumen": "El Odyssey Neo G9 ofrece 7.680 × 2.160 a 240 Hz o 3.840 × 1.080 a 360 Hz. Cinco modelos más son OLED: el G9 de 45 y 49 pulgadas, desarrollado con Razer, llega a 360 Hz con opción de 720 Hz. El G7 de 42 pulgadas es, según Samsung, el primer OLED gaming curvo 16:9 de ese tamaño.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/gaming/samsung-anuncia-su-nueva-generacion-monitores-gaming-odyssey_7079117_0.html",
+      "fecha": "30-12-2026 14:00"
+    },
+    {
+      "titulo": "Filtran que el Samsung Unpacked de los Galaxy S27 será el 17 de febrero",
+      "resumen": "Un filtrador sitúa el evento el 17 de febrero de 2027, sin confirmación oficial. La familia tendría cuatro modelos, con un nuevo S27 Pro junto al base, Plus y Ultra, y un módulo de cámara rectangular en lugar de la forma de píldora. Samsung presentó hace unos días el chip Exynos 2700 para algunos mercados.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/mobile/samsung-galaxy-s27-filtrada-fecha-presentacion/",
+      "fecha": "30-12-2026 15:03"
+    },
+    {
+      "titulo": "Freenet llega a la versión 1.0 tras 27 años, pero sin garantías de anonimato",
+      "resumen": "Reescrita desde cero en Rust (antes Java), la red P2P descentralizada alternativa a la web se lanzó el día de Navidad. Su directorio Atlas reúne más de 180 aplicaciones y sitios. Su fundador, Ian Clarke, explica que el anonimato se traslada a los protocolos de aplicación por su coste en latencia; el código Java original sigue en Hyphanet.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+      "fecha": "30-12-2026 11:41"
+    },
+    {
+      "titulo": "Lambda defiende los conmutadores ópticos copaquetizados (CPO) de Nvidia para centros de datos de IA",
+      "resumen": "Lambda empezó este año a desplegar los Quantum-X CPO de Nvidia. Un transceptor enchufable de 800 Gbps puede consumir 30 W, unos 4,3 kW en un conmutador de 115,2 Tbps, y Nvidia asegura que CPO es hasta 3,5 veces más eficiente. Ahorra energía y simplifica el despliegue, aunque un fallo del motor óptico puede dejar fuera decenas de puertos y su fiabilidad a largo plazo no está probada.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+      "fecha": "30-12-2026 14:11"
+    },
+    {
+      "titulo": "Los dispositivos inteligentes fallaron a sus clientes en 2026: de neveras sin energía a comederos sin comida",
+      "resumen": "Una actualización defectuosa dejó sin corriente algunas neveras Samsung Bespoke AI en Corea en septiembre, con medicinas y comida en riesgo. En agosto, una caída de la nube de Petlibro hizo que sus comederos no dispensaran comida a la hora programada pese a prometer que funcionarían sin conexión. El análisis sostiene que estos productos deberían cumplir su función básica aunque falle el servicio.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "fecha": "30-12-2026 14:00"
+    },
+    {
+      "titulo": "La NASA completa su tercera caminata espacial y arregla el sistema de refrigeración de la EEI",
+      "resumen": "La bomba de amoniaco de uno de los circuitos había dejado de girar y obligó a apagar equipos. Anil Menon y Joshua Kutryk salieron el 24 y el 27 de diciembre, con salidas de 6 h 20 min y 6 h 9 min. El 29 conectaron las cuatro tuberías de amoniaco y la estación vuelve a funcionar con dos circuitos.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/espacio/nasa-ha-tenido-que-salir-al-espacio-tres-veces-plena-navidad-para-arreglar-refrigeracion-eei-suerte-todo-se-ha-solucionado-completo",
+      "fecha": "30-12-2026 14:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "Cuánto debería durar realmente un móvil Samsung Galaxy nuevo",
+      "titulo": "¿Tendrán algún día los Mac Face ID? Y por qué aún no lo tienen",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
-      "fecha": "29-12-2026"
+      "enlace": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "SpaceX hizo ganar mucho dinero a los inversores de Future Ventures, y ahora quieren más",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-      "fecha": "29-12-2026"
-    },
-    {
-      "titulo": "Samsung añade funciones de audífono a algunos Galaxy Buds en EEUU",
+      "titulo": "Si el Congreso quiere plantar cara a la tecnología en 2027, tiene mucha tarea que copiar",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
-      "fecha": "29-12-2026"
+      "enlace": "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "La verdadera razón por la que Apple CarPlay se corta en algunas zonas",
+      "titulo": "Mercados de predicción en 2026: «No ofrecemos apuestas». Los jueces: «Sí lo hacéis»",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "fecha": "30-12-2026"
+    },
+    {
+      "titulo": "Un juez dice que el acceso de pago a las publicaciones de Truth Social de Trump podría ser inconstitucional",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
-      "fecha": "29-12-2026"
+      "enlace": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Las 18 mejores startups de logística e industria del Disrupt Startup Battlefield",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "fecha": "29-12-2026"
+      "titulo": "Kugelblitz, una alternativa gratuita a Google Earth para Mac",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Las 31 mejores startups de empresa, RR. HH. y selección del Disrupt Startup Battlefield",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-      "fecha": "29-12-2026"
+      "titulo": "Muchos en la cola, pocos elegidos en la pugna por tiempo en supercomputadores públicos",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Los arqueólogos llevan décadas intrigados por unas líneas en un mapa de Granada de 1924. Ahora creen que señala un palacio nazarí",
+      "titulo": "España ya compite con China y Alemania: es el cuarto mayor exportador de aerogeneradores del mundo",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/arqueologos-llevan-decadas-intrigados-unas-lineas-mapa-granada-1924-ahora-creen-que-senala-palacio-nazari",
-      "fecha": "29-12-2026"
+      "enlace": "https://www.xataka.com/energia/espana-compite-china-alemania-cuarto-mayor-exportador-aerogeneradores-mundo",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "El Samsung Galaxy Z Fold 9 traería de regreso la función que más reclaman los usuarios",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/mobile/el-samsung-galaxy-z-fold-9-podria-recuperar-el-soporte-para-el-s-pen/",
-      "fecha": "29-12-2026"
-    },
-    {
-      "titulo": "Movistar explica por qué tu tarifa anti Digi no aparece en el contrato: “Recibirás un SMS”",
+      "titulo": "¿Tienes menos de 28 años? Viaja sin comisiones y disfruta de ventajas con una cuenta gratuita para jóvenes",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-tarifa-anti-digi-no-aparece-contrato-sms/",
-      "fecha": "29-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/fintech/ing-cuenta-gratis-jovenes-menos-28-anos/",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Google Maps y Waze tienen un nuevo rival en Android Auto: estrena mapas 3D sin conexión y es gratis",
+      "titulo": "Hackeo a Hacienda: todo lo que se sabe sobre tus datos y a qué se debe la segunda brecha en diciembre",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/google-maps-waze-tienen-un-nuevo-rival-android-auto-estrena-mapas-3d-sin-conexion-es-gratis_7078663_0.html",
-      "fecha": "29-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/hackeo-hacienda-todo-que-se-sabe-sobre-tus-datos-que-se-debe-segunda-brecha-diciembre_7078968_0.html",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Pakistán está instalando tantos paneles solares en sus tejados que ha conseguido hundir la demanda eléctrica de la red por debajo de los niveles de 2021",
+      "titulo": "Unos científicos querían entender el ronroneo de los gatos, así que lo han convertido en matemáticas",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/pakistan-esta-instalando-paneles-solares-sus-tejados-que-ha-conseguido-hundir-demanda-electrica-red-debajo-niveles-2021",
-      "fecha": "29-12-2026"
+      "enlace": "https://www.xataka.com/magnet/unos-cientificos-querian-entender-ronroneo-gatos-asi-que-han-convertido-matematicas",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Android Auto se convierte en una tele con esta app gratuita para ver canales en directo que acaba de actualizarse",
+      "titulo": "El ajuste de WhatsApp que debes cambiar antes de enviar las fotos de Nochevieja",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/android-auto-tele-app-gratuita-canales-directo-aa-video-on-demand-iptv/",
-      "fecha": "29-12-2026"
+      "enlace": "https://www.adslzone.net/noticias/whatsapp/ajuste-cambiar-whatsapp-fotos-nochevieja/",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Windows 3.1 vuelve a ser noticia 34 años después: su código fuente acaba de aparecer escondido en un viejo CD",
+      "titulo": "Los coches conectados se han convertido en un nuevo objetivo de ciberataques: los expertos en software alertan de que serán una amenaza clave en menos de tres años",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tendencias/windows-3-1-vuelve-ser-noticia-34-anos-despues-su-codigo-fuente-acaba-aparecer-escondido-un-viejo-cd_7078776_0.html",
-      "fecha": "29-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/coches-conectados-convertido-nuevo-objetivo-ciberataques-expertos-software-alertan-amenaza-clave-menos-tres-anos_7078661_0.html",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Cicerón, sobre envejecer: \"Prefiero ser viejo menos tiempo que serlo antes de tiempo\"",
+      "titulo": "España va a despedir 2026 bajo una masa de aire polar con un desplome térmico que traerá heladas y bajas cotas de nieve",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/ciceron-envejecer-prefiero-ser-viejo-tiempo-que-serlo-antes-tiempo",
-      "fecha": "29-12-2026"
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/espana-va-a-despedir-2026-masa-aire-polar-desplome-termico-que-traera-heladas-bajas-cotas-nieve",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Dos músicos, un concierto imposible y un viaje a 2008: mañana llega a Movistar Plus la comedia más loca del año",
+      "titulo": "La DGT vuelve al papel y al boli tras el ciberataque",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/streaming-tv/nirvanna-band-show-movie-movistar-plus-viaje-2008-comedia/",
-      "fecha": "29-12-2026"
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/dgt-ciberataque-recuperacion-tramites-matriculacion-tres-fases/",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Un experto en tecnología recupera un viejo portátil de 11 años para guardar todos sus correos: \"Ahora puedo buscar años de mensajes sin depender de Gmail\"",
+      "titulo": "Linux conquista los Mac de Apple y abre una nueva etapa para los usuarios de Apple Silicon ampliando su compatibilidad hasta los chips M6",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/un-experto-tecnologia-recupera-un-viejo-portatil-11-anos-para-guardar-todos-sus-correos-ahora-puedo-buscar-anos-mensajes-sin-depender-gmail_7078662_0.html",
-      "fecha": "29-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/dispositivos/linux-conquista-mac-apple-abre-nueva-etapa-usuarios-apple-silicon-soporte-hasta-chip-m6_7078290_0.html",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Madrid ya sueña con una M-55 y ha dado el primer paso para construirse la Autopista Madrileña del Suroeste",
+      "titulo": "Si fumas en horario laboral, la justicia es clara: tu empresa puede obligarte a devolver el tiempo perdido durante la jornada",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/movilidad/madrid-suena-m-55-ha-dado-primer-paso-para-construirse-autopista-madrilena-suroeste",
-      "fecha": "29-12-2026"
+      "enlace": "https://www.xataka.com/magnet/pregunta-trabajadores-que-fuman-horario-laboral-deben-devolver-ese-tiempo-ley-clara-tienes-que-recuperarlo",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Controlar el WiFi de Starlink desde el PC es más fácil que nunca gracias a esta app gratuita que acaba de actualizarse",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/redes/dishylink-14-controlar-wifi-starlink-pc-app-gratuita/",
-      "fecha": "29-12-2026"
-    },
-    {
-      "titulo": "Apple tiene un nuevo rival en sus propios procesadores: Linux ya rinde casi como macOS en el M6 Linux",
+      "titulo": "Ya a la venta Computer Hoy número 737: desconecta, cuenta hasta diez y vuelve a hacerte preguntas",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/apple-tiene-un-nuevo-rival-sus-propios-procesadores-linux-ya-rinde-casi-como-macos-m6-linux_7078664_0.html",
-      "fecha": "29-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/ya-venta-computer-hoy-numero-737-desconecta-cuenta-hasta-diez-vuelve-hacerte-preguntas_7076158_0.html",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "España está cruzando la Antártida con un vehículo impulsado por cometas gigantes que no necesita quemar ni una gota de combustible",
+      "titulo": "Los veterinarios lo tienen claro: \"Si tu gato corre de una punta a otra de la casa, indica que el entorno lo consideran como una zona segura\"",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/espana-esta-cruzando-antartida-vehiculo-impulsado-cometas-gigantes-que-no-necesita-quemar-gota-combustible",
-      "fecha": "29-12-2026"
+      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/veterinarios-tienen-claro-tu-gato-corre-punta-a-otra-casa-indica-que-entorno-consideran-como-zona-segura",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "LG presentará el portátil más ligero del mundo con Nvidia RTX",
+      "titulo": "Los programas que vienen instalados en Windows y que puedes desinstalar sin miedo",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/dispositivos/lg-presentara-portatil-mas-ligero-mundo-con-nvidia-rtx_7078814_0.html",
-      "fecha": "29-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/software/los-programas-que-vienen-instalados-windows-que-puedes-desinstalar-sin-miedo_7071921_0.html",
+      "fecha": "30-12-2026"
     }
   ]
 }
