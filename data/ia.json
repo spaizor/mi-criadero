@@ -1,116 +1,80 @@
 {
   "seccion": "ia",
-  "actualizado": "29-12-2026 16:09",
+  "actualizado": "30-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "OpenAI presenta GPT-Ada, una IA que diseña chips, crea videojuegos y controla robots, solo para socios del programa Voyager",
-      "resumen": "OpenAI presentó el 21 de diciembre GPT-Ada, un modelo que según sus propias pruebas diseñó desde cero un núcleo RISC-V de 64 bits con un rendimiento estimado cinco veces superior al de referencia y superó 50 tareas de robótica. El acceso queda reservado a los socios del programa OpenAI Voyager, no a suscriptores de ChatGPT, porque su Marco de preparación lo sitúa en nivel crítico de ciberseguridad y alto en riesgos biológicos y de automejora.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/openai-tiene-una-nueva-ia-que-puede-disenar-chips-crear-videojuegos-controlar-robots-pero-no-estara-disponible-para-todos_7078529_0.html",
-      "fecha": "29-12-2026 11:30"
+      "titulo": "Alexandr Wang, jefe de IA de Meta, dijo en privado que la IA superará a las personas montando empresas",
+      "resumen": "El New York Times obtuvo la grabación de una charla de Wang, de 29 años, con fundadores de startups organizada por Greenoaks. Dijo que la IA será mejor que las personas creando negocios, que gigantes como Meta podrían vaciar la economía y que los gobiernos redistribuirían la riqueza, con un mundo «como Noruega». Pidió disculpas en X por llamar «estúpidos» a los humanos, aunque dice que las citas están sacadas de contexto.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "fecha": "30-12-2026 01:02"
     },
     {
-      "titulo": "OpenAI lanza GPT-6.2 Cyber, una IA que encuentra fallos de seguridad y los repara sin el código fuente",
-      "resumen": "El modelo, presentado el 21 de diciembre, localiza vulnerabilidades en binarios y firmware, parchea y comprueba si la reparación resiste un nuevo ataque. En ExploitBench Plus completó el ataque en el 82,7 % de los intentos frente al 63,5 % y el 36,5 % de dos modelos rivales, según las pruebas de OpenAI. Solo estará disponible para clientes seleccionados.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/openai-presenta-una-ia-capaz-encontrar-fallos-seguridad-repararlos-incluso-sin-tener-codigo-fuente_7078534_0.html",
-      "fecha": "29-12-2026 14:00"
-    },
-    {
-      "titulo": "Anthropic pide disculpas por recopilar en secreto datos de dispositivos de usuarios de Claude y los borrará",
-      "resumen": "Entre el 15 y el 27 de diciembre, una prueba antifraude oculta llamada «Umber Finch» recogió identificadores de dispositivo, hardware, red y configuración regional en menos del 10 % de las cuentas Free, Pro, Max y Ultra de Claude Desktop, sin tocar chats ni documentos. Tras las críticas, Anthropic desactivó la prueba, también en iOS y Android, y elimina los datos; las versiones 20.3155.2 o posteriores quitan el código inactivo.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "fecha": "29-12-2026 15:02"
-    },
-    {
-      "titulo": "PlayStation lleva meses entrenando IA con los datos personales de sus usuarios",
-      "resumen": "Sony avisó el 26 de diciembre de que su política de privacidad, en vigor desde el 29 de septiembre de 2026, permite usar datos personales para desarrollar y entrenar modelos de IA y aprendizaje automático. Las instantáneas archivadas muestran que esos apartados se añadieron en silencio en septiembre y Sony no ofrece una vía clara para excluirse del entrenamiento.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "fecha": "29-12-2026 14:57"
-    },
-    {
-      "titulo": "Codex Cloud de OpenAI permite probar apps de iPhone y iPad en el navegador sin Mac",
-      "resumen": "Desde el 29 de diciembre, los suscriptores de ChatGPT Plus, Pro y Business con acceso a Codex Cloud pueden ver una vista previa interactiva de prototipos de apps de iPhone y iPad. No se pueden publicar ni instalar en el móvil: para ello sigue haciendo falta un Mac con Xcode y la cuenta de desarrollador de Apple de 99 dólares al año.",
+      "titulo": "Google confirma el robo de código de dos modelos de Gemini 4",
+      "resumen": "Alphabet notificó a la SEC que un atacante entró el 24 y 25 de diciembre en un entorno de pruebas en la nube, aprovechando una credencial de empleado, y se llevó código de Gemini 4 Hydrogen y Gemini 4 Carbon. Google dice que no hay indicios de manipulación ni de acceso a datos de clientes o de entrenamiento, pero no aclara cuánto código se sustrajo. Dos días antes Mistral había comunicado otro incidente en sus entornos de pruebas.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
-      "fecha": "29-12-2026 13:46"
+      "enlace": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+      "fecha": "29-12-2026 17:13"
     },
     {
-      "titulo": "OpenAI prioriza ingresos y eficiencia sobre el crecimiento de usuarios ante su salida a bolsa",
-      "resumen": "Según el Financial Times, OpenAI prevé salir a bolsa en la primera mitad de 2027 y presentó su solicitud confidencial en junio. Greg Brockman dijo a los empleados que el ingreso total será la métrica clave, por encima de los usuarios. Su valoración propuesta es de 1,25 billones de dólares, frente a los 2,1 billones que se atribuyen ahora a Anthropic.",
+      "titulo": "Una posible prueba asistida por IA de parte del programa de Langlands sacude a los matemáticos",
+      "resumen": "Un autor anónimo ha publicado un repositorio con 18 millones de líneas de código y casi 100 GB de datos que pretende demostrar parte del programa de Langlands en muchos más casos que nunca. El matemático del MIT Andrew Sutherland la verifica con IA y por ahora no ha hallado errores. En redes se sospecha de Levent Alpöge, de Anthropic, por el estilo y un comentario en el código Lean.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
-      "fecha": "29-12-2026 12:00"
+      "enlace": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "fecha": "29-12-2026 20:06"
     },
     {
-      "titulo": "El jefe de HPE niega que haya burbuja de IA, pero avisa de que el dinero puede no ser ilimitado",
-      "resumen": "Antonio Neri prevé «demanda fuerte hasta 2030» y cita los 90 grandes clouds de IA que Europa quiere construir; HPE facturó 46.700 millones de dólares en el ejercicio a octubre (+36 %). Admite que la financiación preocupa y el artículo recoge señales de alerta: Nscale frena su campus de West Virginia y Airbus sospecha que hay burbuja.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
-      "fecha": "29-12-2026 15:47"
+      "titulo": "La IA empieza a destapar estudios científicos con datos fabricados, incluido un laboratorio Nobel",
+      "resumen": "Blacklight Science examinó más de un millón de publicaciones y señaló posibles irregularidades en 500. En un gráfico de Nature del laboratorio de David Baker, 441 de 450 mediciones se podían reproducir con un generador aleatorio de NumPy. Baker asume la responsabilidad y ha puesto agentes de IA a revisar más de 200 de sus trabajos, lo que elevó a cuatro los cuestionados.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/ia-empieza-destapar-todos-los-estudios-cientificos-creados-con-ia-hasta-un-premio-nobel-quimica-esta-implicado_7078670_0.html",
+      "fecha": "29-12-2026 17:41"
+    },
+    {
+      "titulo": "Un ingeniero de Anthropic defiende que Claude pueda matar en algunas circunstancias y borra el mensaje",
+      "resumen": "Michael Graczyk publicó el 26 de diciembre en X que, bajo control democrático, podría permitirse a Claude usar fuerza letal, como se permite a policías y militares. Todo surgió al debatir la actualización de la Constitución de Claude, cuyas normas prohíben ayudar a matar o privar de poder a gran parte de la humanidad. El responsable interino de comunicación de Anthropic, Edwin Arbus, dijo que no le parece bien y que se alegra de que lo borrara.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/un-trabajador-anthropic-desata-polemica-hablar-sobre-inteligencia-artificial-claude-deberia-poder-matar-algunas-circunstancias_7078674_0.html",
+      "fecha": "29-12-2026 21:38"
+    },
+    {
+      "titulo": "La IA será más barata de usar y más cara de construir en 2027",
+      "resumen": "Desde el verano el consumo de tokens ha subido un 89 % pero el gasto total se mantiene plano, señal de que la paradoja de Jevons pierde fuelle. Mientras tanto la infraestructura se encarece por los precios de las GPU, la escasez y los tipos de interés, lo que amenaza a las «neoclouds». Analistas de JPMorgan dicen que cuantificar el retorno sigue siendo difícil, y solo el 21 % de los decisores ve crecer sus ingresos.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "fecha": "29-12-2026 16:45"
+    },
+    {
+      "titulo": "Gemini permitirá chatear sin internet usando Gemma 4 en el móvil",
+      "resumen": "Android Authority halló en el código de la app de Google una opción offline en el selector de modelos de Gemini, que derivará las consultas a Gemma 4 descargado en el teléfono. La versión pesa unos 2,6 GB (E2B) o 3,6 GB (E4B) y la conversación se sincroniza al cambiar de modelo. Google no ha confirmado la fecha ni qué variante usará.",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
+      "fecha": "29-12-2026 20:58"
     }
   ],
   "titulares": [
     {
-      "titulo": "Los agentes de programación con IA rinden mejor y más barato si se les quita al «jefe», según pruebas de Microsoft",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "titulo": "El CEO de XPeng dice que sus robots humanoides podrían ser más rentables que sus coches",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "fecha": "29-12-2026"
     },
     {
-      "titulo": "La IA de salud de Amazon señala posibles fallos de seguridad en su propio código",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+      "titulo": "Haiku OS, el sistema libre de IA, recibe mucha actividad relacionada con IA",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
       "fecha": "29-12-2026"
     },
     {
-      "titulo": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
+      "titulo": "Las mayores apuestas de Nvidia en startups desde 2023, de laboratorios de IA a robots",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "fecha": "29-12-2026"
     },
     {
-      "titulo": "Crean un smartwatch que permite acceder a Grok Bot desde la muñeca y que no depende del smartphone",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/dispositivos/crean-un-smartwatch-que-permite-acceder-grok-bot-desde-muneca-que-no-depende-smartphone_7078589_0.html",
-      "fecha": "29-12-2026"
-    },
-    {
-      "titulo": "La nueva letra pequeña de PlayStation permite entrenar IA con tus datos. Y no incluye un botón para decir que no",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
-      "fecha": "29-12-2026"
-    },
-    {
-      "titulo": "PlayStation utilizará tus datos de juego para entrenar inteligencia artificial y así es como te afecta",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/gaming/playstation-utilizara-tus-datos-juego-para-entrenar-inteligencia-artificial-asi-es-como-te-afecta_7078588_0.html",
-      "fecha": "29-12-2026"
-    },
-    {
-      "titulo": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
-      "fecha": "29-12-2026"
-    },
-    {
-      "titulo": "Satya Nadella, CEO de Microsoft: \"No podemos delegar la responsabilidad de lo que la IA hace en nuestro nombre. No podemos gobernar basándonos en profecías o en el pánico\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/satya-nadella-ceo-microsoft-no-podemos-delegar-responsabilidad-que-ia-hace-nuestro-nombre-no-podemos-gobernar-basandonos-profecias-panico_7078621_0.html",
-      "fecha": "29-12-2026"
-    },
-    {
-      "titulo": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
-      "fecha": "29-12-2026"
-    },
-    {
-      "titulo": "\"No deberíamos conformarnos con entregarle la sociedad a la IA\": la postura del director de IA en Meta que contradice a Zuckerberg",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/no-deberiamos-conformarnos-con-entregarle-sociedad-ia-postura-director-ia-meta-que-contradice-zuckerberg_7066377_0.html",
+      "titulo": "Navidad accidentada en Google: roban código de Gemini 4 en un hackeo",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
       "fecha": "29-12-2026"
     }
   ]
