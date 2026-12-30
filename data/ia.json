@@ -1,81 +1,92 @@
 {
   "seccion": "ia",
-  "actualizado": "30-12-2026 04:09",
+  "actualizado": "30-12-2026 16:09",
   "destacadas": [
     {
-      "titulo": "Alexandr Wang, jefe de IA de Meta, dijo en privado que la IA superará a las personas montando empresas",
-      "resumen": "El New York Times obtuvo la grabación de una charla de Wang, de 29 años, con fundadores de startups organizada por Greenoaks. Dijo que la IA será mejor que las personas creando negocios, que gigantes como Meta podrían vaciar la economía y que los gobiernos redistribuirían la riqueza, con un mundo «como Noruega». Pidió disculpas en X por llamar «estúpidos» a los humanos, aunque dice que las citas están sacadas de contexto.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "fecha": "30-12-2026 01:02"
+      "titulo": "El FBI investiga el robo de código de los modelos Gemini 4 de Google",
+      "resumen": "Según el Financial Times, el FBI investiga el ciberataque que permitió robar código de Gemini 4 Hydrogen y Gemini 4 Carbon, lanzados en noviembre. Google dice que el intruso entró el 24 y 25 de diciembre en un entorno de pruebas en la nube usando credenciales de empleados, y que no hay señales de manipulación de modelos ni de acceso a datos de usuarios. No ha aclarado qué se llevaron exactamente, y en X y Reddit crece la sospecha de que pudieran ser los pesos del modelo.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "fecha": "30-12-2026 15:28"
     },
     {
-      "titulo": "Google confirma el robo de código de dos modelos de Gemini 4",
-      "resumen": "Alphabet notificó a la SEC que un atacante entró el 24 y 25 de diciembre en un entorno de pruebas en la nube, aprovechando una credencial de empleado, y se llevó código de Gemini 4 Hydrogen y Gemini 4 Carbon. Google dice que no hay indicios de manipulación ni de acceso a datos de clientes o de entrenamiento, pero no aclara cuánto código se sustrajo. Dos días antes Mistral había comunicado otro incidente en sus entornos de pruebas.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
-      "fecha": "29-12-2026 17:13"
-    },
-    {
-      "titulo": "Una posible prueba asistida por IA de parte del programa de Langlands sacude a los matemáticos",
-      "resumen": "Un autor anónimo ha publicado un repositorio con 18 millones de líneas de código y casi 100 GB de datos que pretende demostrar parte del programa de Langlands en muchos más casos que nunca. El matemático del MIT Andrew Sutherland la verifica con IA y por ahora no ha hallado errores. En redes se sospecha de Levent Alpöge, de Anthropic, por el estilo y un comentario en el código Lean.",
+      "titulo": "ByteDance lanza SeedWorld, un «modelo de mundo programable» para crear mundos 4D interactivos",
+      "resumen": "SeedWorld genera escenas 3D con física y sonido a partir de texto, imagen, vídeo, boceto o forma 3D, y el usuario controla dónde y cuándo aparecen objetos, cámaras y eventos. ByteDance asegura que entrenar robots en este simulador mejoró su tasa de éxito en pruebas reales. La versión 1.0 Preview es solo para socios corporativos por invitación, con lista de espera abierta.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-      "fecha": "29-12-2026 20:06"
+      "enlace": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "fecha": "30-12-2026 15:46"
     },
     {
-      "titulo": "La IA empieza a destapar estudios científicos con datos fabricados, incluido un laboratorio Nobel",
-      "resumen": "Blacklight Science examinó más de un millón de publicaciones y señaló posibles irregularidades en 500. En un gráfico de Nature del laboratorio de David Baker, 441 de 450 mediciones se podían reproducir con un generador aleatorio de NumPy. Baker asume la responsabilidad y ha puesto agentes de IA a revisar más de 200 de sus trabajos, lo que elevó a cuatro los cuestionados.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/ia-empieza-destapar-todos-los-estudios-cientificos-creados-con-ia-hasta-un-premio-nobel-quimica-esta-implicado_7078670_0.html",
-      "fecha": "29-12-2026 17:41"
+      "titulo": "Nvidia financió una explosión de empresas de IA y ahora podría dejarlas colgadas",
+      "resumen": "Las «neoclouds» (CoreWeave, Crusoe, Lambda, Nebius, IREN y otras) compran chips de Nvidia para alquilar potencia, y Nvidia es a la vez su inversor, proveedor y cliente. Con el escándalo de Megaspeed y el posible desvío de chips a China, Nvidia dice que alquilará chips directamente en lugar de venderlos, lo que la convertiría en competidora. Su modelo de negocio, con deuda respaldada por GPU, afronta un 2027 turbulento.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "fecha": "30-12-2026 14:00"
     },
     {
-      "titulo": "Un ingeniero de Anthropic defiende que Claude pueda matar en algunas circunstancias y borra el mensaje",
-      "resumen": "Michael Graczyk publicó el 26 de diciembre en X que, bajo control democrático, podría permitirse a Claude usar fuerza letal, como se permite a policías y militares. Todo surgió al debatir la actualización de la Constitución de Claude, cuyas normas prohíben ayudar a matar o privar de poder a gran parte de la humanidad. El responsable interino de comunicación de Anthropic, Edwin Arbus, dijo que no le parece bien y que se alegra de que lo borrara.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/un-trabajador-anthropic-desata-polemica-hablar-sobre-inteligencia-artificial-claude-deberia-poder-matar-algunas-circunstancias_7078674_0.html",
-      "fecha": "29-12-2026 21:38"
+      "titulo": "Anthropic limita la retención cero de datos para empresas que usan Claude Opus 5.6",
+      "resumen": "Anthropic extiende a Claude Opus 5.6 su política de retener 30 días los datos, que hasta ahora solo aplicaba a Fable y Mythos; Opus 5.5 sigue exento. Afecta a clientes con acuerdos ZDR vía API, Claude Code, Bedrock, Google Cloud o Microsoft Foundry, pero no a los consumidores. La empresa lo justifica para detectar ataques como el jailbreaking Best-of-N o campañas de espionaje, y asegura que no usa los datos para entrenar.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "fecha": "30-12-2026 12:21"
     },
     {
-      "titulo": "La IA será más barata de usar y más cara de construir en 2027",
-      "resumen": "Desde el verano el consumo de tokens ha subido un 89 % pero el gasto total se mantiene plano, señal de que la paradoja de Jevons pierde fuelle. Mientras tanto la infraestructura se encarece por los precios de las GPU, la escasez y los tipos de interés, lo que amenaza a las «neoclouds». Analistas de JPMorgan dicen que cuantificar el retorno sigue siendo difícil, y solo el 21 % de los decisores ve crecer sus ingresos.",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "fecha": "29-12-2026 16:45"
+      "titulo": "Los agentes de IA destruyen la privacidad en línea de formas totalmente nuevas",
+      "resumen": "Según Wired, al conectar correo, mensajes y archivos a agentes y chatbots, estos acumulan más datos y acceso que ningún gigante tecnológico anterior. Las funciones de «memoria», que ahora se actualizan solas en un proceso llamado «dreaming», perfilan al usuario y también a terceros que escriben sin saber que una IA los lee. Expertos de EPIC advierten de que esas personas no consintieron que sus comunicaciones alimenten un sistema de IA.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "fecha": "30-12-2026 12:00"
     },
     {
-      "titulo": "Gemini permitirá chatear sin internet usando Gemma 4 en el móvil",
-      "resumen": "Android Authority halló en el código de la app de Google una opción offline en el selector de modelos de Gemini, que derivará las consultas a Gemma 4 descargado en el teléfono. La versión pesa unos 2,6 GB (E2B) o 3,6 GB (E4B) y la conversación se sincroniza al cambiar de modelo. Google no ha confirmado la fecha ni qué variante usará.",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
-      "fecha": "29-12-2026 20:58"
+      "titulo": "MariaDB acepta contribuciones asistidas por IA, pero exige responsables humanos",
+      "resumen": "La Fundación MariaDB ha aprobado una política de gobernanza con principios como responder por el propio código y comprobar su procedencia. Su CEO, Anna Widenius, afirma que nunca habían recibido tantas contribuciones externas como este año, en parte por la IA. Una encuesta de la Linux Foundation en octubre apunta que la IA ahorra horas pero también aumenta el código de mala calidad para los mantenedores.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+      "fecha": "30-12-2026 12:59"
     }
   ],
   "titulares": [
     {
-      "titulo": "El CEO de XPeng dice que sus robots humanoides podrían ser más rentables que sus coches",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "fecha": "29-12-2026"
+      "titulo": "Alibaba asegura que Qwen-Image-3.5 conserva los detalles de una imagen tras cientos de ediciones",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Haiku OS, el sistema libre de IA, recibe mucha actividad relacionada con IA",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
-      "fecha": "29-12-2026"
+      "titulo": "Google retira otra función de IA del Pixel que había promocionado en el lanzamiento",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Las mayores apuestas de Nvidia en startups desde 2023, de laboratorios de IA a robots",
-      "fuente": "TechCrunch",
-      "enlace": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "fecha": "29-12-2026"
+      "titulo": "El año en que la IA lo hackeó todo",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "fecha": "30-12-2026"
     },
     {
-      "titulo": "Navidad accidentada en Google: roban código de Gemini 4 en un hackeo",
-      "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
-      "fecha": "29-12-2026"
+      "titulo": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
+      "fecha": "30-12-2026"
+    },
+    {
+      "titulo": "Roban dos IAs a Google: así afecta a tus chats con Gemini y esto es lo que debes hacer",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/roban-dos-ias-google-asi-afecta-tus-chats-con-gemini-esto-es-que-debes-hacer_7078990_0.html",
+      "fecha": "30-12-2026"
+    },
+    {
+      "titulo": "SpaceX ya tiene un plan para llevar internet a la Luna: se llama Lunarlink y ha pedido permiso para desplegar 605 satélites",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/espacio/spacex-tiene-plan-para-llevar-internet-a-luna-se-llama-lunarlink-ha-pedido-permiso-para-desplegar-605-satelites",
+      "fecha": "30-12-2026"
+    },
+    {
+      "titulo": "Alexandr Wang, jefe de IA de Meta: \"Obviamente, la IA será mejor que nosotros a la hora de ganar dinero. Los humanos somos muy estúpidos\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/alexandr-wang-jefe-ia-meta-obviamente-ia-sera-mejor-que-nosotros-hora-ganar-dinero-los-humanos-somos-muy-estupidos_7078988_0.html",
+      "fecha": "30-12-2026"
     }
   ]
 }
