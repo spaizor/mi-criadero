@@ -1,91 +1,60 @@
 {
   "seccion": "ia",
-  "actualizado": "30-12-2026 16:09",
+  "actualizado": "31-12-2026 04:09",
   "destacadas": [
     {
-      "titulo": "El FBI investiga el robo de código de los modelos Gemini 4 de Google",
-      "resumen": "Según el Financial Times, el FBI investiga el ciberataque que permitió robar código de Gemini 4 Hydrogen y Gemini 4 Carbon, lanzados en noviembre. Google dice que el intruso entró el 24 y 25 de diciembre en un entorno de pruebas en la nube usando credenciales de empleados, y que no hay señales de manipulación de modelos ni de acceso a datos de usuarios. No ha aclarado qué se llevaron exactamente, y en X y Reddit crece la sospecha de que pudieran ser los pesos del modelo.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "fecha": "30-12-2026 15:28"
-    },
-    {
-      "titulo": "ByteDance lanza SeedWorld, un «modelo de mundo programable» para crear mundos 4D interactivos",
-      "resumen": "SeedWorld genera escenas 3D con física y sonido a partir de texto, imagen, vídeo, boceto o forma 3D, y el usuario controla dónde y cuándo aparecen objetos, cámaras y eventos. ByteDance asegura que entrenar robots en este simulador mejoró su tasa de éxito en pruebas reales. La versión 1.0 Preview es solo para socios corporativos por invitación, con lista de espera abierta.",
+      "titulo": "SpaceXSI habría entrenado Grok con respuestas de Claude, según el New York Times",
+      "resumen": "Según el NYT, que habló con más de una docena de empleados y revisó memorandos internos, equipos de SpaceX pasaron más de un año comparando Grok con los modelos de Anthropic y a veces usaron las respuestas de Claude como datos de entrenamiento, algo que prohíben los términos de Anthropic. Tras las quejas, SpaceX cortó el acceso y cerró proyectos con cientos de personas; Anthropic podrá auditar su uso. La disputa no se hizo pública, quizá porque Anthropic prevé pagar a SpaceX 3.000 millones de dólares al mes por capacidad de cómputo.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-      "fecha": "30-12-2026 15:46"
+      "enlace": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "fecha": "30-12-2026 18:35"
     },
     {
-      "titulo": "Nvidia financió una explosión de empresas de IA y ahora podría dejarlas colgadas",
-      "resumen": "Las «neoclouds» (CoreWeave, Crusoe, Lambda, Nebius, IREN y otras) compran chips de Nvidia para alquilar potencia, y Nvidia es a la vez su inversor, proveedor y cliente. Con el escándalo de Megaspeed y el posible desvío de chips a China, Nvidia dice que alquilará chips directamente en lugar de venderlos, lo que la convertiría en competidora. Su modelo de negocio, con deuda respaldada por GPU, afronta un 2027 turbulento.",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "fecha": "30-12-2026 14:00"
+      "titulo": "Claude Opus 5.6 supera a Gemini en una prueba de contabilidad con un 92,1%",
+      "resumen": "El modelo de Anthropic, lanzado el 21 de diciembre, resolvió 93 de las 101 tareas del examen de DualEntry y lidera la clasificación entre 39 modelos, un punto por encima de Gemini 4 Neon y Gemini 4 Argon (91,1%). Mejora 9,9 puntos a Opus 5.5, aunque cada tarea cuesta ahora 0,651 dólares frente a 0,452. No falló ninguna tarea en clasificación de transacciones, conciliación bancaria y conocimientos contables.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/claude-supera-gemini-una-prueba-contabilidad-deja-atras-sus-rivales-tareas-financieras_7079050_0.html",
+      "fecha": "30-12-2026 20:30"
     },
     {
-      "titulo": "Anthropic limita la retención cero de datos para empresas que usan Claude Opus 5.6",
-      "resumen": "Anthropic extiende a Claude Opus 5.6 su política de retener 30 días los datos, que hasta ahora solo aplicaba a Fable y Mythos; Opus 5.5 sigue exento. Afecta a clientes con acuerdos ZDR vía API, Claude Code, Bedrock, Google Cloud o Microsoft Foundry, pero no a los consumidores. La empresa lo justifica para detectar ataques como el jailbreaking Best-of-N o campañas de espionaje, y asegura que no usa los datos para entrenar.",
+      "titulo": "España compite por una gigafactoría de IA de la UE con sede en Móra la Nova, Tarragona",
+      "resumen": "El consorcio entregó su propuesta el 29 de diciembre, un día antes del cierre. Telefónica, ACS y Santander tienen un 15,67% cada una, Multiverse un 4%, y la parte pública corresponde a la SETT y la Generalitat. Aspira a movilizar hasta 5.000 millones de euros y opta a la categoría mayor, con 40.000 aceleradores en la primera fase. Las ofertas se abren el 7 de enero de 2027 y habrá un máximo de tres proyectos seleccionados.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+      "fecha": "30-12-2026 16:13"
+    },
+    {
+      "titulo": "Atacantes usan IA para encadenar fallos en servidores PaperCut expuestos a Internet",
+      "resumen": "El fabricante de software de gestión de impresión publicó el 28 de diciembre las versiones 26.0.8 y 25.0.15, que corrigen siete vulnerabilidades, dos críticas (9,2 sobre 10) que permiten ejecutar código y obtener privilegios de administrador. Detectó un número reducido de ataques que combinaban hasta cuatro fallos con ayuda de IA. Recomienda desconectar de Internet los servidores sin parchear.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/los-hackers-estan-utilizando-ia-para-atacar-impresoras-conectadas-internet_7079042_0.html",
+      "fecha": "30-12-2026 19:00"
+    },
+    {
+      "titulo": "Corea del Sur permite a los funcionarios colgar a los agentes de IA que llaman",
+      "resumen": "Ante el aluvión de llamadas de asistentes personales, el Gobierno ha dictado directrices de emergencia: los empleados públicos podrán colgar si el agente llama de forma repetida, ocupa la línea o no se identifica como IA, sin penalización en sus evaluaciones. La app Pickle tenía unos 1,17 millones de usuarios semanales a principios de diciembre, 50 veces más que a finales de octubre. Nuevas medidas el próximo año aclararán la responsabilidad legal de los agentes.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-      "fecha": "30-12-2026 12:21"
-    },
-    {
-      "titulo": "Los agentes de IA destruyen la privacidad en línea de formas totalmente nuevas",
-      "resumen": "Según Wired, al conectar correo, mensajes y archivos a agentes y chatbots, estos acumulan más datos y acceso que ningún gigante tecnológico anterior. Las funciones de «memoria», que ahora se actualizan solas en un proceso llamado «dreaming», perfilan al usuario y también a terceros que escriben sin saber que una IA los lee. Expertos de EPIC advierten de que esas personas no consintieron que sus comunicaciones alimenten un sistema de IA.",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "fecha": "30-12-2026 12:00"
-    },
-    {
-      "titulo": "MariaDB acepta contribuciones asistidas por IA, pero exige responsables humanos",
-      "resumen": "La Fundación MariaDB ha aprobado una política de gobernanza con principios como responder por el propio código y comprobar su procedencia. Su CEO, Anna Widenius, afirma que nunca habían recibido tantas contribuciones externas como este año, en parte por la IA. Una encuesta de la Linux Foundation en octubre apunta que la IA ahorra horas pero también aumenta el código de mala calidad para los mantenedores.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
-      "fecha": "30-12-2026 12:59"
+      "enlace": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "fecha": "30-12-2026 17:38"
     }
   ],
   "titulares": [
     {
-      "titulo": "Alibaba asegura que Qwen-Image-3.5 conserva los detalles de una imagen tras cientos de ediciones",
+      "titulo": "La revista NEJM AI hará de las revisiones con IA una parte estándar de la revisión por pares",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "enlace": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "Google retira otra función de IA del Pixel que había promocionado en el lanzamiento",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "fecha": "30-12-2026"
-    },
-    {
-      "titulo": "El año en que la IA lo hackeó todo",
-      "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "fecha": "30-12-2026"
-    },
-    {
-      "titulo": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
-      "fecha": "30-12-2026"
-    },
-    {
-      "titulo": "Roban dos IAs a Google: así afecta a tus chats con Gemini y esto es lo que debes hacer",
+      "titulo": "Michel Mat, coordinador técnico de proyectos europeos de I+D: \"La IA no está matando la informática. Está matando la costumbre de llamar 'ingeniero' a quien solo hizo un bootcamp o una FP para picar código\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/roban-dos-ias-google-asi-afecta-tus-chats-con-gemini-esto-es-que-debes-hacer_7078990_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/michel-mat-coordinador-tecnico-proyectos-europeos-i-d-ia-no-esta-matando-informatica-esta-matando-costumbre-llamar-ingeniero-quien-solo-hizo-un-bootcamp-una-fp-para-picar-codigo_7079022_0.html",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "SpaceX ya tiene un plan para llevar internet a la Luna: se llama Lunarlink y ha pedido permiso para desplegar 605 satélites",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/spacex-tiene-plan-para-llevar-internet-a-luna-se-llama-lunarlink-ha-pedido-permiso-para-desplegar-605-satelites",
-      "fecha": "30-12-2026"
-    },
-    {
-      "titulo": "Alexandr Wang, jefe de IA de Meta: \"Obviamente, la IA será mejor que nosotros a la hora de ganar dinero. Los humanos somos muy estúpidos\"",
+      "titulo": "NVIDIA recurre a la IA para refrigerar sus servidores: patenta unas boquillas móviles \"que persiguen el calor\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/alexandr-wang-jefe-ia-meta-obviamente-ia-sera-mejor-que-nosotros-hora-ganar-dinero-los-humanos-somos-muy-estupidos_7078988_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/nvidia-recurre-ia-para-refrigerar-sus-servidores-patenta-unas-boquillas-moviles-que-persiguen-calor_7079243_0.html",
       "fecha": "30-12-2026"
     }
   ]
