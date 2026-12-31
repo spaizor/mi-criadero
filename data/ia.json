@@ -1,61 +1,79 @@
 {
   "seccion": "ia",
-  "actualizado": "31-12-2026 04:09",
+  "actualizado": "31-12-2026 16:09",
   "destacadas": [
     {
-      "titulo": "SpaceXSI habría entrenado Grok con respuestas de Claude, según el New York Times",
-      "resumen": "Según el NYT, que habló con más de una docena de empleados y revisó memorandos internos, equipos de SpaceX pasaron más de un año comparando Grok con los modelos de Anthropic y a veces usaron las respuestas de Claude como datos de entrenamiento, algo que prohíben los términos de Anthropic. Tras las quejas, SpaceX cortó el acceso y cerró proyectos con cientos de personas; Anthropic podrá auditar su uso. La disputa no se hizo pública, quizá porque Anthropic prevé pagar a SpaceX 3.000 millones de dólares al mes por capacidad de cómputo.",
-      "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-      "fecha": "30-12-2026 18:35"
-    },
-    {
-      "titulo": "Claude Opus 5.6 supera a Gemini en una prueba de contabilidad con un 92,1%",
-      "resumen": "El modelo de Anthropic, lanzado el 21 de diciembre, resolvió 93 de las 101 tareas del examen de DualEntry y lidera la clasificación entre 39 modelos, un punto por encima de Gemini 4 Neon y Gemini 4 Argon (91,1%). Mejora 9,9 puntos a Opus 5.5, aunque cada tarea cuesta ahora 0,651 dólares frente a 0,452. No falló ninguna tarea en clasificación de transacciones, conciliación bancaria y conocimientos contables.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/claude-supera-gemini-una-prueba-contabilidad-deja-atras-sus-rivales-tareas-financieras_7079050_0.html",
-      "fecha": "30-12-2026 20:30"
-    },
-    {
-      "titulo": "España compite por una gigafactoría de IA de la UE con sede en Móra la Nova, Tarragona",
-      "resumen": "El consorcio entregó su propuesta el 29 de diciembre, un día antes del cierre. Telefónica, ACS y Santander tienen un 15,67% cada una, Multiverse un 4%, y la parte pública corresponde a la SETT y la Generalitat. Aspira a movilizar hasta 5.000 millones de euros y opta a la categoría mayor, con 40.000 aceleradores en la primera fase. Las ofertas se abren el 7 de enero de 2027 y habrá un máximo de tres proyectos seleccionados.",
+      "titulo": "Mustafa Suleyman, de Microsoft AI, lanza 15 predicciones para 2027: de la automatización de oficina a un impuesto sobre tokens",
+      "resumen": "El CEO de Microsoft AI prevé que los tres grandes laboratorios se distancien del resto por su capacidad de cálculo y que la mayoría de las tareas de oficina puedan automatizarse para agosto de 2027. Advierte de un incidente grave de pérdida de control y de un ciberataque a infraestructuras críticas, pide regulación y un canal de comunicación EEUU-China para incidentes de IA, y propone un impuesto a los tokens como primer paso hacia una renta básica universal.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
-      "fecha": "30-12-2026 16:13"
+      "enlace": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
+      "fecha": "31-12-2026 14:30"
     },
     {
-      "titulo": "Atacantes usan IA para encadenar fallos en servidores PaperCut expuestos a Internet",
-      "resumen": "El fabricante de software de gestión de impresión publicó el 28 de diciembre las versiones 26.0.8 y 25.0.15, que corrigen siete vulnerabilidades, dos críticas (9,2 sobre 10) que permiten ejecutar código y obtener privilegios de administrador. Detectó un número reducido de ataques que combinaban hasta cuatro fallos con ayuda de IA. Recomienda desconectar de Internet los servidores sin parchear.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/los-hackers-estan-utilizando-ia-para-atacar-impresoras-conectadas-internet_7079042_0.html",
-      "fecha": "30-12-2026 19:00"
-    },
-    {
-      "titulo": "Corea del Sur permite a los funcionarios colgar a los agentes de IA que llaman",
-      "resumen": "Ante el aluvión de llamadas de asistentes personales, el Gobierno ha dictado directrices de emergencia: los empleados públicos podrán colgar si el agente llama de forma repetida, ocupa la línea o no se identifica como IA, sin penalización en sus evaluaciones. La app Pickle tenía unos 1,17 millones de usuarios semanales a principios de diciembre, 50 veces más que a finales de octubre. Nuevas medidas el próximo año aclararán la responsabilidad legal de los agentes.",
+      "titulo": "Anthropic frena a los atacantes y Amodei promete que la seguridad será su «máxima prioridad»",
+      "resumen": "Dario Amodei confirmó en X que los atacantes no lograron entrar en Anthropic, a diferencia de lo ocurrido en Google, y admitió que resistir depende en parte de la suerte. La empresa ha movido a algunos de sus mejores desarrolladores a seguridad e intensificará el esfuerzo en enero. En Google el atacante obtuvo código de Gemini 4 Hydrogen y Carbon, y no está confirmado si se llevó también los pesos.",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-      "fecha": "30-12-2026 17:38"
+      "enlace": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "fecha": "31-12-2026 12:07"
+    },
+    {
+      "titulo": "Cambiar una sola palabra hace que el detector Pangram pase de «100 % IA» a «totalmente humano»",
+      "resumen": "Un usuario de X logró que Pangram calificara como 100 % humano un texto antes marcado como 100 % IA solo cambiando «Claude» por «Chrome»; con «ChatGPT» volvió a marcarlo como IA. El texto era una disculpa del empleado de Anthropic Addy Osmani, que aseguró haberla escrito él mismo. Otros cambios mínimos, como sustituir «fingerprinting» por «tracking» o quitar una coma, también alteraron el veredicto; su CEO, Max Spero, dice que mejoran el conjunto de datos humano.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "fecha": "31-12-2026 13:33"
+    },
+    {
+      "titulo": "La IA convirtió a las tecnológicas en potencias energéticas: el centro de datos de Meta en Luisiana ya requiere 10 centrales de gas",
+      "resumen": "El proyecto de Meta en Luisiana pasó de 27.000 a 50.000 millones de dólares y exigirá el cuádruple de la demanda punta de Nueva Orleans, con 10 nuevas centrales de gas de Entergy en lugar de 3. Google modernizará 11 reactores con Constellation para sumar 890 MW y compró Intersect para generar energía directamente. Los promotores levantan una «red en la sombra» con generación propia, y la Data Center Coalition exige a sus miembros «construir, traer o comprar» su energía.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "fecha": "31-12-2026 13:00"
+    },
+    {
+      "titulo": "Linus Torvalds defiende la IA en el kernel: «Si no os gusta, podéis crear vuestro propio fork o marcharos»",
+      "resumen": "Torvalds respondió en la lista de desarrollo del kernel al debate sobre Sashiko, una herramienta basada en LLM que revisa los parches y señala posibles errores. Algunos desarrolladores cuestionan que sus avisos lleguen a los autores sin revisión humana previa; él cree que demasiados filtros le restan utilidad. Aun así insiste en que los desarrolladores siguen siendo responsables del código que envían.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/linus-torvalds-padre-linux-ia-util-si-no-gusta-podeis-crear-vuestro-fork-marcharos_7077016_0.html",
+      "fecha": "31-12-2026 10:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "La revista NEJM AI hará de las revisiones con IA una parte estándar de la revisión por pares",
+      "titulo": "Claude complicó un problema de biología más de lo necesario, según sus críticos",
       "fuente": "The Decoder",
-      "enlace": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-      "fecha": "30-12-2026"
+      "enlace": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "fecha": "31-12-2026"
     },
     {
-      "titulo": "Michel Mat, coordinador técnico de proyectos europeos de I+D: \"La IA no está matando la informática. Está matando la costumbre de llamar 'ingeniero' a quien solo hizo un bootcamp o una FP para picar código\"",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/michel-mat-coordinador-tecnico-proyectos-europeos-i-d-ia-no-esta-matando-informatica-esta-matando-costumbre-llamar-ingeniero-quien-solo-hizo-un-bootcamp-una-fp-para-picar-codigo_7079022_0.html",
-      "fecha": "30-12-2026"
+      "titulo": "El último aviso de Washington sobre cifrado nombra los algoritmos que las empresas deben sustituir primero",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+      "fecha": "31-12-2026"
     },
     {
-      "titulo": "NVIDIA recurre a la IA para refrigerar sus servidores: patenta unas boquillas móviles \"que persiguen el calor\"",
+      "titulo": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "De la IA que te conoce mejor de lo que crees a las aventuras amorosas de Jensen Huang: estas son las 7 enseñanzas 'tech' que nos ha dejado 2026",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/nvidia-recurre-ia-para-refrigerar-sus-servidores-patenta-unas-boquillas-moviles-que-persiguen-calor_7079243_0.html",
-      "fecha": "30-12-2026"
+      "enlace": "https://computerhoy.20minutos.es/tendencias/ia-que-te-conoce-mejor-que-crees-las-aventuras-amorosas-jensen-huang-estas-son-las-7-ensenanzas-tech-que-nos-ha-dejado-2026_7078041_0.html",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "Mustafa Suleyman, jefe de la IA de Microsoft: \"Este es el mayor desafío al que se ha enfrentado nuestra especie. Mis 15 predicciones sobre lo que sucederá en los próximos 12 meses\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/mustafa-suleyman-jefe-ia-microsoft-este-es-mayor-desafio-que-se-ha-enfrentado-nuestra-especie-mis-15-predicciones-sobre-que-sucedera-los-proximos-12-meses_7079010_0.html",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "SpaceX habría utilizado en secreto la IA de Anthropic para entrenar a Grok durante más de un año y Elon Musk responde: \"Fui yo quien les cortó el acceso\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/spacex-habria-utilizado-secreto-ia-anthropic-para-entrenar-grok-durante-mas-un-ano-elon-musk-responde-fui-yo-quien-les-corto-acceso_7079023_0.html",
+      "fecha": "31-12-2026"
     }
   ]
 }
