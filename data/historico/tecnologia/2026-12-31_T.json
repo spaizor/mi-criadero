@@ -1,0 +1,172 @@
+{
+  "seccion": "tecnologia",
+  "actualizado": "31-12-2026 15:06",
+  "destacadas": [
+    {
+      "titulo": "La NSA señala qué cifrados de internet son los más vulnerables y pide migrar ya a la criptografía poscuántica",
+      "resumen": "La NSA, con CISA, NIST y las oficinas de Inteligencia y Ciberseguridad de EEUU, prioriza el DSA, ciertas configuraciones antiguas de Diffie-Hellman (grupos 22, 23 y 24 de IKE), la criptografía de emparejamientos y las curvas elípticas distintas de P-384 y P-521, como P-256 y Ed25519. Anthropic y OpenAI detectaron por separado estas debilidades al probar modelos aún no publicados. El peligro no es inmediato, pero cambiar la criptografía de sistemas enteros lleva tiempo.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
+      "fecha": "31-12-2026 07:49"
+    },
+    {
+      "titulo": "Google, Meta y TikTok fracasan al intentar frenar la ley de California que protege a los menores en redes",
+      "resumen": "El juez Edward J. Davila rechazó la petición de las empresas al considerar poco probable que demuestren que la ley vulnera la libertad de expresión o la Sección 230. La norma, firmada por Newsom en septiembre, prohíbe ofrecer a menores de 16 años funciones adictivas como el vídeo en reproducción automática y las recomendaciones personalizadas. Ya está en vigor, Google apelará y la EFF la tacha de pesadilla para la privacidad.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+      "fecha": "31-12-2026 12:38"
+    },
+    {
+      "titulo": "Unos estafadores simulan una videoconferencia falsa para que un CEO entregue su contraseña",
+      "resumen": "Shawn Munir, CEO de Yamammi Influencer Marketing, agendó una llamada de Teams con un supuesto mentor; los atacantes emitieron una grabación del mentor y de dos colegas sin audio. Por Telegram le pidieron instalar una actualización para arreglar el sonido y, al ejecutarla, introdujo la contraseña de su Mac. Su equipo cambió todas las claves, incluidas 65 credenciales guardadas en el navegador, y no hubo pérdida de datos.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+      "fecha": "31-12-2026 09:30"
+    },
+    {
+      "titulo": "Todos los navegadores tendrán que incluir en 2027 un interruptor de privacidad contra la venta de datos",
+      "resumen": "California aprobó la Opt Me Out Act (SB 566), que obliga a los desarrolladores de navegadores sujetos a la CCPA a incluir una opción para pedir a los sitios que no vendan ni compartan los datos del usuario. La ley no la activa por sí sola. Chrome, Safari, Firefox y Edge ya la tienen; Brave y DuckDuckGo la traen activada por defecto.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+      "fecha": "31-12-2026 14:15"
+    },
+    {
+      "titulo": "Ruby 4.1.0 reduce un 16 % el uso de memoria ante la escasez de RAM",
+      "resumen": "La nueva versión recorta el consumo un 16 % en railsbench respecto a Ruby 4.0, con 12 tamaños de ranura de objetos (de 32 a 1.024 bytes) y hashes pequeños más ajustados. ZJIT pasa a considerarse listo para producción junto a YJIT y se amplía el soporte de criptografía poscuántica. En rubybench ZJIT fue más rápido que YJIT en 30 de 49 pruebas.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+      "fecha": "31-12-2026 13:30"
+    },
+    {
+      "titulo": "CaixaBank deja fuera de servicio varias webs por «medidas preventivas» ante posibles ciberataques",
+      "resumen": "VidaCaixa, CaixaBank Payments & Consumer y MoneyToPay muestran un aviso preventivo; el de VidaCaixa figuraba desde el 23 de diciembre y MoneyToPay acumulaba quejas desde el 18. La entidad no habla de ciberataque ni de datos robados, y su web corporativa y su app funcionan con normalidad. No indica cuándo volverán los portales.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/fintech/caixabank-medidas-preventivas-portales-web-fuera-servicio-imagin-vidacaixa/",
+      "fecha": "31-12-2026 11:25"
+    },
+    {
+      "titulo": "Una estrella a 11,5 años luz emite una señal de radio que apunta a un planeta oculto",
+      "resumen": "LOFAR captó el 11 de diciembre de 2020 una señal de 42 a 50 MHz de GJ 725A, una enana roja, que había desaparecido tres días después. Se atribuye a la interacción magnética con GJ 725A b (al menos 2,78 masas terrestres, órbita de 11,2 días) o a un gigante gaseoso aún no descubierto. Si la señal se repite cada 11,2 días apunta al planeta conocido; si lo hace cada pocas horas, a uno oculto.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/espacio/a-11-5-anos-luz-tierra-hay-estrella-emitiendo-senal-radio-que-no-deberia-estar-ahi-apunta-a-planeta-oculto",
+      "fecha": "31-12-2026 11:25"
+    },
+    {
+      "titulo": "Vuelve la polémica por los menús con código QR en los restaurantes",
+      "resumen": "Un vídeo viral de noviembre reavivó el debate sobre los menús QR, que pueden recopilar ubicación, dispositivo, hábitos de gasto y datos de contacto. Jake Moore, de ESET, advierte de que muchos están pensados para «captar tantos datos como sea posible», y también hay riesgo de códigos maliciosos que llevan a phishing. Los expertos creen que no desaparecerán por su ahorro de costes.",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
+      "fecha": "31-12-2026 11:00"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "Google eligió mal el año para volver a intentar los portátiles premium con Googlebooks",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "El Mercedes-AMG GT 55 suena como un V8, cambia como un superdeportivo y no gasta gasolina",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "Windows va muy por detrás en la medición precisa del tiempo",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "La mayor apuesta de los mercados de predicción no son los deportes, son los «perps»",
+      "fuente": "Wired",
+      "enlace": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "Airbus migra a una nube francesa pero deja mucha carga en AWS",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "GMV seguirá vigilando la basura espacial desde Torrejón: nadie más se ha presentado al concurso",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/espacio/gmv-seguira-vigilando-basura-espacial-torrejon-nadie-se-ha-presentado-al-concurso",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "Las costumbres más disparatadas de fin de año que te sorprenderán",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/cultura/las-costumbres-mas-disparatadas-de-fin-de-ano-que-te-sorprenderan/",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "Todavía estás a tiempo: cuatro movimientos que puedes hacer hoy para pagar menos en la próxima Renta",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/fintech/pagar-menos-proxima-renta-cuatro-movimientos-31-diciembre/",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "El truco definitivo de DIGI para bloquear todas las llamadas comerciales y SPAM (incluso las de la propia compañía)",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/truco-definitivo-digi-para-bloquear-todas-las-llamadas-comerciales-spam-incluso-las-propia-compania_7077161_0.html",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "Felipe Sacristán, mecánico: \"Esta es una avería muy cara que se evita siendo tranquilos por la mañana\"",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/movilidad/felipe-sacristan-mecanico-esta-averia-muy-cara-que-se-evita-siendo-tranquilos-manana",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "DGT, Agencia Tributaria, Renfe y Redsys: una selección de los grandes hackeos que han golpeado a España en 2026",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/seguridad/grandes-hackeos-espana-2026-dgt-agencia-tributaria-renfe-redsys/",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "Las 50 mejores frases emotivas y elegantes para desear un Feliz Año Nuevo 2027 por WhatsApp a tus seres queridos",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/las-50-mejores-frases-emotivas-elegantes-para-desear-un-feliz-ano-nuevo-2027-por-whatsapp-tus-seres-queridos_7071636_0.html",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "Soy runner y odio en lo que nos hemos convertido",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/opinion/soy-runner-odio-que-nos-hemos-convertido",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "Satya Nadella, CEO de Microsoft, sobre el auge de los ciberataques: \"¿Estamos rompiendo más cosas de las que construimos?\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/satya-nadella-ceo-microsoft-auge-ciberataques-estamos-rompiendo-mas-cosas-que-construimos_7077518_0.html",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "El mayor fabricante de coches del mundo cierra una de sus fábricas históricas: estará parada cinco años",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/movilidad/mayor-fabricante-coches-mundo-cierra-sus-fabricas-historicas-estara-parada-cinco-anos",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "¿Por qué deberías jubilar tus viejos cargadores en 2027 y pasarte a la tecnología GaN?",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/por-que-deberias-jubilar-tus-viejos-cargadores-2027-pasarte-tecnologia-gan_7069158_0.html",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "150 millones de euros, tres plantas y cuatro horas de autonomía: así es el gran complejo de baterías que Sungrow prepara en Castellón",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
+      "fecha": "31-12-2026"
+    },
+    {
+      "titulo": "Qué pasará con las apps 'prohibidas' de tu móvil Android cuando lleguen las nuevas restricciones de Google",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/moviles/que-pasara-con-las-apps-prohibidas-tu-movil-android-cuando-lleguen-las-nuevas-restricciones-google_7011103_0.html",
+      "fecha": "31-12-2026"
+    }
+  ]
+}
