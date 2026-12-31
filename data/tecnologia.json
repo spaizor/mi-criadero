@@ -1,177 +1,201 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "30-12-2026 15:06",
+  "actualizado": "31-12-2026 03:06",
   "destacadas": [
     {
-      "titulo": "Detenido en Barcelona un joven de 21 años por el ciberataque a la DGT, que habría automatizado con una IA",
-      "resumen": "La Guardia Civil detuvo ayer a un ciudadano chino residente en Barcelona, acusado de acceso ilícito a sistemas informáticos y revelación de secretos. Habría ejecutado el ataque desde su propio equipo con ayuda de una IA que le permitió automatizarlo y ampliar su alcance, y el Centro Criptológico Nacional colaboró en rastrearlo. La intrusión se detectó el 21 de diciembre, aunque fuentes de la investigación la sitúan el día 6, y las matriculaciones se han reactivado solo parcialmente.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia",
-      "fecha": "30-12-2026 10:00"
+      "titulo": "Snap pagará al menos 350 millones de dólares para cerrar la demanda por adicción de menores a las redes sociales",
+      "resumen": "Snap abonará como mínimo 350 millones de dólares, repartidos en ocho años, a un grupo bipartidista de 39 fiscales generales estatales y locales; la cifra podría llegar a 500 millones si se suman más estados. La compañía introducirá límites diarios de uso para adolescentes de 13 a 17 años, restringirá el acceso nocturno, reducirá las notificaciones en horario escolar y dará a los padres más control, con una retención de chats de siete días por defecto. Los cambios llegarán a EEUU cuando los apruebe el tribunal.",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+      "fecha": "30-12-2026 18:24"
     },
     {
-      "titulo": "SpaceX pide a la FCC permiso para Lunarlink, una red de 605 satélites alrededor de la Luna",
-      "resumen": "La solicitud se registró el 28 de diciembre en la FCC y aún no tiene licencia ni fecha de despliegue. La constelación sumaría 288 satélites en órbita lunar, entre 300 y 1.800 km de altura, y 317 en el espacio cislunar para dar servicio a las tripulaciones de Starship. Ofrecería comunicaciones, posicionamiento, sincronización temporal e imágenes casi en tiempo real.",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/redes/spacex-lunarlink-605-satelites-luna-internet-fcc/",
-      "fecha": "30-12-2026 08:57"
+      "titulo": "Los peores hackeos y ciberataques de 2026",
+      "resumen": "TechCrunch repasa un año marcado por el aumento de ataques automatizados con IA y herramientas de código abierto. Entre los casos, hackers iraníes vinculados al Estado afectaron a miles de proveedores de agua en EEUU y un acceso al servidor de gestión de Stryker permitió borrar de forma remota decenas de miles de dispositivos de empleados. Los responsables de seguridad esperan que los ataques alcancen su punto máximo en 2027.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "fecha": "30-12-2026 18:05"
     },
     {
-      "titulo": "Samsung adelanta seis monitores Odyssey para el CES 2027, con un Neo G9 de 57 pulgadas",
-      "resumen": "El Odyssey Neo G9 ofrece 7.680 × 2.160 a 240 Hz o 3.840 × 1.080 a 360 Hz. Cinco modelos más son OLED: el G9 de 45 y 49 pulgadas, desarrollado con Razer, llega a 360 Hz con opción de 720 Hz. El G7 de 42 pulgadas es, según Samsung, el primer OLED gaming curvo 16:9 de ese tamaño.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/gaming/samsung-anuncia-su-nueva-generacion-monitores-gaming-odyssey_7079117_0.html",
-      "fecha": "30-12-2026 14:00"
-    },
-    {
-      "titulo": "Filtran que el Samsung Unpacked de los Galaxy S27 será el 17 de febrero",
-      "resumen": "Un filtrador sitúa el evento el 17 de febrero de 2027, sin confirmación oficial. La familia tendría cuatro modelos, con un nuevo S27 Pro junto al base, Plus y Ultra, y un módulo de cámara rectangular en lugar de la forma de píldora. Samsung presentó hace unos días el chip Exynos 2700 para algunos mercados.",
+      "titulo": "Más de 200 portátiles Asus sufren un fallo grave que no será corregido",
+      "resumen": "Asus ha confirmado una vulnerabilidad de escalada de privilegios (CVE-2026-137719) en el controlador del touchpad ASGCoInstaller, ya sin mantenimiento, que afecta a 239 modelos con una antigüedad media de unos 10 años. Permite a un usuario local ejecutar código con privilegios SYSTEM. La empresa no publicará parche y recomienda cambiar de equipo, aunque ofrece la utilidad ASGCoInstallerRemediation, que elimina los archivos vulnerables y puede dejar sin funcionar el touchpad.",
       "fuente": "Hipertextual",
-      "enlace": "https://hipertextual.com/mobile/samsung-galaxy-s27-filtrada-fecha-presentacion/",
-      "fecha": "30-12-2026 15:03"
+      "enlace": "https://hipertextual.com/hardware/vulnerabilidad-touchpad-portatiles-asus/",
+      "fecha": "30-12-2026 19:40"
     },
     {
-      "titulo": "Freenet llega a la versión 1.0 tras 27 años, pero sin garantías de anonimato",
-      "resumen": "Reescrita desde cero en Rust (antes Java), la red P2P descentralizada alternativa a la web se lanzó el día de Navidad. Su directorio Atlas reúne más de 180 aplicaciones y sitios. Su fundador, Ian Clarke, explica que el anonimato se traslada a los protocolos de aplicación por su coste en latencia; el código Java original sigue en Hyphanet.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
-      "fecha": "30-12-2026 11:41"
+      "titulo": "La RFEF confirma un ciberataque a Fénix, su sistema de licencias, con más de un millón de federados en juego",
+      "resumen": "La Real Federación Española de Fútbol ha confirmado un ataque contra Fénix, la plataforma que gestiona afiliaciones y licencias, y lo ha comunicado a la Agencia Española de Protección de Datos. Ha encargado un análisis forense y prevé una recuperación progresiva con limitaciones temporales. La RFEF contabilizó 1.128.572 licencias en la temporada 2025/2026, pero no ha aclarado cuándo ocurrió la intrusión ni si se han robado datos personales.",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/seguridad/rfef-ciberataque-fenix-sistema-licencias-futbol-espanol/",
+      "fecha": "30-12-2026 19:48"
     },
     {
-      "titulo": "Lambda defiende los conmutadores ópticos copaquetizados (CPO) de Nvidia para centros de datos de IA",
-      "resumen": "Lambda empezó este año a desplegar los Quantum-X CPO de Nvidia. Un transceptor enchufable de 800 Gbps puede consumir 30 W, unos 4,3 kW en un conmutador de 115,2 Tbps, y Nvidia asegura que CPO es hasta 3,5 veces más eficiente. Ahorra energía y simplifica el despliegue, aunque un fallo del motor óptico puede dejar fuera decenas de puertos y su fiabilidad a largo plazo no está probada.",
-      "fuente": "The Register",
-      "enlace": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
-      "fecha": "30-12-2026 14:11"
+      "titulo": "Trump firma la ley que prohíbe los mercados de predicción sobre guerras y muertes",
+      "resumen": "El presidente ha firmado la Death Bets Act (S.4035), que amplía los contratos vetados a plataformas de predicción registradas ante la CFTC, como Kalshi y Polymarket, e incluye cualquier contrato cuyo resultado dependa principalmente de la muerte de una persona. Kalshi ya la ha citado en un escrito ante el Tribunal Supremo. Los senadores Schiff y Curtis impulsan además otra ley para prohibir las apuestas deportivas, que suponen cerca del 86 % del volumen según la CFTC.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "fecha": "30-12-2026 19:25"
     },
     {
-      "titulo": "Los dispositivos inteligentes fallaron a sus clientes en 2026: de neveras sin energía a comederos sin comida",
-      "resumen": "Una actualización defectuosa dejó sin corriente algunas neveras Samsung Bespoke AI en Corea en septiembre, con medicinas y comida en riesgo. En agosto, una caída de la nube de Petlibro hizo que sus comederos no dispensaran comida a la hora programada pese a prometer que funcionarían sin conexión. El análisis sostiene que estos productos deberían cumplir su función básica aunque falle el servicio.",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-      "fecha": "30-12-2026 14:00"
+      "titulo": "Linux pierde al responsable de man-pages y Shadow por falta de financiación",
+      "resumen": "Alejandro Colomar, mantenedor de Linux man-pages y colaborador de Shadow, anunció el 25 de diciembre que suspende indefinidamente su trabajo. De los cinco patrocinadores que lo respaldaban tras la interrupción de 2024 solo siguen tres: Google, Meta y Hudson River Trading. Los proyectos seguirán disponibles, pero su continuidad depende de encontrar nuevos patrocinadores.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/linux-pierde-uno-sus-responsables-mas-importantes-lamento-comunicar-que-ya-no-puedo-seguir-sosteniendo-este-trabajo-economicamente_7079013_0.html",
+      "fecha": "30-12-2026 21:17"
     },
     {
-      "titulo": "La NASA completa su tercera caminata espacial y arregla el sistema de refrigeración de la EEI",
-      "resumen": "La bomba de amoniaco de uno de los circuitos había dejado de girar y obligó a apagar equipos. Anil Menon y Joshua Kutryk salieron el 24 y el 27 de diciembre, con salidas de 6 h 20 min y 6 h 9 min. El 29 conectaron las cuatro tuberías de amoniaco y la estación vuelve a funcionar con dos circuitos.",
+      "titulo": "La FCC suaviza las normas de Starmind a petición de SpaceX pese a las protestas ambientales",
+      "resumen": "Un documento del 28 de diciembre modifica la autorización de la constelación Starmind, de hasta un millón de satélites: incumplir un hito supondrá solo una terminación parcial y no la anulación de la licencia. También se permite desplegar en capas de entre 500 y 2.000 km, aunque por encima de 1.002 km SpaceX deberá presentar antes un suplemento ante la UIT. Varias agrupaciones piden anular el permiso o hacer antes una evaluación ambiental.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/espacio/nasa-ha-tenido-que-salir-al-espacio-tres-veces-plena-navidad-para-arreglar-refrigeracion-eei-suerte-todo-se-ha-solucionado-completo",
-      "fecha": "30-12-2026 14:00"
+      "enlace": "https://www.xataka.com/espacio/fcc-modifica-normas-starmind-para-complacer-a-spacex-desoye-protestas-riesgo-ambiental",
+      "fecha": "30-12-2026 16:00"
+    },
+    {
+      "titulo": "Desde febrero de 2027 las baterías de móviles y portátiles deberán ser fáciles de sustituir en la UE",
+      "resumen": "A partir del 18 de febrero de 2027, el Reglamento europeo de baterías exigirá que se puedan retirar con herramientas comerciales, sin calor ni disolventes, y que el fabricante dé instrucciones claras y no bloquee el equipo por software. Si hace falta una herramienta específica, deberá facilitarla gratis, y los recambios tendrán que venderse al menos cinco años tras retirar el producto. Existen excepciones que explican la poca oposición de las grandes marcas.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/entra-vigor-2027-asi-tendran-que-cambiar-por-ley-las-baterias-todos-los-moviles-portatiles-que-se-vendan-espana_7068064_0.html",
+      "fecha": "30-12-2026 20:00"
     }
   ],
   "titulares": [
     {
-      "titulo": "¿Tendrán algún día los Mac Face ID? Y por qué aún no lo tienen",
+      "titulo": "Los televisores del CES 2027 anunciados hasta ahora",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
-      "fecha": "30-12-2026"
+      "enlace": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+      "fecha": "31-12-2026"
     },
     {
-      "titulo": "Si el Congreso quiere plantar cara a la tecnología en 2027, tiene mucha tarea que copiar",
+      "titulo": "Samsung llevará al CES un monitor gaming OLED del tamaño de un televisor",
       "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/",
+      "enlace": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "Mercados de predicción en 2026: «No ofrecemos apuestas». Los jueces: «Sí lo hacéis»",
-      "fuente": "Ars Technica",
-      "enlace": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-      "fecha": "30-12-2026"
-    },
-    {
-      "titulo": "Un juez dice que el acceso de pago a las publicaciones de Truth Social de Trump podría ser inconstitucional",
-      "fuente": "Engadget",
-      "enlace": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
-      "fecha": "30-12-2026"
-    },
-    {
-      "titulo": "Kugelblitz, una alternativa gratuita a Google Earth para Mac",
-      "fuente": "Wired",
-      "enlace": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
-      "fecha": "30-12-2026"
-    },
-    {
-      "titulo": "Muchos en la cola, pocos elegidos en la pugna por tiempo en supercomputadores públicos",
+      "titulo": "Cómo devolver la vida a sistemas operativos antiguos en hardware moderno",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
+      "enlace": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "España ya compite con China y Alemania: es el cuarto mayor exportador de aerogeneradores del mundo",
+      "titulo": "¿Está Kalshi en contra del pequeño apostador?",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "fecha": "30-12-2026"
+    },
+    {
+      "titulo": "La geotermia promete empezar a transformar la red eléctrica en 2027",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "fecha": "30-12-2026"
+    },
+    {
+      "titulo": "Por qué algunos de tus correos enviados acaban en spam",
+      "fuente": "Engadget",
+      "enlace": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+      "fecha": "30-12-2026"
+    },
+    {
+      "titulo": "El panel de salidas de un aeropuerto pierde el rumbo por un fallo de GPS",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
+      "fecha": "30-12-2026"
+    },
+    {
+      "titulo": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/energia/espana-compite-china-alemania-cuarto-mayor-exportador-aerogeneradores-mundo",
+      "enlace": "https://www.xataka.com/magnet/corea-sur-esta-viviendo-algo-que-no-se-veia-siete-decadas-ano-sola-adopcion-extranjera",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "¿Tienes menos de 28 años? Viaja sin comisiones y disfruta de ventajas con una cuenta gratuita para jóvenes",
+      "titulo": "Todavía estás a tiempo: aquí tienes algunas recomendaciones para regalar en Reyes",
+      "fuente": "Hipertextual",
+      "enlace": "https://hipertextual.com/ofertas-descuentos/recomendaciones-regalar-reyes/",
+      "fecha": "30-12-2026"
+    },
+    {
+      "titulo": "Tres funciones de la app de Digi que probablemente no conoces y que mejorarán tu Smart TV y tu WiFi",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/fintech/ing-cuenta-gratis-jovenes-menos-28-anos/",
+      "enlace": "https://www.adslzone.net/noticias/operadores/digi-tres-funciones-app-router-wifi-7-decodificador-digi-tv/",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "Hackeo a Hacienda: todo lo que se sabe sobre tus datos y a qué se debe la segunda brecha en diciembre",
+      "titulo": "Windows arrastra desde 1995 una curiosa decisión para ahorrar RAM: la explicación de los iconos fantasma",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/hackeo-hacienda-todo-que-se-sabe-sobre-tus-datos-que-se-debe-segunda-brecha-diciembre_7078968_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/windows-arrastra-desde-1995-una-curiosa-decision-para-ahorrar-ram-explicacion-los-iconos-fantasma_7079242_0.html",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "Unos científicos querían entender el ronroneo de los gatos, así que lo han convertido en matemáticas",
+      "titulo": "Los metros y tranvías de cinco ciudades españolas van a consumir casi 950 GWh de electricidad en tres años. Ya sabemos quién se encargará de suministrarla",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/unos-cientificos-querian-entender-ronroneo-gatos-asi-que-han-convertido-matematicas",
+      "enlace": "https://www.xataka.com/energia/metros-tranvias-cinco-ciudades-espanolas-van-a-consumir-casi-950-gwh-electricidad-tres-anos-sabemos-quien-se-encargara-suministrarla",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "El ajuste de WhatsApp que debes cambiar antes de enviar las fotos de Nochevieja",
+      "titulo": "Las pensiones suben el 1 de enero hasta un 14,2 %: así queda tu paga según lo que cobres ahora",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/whatsapp/ajuste-cambiar-whatsapp-fotos-nochevieja/",
+      "enlace": "https://www.adslzone.net/noticias/fintech/pensiones-subida-1-enero-2027-cuanto-cobraras/",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "Los coches conectados se han convertido en un nuevo objetivo de ciberataques: los expertos en software alertan de que serán una amenaza clave en menos de tres años",
+      "titulo": "Windows 10 Mobile resucita en Android: un desarrollador devuelve a la vida el sistema que Microsoft dejó morir",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/coches-conectados-convertido-nuevo-objetivo-ciberataques-expertos-software-alertan-amenaza-clave-menos-tres-anos_7078661_0.html",
+      "enlace": "https://computerhoy.20minutos.es/moviles/windows-10-mobile-resucita-android-un-desarrollador-devuelve-vida-sistema-que-microsoft-dejo-morir_7079021_0.html",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "España va a despedir 2026 bajo una masa de aire polar con un desplome térmico que traerá heladas y bajas cotas de nieve",
+      "titulo": "Un pueblo de menos de 300 habitantes puede ingresar dos millones de euros gracias a un parque solar, pero hay letra pequeña",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/espana-va-a-despedir-2026-masa-aire-polar-desplome-termico-que-traera-heladas-bajas-cotas-nieve",
+      "enlace": "https://www.xataka.com/energia/pueblo-300-habitantes-puede-ingresar-dos-millones-euros-gracias-a-parque-solar-hay-letra-pequena",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "La DGT vuelve al papel y al boli tras el ciberataque",
+      "titulo": "Tu fibra puede llegar hasta casa y aun así no estar preparada para 2 Gbps: el límite está en la tecnología GPON",
       "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-en-marcha/dgt-ciberataque-recuperacion-tramites-matriculacion-tres-fases/",
+      "enlace": "https://www.adslzone.net/noticias/redes/fibra-ftth-gpon-limite-2-gbps-simetricos-xgs-pon/",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "Linux conquista los Mac de Apple y abre una nueva etapa para los usuarios de Apple Silicon ampliando su compatibilidad hasta los chips M6",
+      "titulo": "\"Atacando desde el WiFi del salón\": sorpresa tras la detención del hacker de 21 años que paralizó la DGT sin ocultar su IP",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/dispositivos/linux-conquista-mac-apple-abre-nueva-etapa-usuarios-apple-silicon-soporte-hasta-chip-m6_7078290_0.html",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/atacando-desde-wifi-salon-sorpresa-tras-detencion-hacker-21-anos-que-paralizo-dgt-sin-ocultar-su-ip_7078991_0.html",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "Si fumas en horario laboral, la justicia es clara: tu empresa puede obligarte a devolver el tiempo perdido durante la jornada",
+      "titulo": "El vino vive una crisis existencial y eso ha llevado a las bodegas a probar soluciones antes inimaginables: latas y ‘sin’",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/pregunta-trabajadores-que-fuman-horario-laboral-deben-devolver-ese-tiempo-ley-clara-tienes-que-recuperarlo",
+      "enlace": "https://www.xataka.com/magnet/consumo-vino-espana-se-ha-desplomado-a-niveles-pandemia-eso-obliga-a-bodegas-reinventarse-morir",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "Ya a la venta Computer Hoy número 737: desconecta, cuenta hasta diez y vuelve a hacerte preguntas",
+      "titulo": "La app que convierte Android Auto en un centro multimedia se actualiza con un navegador más rápido que nunca",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/xtream-player-android-auto-centro-multimedia-navegador-rapido/",
+      "fecha": "30-12-2026"
+    },
+    {
+      "titulo": "ReactOS, el “Windows de código abierto”, termina 2026 con una gran mejora para funcionar en ordenadores actuales",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/ya-venta-computer-hoy-numero-737-desconecta-cuenta-hasta-diez-vuelve-hacerte-preguntas_7076158_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/reactos-windows-codigo-abierto-termina-2026-con-una-gran-mejora-para-funcionar-ordenadores-actuales_7079018_0.html",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "Los veterinarios lo tienen claro: \"Si tu gato corre de una punta a otra de la casa, indica que el entorno lo consideran como una zona segura\"",
+      "titulo": "Si asaltas la nevera de madrugada y te saltas el desayuno, la ciencia tiene malas noticias para tu hígado",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/ecologia-y-naturaleza/veterinarios-tienen-claro-tu-gato-corre-punta-a-otra-casa-indica-que-entorno-consideran-como-zona-segura",
+      "enlace": "https://www.xataka.com/medicina-y-salud/asaltas-nevera-madrugada-te-saltas-desayuno-ciencia-tiene-malas-noticias-para-tu-higado",
       "fecha": "30-12-2026"
     },
     {
-      "titulo": "Los programas que vienen instalados en Windows y que puedes desinstalar sin miedo",
+      "titulo": "«Avísame cuando llegues»: tu móvil ya lo hace por ti en Nochevieja",
+      "fuente": "ADSLZone",
+      "enlace": "https://www.adslzone.net/noticias/moviles/movil-avisar-automaticamente-familia-nochevieja/",
+      "fecha": "30-12-2026"
+    },
+    {
+      "titulo": "Rafael Palacios, experto en ciberseguridad, alerta de los ataques en España: \"Esto es solo la primera ola, ahora viene la segunda\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/los-programas-que-vienen-instalados-windows-que-puedes-desinstalar-sin-miedo_7071921_0.html",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/rafael-palacios-experto-ciberseguridad-alerta-ataques-espana-esto-solo-primera-ola-viene-segunda_7078728_0.html",
       "fecha": "30-12-2026"
     }
   ]
