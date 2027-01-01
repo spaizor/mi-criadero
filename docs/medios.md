@@ -124,6 +124,27 @@ el tope de 12 por medio no ayudaria**: medido en una ventana de 12 h, pasar a
 30 da 53 -> 65 candidatos, y 9 de los 12 nuevos son de GoNintendo, que no puede
 dar mas de dos destacadas.
 
+## Un feed que funciona y no sirve: Genbeta
+
+Estuvo apartado porque su ultima entrada era del 31-12-2025. El 01-01-2027 se vio
+que volvia a publicar, pero ya casi no es un medio de tecnologia: jubilacion,
+Hacienda, comunidades de vecinos, famosos y oficios. Queda como `descartado`.
+
+Medido ese dia sobre su archivo mensual (`genbeta.com/archivos/AAAA/MM`), del
+13-10 al 31-12-2026: 616 titulares, pasados por `RUIDO` y el `tema` de `ia`. Lo que
+"sirve" se conto leyendo los titulares.
+
+| Seccion | Pasan el filtro | Sirven |
+|---|---|---|
+| tecnologia | 556 (193 desde el 10-12) | unos 4 de esos 193 |
+| ia | 57 (18 en octubre, 29 en noviembre, 10 en diciembre) | unos 5 de los 10 de diciembre |
+
+- Al ser espanol, sus titulares se publicarian tal cual, sin pasar por el modelo.
+- `excluir_rutas` no lo arregla: casi la mitad cuelga de `/actualidad/`, que
+  mezcla lo poco bueno con todo lo demas.
+- Ojo al repetir la medicion: cada pagina del archivo acaba con un bloque fijo de
+  21 enlaces a lo ultimo. Sin quitarlo parece que refechan articulos viejos.
+
 ## Un medio "que bloquea a los scripts" casi nunca bloquea
 
 Vandal estuvo meses fuera con la nota de que su servidor cortaba la conexion a
