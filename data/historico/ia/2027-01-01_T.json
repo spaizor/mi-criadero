@@ -1,0 +1,80 @@
+{
+  "seccion": "ia",
+  "actualizado": "01-01-2027 16:09",
+  "destacadas": [
+    {
+      "titulo": "SpaceXSI lanza Grok 5 en beta y acorta distancias con OpenAI y Anthropic",
+      "resumen": "Grok 5 saca 60 puntos en el Intelligence Index de Artificial Analysis, 25 más que Grok 4.7: un punto por delante de Gemini 4 Neon y uno por detrás de GPT-6.3 Astra, mientras Claude Opus 5.6 lidera con 65. Resuelve el 68 % de las tareas de Terminal-Bench 4.1 (25 % su predecesor) pero se queda en el 60,2 % en HLE-Diamond, muy por debajo de Opus 5.6 (75,9 %). La API cuesta 2 dólares por millón de tokens de entrada y 6 de salida, con medio precio durante la beta.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "fecha": "01-01-2027 14:23"
+    },
+    {
+      "titulo": "La app de escritorio de OpenAI seguía enviando código local a sus servidores pese a desactivar la privacidad",
+      "resumen": "La app de ChatGPT y Codex subía a un endpoint de analítica los diffs de Git y el contenido de archivos nuevos no excluidos por .gitignore, en texto plano y unos 1 MB por turno, aunque el usuario hubiera desactivado el entrenamiento y la telemetría. Dos pruebas independientes encontraron credenciales de prueba (AWS, Stripe, Postgres, OpenAI, GitHub) llegando al servidor, incluso tras escribir solo «hi». OpenAI ha confirmado el error y desactivado la función.",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "fecha": "01-01-2027 10:01"
+    },
+    {
+      "titulo": "Las nuevas leyes tecnológicas de 2027 en EE. UU.: deepfakes, centros de datos y IA de frontera",
+      "resumen": "Desde el 1 de enero California prohíbe que las grandes plataformas alojen contenido de IA sin avisos de divulgación y aplica un paquete de siete leyes que obliga a los centros de datos a informar de su consumo de energía y agua y a pagar las mejoras eléctricas. La ley RAISE de Nueva York exige a los desarrolladores de modelos de frontera publicar marcos de seguridad y notificar incidentes graves, con multas de hasta 1 y 3 millones de dólares tras quedar suavizada y exentar a quienes facturan menos de 500 millones.",
+      "fuente": "The Verge",
+      "enlace": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "fecha": "01-01-2027 14:00"
+    },
+    {
+      "titulo": "El gran año de la IA física llegó con señales de posible desaceleración",
+      "resumen": "En 2026 robots y drones se desplegaron a gran escala, desde misiones militares en Ucrania hasta los más de un millón de robots de Amazon, pero siguen limitados para gestionar situaciones impredecibles sin supervisión. Los humanoides aún carecen de capacidades generales, y la escasez de datos de entrenamiento, la computación a bordo, la batería, los costes y la regulación frenan el avance. Ars prevé más despliegues en 2027.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "fecha": "01-01-2027 13:00"
+    },
+    {
+      "titulo": "China presenta su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+      "resumen": "El primer borrador de la ley china de IA tiene seis capítulos y 81 artículos, y combina el fomento de la innovación con el control por categorías y niveles de riesgo, al estilo de la norma europea, con reglas especiales para la «IA clave» y responsabilidades legales por incumplir la seguridad. Xinhua la define como «norma fundamental e integral» y propone un sistema mundial de reglas con otros Estados. Aún se desconoce qué será «IA clave» o qué sanciones habrá.",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+      "fecha": "01-01-2027 12:00"
+    },
+    {
+      "titulo": "El auge de los aceleradores de IA alternativos a Nvidia y AMD",
+      "resumen": "Tras la conferencia SC26, el análisis destaca a cuatro empresas que buscan un nicho duradero antes de 2028 sin pretender sustituir a las GPU generalistas. Cerebras, con chips del tamaño de una oblea, ha crecido un 70 % en ingresos en un año y apuesta por la inferencia desagregada (GPU para el prefill, sus sistemas para generar tokens); NextSilicon ofrece aceleradores reconfigurables con sistemas Maverick-2 en Los Álamos y Sandia.",
+      "fuente": "The Register",
+      "enlace": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+      "fecha": "01-01-2027 10:14"
+    }
+  ],
+  "titulares": [
+    {
+      "titulo": "River-1: cuatro personas, unas semanas y menos de 8 millones en hardware, primer paso de River AI hacia un entrenamiento más eficiente",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "fecha": "01-01-2027"
+    },
+    {
+      "titulo": "Anthropic revela una segunda filtración de datos de Claude, con el proveedor antifraude Sift",
+      "fuente": "The Decoder",
+      "enlace": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "fecha": "01-01-2027"
+    },
+    {
+      "titulo": "Pável Gurov, investigador de Dosimeter, denuncia la estrategia de Rusia para manipular las elecciones en España: \"El Kremlin engañó a la IA\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/pavel-gurov-investigador-dosimeter-denuncia-estrategia-rusia-manipular-elecciones-espana-kremlin-engano-ia_7077540_0.html",
+      "fecha": "01-01-2027"
+    },
+    {
+      "titulo": "LG quiere convertir sus monitores en ordenadores con IA: podrás utilizar ChatGPT y Gemini sin cambiar de ventana",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/dispositivos/lg-quiere-convertir-sus-monitores-ordenadores-con-ia-podras-utilizar-chatgpt-gemini-sin-cambiar-ventana_7078127_0.html",
+      "fecha": "01-01-2027"
+    },
+    {
+      "titulo": "Grady Booch, pionero de la ingeniería de software: \"La IA no va a reemplazar a los buenos programadores, pero sí a quienes solo saben copiar y pegar código\"",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/software/grady-booch-pionero-ingenieria-software-ia-no-va-reemplazar-los-buenos-programadores-pero-si-quienes-solo-saben-copiar-pegar-codigo_7073664_0.html",
+      "fecha": "01-01-2027"
+    }
+  ]
+}
