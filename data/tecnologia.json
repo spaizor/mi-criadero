@@ -1,110 +1,104 @@
 {
   "seccion": "tecnologia",
-  "actualizado": "01-01-2027 15:06",
+  "actualizado": "02-01-2027 03:06",
   "destacadas": [
     {
-      "titulo": "Qué esperar del CES 2027: portátiles más modestos, hogar con sensores y muchos robots",
-      "resumen": "The Verge anticipa un CES que arranca el lunes por la noche en Las Vegas, con ruedas de prensa el martes y la feria abierta el miércoles. Esperan portátiles más contenidos por el encarecimiento de la memoria, con foco en modelos baratos frente al MacBook Neo, nuevos chips de Intel y AMD y poca novedad en GPU de Nvidia. En el hogar inteligente apuntan a sensores ambientales (mmWave, RF, Wi-Fi) y cámaras más listas, además de IA local, salud y robots.",
+      "titulo": "Google sube hasta 350 dólares el precio de los Pixel 11",
+      "resumen": "Google ha encarecido toda la gama Pixel 11: el Pixel 11 Pro de 1 TB pasa de 1.449 a 1.799 dólares y el Pixel 11 Pro Fold de 256 GB sube de 1.899 a 1.999. El Pixel 11 de 512 GB pasa de 1.019 a 1.099 dólares. Es otra subida en la ola de encarecimientos del sector por la presión de la IA sobre los mercados de memoria y almacenamiento.",
       "fuente": "The Verge",
-      "enlace": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-      "fecha": "01-01-2027 14:00"
+      "enlace": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "fecha": "01-01-2027 19:03"
     },
     {
-      "titulo": "Superheat presenta un calentador de agua con dos RTX 4090 que aprovecha el calor de la IA",
-      "resumen": "El prototipo I2C integra un servidor de IA en un depósito de 189 litros: dos RTX 4090 de 24 GB, un Ryzen 9 9950X3D, 128 GB de RAM y 6,5 TB de NVMe calientan el agua hasta 60 °C y se dedican a inferencia. Cuesta unos 15.000 dólares, con reservas el 6 de enero y depósito reembolsable de 4.000. Hay una cuota de 799 dólares al mes que, con créditos de computación, podría quedar en 199.",
-      "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/robotica-e-ia/empresa-ha-disenado-electrodomestico-dos-rtx-4090-idea-aprovechar-algo-que-solemos-desperdiciar",
-      "fecha": "01-01-2027 13:00"
-    },
-    {
-      "titulo": "Rust deja de ser experimental en el kernel de Linux: «ha llegado para quedarse»",
-      "resumen": "Miguel Ojeda, responsable de Rust for Linux, envió un parche que elimina de la documentación del kernel la etiqueta experimental del soporte de Rust, presente desde Linux 6.1 (diciembre de 2022). Argumenta que ya corre en millones de dispositivos Android, aunque admite que quedan aspectos técnicos por resolver. Greg Kroah-Hartman respaldó la decisión y afirmó que los controladores en Rust están resultando mucho más seguros que los escritos en C.",
+      "titulo": "El malware P7 infecta miles de iPhone en 90 países y esconde sus servidores en imágenes de Nike, Facebook y Telegram",
+      "resumen": "La firma iVerify ha identificado P7, que se distribuye desde webs que prometen libros o vídeos y usa el kit DarkSword para explotar fallos de iOS e introducirse en SpringBoard. Roba contraseñas del llavero de iCloud, Apple Notes, mensajes y datos de monederos cripto, y una variante descarga PNG con logotipos desde 25 ubicaciones en la nube para extraer la dirección del servidor. Los investigadores recomiendan actualizar a iOS 27.3.1 o instalar iOS 18.7.13 en los modelos incompatibles.",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/miguel-ojeda-responsable-rust-linux-experimento-terminado-rust-llegado-quedarse_7077057_0.html",
-      "fecha": "01-01-2027 07:00"
+      "enlace": "https://computerhoy.20minutos.es/ciberseguridad/un-virus-esta-infectando-miles-iphone-90-paises-utiliza-los-logotipos-marcas-conocidas-para-ocultarse_7079649_0.html",
+      "fecha": "01-01-2027 22:21"
     },
     {
-      "titulo": "Escribir software en C o C++ empieza a ser un riesgo legal en Europa",
-      "resumen": "El Reglamento Europeo de Ciberresiliencia aplicará sus principales obligaciones el 11 de diciembre de 2027 y prevé multas de hasta 15 millones de euros o el 2,5 % de la facturación mundial. Exige documentar riesgos, seguridad desde el diseño y actualizaciones durante al menos cinco años, y desde septiembre de 2026 obliga a alertar en 24 horas de vulnerabilidades explotadas. La Casa Blanca, la NSA y la CISA ya recomiendan lenguajes con seguridad de memoria como Rust.",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/casa-blanca-ley-ciberresiliencia-europea-2027-por-que-escribir-software-c-c-empieza-ser-un-riesgo-legal-para-las-empresas_7076093_0.html",
-      "fecha": "01-01-2027 14:00"
-    },
-    {
-      "titulo": "Linux Mint 27 y Deepin 27 lideran una avalancha de distros a fin de año",
-      "resumen": "Linux Mint 27 «Adrien» salió una semana antes de Navidad, y Deepin 27 recupera su disposición estilo Mac, estrena sesión Wayland con Treeland e incluye un asistente de IA. EndeavourOS Triton se pasa a Wayland con COSMIC y Sway, Kali 26.4 cambia Xfce por GNOME y Zorin OS 18.2 añade WINE 11 y sustituye Brave por Brave Origin en instalaciones nuevas.",
+      "titulo": "Blood, un lenguaje de programación pensado para agentes de IA, suma más de 31.000 estrellas en GitHub en diez días",
+      "resumen": "Creado por Kit Langton (Anomaly, autor de OpenCode) y estrenado el 22 de diciembre, Blood está en fase pre-alfa pero ya tiene 242 apps en su directorio. Usa LLVM, ofrece seguridad de memoria en compilación sin recolector de basura y cada versión incluye un SKILL.md para que los agentes lo consulten. Sus benchmarks lo sitúan 3,24 veces más rápido que libpng decodificando un PNG, aunque Anomaly admite que otras pruebas son más ruidosas.",
       "fuente": "The Register",
-      "enlace": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
-      "fecha": "01-01-2027 04:55"
+      "enlace": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+      "fecha": "01-01-2027 17:30"
     },
     {
-      "titulo": "Android Auto Maker permite usar cualquier app en Android Auto",
-      "resumen": "La herramienta gratuita y de código abierto toma el APK o XAPK de una app, lo reconstruye y le añade metadatos para que Android Auto lo reconozca como «parked game», aprovechando una función de Android 15. Solo queda la versión Advanced, que admite apps de navegación y renombrar paquetes. Que funcionen con el coche en marcha exige móvil rooteado o instalar mediante Shizuku.",
+      "titulo": "Vuelven los SPAC y las empresas de robótica hacen cola para usarlos",
+      "resumen": "Seis startups de robótica en defensa, espacio y transporte salieron a bolsa en 2026 mediante SPAC, la cifra más alta desde 2021 (18), según PitchBook. Agility, de robots humanoides, debutó en Nasdaq en noviembre con Churchill Capital Corp XI; May Mobility, PlusAI o FORT Robotics tienen operaciones pendientes. Los directivos alegan que el capital para hardware físico es difícil de conseguir con capital riesgo.",
+      "fuente": "TechCrunch",
+      "enlace": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "fecha": "01-01-2027 18:00"
+    },
+    {
+      "titulo": "El Ejército de EEUU prepara USB-CM, un USB-C reforzado para condiciones extremas",
+      "resumen": "Un borrador publicado en SAM.gov describe un conector militar de titularidad pública, con muelle de bloqueo, cierres opcionales, carcasa de poliuretano y aluminio recubierto, y pruebas de agua, niebla salina, arena y 10.000 ciclos de conexión. Para evitar los tin whiskers propone aleaciones con un 3 % de plomo. Será compatible con los estándares USB y prevalecerá sobre el USB-C comercial si hay conflicto.",
+      "fuente": "ComputerHoy",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/ejercito-estados-unidos-quiere-cambiar-usb-c-por-un-nuevo-conector-disenado-para-resistir-condiciones-extremas_7078135_0.html",
+      "fecha": "01-01-2027 20:00"
+    },
+    {
+      "titulo": "Vincent Connare, creador de Comic Sans, no se arrepiente: «Hice la mejor tipografía del mundo»",
+      "resumen": "Connare creó Comic Sans en 1994 en Microsoft al ver que Microsoft Bob usaba Times New Roman para un perro parlante; se inspiró en cómics como Batman y Watchmen. Se estrenó en 3D Movie Maker y llegó con Windows 95 Plus! y Mac. También diseñó Trebuchet MS en 1996 y parte de Webdings. La recomendación para la dislexia tiene matices: la British Dyslexia Association la aconseja sin aportar estudios.",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/aplicaciones/google-decide-que-apps-ves-android-auto-este-proyecto-open-source-permite-instalar-usar",
-      "fecha": "01-01-2027 10:00"
+      "enlace": "https://www.xataka.com/historia-tecnologica/hice-mejor-tipografia-mundo-vincent-connare-creo-comic-sans-decadas-despues-no-se-arrepiente-nada",
+      "fecha": "01-01-2027 21:00"
     },
     {
-      "titulo": "Movistar explica por qué sigue saltando el buzón de voz aunque esté desactivado",
-      "resumen": "Un cliente desactivó el buzón con el código, en Mi Movistar y con ayuda de los técnicos, y el contestador seguía saltando. El operador comprobó que su red estaba bien: el culpable era el buzón de voz en vivo del propio iPhone, una función de iOS que responde a las llamadas por su cuenta, y la solución pasa por ajustarlo en el teléfono.",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/operadores/movistar-buzon-voz-sigue-saltando-desactivado-smartphone-iphone/",
-      "fecha": "01-01-2027 13:57"
+      "titulo": "Las «Queens of Code»: las programadoras secretas de la NSA que un libro rescata del olvido",
+      "resumen": "Eileen Buckholtz, que trabajó 30 años como informática en la NSA, recoge en «Queens of Code» los testimonios de 25 mujeres programadoras de los años 60, 70 y 80. El manuscrito pasó ocho revisiones de la agencia y los cuestionarios salieron con redacciones. La mayoría entró con poco más de 20 años y sin haber programado antes.",
+      "fuente": "Ars Technica",
+      "enlace": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "fecha": "01-01-2027 17:21"
     }
   ],
   "titulares": [
     {
-      "titulo": "Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando",
+      "titulo": "Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando",
+      "enlace": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
       "fecha": "01-01-2027"
     },
     {
-      "titulo": "¿Qué significa cuando una empresa pone un sueldo de 1 dólar a su CEO?",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/noticias/fintech/que-significa-sueldo-1-euro-ceo-empresa/",
-      "fecha": "01-01-2027"
-    },
-    {
-      "titulo": "Experto en Linux descubre una solución para los periféricos incompatibles: \"Esta herramienta gratuita permite usar tus dispositivos USB de Windows en Linux\"",
+      "titulo": "Un iPhone 3G de 2008 se niega a morir: un modder lo convierte en un servidor web completamente funcional",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/software/experto-linux-descubre-una-solucion-para-los-perifericos-incompatibles-esta-herramienta-gratuita-permite-usar-tus-dispositivos-usb-windows-linux_7067575_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tendencias/un-iphone-3g-2008-se-niega-morir-un-modder-convierte-un-servidor-web-completamente-funcional_7079648_0.html",
       "fecha": "01-01-2027"
     },
     {
-      "titulo": "En España se nos está yendo la olla con el turismo",
+      "titulo": "Un psiquiatra infantil explica por qué hay que decir \"no\" a los niños: ceder para evitar rabietas genera más problemas de conducta",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/opinion/espana-se-nos-esta-yendo-olla-turismo",
+      "enlace": "https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta",
       "fecha": "01-01-2027"
     },
     {
-      "titulo": "Android Auto tiene una nueva herramienta con la que puedes consultar el tiempo sin tocar tu smartphone",
-      "fuente": "ADSLZone",
-      "enlace": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/android-auto-aa-weather-consultar-tiempo-sin-tocar-movil/",
-      "fecha": "01-01-2027"
-    },
-    {
-      "titulo": "No hace falta pagar almacenamiento en la nube: así puedes guardar tus fotos, vídeos y archivos ahorrando dinero",
+      "titulo": "Si se cumple este requisito, tendrás que volver a resintonizar la TDT en tu televisor para seguir viendo todos los canales",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/tecnologia/no-hace-falta-pagar-almacenamiento-nube-asi-puedes-guardar-tus-fotos-videos-archivos-ahorrando-dinero_7034094_0.html",
+      "enlace": "https://computerhoy.20minutos.es/tecnologia/si-se-cumple-este-requisito-tendras-que-volver-resintonizar-tdt-tu-televisor-para-seguir-viendo-todos-los-canales_7066102_0.html",
       "fecha": "01-01-2027"
     },
     {
-      "titulo": "Lo llaman el rey de los llaveros, es de Valladolid y con 74 años tiene más de 4.000 ejemplares, muchos rescatados de las calles y la basura",
+      "titulo": "Los ingleses llevan 600 años utilizando un sendero. La primera regla es saber cuándo salir corriendo: equivocarse de hora puede salir muy caro",
       "fuente": "Xataka",
-      "enlace": "https://www.xataka.com/magnet/llaman-rey-llaveros-valladolid-74-anos-tiene-4-000-ejemplares-muchos-rescatados-calles-basura",
+      "enlace": "https://www.xataka.com/magnet/ingleses-llevan-600-anos-utilizando-sendero-primera-regla-saber-cuando-salir-corriendo-equivocarse-hora-puede-salir-muy-caro",
       "fecha": "01-01-2027"
     },
     {
-      "titulo": "Obligatorio desde 2027 en España: así funciona el \"Pasaporte Digital\" que revelará si te engañan al comprar un coche eléctrico de segunda mano",
+      "titulo": "Pankil Shah, experto en tecnología, sobre Windows 11: \"Eliminé todas las demás aplicaciones de almacenamiento de mi PC después de probar esta gratuita\"",
       "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/movilidad/obligatorio-desde-2027-espana-asi-funciona-pasaporte-digital-que-revelara-si-te-enganan-comprar-un-coche-electrico-segunda-mano_7068068_0.html",
+      "enlace": "https://computerhoy.20minutos.es/software/pankil-shah-experto-tecnologia-sobre-windows-11-elimine-todas-las-demas-aplicaciones-almacenamiento-mi-pc-despues-probar-esta-gratuita_7064498_0.html",
       "fecha": "01-01-2027"
     },
     {
-      "titulo": "Adiós definitivo en 2027 a las baterías selladas en los móviles: el regreso de las tapas extraíbles de los Nokia de los 2000",
-      "fuente": "ComputerHoy",
-      "enlace": "https://computerhoy.20minutos.es/moviles/adios-definitivo-2027-las-baterias-selladas-los-moviles-regreso-las-tapas-extraibles-los-nokia-los-2000_7075273_0.html",
+      "titulo": "China está construyendo aerogeneradores gigantes y hay algo que preocupa a los científicos: alterar el clima local",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/energia/china-esta-construyendo-aerogeneradores-gigantes-hay-algo-que-preocupa-a-cientificos-pueden-alterar-clima-local",
+      "fecha": "01-01-2027"
+    },
+    {
+      "titulo": "Soy usuario de iPhone y, tras dos meses con el iPhone Duo, tengo claro que me compraría el Samsung Galaxy Z Fold 8",
+      "fuente": "Xataka",
+      "enlace": "https://www.xataka.com/analisis/soy-usuario-iphone-dos-meses-iphone-duo-tengo-claro-que-me-compraria-samsung-galaxy-z-fold-8",
       "fecha": "01-01-2027"
     }
   ]
